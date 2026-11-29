@@ -1,18 +1,900 @@
 {
- "updated": "2026-11-29T07:50:00+01:00",
+ "updated": "2026-11-29T13:50:00+01:00",
  "front": [
-  "261129005",
-  "261129016",
-  "261129003",
-  "261128165",
-  "261129009",
-  "261129001",
-  "261128169",
-  "261129002",
+  "261129047",
+  "261126148",
+  "261129057",
+  "261129067",
+  "261128167",
+  "261129074",
+  "261129025",
+  "261129063",
   "261129007",
-  "261129012"
+  "261129069"
  ],
  "articles": [
+  {
+   "id": "261129074",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/matematicka-sansa-jos-zivi-evo-koji-rezultati-vode-kosarkase-bih-na-mundobasket/261129074",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129074.jpg",
+   "published": "2026-11-29T13:26:00+01:00",
+   "title": [
+    "Košarkaši BiH večeras igraju protiv Litvanije u Zetri",
+    "BiH basketball players face Lithuania in Zetra tonight"
+   ],
+   "body": [
+    [
+     [
+      "Košarkaška reprezentacija BiH večeras u 18 sati igra protiv Litvanije u sarajevskoj Zetri.",
+      "The BiH basketball team plays Lithuania tonight at 18:00 in Sarajevo's Zetra."
+     ],
+     [
+      "To je utakmica 10. kola kvalifikacija za Svjetsko prvenstvo 2027. godine u Kataru.",
+      "It is a round 10 game of the qualifiers for the 2027 World Cup in Qatar."
+     ],
+     [
+      "Litvaniju predvodi NBA centar Jonas Valančiūnas, a BiH Džanan Musa.",
+      "Lithuania is led by NBA centre Jonas Valančiūnas, and BiH by Džanan Musa."
+     ]
+    ],
+    [
+     [
+      "BiH je posljednja u grupi J, sa 3 pobjede i 6 poraza.",
+      "BiH is last in Group J, with 3 wins and 6 defeats."
+     ],
+     [
+      "Prije tri dana izgubila je od Islanda rezultatom 113:101.",
+      "Three days ago it lost to Iceland 113:101."
+     ],
+     [
+      "Na prvenstvo idu tri prve ekipe, a Turska je već osigurala svoje mjesto.",
+      "The top three teams go to the championship, and Turkey has already secured its place."
+     ],
+     [
+      "Ako BiH večeras izgubi, njene nade će praktično biti gotove.",
+      "If BiH loses tonight, its hopes will practically be over."
+     ]
+    ],
+    [
+     [
+      "Da bi prošla dalje, BiH mora pobijediti Litvaniju, Italiju i Island.",
+      "To go through, BiH must beat Lithuania, Italy and Iceland."
+     ],
+     [
+      "Osim toga, Italija i Litvanija moraju izgubiti sve tri preostale utakmice, a Srbija mora pobijediti u svima.",
+      "In addition, Italy and Lithuania must lose all three remaining games, and Serbia must win all of them."
+     ],
+     [
+      "U tom slučaju BiH bi bila treća, ispred Italije i Litvanije.",
+      "In that case BiH would be third, ahead of Italy and Lithuania."
+     ],
+     [
+      "Posljednje utakmice kvalifikacija igraju se krajem februara i početkom marta 2027. godine.",
+      "The last qualifying games are played at the end of February and the beginning of March 2027."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "kvalifikacije",
+     "qualifiers"
+    ],
+    [
+     "prvenstvo",
+     "championship"
+    ],
+    [
+     "pobjeda",
+     "win"
+    ],
+    [
+     "poraz",
+     "defeat"
+    ],
+    [
+     "ekipa",
+     "team"
+    ],
+    [
+     "nada",
+     "hope"
+    ],
+    [
+     "preostao",
+     "remaining"
+    ]
+   ]
+  },
+  {
+   "id": "261126148",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/investicije/tuzla-bi-mogla-dobiti-novo-naselje-devet-hiljada-stanovnika-zivjelo-bi-u-tri-hiljade-stanova-smjestenih-u-dva-tornja/261126148",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261126148.jpg",
+   "published": "2026-11-29T13:20:00+01:00",
+   "title": [
+    "Tuzla bi mogla dobiti novo naselje sa dva tornja",
+    "Tuzla could get a new neighbourhood with two towers"
+   ],
+   "body": [
+    [
+     [
+      "Grad Tuzla je pripremio plan za novo naselje na području Topolica, na istoku grada.",
+      "The City of Tuzla has prepared a plan for a new neighbourhood in the Topolica area, in the east of the city."
+     ],
+     [
+      "Područje ima oko 26 hektara i nalazi se između naselja Sjenjak, Stupine i Slavinovići.",
+      "The area covers about 26 hectares and lies between the Sjenjak, Stupine and Slavinovići neighbourhoods."
+     ],
+     [
+      "O planu će raspravljati Gradsko vijeće Tuzle na sljedećoj sjednici.",
+      "The Tuzla City Council will discuss the plan at its next session."
+     ]
+    ],
+    [
+     [
+      "Plan predviđa 23 nove zgrade, a u 17 zgrada bilo bi 2.989 stanova.",
+      "The plan foresees 23 new buildings, and 17 of them would have 2,989 apartments."
+     ],
+     [
+      "Zajedno sa starim kućama i zgradama, naselje bi imalo 3.607 stanova i oko 9.400 stanovnika.",
+      "Together with the old houses and buildings, the neighbourhood would have 3,607 apartments and about 9,400 residents."
+     ],
+     [
+      "Dva tornja u centru imala bi po 22 sprata, a ispod zgrada bile bi garaže.",
+      "The two towers in the centre would each have 22 floors, and there would be garages under the buildings."
+     ],
+     [
+      "U naselju je planiran i vrtić za 168 djece, ali nova osnovna škola nije planirana.",
+      "A kindergarten for 168 children is also planned in the neighbourhood, but a new primary school is not planned."
+     ],
+     [
+      "Zbog novih ulica i zgrada trebalo bi srušiti 29 postojećih objekata.",
+      "Because of the new streets and buildings, 29 existing buildings would have to be demolished."
+     ]
+    ],
+    [
+     [
+      "Na tom području postoje i dva stara klizišta, mjesta gdje se zemlja može pomjerati.",
+      "There are also two old landslides in the area, places where the ground can move."
+     ],
+     [
+      "Zato svaka zgrada mora imati posebnu studiju o tlu, a na jednom klizištu se ne smije graditi dok se ne sanira.",
+      "That is why every building must have its own study of the ground, and nothing may be built on one landslide until it is repaired."
+     ],
+     [
+      "U planu piše da on nije garancija, jer sve zavisi od investitora.",
+      "The plan says that it is not a guarantee, because everything depends on investors."
+     ],
+     [
+      "Neke zgrade zato možda neće biti izgrađene u narednih 10 godina.",
+      "So some buildings may not be built in the next 10 years."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "naselje",
+     "neighbourhood"
+    ],
+    [
+     "stan",
+     "apartment"
+    ],
+    [
+     "toranj",
+     "tower"
+    ],
+    [
+     "sprat",
+     "floor, storey"
+    ],
+    [
+     "vrtić",
+     "kindergarten"
+    ],
+    [
+     "klizište",
+     "landslide"
+    ],
+    [
+     "srušiti",
+     "to demolish"
+    ],
+    [
+     "investitor",
+     "investor"
+    ]
+   ]
+  },
+  {
+   "id": "261129069",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/ljubimci/petarde-i-vatromet-su-nocna-mora-za-ljubimce-strucnjaci-savjetuju-kako-da-ih-umirite/261129069",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129069.jpg",
+   "published": "2026-11-29T13:04:00+01:00",
+   "title": [
+    "Kako pomoći psima i mačkama kada pucaju petarde",
+    "How to help dogs and cats when firecrackers go off"
+   ],
+   "body": [
+    [
+     [
+      "Praznici su za mnoge ljude vrijeme slavlja, ali za kućne ljubimce mogu biti veoma stresni.",
+      "For many people the holidays are a time of celebration, but for pets they can be very stressful."
+     ],
+     [
+      "Petarde i vatromet kod pasa i mačaka često izazivaju jak strah.",
+      "Firecrackers and fireworks often cause strong fear in dogs and cats."
+     ],
+     [
+      "Veterinari kažu da taj strah ne treba ignorisati, jer bez pripreme svake godine postaje sve gori.",
+      "Vets say that this fear should not be ignored, because without preparation it gets worse every year."
+     ]
+    ],
+    [
+     [
+      "Prema britanskoj organizaciji RSPCA, psi mogu čuti zvukove i do 4 puta dalje od ljudi.",
+      "According to the British organisation RSPCA, dogs can hear sounds up to 4 times farther away than people."
+     ],
+     [
+      "Vatromet dolazi iznenada, sa jakim svjetlom i mirisom baruta, pa se životinje ne mogu pripremiti.",
+      "Fireworks come suddenly, with bright light and the smell of gunpowder, so animals cannot prepare."
+     ],
+     [
+      "Uplašen pas može brzo disati, nemirno hodati po kući ili odbijati hranu i vodu.",
+      "A frightened dog may breathe fast, walk restlessly around the house or refuse food and water."
+     ]
+    ],
+    [
+     [
+      "Stručnjaci savjetuju da se psi dugo šetaju tokom dana, prije nego što padne mrak, i uvijek na povocu.",
+      "Experts advise walking dogs for a long time during the day, before it gets dark, and always on a leash."
+     ],
+     [
+      "Mačke koje inače izlaze napolje treba držati u kući prije sumraka.",
+      "Cats that usually go outside should be kept in the house before dusk."
+     ],
+     [
+      "Ljubimcu treba napraviti mirno mjesto, zatvoriti prozore i zavjese i pustiti tihu muziku.",
+      "You should make a quiet place for the pet, close the windows and curtains and play soft music."
+     ],
+     [
+      "Vlasnici trebaju ostati mirni i nikada ne smiju kažnjavati uplašenu životinju.",
+      "Owners should stay calm and must never punish a frightened animal."
+     ],
+     [
+      "Ako je strah jako velik, treba se nekoliko sedmica ranije obratiti veterinaru.",
+      "If the fear is very strong, you should contact a vet a few weeks in advance."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ljubimac",
+     "pet"
+    ],
+    [
+     "petarda",
+     "firecracker"
+    ],
+    [
+     "vatromet",
+     "fireworks"
+    ],
+    [
+     "strah",
+     "fear"
+    ],
+    [
+     "veterinar",
+     "vet"
+    ],
+    [
+     "povodac",
+     "leash"
+    ],
+    [
+     "barut",
+     "gunpowder"
+    ],
+    [
+     "kažnjavati",
+     "to punish"
+    ]
+   ]
+  },
+  {
+   "id": "261129067",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/nip-prozvao-izetbegovica-efendica-i-komsica-duzni-su-odgovoriti-sta-su-sve-obecali-covicu-u-zamjenu-za-ulazak-u-vlast/261129067",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129067.jpg",
+   "published": "2026-11-29T12:42:00+01:00",
+   "title": [
+    "NiP traži odgovore od Izetbegovića, Efendića i Komšića",
+    "NiP demands answers from Izetbegović, Efendić and Komšić"
+   ],
+   "body": [
+    [
+     [
+      "Stranka Narod i Pravda je u nedjelju javno postavila pitanja liderima tri stranke.",
+      "The Narod i Pravda party publicly asked questions of the leaders of three parties on Sunday."
+     ],
+     [
+      "Pitanja su upućena Bakiru Izetbegoviću iz SDA, Semiru Efendiću iz SBiH i Željku Komšiću iz DF-a.",
+      "The questions are addressed to Bakir Izetbegović of the SDA, Semir Efendić of the SBiH and Željko Komšić of the DF."
+     ],
+     [
+      "NiP želi znati šta su oni obećali Draganu Čoviću i HDZ-u BiH da bi ušli u vlast.",
+      "NiP wants to know what they promised Dragan Čović and the HDZ BiH in order to get into government."
+     ]
+    ],
+    [
+     [
+      "Čović je u subotu u Šibeniku rekao da su novi Izborni zakon i legitimno predstavljanje prioriteti.",
+      "On Saturday in Šibenik Čović said that a new Election Law and legitimate representation are priorities."
+     ],
+     [
+      "On je dodao da će ta pitanja biti riješena do maja sljedeće godine.",
+      "He added that these issues will be resolved by May next year."
+     ],
+     [
+      "NiP pita na osnovu čega je Čović dao taj rok i s kim se dogovorio.",
+      "NiP asks on what basis Čović set that deadline and whom he agreed it with."
+     ],
+     [
+      "Nakon izbora u oktobru, Čović se sastao sa Izetbegovićem, a zatim i sa Miloradom Dodikom.",
+      "After the elections in October, Čović met Izetbegović, and then Milorad Dodik as well."
+     ]
+    ],
+    [
+     [
+      "Prema NiP-u, javnost još ne zna šta piše u tim dogovorima.",
+      "According to NiP, the public still does not know what those agreements say."
+     ],
+     [
+      "Ova stranka kaže da se o Ustavu i izbornim pravilima ne može pregovarati kao o mjestima ministara.",
+      "This party says that the Constitution and election rules cannot be negotiated like ministers' posts."
+     ],
+     [
+      "Građani, kako tvrde, imaju pravo znati sadržaj dogovora prije nego što se formira vlast.",
+      "Citizens, they claim, have the right to know the content of the agreements before a government is formed."
+     ],
+     [
+      "NiP pita i zašto trojica lidera šute o zahtjevima HDZ-a.",
+      "NiP also asks why the three leaders are silent about the HDZ's demands."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "stranka",
+     "party"
+    ],
+    [
+     "vlast",
+     "government, power"
+    ],
+    [
+     "obećati",
+     "to promise"
+    ],
+    [
+     "rok",
+     "deadline"
+    ],
+    [
+     "dogovor",
+     "agreement"
+    ],
+    [
+     "javnost",
+     "the public"
+    ],
+    [
+     "pregovarati",
+     "to negotiate"
+    ],
+    [
+     "zahtjev",
+     "demand"
+    ]
+   ]
+  },
+  {
+   "id": "261129063",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/igre-gladi-i-dalje-prvi-sa-zaradom-u-kinima-novi-nastavak-ostvario-dodatnih-225-miliona-dolara/261129063",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129063.jpg",
+   "published": "2026-11-29T12:26:00+01:00",
+   "title": [
+    "Novi film Igre gladi i dalje je prvi u kinima",
+    "The new Hunger Games film is still first in cinemas"
+   ],
+   "body": [
+    [
+     [
+      "Novi film iz serijala Igre gladi i dalje najviše zarađuje u kinima Sjeverne Amerike.",
+      "The new film in the Hunger Games series is still earning the most in North American cinemas."
+     ],
+     [
+      "Film Sunrise on the Reaping je u petak zaradio 22,5 miliona dolara.",
+      "The film Sunrise on the Reaping earned 22.5 million dollars on Friday."
+     ],
+     [
+      "U kinima je od 20. novembra, a prikazuje se u 4.018 kina.",
+      "It has been in cinemas since 20 November, and it is showing in 4,018 cinemas."
+     ]
+    ],
+    [
+     [
+      "Očekuje se da će do nedjelje zaraditi još 83,5 miliona dolara.",
+      "It is expected to earn another 83.5 million dollars by Sunday."
+     ],
+     [
+      "Tada bi ukupna zarada u Americi bila 231,68 miliona dolara.",
+      "Then its total earnings in America would be 231.68 million dollars."
+     ],
+     [
+      "Film je režirao Francis Lawrence, a radnja se dešava 25 godina prije prvih filmova.",
+      "The film was directed by Francis Lawrence, and the story takes place 25 years before the first films."
+     ],
+     [
+      "Prati mladog Haymitcha Abernathyja, koji mora učestvovati u opasnim igrama.",
+      "It follows young Haymitch Abernathy, who has to take part in dangerous games."
+     ]
+    ],
+    [
+     [
+      "Na drugom mjestu je komedija Focker-In-Law, sa 10,5 miliona dolara u petak.",
+      "In second place is the comedy Focker-In-Law, with 10.5 million dollars on Friday."
+     ],
+     [
+      "To je četvrti film o porodici Focker, a ponovo glume Ben Stiller i Robert De Niro.",
+      "It is the fourth film about the Focker family, and Ben Stiller and Robert De Niro star again."
+     ],
+     [
+      "Treći je animirani film Hexed, koji je zaradio 8,45 miliona dolara.",
+      "Third is the animated film Hexed, which earned 8.45 million dollars."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kino",
+     "cinema"
+    ],
+    [
+     "zarada",
+     "earnings"
+    ],
+    [
+     "zaraditi",
+     "to earn"
+    ],
+    [
+     "serijal",
+     "series"
+    ],
+    [
+     "radnja",
+     "plot, story"
+    ],
+    [
+     "režirati",
+     "to direct"
+    ],
+    [
+     "glumiti",
+     "to act"
+    ],
+    [
+     "animirani",
+     "animated"
+    ]
+   ]
+  },
+  {
+   "id": "261128167",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/noviteti/od-danas-na-snazi-euro-7-standard-u-eu-provjerili-smo-sta-novi-propisi-znace-za-uvoz-automobila-u-bih/261128167",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261128167.jpg",
+   "published": "2026-11-29T12:23:00+01:00",
+   "title": [
+    "Euro 7 počinje u EU, za BiH zasad bez promjena",
+    "Euro 7 starts in the EU, no changes for BiH for now"
+   ],
+   "body": [
+    [
+     [
+      "Od danas, 29. novembra, u Evropskoj uniji vrijedi novi ekološki standard Euro 7.",
+      "From today, 29 November, the new environmental standard Euro 7 applies in the European Union."
+     ],
+     [
+      "Za sada se odnosi samo na nove tipove automobila i lakih teretnih vozila.",
+      "For now it applies only to new types of cars and light commercial vehicles."
+     ],
+     [
+      "Za sve nove automobile koji se prodaju u EU vrijedit će od 29. novembra 2027. godine.",
+      "For all new cars sold in the EU it will apply from 29 November 2027."
+     ]
+    ],
+    [
+     [
+      "Bosna i Hercegovina zasad ne mijenja pravila za uvoz novih automobila, pa i dalje vrijedi Euro 6.",
+      "Bosnia and Herzegovina is not changing the rules for importing new cars for now, so Euro 6 still applies."
+     ],
+     [
+      "Euro 7 prvi put mjeri i čestice od kočnica i guma, i to i kod električnih automobila.",
+      "For the first time Euro 7 also measures particles from brakes and tyres, even in electric cars."
+     ],
+     [
+      "Svako takvo vozilo dobit će i digitalni ekološki pasoš sa podacima o emisijama i potrošnji goriva.",
+      "Every such vehicle will also get a digital environmental passport with data on emissions and fuel consumption."
+     ],
+     [
+      "Kod električnih automobila i hibrida pasoš pokazuje i stanje baterije.",
+      "For electric cars and hybrids, the passport also shows the condition of the battery."
+     ]
+    ],
+    [
+     [
+      "Miro Sesar iz firme Guma M rekao je da će novi modeli u BiH stizati već kao Euro 7.",
+      "Miro Sesar from the company Guma M said that new models will already arrive in BiH as Euro 7."
+     ],
+     [
+      "On ne očekuje da će cijene postojećih modela porasti, ali neki motori bi mogli nestati iz ponude.",
+      "He does not expect prices of existing models to rise, but some engines could disappear from the offer."
+     ],
+     [
+      "Ismir Omeragić iz Škode BiH rekao je da Euro 7 ne zabranjuje dizel motore.",
+      "Ismir Omeragić from Škoda BiH said that Euro 7 does not ban diesel engines."
+     ],
+     [
+      "Škoda će i dalje nuditi dizel u modelima Karoq, Kodiaq i Superb.",
+      "Škoda will continue to offer diesel in the Karoq, Kodiaq and Superb models."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "uvoz",
+     "import"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "kočnica",
+     "brake"
+    ],
+    [
+     "guma",
+     "tyre"
+    ],
+    [
+     "pasoš",
+     "passport"
+    ],
+    [
+     "potrošnja",
+     "consumption"
+    ],
+    [
+     "ponuda",
+     "offer, range"
+    ],
+    [
+     "zabranjivati",
+     "to ban"
+    ]
+   ]
+  },
+  {
+   "id": "261129047",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/na-danasnji-dan-slavio-se-dan-republike-da-li-je-zivot-u-jugoslaviji-zaista-bio-bolji-ili-je-sve-samo-mit/261129047",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129047.jpg",
+   "published": "2026-11-29T12:10:00+01:00",
+   "title": [
+    "Dan Republike: da li je život u Jugoslaviji bio bolji?",
+    "Republic Day: was life in Yugoslavia better?"
+   ],
+   "body": [
+    [
+     [
+      "Danas je 29. novembar, dan kada se u bivšoj Jugoslaviji slavio Dan Republike.",
+      "Today is 29 November, the day when Republic Day was celebrated in the former Yugoslavia."
+     ],
+     [
+      "Bio je to jedan od najvećih i najpopularnijih državnih praznika, a slavio se 29. i 30. novembra.",
+      "It was one of the biggest and most popular state holidays, and it was celebrated on 29 and 30 November."
+     ],
+     [
+      "Praznik je podsjećao na Drugo zasjedanje AVNOJ-a, koje je održano u Jajcu 1943. godine.",
+      "The holiday marked the Second Session of AVNOJ, which was held in Jajce in 1943."
+     ]
+    ],
+    [
+     [
+      "Na tom zasjedanju bila su 142 delegata, a odlučili su da nova Jugoslavija bude federacija šest republika.",
+      "There were 142 delegates at that session, and they decided that the new Yugoslavia would be a federation of six republics."
+     ],
+     [
+      "Jedna od tih republika bila je Bosna i Hercegovina, čija je državnost tada potvrđena.",
+      "One of those republics was Bosnia and Herzegovina, whose statehood was confirmed then."
+     ],
+     [
+      "Na isti datum 1945. godine ukinuta je monarhija i proglašena je nova država, FNRJ.",
+      "On the same date in 1945 the monarchy was abolished and a new state, the FPRY, was proclaimed."
+     ],
+     [
+      "Na taj dan su djeca u prvom razredu postajala pioniri i dobijala plave kape i crvene marame.",
+      "On that day children in the first grade became Pioneers and received blue caps and red scarves."
+     ]
+    ],
+    [
+     [
+      "Mnogi ljudi i danas kažu da je život u Jugoslaviji bio bolji.",
+      "Many people still say today that life in Yugoslavia was better."
+     ],
+     [
+      "Oni spominju besplatno zdravstvo i školovanje, sigurne poslove i crveni pasoš za putovanja bez vize.",
+      "They mention free healthcare and education, secure jobs and the red passport for travel without a visa."
+     ],
+     [
+      "Kritičari podsjećaju na vlast jedne partije, manje političkih sloboda, visoku inflaciju i nestašice osamdesetih godina.",
+      "Critics point to one-party rule, fewer political freedoms, high inflation and shortages in the 1980s."
+     ],
+     [
+      "Sociolozi misle da neki ljudi zapravo žale za svojom mladošću, a ne za državom.",
+      "Sociologists think that some people actually miss their youth, not the state."
+     ],
+     [
+      "U Jajcu se i danas svake godine održavaju Dani AVNOJ-a.",
+      "The AVNOJ Days are still held in Jajce every year."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "praznik",
+     "holiday"
+    ],
+    [
+     "zasjedanje",
+     "session"
+    ],
+    [
+     "državnost",
+     "statehood"
+    ],
+    [
+     "ukinuti",
+     "to abolish"
+    ],
+    [
+     "sloboda",
+     "freedom"
+    ],
+    [
+     "nestašica",
+     "shortage"
+    ],
+    [
+     "kritičar",
+     "critic"
+    ],
+    [
+     "mladost",
+     "youth"
+    ]
+   ]
+  },
+  {
+   "id": "261129057",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/pala-odluka-nakon-sastanka-saveznika-pakistan-salje-vojsku-u-saudijsku-arabiju-huti-odmah-reagovali/261129057",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129057.jpg",
+   "published": "2026-11-29T11:52:00+01:00",
+   "title": [
+    "Pakistan šalje vojnike u Saudijsku Arabiju",
+    "Pakistan is sending soldiers to Saudi Arabia"
+   ],
+   "body": [
+    [
+     [
+      "Pakistanska vojska je u nedjelju objavila da šalje vojnike u Saudijsku Arabiju.",
+      "The Pakistani army announced on Sunday that it is sending soldiers to Saudi Arabia."
+     ],
+     [
+      "Oni bi trebali pomoći u odbrani te zemlje od napada Huta iz Jemena.",
+      "They are supposed to help defend that country against attacks by the Houthis from Yemen."
+     ],
+     [
+      "Vojska nije rekla koliko će vojnika poslati, šta će tačno raditi i koliko dugo će ostati.",
+      "The army did not say how many soldiers it will send, what exactly they will do or how long they will stay."
+     ]
+    ],
+    [
+     [
+      "Dva dana ranije u Islamabadu su se sastali predstavnici odbrane Pakistana, Turske i Saudijske Arabije.",
+      "Two days earlier, defence officials from Pakistan, Turkey and Saudi Arabia met in Islamabad."
+     ],
+     [
+      "Ove tri zemlje su 7. augusta potpisale sporazum o zajedničkoj odbrani.",
+      "These three countries signed an agreement on joint defence on 7 August."
+     ],
+     [
+      "Prema tom sporazumu, napad na jednu zemlju je napad na sve tri.",
+      "According to that agreement, an attack on one country is an attack on all three."
+     ],
+     [
+      "Huti su ovog ljeta napali Saudijsku Arabiju i blokirali njen promet na moru, a to je povećalo cijene goriva u svijetu.",
+      "This summer the Houthis attacked Saudi Arabia and blocked its sea traffic, and that raised fuel prices around the world."
+     ]
+    ],
+    [
+     [
+      "Saudijska Arabija je pod velikim pritiskom otkako je u februaru počeo rat s Iranom.",
+      "Saudi Arabia has been under great pressure since the war with Iran started in February."
+     ],
+     [
+      "Pakistan kaže da sporazum nije usmjeren protiv Irana, koji je njegov susjed.",
+      "Pakistan says that the agreement is not aimed against Iran, which is its neighbour."
+     ],
+     [
+      "Visoki zvaničnik Huta Mohamed Ali al-Houthi rekao je da će svaka buduća koalicija protiv Jemena propasti.",
+      "Senior Houthi official Mohamed Ali al-Houthi said that any future coalition against Yemen will fail."
+     ],
+     [
+      "On je optužio Tursku i Pakistan da ignorišu napade Saudijske Arabije u Jemenu.",
+      "He accused Turkey and Pakistan of ignoring Saudi Arabia's attacks in Yemen."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vojska",
+     "army"
+    ],
+    [
+     "vojnik",
+     "soldier"
+    ],
+    [
+     "odbrana",
+     "defence"
+    ],
+    [
+     "sporazum",
+     "agreement"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "susjed",
+     "neighbour"
+    ],
+    [
+     "zvaničnik",
+     "official"
+    ],
+    [
+     "propasti",
+     "to fail"
+    ]
+   ]
+  },
+  {
+   "id": "261129025",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/stizu-sunce-i-debeli-minusi-na-jugu-danas-do-13-a-u-ostatku-bih-jutarnja-temperatura-pada-na-10-stepeni/261129025",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129025.jpg",
+   "published": "2026-11-29T08:45:00+01:00",
+   "title": [
+    "Stiže sunce, ali jutra će biti veoma hladna",
+    "Sun is coming, but mornings will be very cold"
+   ],
+   "body": [
+    [
+     [
+      "Nedjelja je u Bosni i Hercegovini počela oblačno, a ponegdje je padao slab snijeg.",
+      "Sunday in Bosnia and Herzegovina began cloudy, and light snow fell in some places."
+     ],
+     [
+      "U 7 sati ujutro najhladnije je bilo na Bjelašnici, gdje je izmjereno -9 stepeni.",
+      "At 7 in the morning it was coldest on Bjelašnica, where -9 degrees was measured."
+     ],
+     [
+      "U Sarajevu je bilo 1, u Banjoj Luci 2, a u Mostaru i Neumu 10 stepeni.",
+      "It was 1 degree in Sarajevo, 2 in Banja Luka, and 10 in Mostar and Neum."
+     ]
+    ],
+    [
+     [
+      "Danas će najviša temperatura biti od -1 do 4 stepena, a na jugu od 9 do 13.",
+      "Today the highest temperature will be from -1 to 4 degrees, and in the south from 9 to 13."
+     ],
+     [
+      "U ponedjeljak se na jugu očekuje sunčano vrijeme, a u ostalim dijelovima više oblaka.",
+      "On Monday sunny weather is expected in the south, and more clouds in other parts."
+     ],
+     [
+      "U dolinama i uz rijeke moguća je magla.",
+      "Fog is possible in valleys and along rivers."
+     ],
+     [
+      "Jutarnja temperatura bit će od -8 do -2 stepena, a dnevna od -4 do 3.",
+      "The morning temperature will be from -8 to -2 degrees, and the daytime one from -4 to 3."
+     ]
+    ],
+    [
+     [
+      "U utorak će se vrijeme postepeno razvedravati.",
+      "On Tuesday the weather will gradually clear up."
+     ],
+     [
+      "Srijeda će biti sunčana, ali jutra će biti vrlo hladna, od -10 do -4 stepena.",
+      "Wednesday will be sunny, but the mornings will be very cold, from -10 to -4 degrees."
+     ],
+     [
+      "Na jugu će ujutro biti od -2 do 2, a tokom dana do 10 stepeni.",
+      "In the south it will be from -2 to 2 in the morning, and up to 10 degrees during the day."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "oblačno",
+     "cloudy"
+    ],
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "stepen",
+     "degree"
+    ],
+    [
+     "sunčan",
+     "sunny"
+    ],
+    [
+     "magla",
+     "fog"
+    ],
+    [
+     "dolina",
+     "valley"
+    ],
+    [
+     "razvedravati se",
+     "to clear up"
+    ],
+    [
+     "hladan",
+     "cold"
+    ]
+   ]
+  },
   {
    "id": "261129016",
    "source": "Klix.ba",
@@ -4820,836 +5702,6 @@
     [
      "građanin",
      "citizen"
-    ]
-   ]
-  },
-  {
-   "id": "261127114",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/radomir-saicic-i-zvanicno-kandidat-studentske-liste-za-predsjednika-srbije-porucio-kako-je-cilj-jedinstvo-srpskog-naroda/261127114",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127114.jpg",
-   "published": "2026-11-27T12:25:00+01:00",
-   "title": [
-    "Studenti u Srbiji izabrali kandidata za predsjednika",
-    "Students in Serbia chose a candidate for president"
-   ],
-   "body": [
-    [
-     [
-      "Studentska lista u Srbiji danas je zvanično predstavila Radomira Saičića kao svog kandidata za predsjednika.",
-      "The Student List in Serbia today officially presented Radomir Saičić as its candidate for president."
-     ],
-     [
-      "Predsjednički izbori u Srbiji održat će se 27. decembra.",
-      "The presidential election in Serbia will be held on 27 December."
-     ],
-     [
-      "Saičić je akademik, a kandidaturu je predstavio na konferenciji za medije.",
-      "Saičić is an academician, and he presented the candidacy at a press conference."
-     ]
-    ],
-    [
-     [
-      "Studenti su rekli da odluka nije bila ni brza ni laka.",
-      "The students said the decision was neither quick nor easy."
-     ],
-     [
-      "Kažu da demokratija traži vrijeme, dijalog i pažljivo razmišljanje.",
-      "They say that democracy needs time, dialogue and careful thinking."
-     ],
-     [
-      "Prema njihovim riječima, snaga nije u jednom čovjeku nego u zajednici koja stoji iza zajedničkih ciljeva.",
-      "In their words, the strength is not in one person but in the community that stands behind common goals."
-     ]
-    ],
-    [
-     [
-      "Saičić je rekao da se funkcija predsjednika godinama zloupotrebljavala da bi se ljudi dijelili.",
-      "Saičić said that the office of president had been misused for years to divide people."
-     ],
-     [
-      "Dodao je da predsjednik ne smije raditi više od onoga što mu dozvoljava ustav.",
-      "He added that the president must not do more than the constitution allows him."
-     ],
-     [
-      "Prema njegovim riječima, prošla vlast je stvarala lažne podjele u Crnoj Gori, Republici Srpskoj i drugdje.",
-      "According to him, the previous government created false divisions in Montenegro, Republika Srpska and elsewhere."
-     ],
-     [
-      "Rekao je da je cilj jedinstvo srpskog naroda, uz poštovanje država u kojima Srbi žive.",
-      "He said the goal is the unity of the Serb people, with respect for the states in which Serbs live."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kandidat",
-     "candidate"
-    ],
-    [
-     "izbori",
-     "election(s)"
-    ],
-    [
-     "predsjednik",
-     "president"
-    ],
-    [
-     "odluka",
-     "decision"
-    ],
-    [
-     "ustav",
-     "constitution"
-    ],
-    [
-     "podjela",
-     "division"
-    ],
-    [
-     "jedinstvo",
-     "unity"
-    ]
-   ]
-  },
-  {
-   "id": "261127100",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/kriticari-razocarani-filmom-focker-in-law-hvale-samo-arianu-grande/261127100",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127100.jpg",
-   "published": "2026-11-27T11:56:00+01:00",
-   "title": [
-    "Kritičari nisu zadovoljni novim filmom o porodici Focker",
-    "Critics are not happy with the new film about the Focker family"
-   ],
-   "body": [
-    [
-     [
-      "Novi film „Focker-In-Law“ razočarao je većinu filmskih kritičara.",
-      "The new film \"Focker-In-Law\" has disappointed most film critics."
-     ],
-     [
-      "To je četvrti film u seriji komedija koja je počela 2000. godine.",
-      "It is the fourth film in a series of comedies that began in 2000."
-     ],
-     [
-      "Kritičari hvale samo pjevačicu Arianu Grande, koja u filmu igra Oliviju Jones.",
-      "Critics only praise the singer Ariana Grande, who plays Olivia Jones in the film."
-     ]
-    ],
-    [
-     [
-      "Na stranici Rotten Tomatoes film ima ocjenu 30 posto, na osnovu 87 kritika.",
-      "On the website Rotten Tomatoes the film has a score of 30 percent, based on 87 reviews."
-     ],
-     [
-      "Ben Stiller i Robert De Niro ponovo igraju glavne uloge, a s njima su Owen Wilson i Blythe Danner.",
-      "Ben Stiller and Robert De Niro play the main roles again, and Owen Wilson and Blythe Danner are with them."
-     ],
-     [
-      "Film je napisao i režirao John Hamburg.",
-      "The film was written and directed by John Hamburg."
-     ],
-     [
-      "Kritičari pišu da je Grande zabavna, ali da je cijeli film umoran.",
-      "Critics write that Grande is funny, but that the whole film is tired."
-     ]
-    ],
-    [
-     [
-      "Donald Clarke iz Irish Timesa dao je filmu samo 1 od 5 zvjezdica.",
-      "Donald Clarke of the Irish Times gave the film only 1 out of 5 stars."
-     ],
-     [
-      "Rekao je da situacije postanu toliko neugodne da više nisu smiješne.",
-      "He said the situations become so uncomfortable that they are no longer funny."
-     ],
-     [
-      "Ni prethodni filmovi nisu dobro prošli, jer je onaj iz 2010. godine dobio samo 10 posto.",
-      "The previous films did not do well either, because the one from 2010 got only 10 percent."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kritičar",
-     "critic"
-    ],
-    [
-     "razočarati",
-     "to disappoint"
-    ],
-    [
-     "hvaliti",
-     "to praise"
-    ],
-    [
-     "ocjena",
-     "rating, grade"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "režirati",
-     "to direct (a film)"
-    ],
-    [
-     "smiješan",
-     "funny"
-    ]
-   ]
-  },
-  {
-   "id": "261127070",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/auto/testovi/volvo-obucava-humanoidne-robote-u-proizvodnji-bi-mogli-raditi-od-sredine-2027-godine/261127070",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127070.jpg",
-   "published": "2026-11-27T09:49:00+01:00",
-   "title": [
-    "Volvo uči humanoidne robote da rade u fabrici",
-    "Volvo is teaching humanoid robots to work in a factory"
-   ],
-   "body": [
-    [
-     [
-      "Volvo Cars je počeo obučavati humanoidne robote u svojoj fabrici u Gentu u Belgiji.",
-      "Volvo Cars has started training humanoid robots in its factory in Ghent in Belgium."
-     ],
-     [
-      "Humanoidni roboti su roboti koji po obliku liče na čovjeka.",
-      "Humanoid robots are robots that look like a human in shape."
-     ],
-     [
-      "Ako obuka uspije, roboti bi u proizvodnji mogli raditi od sredine 2027. godine.",
-      "If the training succeeds, the robots could work in production from the middle of 2027."
-     ]
-    ],
-    [
-     [
-      "Robot se zove AEON, a napravila ga je švedska kompanija Hexagon.",
-      "The robot is called AEON, and it was made by the Swedish company Hexagon."
-     ],
-     [
-      "Visok je 1,65 metara, težak 60 kilograma i umjesto nogu ima točkove.",
-      "It is 1.65 metres tall, weighs 60 kilograms and has wheels instead of legs."
-     ],
-     [
-      "Može nositi do 10 kilograma i kretati se brzinom do 2,4 metra u sekundi.",
-      "It can carry up to 10 kilograms and move at a speed of up to 2.4 metres per second."
-     ],
-     [
-      "Roboti prvo uče da precizno stavljaju dijelove u držače, tako što gledaju i ponavljaju šta rade ljudi.",
-      "The robots first learn to put parts precisely into holders, by watching and repeating what people do."
-     ]
-    ],
-    [
-     [
-      "Cilj je da roboti preuzmu poslove koji se ponavljaju i koji su fizički teški.",
-      "The goal is for the robots to take over jobs that are repetitive and physically hard."
-     ],
-     [
-      "Direktor proizvodnje Magnus Nilsson rekao je da se robot može lako uklopiti u postojeću proizvodnju.",
-      "Production director Magnus Nilsson said that the robot can easily fit into the existing production."
-     ],
-     [
-      "Ovaj robot ove godine testira i BMW u svojoj fabrici u Leipzigu.",
-      "BMW is also testing this robot this year in its factory in Leipzig."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "robot",
-     "robot"
-    ],
-    [
-     "fabrika",
-     "factory"
-    ],
-    [
-     "obuka",
-     "training"
-    ],
-    [
-     "proizvodnja",
-     "production"
-    ],
-    [
-     "točak",
-     "wheel"
-    ],
-    [
-     "dio",
-     "part"
-    ],
-    [
-     "posao",
-     "job, work"
-    ]
-   ]
-  },
-  {
-   "id": "261127015",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/narandze-nisu-samo-izvor-vitamina-c-istrazivanje-pokazalo-da-ima-povoljan-ucinak-na-metabolizam-kod-masne-jetre/261127015",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127015.jpg",
-   "published": "2026-11-27T07:40:00+01:00",
-   "title": [
-    "Istraživanje o narandžama i masnoj jetri",
-    "A study on oranges and fatty liver"
-   ],
-   "body": [
-    [
-     [
-      "Novo istraživanje ispitalo je kako narandže djeluju na ljude koji imaju masnu jetru.",
-      "A new study examined how oranges affect people who have fatty liver."
-     ],
-     [
-      "Kod ove bolesti u jetri se skuplja previše masti, a često je povezana s viškom kilograma i dijabetesom tipa 2.",
-      "In this disease too much fat collects in the liver, and it is often linked with excess weight and type 2 diabetes."
-     ],
-     [
-      "Rezultati su objavljeni u naučnom časopisu Nutrients.",
-      "The results were published in the scientific journal Nutrients."
-     ]
-    ],
-    [
-     [
-      "U istraživanju je učestvovalo 66 osoba, podijeljenih u dvije grupe.",
-      "66 people took part in the study, divided into two groups."
-     ],
-     [
-      "Jedna grupa je četiri sedmice svaki dan jela 400 grama narandži, a druga ih nije jela.",
-      "One group ate 400 grams of oranges every day for four weeks, and the other did not eat them."
-     ],
-     [
-      "Naučnici su pratili šećer u krvi, inzulin i druge vrijednosti.",
-      "The scientists monitored blood sugar, insulin and other values."
-     ],
-     [
-      "Ljudi koji su jeli narandže unosili su više vitamina C i A.",
-      "People who ate oranges took in more vitamins C and A."
-     ],
-     [
-      "Jedna vrijednost šećera u krvi lagano je pala, ali razlika nije bila dovoljno velika da bude sigurna.",
-      "One blood sugar value fell slightly, but the difference was not big enough to be certain."
-     ]
-    ],
-    [
-     [
-      "Autori kažu da narandže imaju vlakna i druge tvari koje bi mogle biti dobre za metabolizam.",
-      "The authors say that oranges have fibre and other substances that could be good for metabolism."
-     ],
-     [
-      "Ipak, istraživanje je bilo malo i kratko, pa su potrebna veća istraživanja.",
-      "However, the study was small and short, so larger studies are needed."
-     ],
-     [
-      "Naučnici naglašavaju da narandže ne liječe masnu jetru i ne mogu zamijeniti terapiju.",
-      "The scientists stress that oranges do not cure fatty liver and cannot replace treatment."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "narandža",
-     "orange"
-    ],
-    [
-     "jetra",
-     "liver"
-    ],
-    [
-     "mast",
-     "fat"
-    ],
-    [
-     "istraživanje",
-     "study, research"
-    ],
-    [
-     "šećer u krvi",
-     "blood sugar"
-    ],
-    [
-     "vlakna",
-     "fibre"
-    ],
-    [
-     "liječiti",
-     "to treat, to cure"
-    ]
-   ]
-  },
-  {
-   "id": "261127016",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/italijani-o-duelu-borca-i-atalante-banju-luku-smjestili-u-srbiju-kazu-i-da-su-navijaci-zvizdali-kolasincu/261127016",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127016.jpg",
-   "published": "2026-11-27T07:38:00+01:00",
-   "title": [
-    "Italijanski list stavio Banju Luku u Srbiju",
-    "Italian newspaper placed Banja Luka in Serbia"
-   ],
-   "body": [
-    [
-     [
-      "Italijanski mediji opširno su pisali o pobjedi Atalante protiv Borca u Banjoj Luci.",
-      "Italian media wrote extensively about Atalanta's victory against Borac in Banja Luka."
-     ],
-     [
-      "Atalanta je pobijedila 3:2, iako je Borac vodio 2:0 sve do 86. minute.",
-      "Atalanta won 3:2, although Borac was leading 2:0 until the 86th minute."
-     ],
-     [
-      "List Corriere dello Sport napravio je grešku i napisao da je Banja Luka u Srbiji.",
-      "The newspaper Corriere dello Sport made a mistake and wrote that Banja Luka is in Serbia."
-     ]
-    ],
-    [
-     [
-      "Isti list je pisao o ludom preokretu za sedam minuta i hvalio Juričića.",
-      "The same newspaper wrote about a crazy comeback in seven minutes and praised Juričić."
-     ],
-     [
-      "Portal CalcioAtalanta piše da su domaći navijači zviždali Seadu Kolašincu.",
-      "The portal CalcioAtalanta writes that the home fans whistled at Sead Kolašinac."
-     ],
-     [
-      "Kolašinac je na početku imao nekoliko grešaka, ali je u 90. minuti izjednačio rezultat.",
-      "Kolašinac had several mistakes at the start, but in the 90th minute he levelled the score."
-     ],
-     [
-      "Eurosport je igračima Borca Deketu, Juričiću, Vukoviću i Cipetiću dao ocjenu 7.",
-      "Eurosport gave the Borac players Deket, Juričić, Vuković and Cipetić a mark of 7."
-     ]
-    ],
-    [
-     [
-      "Prema Eurosportu, Atalanta je preokret napravila tek nakon što su dva igrača Borca dobila crveni karton.",
-      "According to Eurosport, Atalanta made the comeback only after two Borac players got a red card."
-     ],
-     [
-      "Atmosferu na Gradskom stadionu uporedili su s atmosferom na Bilinom polju u Zenici.",
-      "They compared the atmosphere at the City Stadium with the atmosphere at Bilino polje in Zenica."
-     ],
-     [
-      "Atalanta sada ima 7 bodova, a Borac 3.",
-      "Atalanta now has 7 points, and Borac 3."
-     ],
-     [
-      "Italijanski klub u ponedjeljak igra protiv Leccea u Seriji A.",
-      "On Monday the Italian club plays against Lecce in Serie A."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "list",
-     "newspaper"
-    ],
-    [
-     "greška",
-     "mistake"
-    ],
-    [
-     "preokret",
-     "comeback, turnaround"
-    ],
-    [
-     "navijač",
-     "fan"
-    ],
-    [
-     "zviždati",
-     "to whistle"
-    ],
-    [
-     "izjednačiti",
-     "to equalise"
-    ],
-    [
-     "ocjena",
-     "mark, rating"
-    ]
-   ]
-  },
-  {
-   "id": "261127012",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/regija/vazne-informacije-ako-putujete-u-hrvatsku-snijeg-i-vjetar-zatvorili-puteve-obavezna-zimska-oprema/261127012",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127012.jpg",
-   "published": "2026-11-27T07:28:00+01:00",
-   "title": [
-    "Snijeg i vjetar zatvorili puteve u Hrvatskoj",
-    "Snow and wind closed roads in Croatia"
-   ],
-   "body": [
-    [
-     [
-      "Snijeg i jak vjetar otežavaju saobraćaj u Hrvatskoj, javlja Hrvatski autoklub.",
-      "Snow and strong wind are making traffic difficult in Croatia, the Croatian Automobile Club reports."
-     ],
-     [
-      "Najteže je u Gorskom kotaru, Lici i Hrvatskom primorju.",
-      "It is hardest in Gorski kotar, Lika and the Croatian Littoral."
-     ],
-     [
-      "Vozači koji putuju u Hrvatsku moraju imati zimsku opremu.",
-      "Drivers who travel to Croatia must have winter equipment."
-     ]
-    ],
-    [
-     [
-      "Kamioni s prikolicama i vozila bez zimske opreme ne smiju voziti dijelom autoceste od Zagreba prema Splitu.",
-      "Trucks with trailers and vehicles without winter equipment must not drive on part of the motorway from Zagreb to Split."
-     ],
-     [
-      "Ista zabrana važi i na autocesti prema Rijeci, kao i na mnogim cestama u Gorskom kotaru i Lici.",
-      "The same ban applies on the motorway towards Rijeka, as well as on many roads in Gorski kotar and Lika."
-     ],
-     [
-      "Za ta vozila trenutno nema otvorenog puta između unutrašnjosti i mora.",
-      "For these vehicles there is currently no open route between the interior and the sea."
-     ],
-     [
-      "Zbog vjetra su zabranjeni i motocikli i autobusi na kat na nekim dionicama kod Rijeke i Senja.",
-      "Because of the wind, motorcycles and double-decker buses are also banned on some sections near Rijeka and Senj."
-     ]
-    ],
-    [
-     [
-      "Ceste su mokre i klizave, a na mostovima može biti leda.",
-      "The roads are wet and slippery, and there may be ice on bridges."
-     ],
-     [
-      "Na granici s BiH prijelaz Gunja–Brčko zatvoren je za kamione i autobuse, pa oni idu preko Županje i Orašja.",
-      "On the border with BiH the Gunja–Brčko crossing is closed to trucks and buses, so they go via Županja and Orašje."
-     ],
-     [
-      "Katamaran između Pule i Zadra ne vozi zbog vjetra.",
-      "The catamaran between Pula and Zadar is not running because of the wind."
-     ],
-     [
-      "Zimska oprema u Hrvatskoj obavezna je od 15. novembra do 15. aprila.",
-      "Winter equipment in Croatia is mandatory from 15 November to 15 April."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "snijeg",
-     "snow"
-    ],
-    [
-     "saobraćaj",
-     "traffic"
-    ],
-    [
-     "zimska oprema",
-     "winter equipment"
-    ],
-    [
-     "zabrana",
-     "ban"
-    ],
-    [
-     "autocesta",
-     "motorway"
-    ],
-    [
-     "klizav",
-     "slippery"
-    ],
-    [
-     "granični prijelaz",
-     "border crossing"
-    ]
-   ]
-  },
-  {
-   "id": "261127013",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/juricic-utucen-poslije-preokreta-atalante-u-banjoj-luci-ovo-je-najbolniji-poraz-u-karijeri/261127013",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127013.jpg",
-   "published": "2026-11-27T07:23:00+01:00",
-   "title": [
-    "Juričić: Poraz od Atalante je najbolniji u mojoj karijeri",
-    "Juričić: The defeat to Atalanta is the most painful of my career"
-   ],
-   "body": [
-    [
-     [
-      "Napadač Borca Luka Juričić rekao je da je poraz od Atalante najbolniji u njegovoj karijeri.",
-      "Borac striker Luka Juričić said that the defeat to Atalanta is the most painful of his career."
-     ],
-     [
-      "Borac je u četvrtom kolu Konferencijske lige u Banjoj Luci izgubio 3:2, iako je vodio 2:0.",
-      "In the fourth round of the Conference League in Banja Luka, Borac lost 3:2, although it was leading 2:0."
-     ]
-    ],
-    [
-     [
-      "Juričić je postigao prvi gol u 22. minuti, a Deket je povećao vodstvo u 30. minuti.",
-      "Juričić scored the first goal in the 22nd minute, and Deket increased the lead in the 30th minute."
-     ],
-     [
-      "Borac je kasnije dobio dva crvena kartona i završio utakmicu s dva igrača manje.",
-      "Borac later got two red cards and finished the match with two players fewer."
-     ],
-     [
-      "Atalanta je tada u samo nekoliko minuta postigla tri gola.",
-      "Atalanta then scored three goals in just a few minutes."
-     ],
-     [
-      "Golove su dali Krstović, Kolašinac i Zappacosta, a posljednji je pao u sudijskoj nadoknadi.",
-      "The goals were scored by Krstović, Kolašinac and Zappacosta, and the last one came in stoppage time."
-     ]
-    ],
-    [
-     [
-      "Juričić je rekao da je Borac odigrao kvalitetnu utakmicu i da igrači mogu biti ponosni.",
-      "Juričić said that Borac played a quality match and that the players can be proud."
-     ],
-     [
-      "Smatra da je Atalanta jača ekipa, ali da se to nije vidjelo na terenu.",
-      "He believes that Atalanta is a stronger team, but that this was not seen on the pitch."
-     ],
-     [
-      "Borac ima tri boda, a do kraja su još dvije utakmice.",
-      "Borac has three points, and there are two more matches until the end."
-     ],
-     [
-      "Juričić vjeruje da bi oko četiri boda bila dovoljna za prolaz dalje.",
-      "Juričić believes that about four points would be enough to go through."
-     ],
-     [
-      "Borac u nedjelju igra protiv Sarajeva u Premijer ligi.",
-      "On Sunday Borac plays against Sarajevo in the Premier League."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "napadač",
-     "striker, forward"
-    ],
-    [
-     "voditi",
-     "to lead"
-    ],
-    [
-     "crveni karton",
-     "red card"
-    ],
-    [
-     "ponosan",
-     "proud"
-    ],
-    [
-     "bod",
-     "point"
-    ],
-    [
-     "prolaz",
-     "going through, qualification"
-    ]
-   ]
-  },
-  {
-   "id": "261127008",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/ljubimci/mala-panda-rio-proslavila-prvi-rodendan-vesela-igra-i-njezni-trenuci-s-majkom-raznjezili-posjetioce/261127008",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127008.jpg",
-   "published": "2026-11-27T07:12:00+01:00",
-   "title": [
-    "Prva panda rođena u Indoneziji proslavila prvi rođendan",
-    "The first panda born in Indonesia celebrated its first birthday"
-   ],
-   "body": [
-    [
-     [
-      "Rio, prva velika panda rođena u Indoneziji, proslavio je prvi rođendan u parku Taman Safari kod grada Bogora.",
-      "Rio, the first giant panda born in Indonesia, celebrated his first birthday in the Taman Safari park near the city of Bogor."
-     ],
-     [
-      "Na proslavi se igrao s majkom Hu Chun među bambusom, dok su ga fotografi snimali iza ograde.",
-      "At the celebration he played with his mother Hu Chun among the bamboo, while photographers filmed him from behind the fence."
-     ],
-     [
-      "Prostor je bio ukrašen natpisom koji mu čestita rođendan.",
-      "The space was decorated with a sign congratulating him on his birthday."
-     ]
-    ],
-    [
-     [
-      "Rio je rođen 27. novembra 2025. godine, a njegov otac se zove Cai Tao.",
-      "Rio was born on 27 November 2025, and his father's name is Cai Tao."
-     ],
-     [
-      "Roditelji su u Indoneziju stigli 2017. godine u okviru programa zaštite vrste s Kinom.",
-      "The parents arrived in Indonesia in 2017 as part of a species protection programme with China."
-     ],
-     [
-      "Ime Satrio Wiratama dao mu je predsjednik Prabowo Subianto, a ono znači plemeniti i hrabri vitez.",
-      "The name Satrio Wiratama was given to him by President Prabowo Subianto, and it means noble and brave knight."
-     ]
-    ],
-    [
-     [
-      "Put do Riovog rođenja bio je dug i težak.",
-      "The path to Rio's birth was long and difficult."
-     ],
-     [
-      "Stručnjaci su prvo četiri puta pokušali prirodnim putem, a onda su prešli na vještačku oplodnju.",
-      "Experts first tried four times naturally, and then switched to artificial insemination."
-     ],
-     [
-      "Uspjeli su tek u četvrtom pokušaju.",
-      "They succeeded only on the fourth attempt."
-     ],
-     [
-      "Posjetioci mogu vidjeti Rija uživo od 9. juna ove godine, kada je predstavljen javnosti.",
-      "Visitors can see Rio live since 9 June this year, when he was presented to the public."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "rođendan",
-     "birthday"
-    ],
-    [
-     "proslaviti",
-     "to celebrate"
-    ],
-    [
-     "majka",
-     "mother"
-    ],
-    [
-     "bambus",
-     "bamboo"
-    ],
-    [
-     "vrsta",
-     "species"
-    ],
-    [
-     "vitez",
-     "knight"
-    ],
-    [
-     "pokušaj",
-     "attempt"
-    ]
-   ]
-  },
-  {
-   "id": "261127007",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/dodik-o-studentskoj-listi-ja-sam-veci-patriota-od-njih-i-ovdje-i-u-srbiji-a-vucic-im-treba-pruziti-priliku/261127007",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127007.jpg",
-   "published": "2026-11-27T07:10:00+01:00",
-   "title": [
-    "Dodik kaže da je veći patriota od studenata u Srbiji",
-    "Dodik says he is a bigger patriot than the students in Serbia"
-   ],
-   "body": [
-    [
-     [
-      "Lider SNSD-a Milorad Dodik odbacio je kritike studenata iz Srbije koji se okupljaju oko Studentske liste.",
-      "SNSD leader Milorad Dodik rejected criticism from students in Serbia who gather around the Student List."
-     ],
-     [
-      "U intervjuu za Euronews Srbija, snimljenom u Banjoj Luci, rekao je da je veći patriota od njih.",
-      "In an interview with Euronews Srbija, recorded in Banja Luka, he said he is a bigger patriot than they are."
-     ],
-     [
-      "Dodao je da se zbog toga neće pravdati ni u Srbiji ni u Republici Srpskoj.",
-      "He added that he will not justify himself for it either in Serbia or in Republika Srpska."
-     ]
-    ],
-    [
-     [
-      "Mediji su ranije pisali da studenti prije izbora u Srbiji nisu mogli održati skupove u Banjoj Luci.",
-      "The media earlier wrote that before the elections in Serbia the students could not hold rallies in Banja Luka."
-     ],
-     [
-      "Dodik tvrdi da im niko nije zabranio skupove, a organizatori nisu tražili odobrenje policije.",
-      "Dodik claims that no one banned their rallies, and the organisers did not ask the police for approval."
-     ],
-     [
-      "Priznao je da nije pročitao program Studentske liste kada je pozivao građane da glasaju protiv nje.",
-      "He admitted that he had not read the Student List's programme when he called on citizens to vote against it."
-     ],
-     [
-      "Neki dijelovi programa su mu prihvatljivi, ali za druge kaže da ih tek treba razumjeti.",
-      "Some parts of the programme are acceptable to him, but about others he says they still need to be understood."
-     ]
-    ],
-    [
-     [
-      "Novim vlastima u Srbiji poručio je da ne diraju Republiku Srpsku.",
-      "He told the new authorities in Serbia not to touch Republika Srpska."
-     ],
-     [
-      "Rekao je i da nema plan za odcjepljenje od Bosne i Hercegovine.",
-      "He also said that he has no plan for secession from Bosnia and Herzegovina."
-     ],
-     [
-      "Ipak, smatra da Srbi nemaju razlog ostati u zajednici u kojoj, kako kaže, ne mogu koristiti prava iz Dejtonskog sporazuma.",
-      "Still, he believes that Serbs have no reason to stay in a community in which, as he says, they cannot use the rights from the Dayton Agreement."
-     ],
-     [
-      "Na kraju je rekao da bi Aleksandar Vučić trebao studentima dati priliku da rade.",
-      "Finally, he said that Aleksandar Vučić should give the students a chance to work."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "patriota",
-     "patriot"
-    ],
-    [
-     "kritika",
-     "criticism"
-    ],
-    [
-     "skup",
-     "rally, gathering"
-    ],
-    [
-     "zabraniti",
-     "to ban"
-    ],
-    [
-     "program",
-     "programme"
-    ],
-    [
-     "odcjepljenje",
-     "secession"
-    ],
-    [
-     "prilika",
-     "chance, opportunity"
     ]
    ]
   }
