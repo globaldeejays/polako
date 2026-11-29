@@ -1,18 +1,1010 @@
 {
- "updated": "2026-11-28T18:50:00+01:00",
+ "updated": "2026-11-29T07:50:00+01:00",
  "front": [
-  "261128125",
-  "261128129",
-  "261128121",
-  "261128094",
-  "261128101",
-  "261128128",
-  "261128062",
-  "261128063",
-  "261128012",
-  "261128043"
+  "261129005",
+  "261129016",
+  "261129003",
+  "261128165",
+  "261129009",
+  "261129001",
+  "261128169",
+  "261129002",
+  "261129007",
+  "261129012"
  ],
  "articles": [
+  {
+   "id": "261129016",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/nevjerovatne-scene-iz-tirane-policija-suzavac-bacala-dronovima-demonstranti-jednu-letjelicu-oborili-i-razlupali/261129016",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129016.jpg",
+   "published": "2026-11-29T07:38:00+01:00",
+   "title": [
+    "Neredi u Tirani: policija bacala suzavac iz dronova",
+    "Riots in Tirana: police dropped tear gas from drones"
+   ],
+   "body": [
+    [
+     [
+      "U glavnom gradu Albanije Tirani u subotu su održani veliki protesti protiv vlade.",
+      "Big protests against the government were held in Tirana, the capital of Albania, on Saturday."
+     ],
+     [
+      "Bio je to dan kada Albanija slavi 114 godina nezavisnosti.",
+      "It was the day when Albania celebrates 114 years of independence."
+     ],
+     [
+      "Policija je dronovima bacala suzavac na ljude, a demonstranti su jedan dron oborili i razbili.",
+      "Police dropped tear gas on people from drones, and protesters shot down one drone and smashed it."
+     ]
+    ],
+    [
+     [
+      "Policija je koristila i vodene topove i gumene metke.",
+      "Police also used water cannons and rubber bullets."
+     ],
+     [
+      "Ministarstvo zdravlja kaže da je povrijeđeno 30 ljudi, među njima 9 policajaca i 12 demonstranata.",
+      "The Ministry of Health says that 30 people were injured, among them 9 police officers and 12 protesters."
+     ],
+     [
+      "Povrijeđeno je i 6 novinara, a svi su u stabilnom stanju.",
+      "6 journalists were also injured, and all of them are in a stable condition."
+     ],
+     [
+      "Grupe s maskama bacale su kamenje i Molotovljeve koktele na zgrade.",
+      "Groups in masks threw stones and Molotov cocktails at buildings."
+     ],
+     [
+      "Uhapšena su najmanje 3 demonstranta.",
+      "At least 3 protesters were arrested."
+     ]
+    ],
+    [
+     [
+      "Demonstranti traže da premijer Edi Rama, koji je na vlasti od 2013. godine, podnese ostavku.",
+      "The protesters demand that Prime Minister Edi Rama, who has been in power since 2013, resign."
+     ],
+     [
+      "Oni govore o korupciji, siromaštvu i odlasku mladih iz zemlje.",
+      "They speak about corruption, poverty and young people leaving the country."
+     ],
+     [
+      "Neki penzioneri kažu da žive s oko 120 eura mjesečno.",
+      "Some pensioners say that they live on about 120 euros a month."
+     ],
+     [
+      "Evropska unija je tražila istragu o tome da li je policija koristila previše sile.",
+      "The European Union asked for an investigation into whether the police used too much force."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "neredi",
+     "riots"
+    ],
+    [
+     "suzavac",
+     "tear gas"
+    ],
+    [
+     "demonstrant",
+     "protester"
+    ],
+    [
+     "oboriti",
+     "to shoot down"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "uhapsiti",
+     "to arrest"
+    ],
+    [
+     "ostavka",
+     "resignation"
+    ],
+    [
+     "siromaštvo",
+     "poverty"
+    ]
+   ]
+  },
+  {
+   "id": "261129009",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/izvor-mudrosti-sjeverna-koreja-predstavila-svoj-chatgpt-korisnike-na-ulazu-ceka-zastrasujuce-upozorenje/261129009",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129009.jpg",
+   "published": "2026-11-29T07:31:00+01:00",
+   "title": [
+    "Sjeverna Koreja predstavila svoj chatbot, ali zabranila politička pitanja",
+    "North Korea presented its own chatbot, but banned political questions"
+   ],
+   "body": [
+    [
+     [
+      "Sjeverna Koreja je predstavila svoj chatbot s umjetnom inteligencijom koji se zove Izvor mudrosti.",
+      "North Korea has presented its own artificial intelligence chatbot called Fountain of Wisdom."
+     ],
+     [
+      "On izgleda vrlo slično kao ChatGPT.",
+      "It looks very similar to ChatGPT."
+     ],
+     [
+      "O tome piše centar za analize 38 North, a vijest je objavila i državna televizija.",
+      "The analysis centre 38 North writes about it, and state television also reported the news."
+     ]
+    ],
+    [
+     [
+      "Chatbot je pokazan na državnoj izložbi o uspjesima u informatici.",
+      "The chatbot was shown at a state exhibition about achievements in IT."
+     ],
+     [
+      "Kada korisnik otvori program, prvo vidi upozorenje.",
+      "When a user opens the program, they first see a warning."
+     ],
+     [
+      "U njemu piše da su dozvoljena samo pitanja o nauci i tehnologiji.",
+      "It says that only questions about science and technology are allowed."
+     ],
+     [
+      "Politička pitanja i pitanja koja se smatraju nepristojnim nisu dozvoljena.",
+      "Political questions and questions that are considered impolite are not allowed."
+     ],
+     [
+      "Korisnik je također sam odgovoran ako program koristi za nešto loše.",
+      "The user is also personally responsible if they use the program for something bad."
+     ]
+    ],
+    [
+     [
+      "Sjeverna Koreja je jedna od najzatvorenijih zemalja na svijetu.",
+      "North Korea is one of the most closed countries in the world."
+     ],
+     [
+      "Većina građana nema pristup internetu, nego koristi samo domaću mrežu Kwangmyong.",
+      "Most citizens have no access to the internet, but use only the domestic network Kwangmyong."
+     ],
+     [
+      "Stručnjaci misle da je chatbot strogo cenzurisan, kao i neki kineski programi.",
+      "Experts think that the chatbot is strictly censored, like some Chinese programs."
+     ],
+     [
+      "Prema 38 North, sjevernokorejski hakeri već koriste umjetnu inteligenciju za kriminal.",
+      "According to 38 North, North Korean hackers already use artificial intelligence for crime."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "umjetna inteligencija",
+     "artificial intelligence"
+    ],
+    [
+     "mudrost",
+     "wisdom"
+    ],
+    [
+     "izložba",
+     "exhibition"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "dozvoljen",
+     "allowed"
+    ],
+    [
+     "nepristojan",
+     "impolite"
+    ],
+    [
+     "pristup",
+     "access"
+    ],
+    [
+     "haker",
+     "hacker"
+    ]
+   ]
+  },
+  {
+   "id": "261129012",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/samsung-u-januaru-predstavlja-svog-prvog-humanoidnog-robota/261129012",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129012.jpg",
+   "published": "2026-11-29T07:28:00+01:00",
+   "title": [
+    "Samsung u januaru predstavlja svog prvog robota sličnog čovjeku",
+    "Samsung will present its first human-like robot in January"
+   ],
+   "body": [
+    [
+     [
+      "Južnokorejska kompanija Samsung u januaru će predstaviti svog prvog humanoidnog robota, odnosno robota sličnog čovjeku.",
+      "The South Korean company Samsung will present its first humanoid robot, that is a robot similar to a human, in January."
+     ],
+     [
+      "To će biti na sajmu elektronike CES u Las Vegasu.",
+      "That will be at the CES electronics fair in Las Vegas."
+     ],
+     [
+      "Vijest je objavila agencija Reuters, koja se poziva na neimenovani izvor.",
+      "The news was published by the Reuters agency, which cites an unnamed source."
+     ]
+    ],
+    [
+     [
+      "Prototip je u četvrtak pokazan direktorima u Samsungovom centru za robote u Seulu.",
+      "The prototype was shown to directors at Samsung's robotics centre in Seoul on Thursday."
+     ],
+     [
+      "Robot je rukama podizao i premještao predmete.",
+      "The robot lifted and moved objects with its hands."
+     ],
+     [
+      "Samsung se posebno fokusira na rad rukama, jer je to velik izazov za robote u fabrikama.",
+      "Samsung is focusing especially on work with hands, because that is a big challenge for robots in factories."
+     ],
+     [
+      "Jedan stručnjak kompanije rekao je da robot u proizvodnji mora biti pouzdan 99,99 posto.",
+      "One of the company's experts said that a robot in production must be 99.99 percent reliable."
+     ]
+    ],
+    [
+     [
+      "Samsung želi da do 2030. godine ima fabrike koje vodi umjetna inteligencija.",
+      "Samsung wants to have factories run by artificial intelligence by 2030."
+     ],
+     [
+      "Kasnije bi roboti mogli pomagati i u kućnim poslovima i starijim ljudima.",
+      "Later the robots could also help with housework and help older people."
+     ],
+     [
+      "Samsung će se takmičiti s firmama kao što su Tesla, Unitree i Boston Dynamics.",
+      "Samsung will compete with firms such as Tesla, Unitree and Boston Dynamics."
+     ],
+     [
+      "Kompanija nije željela komentarisati ovu vijest.",
+      "The company did not want to comment on this news."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "robot",
+     "robot"
+    ],
+    [
+     "predstaviti",
+     "to present"
+    ],
+    [
+     "sajam",
+     "fair, trade show"
+    ],
+    [
+     "izvor",
+     "source"
+    ],
+    [
+     "predmet",
+     "object"
+    ],
+    [
+     "izazov",
+     "challenge"
+    ],
+    [
+     "fabrika",
+     "factory"
+    ],
+    [
+     "pouzdan",
+     "reliable"
+    ]
+   ]
+  },
+  {
+   "id": "261129007",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/cvekla-moze-pomoci-u-snizavanju-krvnog-pritiska-naucnici-otkrili-vaznu-ulogu-prirodnih-nitrata/261129007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129007.jpg",
+   "published": "2026-11-29T07:27:00+01:00",
+   "title": [
+    "Cvekla može malo sniziti krvni pritisak",
+    "Beetroot can lower blood pressure a little"
+   ],
+   "body": [
+    [
+     [
+      "Naučnici kažu da cvekla može pomoći ljudima koji imaju povišen krvni pritisak.",
+      "Scientists say that beetroot can help people who have high blood pressure."
+     ],
+     [
+      "Razlog su prirodni nitrati, tvari koje se nalaze u ovom povrću.",
+      "The reason is natural nitrates, substances found in this vegetable."
+     ],
+     [
+      "U tijelu se nitrati pretvaraju u dušikov oksid, koji opušta i širi krvne žile.",
+      "In the body nitrates turn into nitric oxide, which relaxes and widens blood vessels."
+     ]
+    ],
+    [
+     [
+      "Pregled iz 2024. godine obuhvatio je 11 istraživanja s ukupno 349 ljudi.",
+      "A review from 2024 covered 11 studies with a total of 349 people."
+     ],
+     [
+      "Svi su imali povišen krvni pritisak.",
+      "All of them had high blood pressure."
+     ],
+     [
+      "Kod ljudi koji su pili sok od cvekle gornji pritisak je bio niži za oko 5 mmHg.",
+      "In people who drank beetroot juice the upper blood pressure was lower by about 5 mmHg."
+     ],
+     [
+      "Na donji pritisak sok nije imao važan efekat.",
+      "The juice had no significant effect on the lower blood pressure."
+     ],
+     [
+      "Autori kažu da dokazi nisu jaki, pa rezultate treba uzeti s oprezom.",
+      "The authors say that the evidence is not strong, so the results should be taken with caution."
+     ]
+    ],
+    [
+     [
+      "Cvekla se može jesti sirova, kuhana ili pečena, u salati, supi ili kao sok.",
+      "Beetroot can be eaten raw, cooked or baked, in a salad, soup or as juice."
+     ],
+     [
+      "Ona tijelu daje i vlakna i folnu kiselinu.",
+      "It also gives the body fibre and folic acid."
+     ],
+     [
+      "Ipak, cvekla ne može zamijeniti lijekove, a ljudi s visokim pritiskom trebaju slušati svog ljekara.",
+      "Still, beetroot cannot replace medicine, and people with high blood pressure should listen to their doctor."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "cvekla",
+     "beetroot"
+    ],
+    [
+     "krvni pritisak",
+     "blood pressure"
+    ],
+    [
+     "povrće",
+     "vegetables"
+    ],
+    [
+     "krvna žila",
+     "blood vessel"
+    ],
+    [
+     "istraživanje",
+     "study, research"
+    ],
+    [
+     "sok",
+     "juice"
+    ],
+    [
+     "oprez",
+     "caution"
+    ],
+    [
+     "lijek",
+     "medicine"
+    ]
+   ]
+  },
+  {
+   "id": "261129003",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/kosarkasi-bih-danas-u-zetri-traze-veliki-skalp-protiv-litvanije-fiba-potvrdila-sastave/261129003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129003.jpg",
+   "published": "2026-11-29T07:21:00+01:00",
+   "title": [
+    "Košarkaši BiH danas u Zetri igraju protiv Litvanije",
+    "BiH basketball players play Lithuania in Zetra today"
+   ],
+   "body": [
+    [
+     [
+      "Košarkaška reprezentacija BiH danas igra važnu utakmicu protiv Litvanije u sarajevskoj Zetri.",
+      "The BiH basketball team plays an important game against Lithuania in Sarajevo's Zetra today."
+     ],
+     [
+      "Utakmica počinje u 18 sati i dio je kvalifikacija za Svjetsko prvenstvo.",
+      "The game starts at 18:00 and is part of the qualifiers for the World Cup."
+     ],
+     [
+      "FIBA je poslije ponoći potvrdila po 12 igrača za obje ekipe.",
+      "After midnight FIBA confirmed 12 players for each team."
+     ]
+    ],
+    [
+     [
+      "Litvanija je četvrta u grupi, sa 5 pobjeda i 4 poraza.",
+      "Lithuania is fourth in the group, with 5 wins and 4 defeats."
+     ],
+     [
+      "U prošloj utakmici ona je pobijedila Srbiju rezultatom 97:78.",
+      "In its last game it beat Serbia 97:78."
+     ],
+     [
+      "Litvanci su imali problema s letom, ali su u subotu navečer ipak stigli u Sarajevo.",
+      "The Lithuanians had problems with their flight, but they still arrived in Sarajevo on Saturday evening."
+     ],
+     [
+      "Napad BiH će voditi Džanan Musa, a za Litvaniju igra iskusni centar iz NBA lige Jonas Valančiūnas.",
+      "Džanan Musa will lead the BiH attack, and the experienced NBA centre Jonas Valančiūnas plays for Lithuania."
+     ]
+    ],
+    [
+     [
+      "Tim trenera Gjergje računa na podršku domaće publike.",
+      "Coach Gjergja's team is counting on the support of the home crowd."
+     ],
+     [
+      "Prema statistici, BiH ima malu prednost zbog domaćeg terena.",
+      "According to statistics, BiH has a small advantage because of home court."
+     ],
+     [
+      "Ipak, igrači moraju biti disciplinovani i dobro braniti od prve minute.",
+      "Still, the players must be disciplined and defend well from the first minute."
+     ],
+     [
+      "Utakmicu prenosi Arena Sport, a Klix.ba će pisati prijenos uživo.",
+      "Arena Sport is broadcasting the game, and Klix.ba will write a live report."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarkaš",
+     "basketball player"
+    ],
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "kvalifikacije",
+     "qualifiers"
+    ],
+    [
+     "poraz",
+     "defeat"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "podrška",
+     "support"
+    ],
+    [
+     "prednost",
+     "advantage"
+    ],
+    [
+     "prijenos",
+     "broadcast"
+    ]
+   ]
+  },
+  {
+   "id": "261129002",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/projekcijom-filma-marka-cousinsa-i-koncertom-mitskog-bica-zavrseno-prvo-izdanje-witness-festivala/261129002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129002.jpg",
+   "published": "2026-11-29T07:21:00+01:00",
+   "title": [
+    "U Sarajevu završen prvi WITNESS Festival dokumentarnog filma",
+    "The first WITNESS documentary film festival ended in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Prvi WITNESS Festival završen je u subotu navečer u sarajevskom kinu Meeting Point.",
+      "The first WITNESS Festival ended on Saturday evening at the Meeting Point cinema in Sarajevo."
+     ],
+     [
+      "Na zatvaranju je prikazan film Marka Cousinsa, a zatim je svirala grupa Mitsko Biće.",
+      "At the closing a film by Mark Cousins was shown, and then the band Mitsko Biće played."
+     ],
+     [
+      "Festival su organizovali Sarajevo Film Festival i WARM Fondacija.",
+      "The festival was organised by Sarajevo Film Festival and the WARM Foundation."
+     ]
+    ],
+    [
+     [
+      "Od 24. do 28. novembra filmovi su prikazivani u tri kina u Sarajevu.",
+      "From November 24 to 28 films were shown in three cinemas in Sarajevo."
+     ],
+     [
+      "Program je bio posvećen prije svega dokumentarnim filmovima, a nakon projekcija bilo je i razgovora.",
+      "The programme was devoted mainly to documentary films, and there were also talks after the screenings."
+     ],
+     [
+      "Cousinsov film govori o dokumentarnim filmovima iz 90-ih, a posebno o Bosni i Hercegovini.",
+      "Cousins's film is about documentary films from the 90s, and especially about Bosnia and Herzegovina."
+     ],
+     [
+      "Na festivalu su govorili i ljudi koji su bili svjedoci događaja iz filmova.",
+      "People who witnessed the events from the films also spoke at the festival."
+     ]
+    ],
+    [
+     [
+      "Cousins je rekao da je u Sarajevo prvi put došao 1994. godine.",
+      "Cousins said that he first came to Sarajevo in 1994."
+     ],
+     [
+      "Dodao je da je Bosna bila moralni test za njegovu generaciju.",
+      "He added that Bosnia was a moral test for his generation."
+     ],
+     [
+      "Prema njegovim riječima, dokumentarni film dobro povezuje ljude.",
+      "In his words, documentary film connects people well."
+     ],
+     [
+      "Izložba Global Uprisings u Meeting Pointu može se pogledati do kraja godine.",
+      "The exhibition Global Uprisings at Meeting Point can be seen until the end of the year."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "dokumentarni film",
+     "documentary film"
+    ],
+    [
+     "zatvaranje",
+     "closing"
+    ],
+    [
+     "prikazati",
+     "to show, screen"
+    ],
+    [
+     "projekcija",
+     "screening"
+    ],
+    [
+     "svjedok",
+     "witness"
+    ],
+    [
+     "događaj",
+     "event"
+    ],
+    [
+     "generacija",
+     "generation"
+    ],
+    [
+     "izložba",
+     "exhibition"
+    ]
+   ]
+  },
+  {
+   "id": "261129005",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/kako-su-iranci-nasamarili-amerikance-satelitski-internet-elona-muska-pretvorili-u-oruzje-protiv-sad-a/261129005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129005.jpg",
+   "published": "2026-11-29T07:17:00+01:00",
+   "title": [
+    "Iran koristio Muskov Starlink u napadima na američku vojsku",
+    "Iran used Musk's Starlink in attacks on the US military"
+   ],
+   "body": [
+    [
+     [
+      "Američki list Washington Post piše da je Iran koristio satelitski internet Starlink u ratu protiv SAD-a.",
+      "The American newspaper Washington Post writes that Iran used the Starlink satellite internet in the war against the US."
+     ],
+     [
+      "Starlink pripada kompaniji SpaceX, čiji je vlasnik Elon Musk.",
+      "Starlink belongs to the company SpaceX, whose owner is Elon Musk."
+     ],
+     [
+      "Rat je počeo u prvoj sedmici marta, kada su SAD i Izrael počeli bombardovati Iran.",
+      "The war started in the first week of March, when the US and Israel began bombing Iran."
+     ]
+    ],
+    [
+     [
+      "Prema tajnom izvještaju američke vojske, Iran je preko Starlinka upravljao svojim snagama i dronovima.",
+      "According to a secret US military report, Iran used Starlink to command its forces and drones."
+     ],
+     [
+      "Starlink je bio rezervna veza, jer su Amerikanci uništili obične iranske sisteme.",
+      "Starlink was a backup connection, because the Americans had destroyed the usual Iranian systems."
+     ],
+     [
+      "Prvog marta iranski dron je pogodio američku bazu u Kuvajtu i ubio 6 vojnika.",
+      "On March 1 an Iranian drone hit an American base in Kuwait and killed 6 soldiers."
+     ],
+     [
+      "Nije poznato da li je u tom napadu korišten Starlink.",
+      "It is not known whether Starlink was used in that attack."
+     ],
+     [
+      "Nekoliko sati kasnije SpaceX je uveo strogu provjeru za letjelice brže od 160 kilometara na sat.",
+      "A few hours later SpaceX introduced strict checks for aircraft faster than 160 kilometres per hour."
+     ]
+    ],
+    [
+     [
+      "Zbog ovih propusta otpuštena su najmanje 2 visoka direktora kompanije SpaceX.",
+      "Because of these failures at least 2 senior SpaceX executives were fired."
+     ],
+     [
+      "Glasnogovornica Pentagona rekla je da ne zna za takav izvještaj.",
+      "A Pentagon spokeswoman said that she did not know about such a report."
+     ],
+     [
+      "Stručnjaci kažu da bi SpaceX mogao isključiti signal iznad Irana.",
+      "Experts say that SpaceX could switch off the signal over Iran."
+     ],
+     [
+      "Ali tada bi bez interneta ostali i obični građani, koji tako zaobilaze državnu cenzuru.",
+      "But then ordinary citizens, who use it to get around state censorship, would also be left without internet."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "satelitski",
+     "satellite (adj.)"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "izvještaj",
+     "report"
+    ],
+    [
+     "dron",
+     "drone"
+    ],
+    [
+     "vojnik",
+     "soldier"
+    ],
+    [
+     "propust",
+     "failure, lapse"
+    ],
+    [
+     "otpustiti",
+     "to fire, dismiss"
+    ],
+    [
+     "cenzura",
+     "censorship"
+    ]
+   ]
+  },
+  {
+   "id": "261129001",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/preminuo-mike-love-pjevac-i-suosnivac-grupe-the-beach-boys/261129001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129001.jpg",
+   "published": "2026-11-29T07:14:00+01:00",
+   "title": [
+    "Umro Mike Love, pjevač grupe The Beach Boys",
+    "Mike Love, singer of The Beach Boys, has died"
+   ],
+   "body": [
+    [
+     [
+      "Mike Love, pjevač i jedan od osnivača grupe The Beach Boys, umro je u subotu.",
+      "Mike Love, singer and one of the founders of The Beach Boys, died on Saturday."
+     ],
+     [
+      "Imao je 85 godina.",
+      "He was 85 years old."
+     ],
+     [
+      "Njegov glasnogovornik potvrdio je vijest, ali uzrok smrti nije objavljen.",
+      "His spokesman confirmed the news, but the cause of death was not announced."
+     ]
+    ],
+    [
+     [
+      "Love je osnovao grupu 1961. godine sa svojim rođacima Brianom, Dennisom i Carlom Wilsonom i prijateljem Alom Jardineom.",
+      "Love founded the band in 1961 with his cousins Brian, Dennis and Carl Wilson and his friend Al Jardine."
+     ],
+     [
+      "Grupa je bila poznata po lijepom pjevanju u više glasova i pjesmama o Kaliforniji, surfanju i autima.",
+      "The band was known for beautiful singing in harmony and songs about California, surfing and cars."
+     ],
+     [
+      "Njihovi najveći hitovi su California Girls, Surfin' U.S.A. i Good Vibrations.",
+      "Their biggest hits are California Girls, Surfin' U.S.A. and Good Vibrations."
+     ],
+     [
+      "Pjesma Kokomo iz 1988. godine bila je prva na američkoj listi Billboard.",
+      "The song Kokomo from 1988 was number one on the American Billboard chart."
+     ],
+     [
+      "Grupa je prodala više od 100 miliona albuma.",
+      "The band sold more than 100 million albums."
+     ]
+    ],
+    [
+     [
+      "Love je posljednji put nastupio s grupom 10. oktobra u Nashvilleu.",
+      "Love performed with the band for the last time on October 10 in Nashville."
+     ],
+     [
+      "Ranije je otkazao neke koncerte zbog zdravstvenih problema.",
+      "Earlier he had cancelled some concerts because of health problems."
+     ],
+     [
+      "Iza sebe je ostavio suprugu Jacqueline i devetero djece.",
+      "He leaves behind his wife Jacqueline and nine children."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "umrijeti",
+     "to die"
+    ],
+    [
+     "osnivač",
+     "founder"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "rođak",
+     "cousin"
+    ],
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "lista",
+     "chart, list"
+    ],
+    [
+     "otkazati",
+     "to cancel"
+    ],
+    [
+     "supruga",
+     "wife"
+    ]
+   ]
+  },
+  {
+   "id": "261128165",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/naomi-campbell-stala-za-dj-pult-i-otvorila-ski-sezonu-na-jahorini-rasplesala-sve-prisutne/261128165",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261128165.jpg",
+   "published": "2026-11-29T01:12:00+01:00",
+   "title": [
+    "Naomi Campbell kao DJ otvorila ski sezonu na Jahorini",
+    "Naomi Campbell opened the ski season on Jahorina as a DJ"
+   ],
+   "body": [
+    [
+     [
+      "Britanska supermanekenka Naomi Campbell u subotu navečer nastupila je kao DJ na Jahorini.",
+      "British supermodel Naomi Campbell performed as a DJ on Jahorina on Saturday evening."
+     ],
+     [
+      "Njen nastup bio je dio događaja kojim počinje nova zimska sezona.",
+      "Her performance was part of the event that starts the new winter season."
+     ],
+     [
+      "Prije nje publiku je zabavljao Nikola Rokvić.",
+      "Before her, Nikola Rokvić entertained the audience."
+     ]
+    ],
+    [
+     [
+      "Campbell je popodne sletjela na aerodrom u Sarajevu i odmah otišla na planinu.",
+      "Campbell landed at the airport in Sarajevo in the afternoon and went straight to the mountain."
+     ],
+     [
+      "Prije nastupa održana je konferencija za novinare.",
+      "A press conference was held before the performance."
+     ],
+     [
+      "Nedeljko Elek iz Olimpijskog centra Jahorina rekao je da je njen dolazak velika čast.",
+      "Nedeljko Elek of the Jahorina Olympic Centre said that her visit was a great honour."
+     ],
+     [
+      "On se našalio da je ona sa sobom donijela i snijeg.",
+      "He joked that she had brought the snow with her."
+     ],
+     [
+      "Elek joj je poklonio tradicionalnu ručno rađenu haljinu iz ovog kraja.",
+      "Elek gave her a traditional handmade dress from this region."
+     ]
+    ],
+    [
+     [
+      "Campbell je rekla da je veoma sretna, jer je prvi put na Jahorini.",
+      "Campbell said that she was very happy, because she was on Jahorina for the first time."
+     ],
+     [
+      "Svima je poželjela dobar početak sezone i rekla da se nada da će svi plesati.",
+      "She wished everyone a good start to the season and said that she hoped everyone would dance."
+     ],
+     [
+      "Ona je kao DJ prvi put javno nastupila u martu 2025. godine.",
+      "She first performed publicly as a DJ in March 2025."
+     ],
+     [
+      "Od tada je svirala u Dubaiju, Parizu, Minhenu i Milanu.",
+      "Since then she has played in Dubai, Paris, Munich and Milan."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "manekenka",
+     "model (woman)"
+    ],
+    [
+     "nastup",
+     "performance"
+    ],
+    [
+     "sezona",
+     "season"
+    ],
+    [
+     "sletjeti",
+     "to land"
+    ],
+    [
+     "čast",
+     "honour"
+    ],
+    [
+     "našaliti se",
+     "to make a joke"
+    ],
+    [
+     "haljina",
+     "dress"
+    ],
+    [
+     "plesati",
+     "to dance"
+    ]
+   ]
+  },
+  {
+   "id": "261128169",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/bijeli-pokrivac-ukrasio-sarajevske-ulice-grad-zablistao-kao-sa-razglednice/261128169",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261128169.jpg",
+   "published": "2026-11-28T22:16:00+01:00",
+   "title": [
+    "Snijeg prekrio Sarajevo, grad izgleda kao razglednica",
+    "Snow covered Sarajevo, the city looks like a postcard"
+   ],
+   "body": [
+    [
+     [
+      "Novi snijeg je u subotu prekrio ulice, parkove i trgove u Sarajevu.",
+      "New snow covered the streets, parks and squares in Sarajevo on Saturday."
+     ],
+     [
+      "Grad je od ranog jutra bio bijel, a mnogi kažu da izgleda kao sa razglednice.",
+      "The city was white from early morning, and many say that it looks like it is from a postcard."
+     ],
+     [
+      "Fotoreporter Klixa snimio je zimske prizore u različitim dijelovima grada.",
+      "A Klix photographer took pictures of winter scenes in different parts of the city."
+     ]
+    ],
+    [
+     [
+      "Na Baščaršiji je snijeg pao oko Sebilja i u uskim ulicama sa starim radnjama.",
+      "In Baščaršija the snow fell around the Sebilj and in the narrow streets with old shops."
+     ],
+     [
+      "Uz Miljacku su mostovi i stare zgrade iz austrougarskog vremena izgledali vrlo svečano.",
+      "Along the Miljacka the bridges and old buildings from the Austro-Hungarian period looked very festive."
+     ],
+     [
+      "S vidikovca Žuta tabija vidi se cijeli grad sa hiljadama svjetala.",
+      "From the Žuta tabija viewpoint you can see the whole city with thousands of lights."
+     ],
+     [
+      "Najljepši prizori su u sumrak, kada se upale ulične lampe.",
+      "The most beautiful scenes are at dusk, when the street lamps come on."
+     ]
+    ],
+    [
+     [
+      "Ipak, snijeg neće dugo ostati.",
+      "However, the snow will not stay for long."
+     ],
+     [
+      "Federalni hidrometeorološki zavod kaže da će padavine prestati već sljedeći dan.",
+      "The Federal Hydrometeorological Institute says that the precipitation will stop as early as the next day."
+     ],
+     [
+      "Zbog niskih temperatura je na snazi žuto upozorenje, a noću se očekuje i do minus 9 stepeni.",
+      "Because of low temperatures a yellow warning is in force, and at night up to minus 9 degrees is expected."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "prekriti",
+     "to cover"
+    ],
+    [
+     "razglednica",
+     "postcard"
+    ],
+    [
+     "prizor",
+     "scene"
+    ],
+    [
+     "svečano",
+     "festive(ly)"
+    ],
+    [
+     "sumrak",
+     "dusk"
+    ],
+    [
+     "padavine",
+     "precipitation"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ]
+   ]
+  },
   {
    "id": "261128129",
    "source": "Klix.ba",
@@ -4658,942 +5650,6 @@
     [
      "prilika",
      "chance, opportunity"
-    ]
-   ]
-  },
-  {
-   "id": "261127009",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/jonathan-frakes-otkrio-kako-je-saznao-da-ima-rak-mokracnog-mjehura-znao-sam-da-je-to-znak-za-uzbunu/261127009",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127009.jpg",
-   "published": "2026-11-27T07:06:00+01:00",
-   "title": [
-    "Glumac Jonathan Frakes govorio o borbi s rakom",
-    "Actor Jonathan Frakes spoke about his fight with cancer"
-   ],
-   "body": [
-    [
-     [
-      "Američki glumac Jonathan Frakes, poznat iz serije Zvjezdane staze, ispričao je kako je saznao da ima rak mokraćnog mjehura.",
-      "American actor Jonathan Frakes, known from the series Star Trek, told how he found out that he has bladder cancer."
-     ],
-     [
-      "Frakes ima 74 godine, a o bolesti je govorio u podcastu koji je objavljen 21. novembra.",
-      "Frakes is 74 years old, and he talked about the illness in a podcast that was released on 21 November."
-     ]
-    ],
-    [
-     [
-      "Jedne večeri primijetio je da mu je urin ružičaste boje.",
-      "One evening he noticed that his urine was pink."
-     ],
-     [
-      "Prvo je mislio da je to zbog cvekle, ali mu je kolega Brent Spiner rekao da ode doktoru.",
-      "At first he thought it was because of beetroot, but his colleague Brent Spiner told him to go to a doctor."
-     ],
-     [
-      "Urolog mu je uradio cistoskopiju, pregled mjehura malom kamerom, i pronašao rak.",
-      "A urologist did a cystoscopy on him, an examination of the bladder with a small camera, and found cancer."
-     ],
-     [
-      "Tri dana kasnije doktori su operacijom uklonili tumore.",
-      "Three days later doctors removed the tumours with an operation."
-     ],
-     [
-      "Nakon toga je šest sedmica primao hemoterapiju i imunoterapiju.",
-      "After that he received chemotherapy and immunotherapy for six weeks."
-     ]
-    ],
-    [
-     [
-      "Doktori su otkrili i da mu je prostata jako uvećana, pa je imao još jednu operaciju.",
-      "Doctors also discovered that his prostate was very enlarged, so he had another operation."
-     ],
-     [
-      "Frakes je rekao da bi se bolest mogla proširiti da nije brzo reagovao.",
-      "Frakes said that the illness could have spread if he had not reacted quickly."
-     ],
-     [
-      "Urolog je objasnio da je krv u urinu, čak i bez bola, uvijek znak za uzbunu.",
-      "The urologist explained that blood in the urine, even without pain, is always a warning sign."
-     ],
-     [
-      "Glumac je o bolesti odlučio javno govoriti da bi ljudi bez čekanja otišli doktoru kada primijete promjene.",
-      "The actor decided to talk publicly about the illness so that people would go to a doctor without waiting when they notice changes."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "rak",
-     "cancer"
-    ],
-    [
-     "mokraćni mjehur",
-     "bladder"
-    ],
-    [
-     "primijetiti",
-     "to notice"
-    ],
-    [
-     "pregled",
-     "examination"
-    ],
-    [
-     "ukloniti",
-     "to remove"
-    ],
-    [
-     "znak za uzbunu",
-     "warning sign"
-    ]
-   ]
-  },
-  {
-   "id": "261127002",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/svijet/oluja-pokvarila-praznik-amerikancima-gotovo-milion-ljudi-u-mraku-na-dan-zahvalnosti-aviosaobracaj-u-kolapsu/261127002",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127002.jpg",
-   "published": "2026-11-27T06:39:00+01:00",
-   "title": [
-    "Oluja na Dan zahvalnosti ostavila Amerikance bez struje",
-    "Storm on Thanksgiving left Americans without power"
-   ],
-   "body": [
-    [
-     [
-      "Jaka oluja pogodila je istočnu obalu SAD-a u četvrtak, na Dan zahvalnosti.",
-      "A strong storm hit the east coast of the USA on Thursday, on Thanksgiving Day."
-     ],
-     [
-      "Više od 920.000 domaćinstava ostalo je bez struje, a mnogi letovi su kasnili ili su otkazani.",
-      "More than 920,000 households were left without power, and many flights were delayed or cancelled."
-     ],
-     [
-      "Oluja je došla u vrijeme kada mnogi ljudi putuju zbog praznika.",
-      "The storm came at a time when many people travel because of the holiday."
-     ]
-    ],
-    [
-     [
-      "Najviše domaćinstava bez struje bilo je u Pennsylvaniji, oko 226.000, zatim u Marylandu i Virginiji.",
-      "The most households without power were in Pennsylvania, about 226,000, then in Maryland and Virginia."
-     ],
-     [
-      "Do 18 sati po lokalnom vremenu kasnilo je više od 2.000 letova, a 428 je otkazano.",
-      "By 6 pm local time more than 2,000 flights were delayed, and 428 were cancelled."
-     ],
-     [
-      "Na aerodromu u Baltimoreu otkazan je svaki četvrti let.",
-      "At the airport in Baltimore every fourth flight was cancelled."
-     ],
-     [
-      "U New Jerseyju su ulice bile poplavljene, a u Ocean Cityju vjetar je odnio krov jedne zgrade.",
-      "In New Jersey the streets were flooded, and in Ocean City the wind blew away the roof of a building."
-     ]
-    ],
-    [
-     [
-      "Meteorolozi su još u srijedu upozorili na poplave, jak vjetar i obilnu kišu.",
-      "Meteorologists warned already on Wednesday about floods, strong wind and heavy rain."
-     ],
-     [
-      "Zbog vjetra je čuvena parada Macy's u New Yorku prvi put u historiji odgođena za subotu.",
-      "Because of the wind, the famous Macy's parade in New York was postponed to Saturday for the first time in history."
-     ],
-     [
-      "Gradonačelnik Zohran Mamdani rekao je da udari vjetra mogu dostići oko 97 kilometara na sat.",
-      "Mayor Zohran Mamdani said that wind gusts could reach about 97 kilometres per hour."
-     ],
-     [
-      "Od 24. do 30. novembra očekuje se oko 17,6 miliona putnika na aerodromima.",
-      "From 24 to 30 November about 17.6 million passengers are expected at airports."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oluja",
-     "storm"
-    ],
-    [
-     "struja",
-     "electricity, power"
-    ],
-    [
-     "domaćinstvo",
-     "household"
-    ],
-    [
-     "let",
-     "flight"
-    ],
-    [
-     "otkazati",
-     "to cancel"
-    ],
-    [
-     "poplava",
-     "flood"
-    ],
-    [
-     "odgoditi",
-     "to postpone"
-    ],
-    [
-     "udar vjetra",
-     "wind gust"
-    ]
-   ]
-  },
-  {
-   "id": "261127005",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/osvojio-milion-dolara-na-americkoj-lutriji-nekoliko-dana-kasnije-uhapsio-ga-ice-zbog-deportacije/261127005",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127005.jpg",
-   "published": "2026-11-27T06:32:00+01:00",
-   "title": [
-    "Osvojio milion dolara na lutriji, a onda ga uhapsio ICE",
-    "He won a million dollars in the lottery, then ICE arrested him"
-   ],
-   "body": [
-    [
-     [
-      "Muškarac iz Bostona osvojio je milion dolara na lutriji, ali je nekoliko dana kasnije uhapšen.",
-      "A man from Boston won a million dollars in the lottery, but a few days later he was arrested."
-     ],
-     [
-      "Zove se Ariel Antonio Velasquez-Morales, a uhapsila ga je američka imigracijska služba ICE.",
-      "His name is Ariel Antonio Velasquez-Morales, and he was arrested by the US immigration service ICE."
-     ],
-     [
-      "Lutrija je ranije na društvenim mrežama objavila njegovu fotografiju s velikim čekom.",
-      "The lottery had earlier published his photo with a big cheque on social media."
-     ]
-    ],
-    [
-     [
-      "Dobitak je osvojio na srećki koju je kupio za 10 dolara.",
-      "He won the prize on a scratch ticket that he bought for 10 dollars."
-     ],
-     [
-      "Odlučio je odmah uzeti 650.000 dolara prije poreza, umjesto isplate u ratama.",
-      "He decided to take 650,000 dollars before tax at once, instead of payment in instalments."
-     ],
-     [
-      "Nekoliko dana kasnije ured ICE-a u Bostonu objavio je istu fotografiju i vijest o hapšenju.",
-      "A few days later the ICE office in Boston published the same photo and the news of the arrest."
-     ],
-     [
-      "Uhapšen je u utorak u istom dijelu grada u kojem je kupio srećku.",
-      "He was arrested on Tuesday in the same part of the city where he bought the ticket."
-     ]
-    ],
-    [
-     [
-      "ICE kaže da je muškarac iz Salvadora i da je u SAD ušao ilegalno 2013. godine.",
-      "ICE says that the man is from El Salvador and that he entered the USA illegally in 2013."
-     ],
-     [
-      "Sudija je 2014. godine odlučio da mora napustiti zemlju.",
-      "In 2014 a judge decided that he must leave the country."
-     ],
-     [
-      "Fox News piše da je pokušao pobjeći, ali su ga brzo uhvatili.",
-      "Fox News writes that he tried to run away, but they quickly caught him."
-     ],
-     [
-      "Sada čeka deportaciju, a još se ne zna šta će biti s novcem.",
-      "He is now waiting for deportation, and it is not yet known what will happen to the money."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "lutrija",
-     "lottery"
-    ],
-    [
-     "osvojiti",
-     "to win"
-    ],
-    [
-     "srećka",
-     "lottery ticket"
-    ],
-    [
-     "dobitak",
-     "prize, win"
-    ],
-    [
-     "porez",
-     "tax"
-    ],
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "deportacija",
-     "deportation"
-    ]
-   ]
-  },
-  {
-   "id": "261127003",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/trump-trazio-sam-od-putina-da-povuce-svu-vojnu-agresiju-u-evropi/261127003",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127003.jpg",
-   "published": "2026-11-27T06:28:00+01:00",
-   "title": [
-    "Trump kaže da je tražio od Putina povlačenje iz Evrope",
-    "Trump says he asked Putin to withdraw from Europe"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump objavio je da je od Vladimira Putina tražio da Rusija povuče svu vojnu agresiju u Evropi.",
-      "US President Donald Trump announced that he had asked Vladimir Putin for Russia to withdraw all military aggression in Europe."
-     ],
-     [
-      "Kaže da je to rekao Putinu prošle sedmice na samitu APEC-a u Kini.",
-      "He says he told Putin this last week at the APEC summit in China."
-     ],
-     [
-      "Nije objasnio na koja područja u Evropi misli.",
-      "He did not explain which areas in Europe he means."
-     ]
-    ],
-    [
-     [
-      "Trump je napisao da je mirovni sporazum između Rusije i Ukrajine vrlo moguć.",
-      "Trump wrote that a peace agreement between Russia and Ukraine is very possible."
-     ],
-     [
-      "Dodao je da svakog mjeseca umiru hiljade ljudi.",
-      "He added that thousands of people die every month."
-     ],
-     [
-      "Objavu je napisao nakon sastanka s generalnim sekretarom NATO-a Markom Rutteom na Mar-a-Lagu.",
-      "He wrote the post after a meeting with NATO Secretary General Mark Rutte at Mar-a-Lago."
-     ],
-     [
-      "U zajedničkoj izjavi rekli su da Rusija ne smije raditi ništa što bi proširilo rat.",
-      "In a joint statement they said that Russia must not do anything that would widen the war."
-     ]
-    ],
-    [
-     [
-      "Agencija AFP piše da je ovo nova promjena tona, jer je Trump prošle sedmice Putina nazvao prijateljem.",
-      "The AFP agency writes that this is a new change of tone, because Trump called Putin a friend last week."
-     ],
-     [
-      "Poljska u isto vrijeme optužuje Rusiju da su dvije rakete i jedan dron pali na njenu teritoriju, a Moskva to negira.",
-      "At the same time Poland accuses Russia that two missiles and a drone fell on its territory, and Moscow denies it."
-     ],
-     [
-      "Ukrajinski predsjednik Volodimir Zelenski upozorio je da Rusija sprema novi veliki napad na energetski sistem.",
-      "Ukrainian President Volodymyr Zelensky warned that Russia is preparing a new large attack on the energy system."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "povući",
-     "to withdraw"
-    ],
-    [
-     "agresija",
-     "aggression"
-    ],
-    [
-     "samit",
-     "summit"
-    ],
-    [
-     "mirovni sporazum",
-     "peace agreement"
-    ],
-    [
-     "izjava",
-     "statement"
-    ],
-    [
-     "raketa",
-     "missile"
-    ],
-    [
-     "napad",
-     "attack"
-    ]
-   ]
-  },
-  {
-   "id": "261126268",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/navijaci-besiktasa-razvili-zastavu-palestine-u-gruziji-policija-se-odmah-sukobila-s-njima/261126268",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261126268.jpg",
-   "published": "2026-11-26T18:33:00+01:00",
-   "title": [
-    "Policija u Batumiju uzela navijaču Bešiktaša zastavu Palestine",
-    "Police in Batumi took a Palestinian flag from a Beşiktaş fan"
-   ],
-   "body": [
-    [
-     [
-      "Gruzijska policija ušla je na tribinu stadiona u Batumiju prije utakmice Evropske lige.",
-      "Georgian police entered the stand of the stadium in Batumi before a Europa League match."
-     ],
-     [
-      "Jedan navijač Bešiktaša razvio je zastavu Palestine, a nakon toga je došlo do kratkog sukoba.",
-      "A Beşiktaš fan unfurled a Palestinian flag, and after that there was a short clash."
-     ],
-     [
-      "Bešiktaš je igrao protiv izraelskog kluba Hapoel Beer Sheva u petom kolu.",
-      "Beşiktaš played against the Israeli club Hapoel Beer Sheva in the fifth round."
-     ]
-    ],
-    [
-     [
-      "Video s tribine brzo se proširio na društvenim mrežama.",
-      "A video from the stand quickly spread on social networks."
-     ],
-     [
-      "Na snimku se vidi kako policajci ulaze među navijače, a onda počinje guranje.",
-      "The recording shows police officers going in among the fans, and then pushing begins."
-     ],
-     [
-      "Turski listovi Milliyet i Akşam pišu da je policija navijaču uzela zastavu.",
-      "The Turkish papers Milliyet and Akşam write that the police took the flag from the fan."
-     ]
-    ],
-    [
-     [
-      "Utakmica se igra u Gruziji jer turske vlasti kažu da u Istanbulu ne bi bila sigurna.",
-      "The match is being played in Georgia because the Turkish authorities say that it would not be safe in Istanbul."
-     ],
-     [
-      "UEFA je zato izabrala stadion u Batumiju, a utakmica je počela u 18:45.",
-      "UEFA therefore chose the stadium in Batumi, and the match started at 18:45."
-     ],
-     [
-      "Navijači su smjeli doći na stadion.",
-      "Fans were allowed to come to the stadium."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "navijač",
-     "fan, supporter"
-    ],
-    [
-     "zastava",
-     "flag"
-    ],
-    [
-     "tribina",
-     "stand (in a stadium)"
-    ],
-    [
-     "sukob",
-     "clash"
-    ],
-    [
-     "utakmica",
-     "match"
-    ],
-    [
-     "proširiti se",
-     "to spread"
-    ],
-    [
-     "vlasti",
-     "authorities"
-    ],
-    [
-     "siguran",
-     "safe"
-    ]
-   ]
-  },
-  {
-   "id": "261126257",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/zasto-teze-zaspite-ukoliko-ste-u-gostima-ovi-savjeti-mogu-vam-pomoci-da-se-opustite/261126257",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261126257.jpg",
-   "published": "2026-11-26T18:18:00+01:00",
-   "title": [
-    "Zašto teže spavamo u tuđoj kući i kako to promijeniti",
-    "Why we sleep worse in someone else's house and how to change it"
-   ],
-   "body": [
-    [
-     [
-      "Mnogi ljudi teško zaspu kada su u gostima kod porodice ili prijatelja, posebno za praznike.",
-      "Many people find it hard to fall asleep when they are guests at family's or friends' homes, especially over the holidays."
-     ],
-     [
-      "Stručnjaci za spavanje kažu da mozak u nepoznatom prostoru ostaje na oprezu.",
-      "Sleep experts say that the brain stays on alert in an unfamiliar space."
-     ],
-     [
-      "Magazin Real Simple zato je objavio nekoliko korisnih savjeta.",
-      "The magazine Real Simple therefore published several useful tips."
-     ]
-    ],
-    [
-     [
-      "Prvo treba razgovarati s domaćinom o tome kada svi idu spavati.",
-      "First you should talk with the host about when everyone goes to sleep."
-     ],
-     [
-      "Dobro je odmah pronaći kupatilo i prekidače za svjetlo, jer se tako mozak lakše smiri.",
-      "It is good to find the bathroom and light switches right away, because that way the brain calms down more easily."
-     ],
-     [
-      "Ako možete, ponesite svoj jastuk, a sobu napravite što tamnijom.",
-      "If you can, bring your own pillow, and make the room as dark as possible."
-     ],
-     [
-      "Soba bi trebala biti hladnija, a dobra temperatura je oko 18 stepeni.",
-      "The room should be cooler, and a good temperature is about 18 degrees."
-     ]
-    ],
-    [
-     [
-      "Stručnjaci savjetuju i da sat prije spavanja smanjite svjetlo i čitate.",
-      "Experts also advise that an hour before sleep you dim the light and read."
-     ],
-     [
-      "Poznati mirisi, na primjer vaš gel za tuširanje, također mogu pomoći.",
-      "Familiar smells, for example your shower gel, can also help."
-     ],
-     [
-      "Najvažnije je da ne pritiskate sebe, jer nekoliko loših noći nije velik problem.",
-      "The most important thing is not to pressure yourself, because a few bad nights are not a big problem."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zaspati",
-     "to fall asleep"
-    ],
-    [
-     "u gostima",
-     "as a guest, visiting"
-    ],
-    [
-     "stručnjak",
-     "expert"
-    ],
-    [
-     "domaćin",
-     "host"
-    ],
-    [
-     "jastuk",
-     "pillow"
-    ],
-    [
-     "savjet",
-     "advice, tip"
-    ],
-    [
-     "miris",
-     "smell, scent"
-    ],
-    [
-     "mozak",
-     "brain"
-    ]
-   ]
-  },
-  {
-   "id": "261126247",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/radomir-saicic-bit-ce-kandidat-studentske-liste-za-predsjednika-srbije/261126247",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261126247.jpg",
-   "published": "2026-11-26T18:17:00+01:00",
-   "title": [
-    "Radomir Saičić bit će kandidat studenata za predsjednika Srbije",
-    "Radomir Saičić will be the students' candidate for president of Serbia"
-   ],
-   "body": [
-    [
-     [
-      "Studentski plenumi odlučili su da Radomir Saičić bude kandidat Studentske liste za predsjednika Srbije.",
-      "Student plenums decided that Radomir Saičić should be the Student List's candidate for president of Serbia."
-     ],
-     [
-      "Predsjednički izbori u Srbiji bit će održani 27. decembra.",
-      "The presidential election in Serbia will be held on 27 December."
-     ],
-     [
-      "Predsjednik parlamenta Aleksandar Čupić danas je raspisao te prijevremene izbore.",
-      "The speaker of parliament Aleksandar Čupić today called this early election."
-     ]
-    ],
-    [
-     [
-      "Plenumi su dobili samo jedan prijedlog, a to je bilo Saičićevo ime.",
-      "The plenums received only one proposal, and that was Saičić's name."
-     ],
-     [
-      "Ranije se spominjala i jedna žena, ali ona nije htjela biti kandidatkinja.",
-      "Earlier one woman had also been mentioned, but she did not want to be the candidate."
-     ],
-     [
-      "Studentska lista će ime službeno objaviti u petak, 27. novembra.",
-      "The Student List will officially announce the name on Friday, 27 November."
-     ],
-     [
-      "U nedjelju počinje skupljanje potpisa za njegovu kandidaturu.",
-      "On Sunday the collection of signatures for his candidacy begins."
-     ]
-    ],
-    [
-     [
-      "Saičić je profesor na Hemijskom fakultetu u Beogradu i član Srpske akademije nauka i umjetnosti.",
-      "Saičić is a professor at the Faculty of Chemistry in Belgrade and a member of the Serbian Academy of Sciences and Arts."
-     ],
-     [
-      "Bio je kandidat Studentske liste i na parlamentarnim izborima, kada je 25. oktobra proglasio pobjedu liste.",
-      "He was also the Student List's candidate in the parliamentary election, when he declared the list's victory on 25 October."
-     ],
-     [
-      "Politolog Stefan Surlić rekao je da je Saičić ozbiljan kandidat za predsjednika.",
-      "Political scientist Stefan Surlić said that Saičić is a serious candidate for president."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kandidat",
-     "candidate"
-    ],
-    [
-     "predsjednik",
-     "president"
-    ],
-    [
-     "izbori",
-     "election"
-    ],
-    [
-     "prijedlog",
-     "proposal"
-    ],
-    [
-     "potpis",
-     "signature"
-    ],
-    [
-     "objaviti",
-     "to announce"
-    ],
-    [
-     "pobjeda",
-     "victory"
-    ],
-    [
-     "ozbiljan",
-     "serious"
-    ]
-   ]
-  },
-  {
-   "id": "261126248",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/advokati-mustafica-za-klixba-negiraju-veze-s-kriminalnom-grupom-uhapseni-mustafa-je-18-godisnji-ucenik/261126248",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261126248.jpg",
-   "published": "2026-11-26T17:52:00+01:00",
-   "title": [
-    "Advokati kažu da Mustafići nisu dio kriminalne grupe",
-    "Lawyers say the Mustafićs are not part of a criminal group"
-   ],
-   "body": [
-    [
-     [
-      "Advokati Mesuda i Mustafe Mustafića rekli su za Klix.ba da njihovi klijenti negiraju sve optužbe.",
-      "The lawyers of Mesud and Mustafa Mustafić told Klix.ba that their clients deny all the charges."
-     ],
-     [
-      "Oni su uhapšeni u akciji „Emisar“, zajedno s Naserom Orićem, Nikolinom Šljivić i Sinišom Dergancem.",
-      "They were arrested in the operation \"Emisar\", together with Naser Orić, Nikolina Šljivić and Siniša Derganc."
-     ],
-     [
-      "Tužilaštvo Republike Srpske traži pritvor za svih pet osumnjičenih.",
-      "The Prosecutor's Office of Republika Srpska is seeking custody for all five suspects."
-     ]
-    ],
-    [
-     [
-      "Tužilaštvo tvrdi da je Orić organizovao grupu koja je trebala pomoći Đorđu Ždrali i Daliboru Bartuli da pobjegnu.",
-      "The prosecution claims that Orić organised a group that was supposed to help Đorđe Ždrale and Dalibor Bartula escape."
-     ],
-     [
-      "Mustafići su osumnjičeni za udruživanje u kriminalnu grupu i za pomaganje u pokušaju ubistva.",
-      "The Mustafićs are suspected of joining a criminal group and of helping in an attempted murder."
-     ],
-     [
-      "Tužilaštvo kaže da bi mogli pobjeći ili uticati na svjedoke.",
-      "The prosecution says that they could escape or influence witnesses."
-     ]
-    ],
-    [
-     [
-      "Advokati Abdulah Kešan i Anel Ibeljić rekli su da njihovi klijenti nikada nisu bili osuđeni.",
-      "The lawyers Abdulah Kešan and Anel Ibeljić said that their clients have never been convicted."
-     ],
-     [
-      "Mustafa ima 18 godina i učenik je srednje škole, a obojica žive na stalnoj adresi.",
-      "Mustafa is 18 years old and a secondary school student, and both live at a permanent address."
-     ],
-     [
-      "Advokati smatraju da za pritvor nema razloga i da bi bile dovoljne blaže mjere.",
-      "The lawyers believe that there is no reason for custody and that milder measures would be enough."
-     ],
-     [
-      "Ročište je bilo zatvoreno za javnost, a sud još nije donio odluku.",
-      "The hearing was closed to the public, and the court has not yet made a decision."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "advokat",
-     "lawyer"
-    ],
-    [
-     "optužba",
-     "charge, accusation"
-    ],
-    [
-     "pritvor",
-     "custody, detention"
-    ],
-    [
-     "osumnjičeni",
-     "suspect"
-    ],
-    [
-     "pobjeći",
-     "to escape"
-    ],
-    [
-     "svjedok",
-     "witness"
-    ],
-    [
-     "ročište",
-     "court hearing"
-    ],
-    [
-     "odluka",
-     "decision"
-    ]
-   ]
-  },
-  {
-   "id": "261126242",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/klix-vremeplov-bogatiji-za-23000-vijesti-prvi-put-i-novine-na-osmanskom-turskom-pisale-su-i-o-gradnji-vijecnice/261126242",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261126242.jpg",
-   "published": "2026-11-26T17:50:00+01:00",
-   "title": [
-    "Klix Vremeplov dobio 23.000 starih vijesti i osmanske novine",
-    "Klix Vremeplov gets 23,000 old news stories and Ottoman newspapers"
-   ],
-   "body": [
-    [
-     [
-      "Arhiv starih novina Klix Vremeplov danas je dobio sedam novih novina i više od 23.000 vijesti.",
-      "The archive of old newspapers Klix Vremeplov today got seven new newspapers and more than 23,000 news stories."
-     ],
-     [
-      "Sada u arhivu ima 25 novina, a čitaoci mogu tražiti tekstove po riječi, datumu, mjestu i novinama.",
-      "There are now 25 newspapers in the archive, and readers can search texts by word, date, place and newspaper."
-     ],
-     [
-      "Sav materijal dolazi iz digitalne zbirke Nacionalne i univerzitetske biblioteke BiH.",
-      "All the material comes from the digital collection of the National and University Library of BiH."
-     ]
-    ],
-    [
-     [
-      "Prvi put u arhivu su i novine na osmanskom turskom jeziku, pisane arapskim pismom.",
-      "For the first time, the archive also has newspapers in the Ottoman Turkish language, written in Arabic script."
-     ],
-     [
-      "To su sarajevske novine Vatan i Rehber, a tekstove je prevela umjetna inteligencija.",
-      "These are the Sarajevo newspapers Vatan and Rehber, and the texts were translated by artificial intelligence."
-     ],
-     [
-      "Vatan je izlazio svakog petka od 1884. do 1897. godine, i u arhiv je ušlo svih 640 brojeva.",
-      "Vatan came out every Friday from 1884 to 1897, and all 640 issues went into the archive."
-     ],
-     [
-      "Prijevode nije provjerio stručnjak, zato je originalni tekst uvijek najvažniji.",
-      "The translations were not checked by an expert, so the original text is always the most important."
-     ]
-    ],
-    [
-     [
-      "Vatan je pisao i o gradnji sarajevske Vijećnice.",
-      "Vatan also wrote about the building of the Sarajevo City Hall."
-     ],
-     [
-      "Gradsko vijeće je 1891. godine odlučilo da gradi novu zgradu, a ona je na kraju koštala 500.000 forinti.",
-      "The city council decided in 1891 to build a new building, and in the end it cost 500,000 forints."
-     ],
-     [
-      "Novine su pisale i o prvom tramvaju, novoj katedrali i željeznici od Sarajeva do Konjica.",
-      "The newspaper also wrote about the first tram, the new cathedral and the railway from Sarajevo to Konjic."
-     ],
-     [
-      "Prema popisu iz 1885. godine, Sarajevo je tada imalo 27.124 stanovnika.",
-      "According to a census from 1885, Sarajevo then had 27,124 inhabitants."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "arhiv",
-     "archive"
-    ],
-    [
-     "novine",
-     "newspaper"
-    ],
-    [
-     "vijest",
-     "news story"
-    ],
-    [
-     "prijevod",
-     "translation"
-    ],
-    [
-     "umjetna inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "gradnja",
-     "construction"
-    ],
-    [
-     "popis",
-     "census"
-    ],
-    [
-     "stanovnik",
-     "inhabitant"
-    ]
-   ]
-  },
-  {
-   "id": "261126227",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/vucic-najavio-kraj-finansijske-pomoci-zvezdi-i-partizanu-derat-ce-kozu-na-siljak-razmazio-sam-ih/261126227",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261126227.jpg",
-   "published": "2026-11-26T17:27:00+01:00",
-   "title": [
-    "Vučić: Zvezda i Partizan više neće dobijati državni novac",
-    "Vučić: Zvezda and Partizan will no longer get state money"
-   ],
-   "body": [
-    [
-     [
-      "Bivši predsjednik Srbije Aleksandar Vučić rekao je da Crvena zvezda i Partizan više neće dobijati novac od države.",
-      "Former Serbian president Aleksandar Vučić said that Crvena zvezda and Partizan will no longer get money from the state."
-     ],
-     [
-      "To je izjavio na Informer TV-u, nakon promjene vlasti u Srbiji.",
-      "He said this on Informer TV, after the change of government in Serbia."
-     ],
-     [
-      "Vučić je sada šef poslaničke grupe „Srbija pobeđuje“ u parlamentu.",
-      "Vučić is now head of the parliamentary group \"Srbija pobeđuje\" in parliament."
-     ]
-    ],
-    [
-     [
-      "Studentska lista je pobijedila na parlamentarnim izborima, pa se očekuju promjene u finansiranju sportskih klubova.",
-      "The Student List won the parliamentary elections, so changes are expected in the funding of sports clubs."
-     ],
-     [
-      "Najveće promjene mogle bi pogoditi košarkaške klubove Zvezde i Partizana.",
-      "The biggest changes could hit the basketball clubs of Zvezda and Partizan."
-     ],
-     [
-      "Vučić je rekao da će od iduće godine klubovi imati velikih problema s novcem.",
-      "Vučić said that from next year the clubs will have big problems with money."
-     ]
-    ],
-    [
-     [
-      "Priznao je da su klubovi dobijali više novca nego što su zaslužili svojim rezultatima.",
-      "He admitted that the clubs got more money than they had earned with their results."
-     ],
-     [
-      "Ipak je rekao da mu nije žao, jer je to bila dobra promocija zemlje.",
-      "Still, he said that he is not sorry, because it was good promotion for the country."
-     ],
-     [
-      "Dodao je da je on kriv što ih je razmazio, a da su kritike studenata u tome bile tačne.",
-      "He added that he is to blame for spoiling them, and that the students' criticism was correct on this."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "država",
-     "state"
-    ],
-    [
-     "bivši",
-     "former"
-    ],
-    [
-     "finansiranje",
-     "funding"
-    ],
-    [
-     "klub",
-     "club"
-    ],
-    [
-     "priznati",
-     "to admit"
-    ],
-    [
-     "zaslužiti",
-     "to earn, to deserve"
-    ],
-    [
-     "razmaziti",
-     "to spoil"
-    ],
-    [
-     "kritika",
-     "criticism"
     ]
    ]
   }
