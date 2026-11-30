@@ -1,18 +1,892 @@
 {
- "updated": "2026-11-29T18:50:00+01:00",
+ "updated": "2026-11-30T07:50:00+01:00",
  "front": [
-  "261129135",
-  "261129127",
-  "261129133",
-  "261121094",
-  "261129115",
-  "261129128",
-  "261129025",
-  "261129087",
+  "261130002",
+  "261130009",
+  "261130005",
+  "261130015",
+  "261130001",
+  "261130011",
+  "261130008",
+  "261129167",
   "261129097",
-  "261129099"
+  "261129157"
  ],
  "articles": [
+  {
+   "id": "261130015",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/lakrdija-iz-banje-luke-odjeknula-i-u-hrvatskoj-borac-je-morao-pobijediti-sudiju-bosnjaka-je-zamijenio-srbin/261130015",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261130015.jpg",
+   "published": "2026-11-30T07:24:00+01:00",
+   "title": [
+    "Hrvatski mediji pišu o skandalu na utakmici Borca i Sarajeva",
+    "Croatian media write about the scandal at the Borac–Sarajevo match"
+   ],
+   "body": [
+    [
+     [
+      "Borac je u Banjoj Luci pobijedio FK Sarajevo rezultatom 3:2 na utakmici punoj kontroverzi.",
+      "Borac beat FK Sarajevo 3:2 in Banja Luka in a match full of controversy."
+     ],
+     [
+      "Hrvatski portal Index nazvao je utakmicu lakrdijom, što znači farsa, i glavnom nogometnom pričom vikenda.",
+      "Croatian portal Index called the match a \"lakrdija\", which means a farce, and the main football story of the weekend."
+     ],
+     [
+      "Borac je dva gola postigao u vrlo dugom sudijskom nadoknadi.",
+      "Borac scored two goals in very long stoppage time."
+     ]
+    ],
+    [
+     [
+      "Glavni sudija Armin Kukić povrijedio se na poluvremenu, pa ga je zamijenio Dragan Todić.",
+      "The main referee Armin Kukić was injured at half-time, so Dragan Todić replaced him."
+     ],
+     [
+      "Sarajevo je vodilo sa 2:1 sve do 100. minute.",
+      "Sarajevo led 2:1 until the 100th minute."
+     ],
+     [
+      "Matej Deket je izjednačio u 101. minuti, a Luka Juričić je u 108. minuti postigao pobjednički gol iz penala.",
+      "Matej Deket equalised in the 101st minute, and Luka Juričić scored the winning goal from a penalty in the 108th minute."
+     ],
+     [
+      "Domaći navijači su pjevali pjesme podrške Ratku Mladiću, koji je osuđen za ratne zločine.",
+      "Home fans sang songs of support for Ratko Mladić, who was convicted of war crimes."
+     ],
+     [
+      "Kapiten Sarajeva Amar Beganović upozorio je sudiju na to, ali je dobio žuti karton.",
+      "Sarajevo captain Amar Beganović warned the referee about it, but he received a yellow card."
+     ]
+    ],
+    [
+     [
+      "Beganović je zatim rekao saigračima da napuste teren, pa je igra nakratko prekinuta.",
+      "Beganović then told his teammates to leave the pitch, so the game was briefly stopped."
+     ],
+     [
+      "Index je napisao da je povrijeđenog sudiju Bošnjaka zamijenio sudija Srbin iz Republike Srpske.",
+      "Index wrote that the injured Bosniak referee was replaced by a Serb referee from Republika Srpska."
+     ],
+     [
+      "Više klubova, među njima Sarajevo i Velež, ranije se žalilo na suđenje u korist Borca.",
+      "Several clubs, among them Sarajevo and Velež, have complained earlier about refereeing in Borac's favour."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sudija",
+     "referee, judge"
+    ],
+    [
+     "nadoknada",
+     "stoppage time (lit. compensation)"
+    ],
+    [
+     "izjednačiti",
+     "to equalise"
+    ],
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "upozoriti",
+     "to warn"
+    ],
+    [
+     "žuti karton",
+     "yellow card"
+    ],
+    [
+     "suđenje",
+     "refereeing; trial"
+    ],
+    [
+     "žaliti se",
+     "to complain"
+    ]
+   ]
+  },
+  {
+   "id": "261130011",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/teheran-prijeti-najvecom-ekonomskom-krizom-stoljeca-srce-americke-ekonomije-je-pod-nasim-nogama/261130011",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261130011.jpg",
+   "published": "2026-11-30T07:19:00+01:00",
+   "title": [
+    "Iran prijeti SAD-u najvećom ekonomskom krizom stoljeća",
+    "Iran threatens the US with the biggest economic crisis of the century"
+   ],
+   "body": [
+    [
+     [
+      "Mohsen Rezaei, šef iranskog Vrhovnog vijeća za nacionalnu sigurnost, uputio je ozbiljno upozorenje Washingtonu.",
+      "Mohsen Rezaei, head of Iran's Supreme National Security Council, issued a serious warning to Washington."
+     ],
+     [
+      "On je rekao da bi Iran izazvao najveću ekonomsku krizu stoljeća ako Donald Trump ponovo pokrene rat.",
+      "He said that Iran would cause the biggest economic crisis of the century if Donald Trump restarts the war."
+     ],
+     [
+      "Rezaei je to rekao u intervjuu za CNN na tajnoj i dobro čuvanoj lokaciji.",
+      "Rezaei said this in an interview with CNN at a secret and well-guarded location."
+     ]
+    ],
+    [
+     [
+      "Prema njegovim riječima, Iran bi napao centre podataka američkih kompanija koji se grade u regiji.",
+      "According to him, Iran would attack the data centres of American companies that are being built in the region."
+     ],
+     [
+      "Ti centri su važni za ulaganja u umjetnu inteligenciju.",
+      "These centres are important for investments in artificial intelligence."
+     ],
+     [
+      "On je rekao da bi kriza bila gora od velikog kraha 1929. godine, nakon kojeg je došla Velika depresija.",
+      "He said that the crisis would be worse than the great crash of 1929, after which came the Great Depression."
+     ],
+     [
+      "Rezaei je vodio Revolucionarnu gardu od 1981. do 1997. godine.",
+      "Rezaei led the Revolutionary Guard from 1981 to 1997."
+     ]
+    ],
+    [
+     [
+      "SAD su prije otprilike četiri mjeseca ponovo uvele pomorsku blokadu Irana.",
+      "About four months ago, the US reimposed a naval blockade on Iran."
+     ],
+     [
+      "Zbog nje Iran ima krizu valute i rekordnu inflaciju.",
+      "Because of it, Iran has a currency crisis and record inflation."
+     ],
+     [
+      "Rezaei je rekao da se Iran priprema probiti blokadu, iako bi to moglo dovesti do rata.",
+      "Rezaei said that Iran is preparing to break the blockade, although this could lead to war."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "prijetiti",
+     "to threaten"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "kriza",
+     "crisis"
+    ],
+    [
+     "napasti",
+     "to attack"
+    ],
+    [
+     "ulaganje",
+     "investment"
+    ],
+    [
+     "blokada",
+     "blockade"
+    ],
+    [
+     "valuta",
+     "currency"
+    ],
+    [
+     "probiti",
+     "to break through"
+    ]
+   ]
+  },
+  {
+   "id": "261130009",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/historijska-nurkiceva-noc-bosanska-zvijer-upisala-jedan-od-najbrzih-triple-double-ucinaka-ikad-u-nba-ligi/261130009",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261130009.jpg",
+   "published": "2026-11-30T07:04:00+01:00",
+   "title": [
+    "Nurkić upisao jedan od najbržih triple-doublea u historiji NBA",
+    "Nurkić records one of the fastest triple-doubles in NBA history"
+   ],
+   "body": [
+    [
+     [
+      "Bosanskohercegovački košarkaš Jusuf Nurkić imao je sinoć sjajnu utakmicu u NBA ligi.",
+      "Bosnian-Herzegovinian basketball player Jusuf Nurkić had a great game in the NBA last night."
+     ],
+     [
+      "Njegov Utah Jazz pobijedio je Phoenix Suns rezultatom 112:105.",
+      "His Utah Jazz beat the Phoenix Suns 112:105."
+     ],
+     [
+      "Nurkić je upisao triple-double, što znači da je imao najmanje 10 u tri različite kategorije.",
+      "Nurkić recorded a triple-double, which means he had at least 10 in three different categories."
+     ]
+    ],
+    [
+     [
+      "On je postigao 10 poena, a imao je i 13 skokova i 13 asistencija.",
+      "He scored 10 points, and he also had 13 rebounds and 13 assists."
+     ],
+     [
+      "Za to mu je trebalo samo 21 minuta i 29 sekundi na terenu.",
+      "He needed only 21 minutes and 29 seconds on the court for that."
+     ],
+     [
+      "Od sezone 1975/76. samo su dva igrača to uradila za manje vremena: Russell Westbrook i Victor Wembanyama.",
+      "Since the 1975/76 season, only two players have done it in less time: Russell Westbrook and Victor Wembanyama."
+     ],
+     [
+      "Najbolji strijelac Utaha bio je Keyonte George sa 32 poena.",
+      "Utah's top scorer was Keyonte George with 32 points."
+     ],
+     [
+      "Kod Phoenixa je Devin Booker postigao 23 poena.",
+      "For Phoenix, Devin Booker scored 23 points."
+     ]
+    ],
+    [
+     [
+      "Utah Jazz je na društvenim mrežama objavio da je Nurkić imao triple-double tek u drugoj utakmici nakon povratka.",
+      "Utah Jazz posted on social media that Nurkić had a triple-double in only his second game after his return."
+     ],
+     [
+      "Nurkić se nedavno vratio na teren nakon povrede.",
+      "Nurkić recently returned to the court after an injury."
+     ],
+     [
+      "Iste noći odigrano je još devet utakmica, a San Antonio je savladao Boston sa 126:105.",
+      "Nine more games were played on the same night, and San Antonio beat Boston 126:105."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarkaš",
+     "basketball player"
+    ],
+    [
+     "utakmica",
+     "game, match"
+    ],
+    [
+     "poen",
+     "point"
+    ],
+    [
+     "skok",
+     "rebound (lit. jump)"
+    ],
+    [
+     "asistencija",
+     "assist"
+    ],
+    [
+     "teren",
+     "court, field"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "povratak",
+     "return"
+    ]
+   ]
+  },
+  {
+   "id": "261130008",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/temperature-u-bih-jutros-idu-i-do-8-danas-ce-biti-suncanije-u-hercegovini/261130008",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261130008.jpg",
+   "published": "2026-11-30T07:00:00+01:00",
+   "title": [
+    "Hladno jutro u BiH, u Hercegovini danas više sunca",
+    "A cold morning in BiH, more sun in Herzegovina today"
+   ],
+   "body": [
+    [
+     [
+      "U Bosni i Hercegovini danas se očekuje uglavnom umjereno do pretežno oblačno vrijeme.",
+      "Mostly moderately to predominantly cloudy weather is expected in Bosnia and Herzegovina today."
+     ],
+     [
+      "Više sunca bit će u Hercegovini i na jugozapadu Bosne.",
+      "There will be more sun in Herzegovina and in the southwest of Bosnia."
+     ],
+     [
+      "Puhat će slab do umjeren vjetar sa istoka i sjeveroistoka.",
+      "A light to moderate wind will blow from the east and northeast."
+     ]
+    ],
+    [
+     [
+      "Jutro je bilo vrlo hladno, a temperature su uglavnom bile od -8 do -2 stepena.",
+      "The morning was very cold, and temperatures were mostly from -8 to -2 degrees."
+     ],
+     [
+      "Na jugu zemlje bilo je toplije, od 1 do 5 stepeni.",
+      "In the south of the country it was warmer, from 1 to 5 degrees."
+     ],
+     [
+      "Tokom dana temperature će u većem dijelu zemlje biti od -3 do 1 stepen.",
+      "During the day, temperatures in most of the country will be from -3 to 1 degree."
+     ],
+     [
+      "Na jugu će biti znatno ugodnije, sa temperaturama od 8 do 12 stepeni.",
+      "In the south it will be much more pleasant, with temperatures from 8 to 12 degrees."
+     ]
+    ],
+    [
+     [
+      "U Sarajevu se očekuje sunčano vrijeme uz umjerenu oblačnost.",
+      "In Sarajevo, sunny weather with moderate cloud cover is expected."
+     ],
+     [
+      "Ujutro je u glavnom gradu bilo oko -6 stepeni.",
+      "In the morning it was about -6 degrees in the capital."
+     ],
+     [
+      "Najviša dnevna temperatura u Sarajevu bit će oko 0 stepeni.",
+      "The highest daily temperature in Sarajevo will be about 0 degrees."
+     ],
+     [
+      "Zbog niskih temperatura izdato je i žuto upozorenje.",
+      "Because of the low temperatures, a yellow warning has also been issued."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "oblačno",
+     "cloudy"
+    ],
+    [
+     "vjetar",
+     "wind"
+    ],
+    [
+     "stepen",
+     "degree"
+    ],
+    [
+     "toplo",
+     "warm"
+    ],
+    [
+     "ugodan",
+     "pleasant"
+    ],
+    [
+     "sunčan",
+     "sunny"
+    ],
+    [
+     "oblačnost",
+     "cloud cover"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ]
+   ]
+  },
+  {
+   "id": "261130005",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/ko-je-alberto-nunez-feijoo-moguci-novi-premijer-spanije-radoholicar-iz-malog-sela-koji-tvrdi-da-su-odmori-precijenjeni/261130005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261130005.jpg",
+   "published": "2026-11-30T06:42:00+01:00",
+   "title": [
+    "Ko je Alberto Nunez Feijoo, mogući novi premijer Španije",
+    "Who is Alberto Nunez Feijoo, the possible new prime minister of Spain"
+   ],
+   "body": [
+    [
+     [
+      "Alberto Nunez Feijoo ima 65 godina i od 2022. godine vodi špansku Narodnu stranku.",
+      "Alberto Nunez Feijoo is 65 years old and has led the Spanish People's Party since 2022."
+     ],
+     [
+      "Nakon izbora on bi mogao postati novi premijer Španije.",
+      "After the election, he could become the new prime minister of Spain."
+     ],
+     [
+      "U kampanji se predstavljao kao ozbiljan i precizan stručnjak, a ne kao veliki ideolog.",
+      "In the campaign, he presented himself as a serious and precise expert, not as a great ideologue."
+     ]
+    ],
+    [
+     [
+      "Rođen je u malom selu Os Peares, a odrastao je u stanu iznad prodavnice koju je vodila njegova nana.",
+      "He was born in the small village of Os Peares, and he grew up in a flat above a shop that his grandmother ran."
+     ],
+     [
+      "Karijeru je napravio vodeći javne institucije, kao što su zdravstveni zavod i poštanska kompanija Correos.",
+      "He built his career by running public institutions, such as the health institute and the postal company Correos."
+     ],
+     [
+      "Nakon toga je četiri puta zaredom pobijedio na izborima za predsjednika regije Galicija.",
+      "After that, he won the election for president of the region of Galicia four times in a row."
+     ],
+     [
+      "Sam kaže da je radoholičar, a prošle godine je novinarima rekao da su godišnji odmori precijenjeni.",
+      "He himself says he is a workaholic, and last year he told journalists that annual holidays are overrated."
+     ]
+    ],
+    [
+     [
+      "Analitičar Lorenzo Bernaldo de Quiros poznaje ga 20 godina.",
+      "Analyst Lorenzo Bernaldo de Quiros has known him for 20 years."
+     ],
+     [
+      "On je rekao da je Feijoo više pragmatičan nego ideološki političar.",
+      "He said that Feijoo is more of a pragmatic than an ideological politician."
+     ],
+     [
+      "Prema njegovim riječima, Feijoo želi smanjiti budžetski deficit i javni dug Španije.",
+      "According to him, Feijoo wants to reduce Spain's budget deficit and public debt."
+     ],
+     [
+      "Feijoo za sebe kaže da je ozbiljna osoba, pa u javnosti malo pokazuje svoj humor.",
+      "Feijoo says of himself that he is a serious person, so he shows little of his humour in public."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "selo",
+     "village"
+    ],
+    [
+     "odrasti",
+     "to grow up"
+    ],
+    [
+     "prodavnica",
+     "shop"
+    ],
+    [
+     "radoholičar",
+     "workaholic"
+    ],
+    [
+     "godišnji odmor",
+     "annual holiday"
+    ],
+    [
+     "dug",
+     "debt"
+    ],
+    [
+     "ozbiljan",
+     "serious"
+    ]
+   ]
+  },
+  {
+   "id": "261130001",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/veliki-zaokret-udesno-u-spaniji-kraj-ere-socijalista-krajnja-desnica-postaje-kljucni-faktor-vlasti/261130001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261130001.jpg",
+   "published": "2026-11-30T06:28:00+01:00",
+   "title": [
+    "Španija ide udesno, krajnja desnica bi mogla ući u vlast",
+    "Spain turns right, the far right could enter government"
+   ],
+   "body": [
+    [
+     [
+      "Na izborima u Španiji konzervativna Narodna stranka postala je najjača stranka u parlamentu.",
+      "In the election in Spain, the conservative People's Party became the strongest party in parliament."
+     ],
+     [
+      "Krajnje desna stranka Vox sada je ključna za formiranje nove vlade.",
+      "The far-right party Vox is now key to forming a new government."
+     ],
+     [
+      "Tako se završava osam godina vlasti socijalista i premijera Pedra Sancheza.",
+      "This ends eight years of rule by the Socialists and Prime Minister Pedro Sanchez."
+     ]
+    ],
+    [
+     [
+      "Prema agenciji Reuters, Španija bi mogla postati još jedna evropska zemlja u kojoj krajnja desnica ulazi u vladu.",
+      "According to the Reuters agency, Spain could become another European country where the far right enters government."
+     ],
+     [
+      "Nakon što je prebrojano 99,6 posto glasova, dvije stranke zajedno imaju 186 mjesta.",
+      "After 99.6 percent of the votes were counted, the two parties together have 186 seats."
+     ],
+     [
+      "Za apsolutnu većinu u donjem domu parlamenta potrebno je 176 mjesta.",
+      "176 seats are needed for an absolute majority in the lower house of parliament."
+     ],
+     [
+      "Do formiranja nove vlade Sanchez ostaje premijer, ali sa ograničenim ovlastima.",
+      "Until a new government is formed, Sanchez remains prime minister, but with limited powers."
+     ]
+    ],
+    [
+     [
+      "Feijoo bi želio da ga Vox podržava, ali da ne bude dio vlade.",
+      "Feijoo would like Vox to support him, but not to be part of the government."
+     ],
+     [
+      "Vox, s druge strane, želi veću ulogu u vlasti.",
+      "Vox, on the other hand, wants a bigger role in power."
+     ],
+     [
+      "U nekim španskim regijama slični pregovori trajali su mjesecima.",
+      "In some Spanish regions, similar negotiations lasted for months."
+     ],
+     [
+      "Ako nijedan kandidat ne dobije povjerenje parlamenta u roku od dva mjeseca, bit će novi izbori.",
+      "If no candidate wins the confidence of parliament within two months, there will be a new election."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vlast",
+     "power, government"
+    ],
+    [
+     "krajnja desnica",
+     "far right"
+    ],
+    [
+     "ključan",
+     "key"
+    ],
+    [
+     "prebrojati",
+     "to count"
+    ],
+    [
+     "ovlast",
+     "power, authority"
+    ],
+    [
+     "uloga",
+     "role"
+    ],
+    [
+     "pregovori",
+     "negotiations"
+    ],
+    [
+     "povjerenje",
+     "confidence, trust"
+    ]
+   ]
+  },
+  {
+   "id": "261130002",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/alberto-nunez-feijoo-nakon-velike-pobjede-na-spanskim-izborima-uspjeli-smo-srusiti-zid/261130002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261130002.jpg",
+   "published": "2026-11-30T06:24:00+01:00",
+   "title": [
+    "Feijoo pobijedio na izborima u Španiji uz rekordnu izlaznost",
+    "Feijoo wins the election in Spain with record turnout"
+   ],
+   "body": [
+    [
+     [
+      "Alberto Nunez Feijoo, lider konzervativne Narodne stranke (PP), pobijedio je na parlamentarnim izborima u Španiji.",
+      "Alberto Nunez Feijoo, leader of the conservative People's Party (PP), won the parliamentary election in Spain."
+     ],
+     [
+      "Uz podršku krajnje desne stranke Vox, on bi trebao postati novi premijer.",
+      "With the support of the far-right party Vox, he should become the new prime minister."
+     ],
+     [
+      "Tako se završava vlada socijalista i premijera Pedra Sancheza, a desnica se vraća na vlast nakon osam godina.",
+      "This ends the government of the Socialists and Prime Minister Pedro Sanchez, and the right returns to power after eight years."
+     ]
+    ],
+    [
+     [
+      "Izlaznost je bila rekordnih 78,26 posto, što je 11,67 posto više nego na izborima 2023. godine.",
+      "Turnout was a record 78.26 percent, which is 11.67 percent more than in the 2023 election."
+     ],
+     [
+      "Narodna stranka je osvojila 134 mjesta u parlamentu i 32,5 posto glasova.",
+      "The People's Party won 134 seats in parliament and 32.5 percent of the vote."
+     ],
+     [
+      "Vox je najviše napredovao, jer ima 51 mjesto, čak 18 više nego prije.",
+      "Vox made the most progress, because it has 51 seats, as many as 18 more than before."
+     ],
+     [
+      "Zajedno imaju 187 mjesta, a za apsolutnu većinu potrebno je 176.",
+      "Together they have 187 seats, and 176 are needed for an absolute majority."
+     ]
+    ],
+    [
+     [
+      "Sanchez je nešto prije 23 sata nazvao Feijooa i čestitao mu pobjedu.",
+      "Shortly before 11 p.m., Sanchez called Feijoo and congratulated him on the victory."
+     ],
+     [
+      "Oko ponoći Feijoo se pojavio na balkonu sjedišta stranke u Madridu i rekao da su uspjeli srušiti zid.",
+      "Around midnight, Feijoo appeared on the balcony of the party headquarters in Madrid and said that they had managed to break down the wall."
+     ],
+     [
+      "On je obećao da će vlada raditi za sve građane, bez obzira za koga su glasali.",
+      "He promised that the government would work for all citizens, regardless of whom they voted for."
+     ],
+     [
+      "Još nije jasno da li će Vox ući u vladu ili će je samo podržavati izvana.",
+      "It is not yet clear whether Vox will enter the government or will only support it from outside."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "izbori",
+     "election"
+    ],
+    [
+     "pobijediti",
+     "to win"
+    ],
+    [
+     "izlaznost",
+     "turnout"
+    ],
+    [
+     "stranka",
+     "party"
+    ],
+    [
+     "mjesto",
+     "seat, place"
+    ],
+    [
+     "većina",
+     "majority"
+    ],
+    [
+     "čestitati",
+     "to congratulate"
+    ],
+    [
+     "vlada",
+     "government"
+    ]
+   ]
+  },
+  {
+   "id": "261129167",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/amina-avdic-i-slavimir-stojanovic-futro-otvaraju-design-up-na-trebevicu-plakatima-koji-se-citaju-dodirom/261129167",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129167.jpg",
+   "published": "2026-11-29T21:45:00+01:00",
+   "title": [
+    "Na Trebeviću izložba plakata koji se čitaju dodirom",
+    "On Trebević, an exhibition of posters that are read by touch"
+   ],
+   "body": [
+    [
+     [
+      "Prvi DESIGN UP, pod nazivom „Beyond the Visible”, bit će održan 3. decembra na Trebeviću u Sarajevu.",
+      "The first DESIGN UP, called \"Beyond the Visible\", will be held on 3 December on Trebević in Sarajevo."
+     ],
+     [
+      "Tog dana je i Međunarodni dan osoba s invaliditetom.",
+      "That day is also the International Day of Persons with Disabilities."
+     ],
+     [
+      "Program će otvoriti dizajnerka Amina Avdić i dizajner Slavimir Stojanović Futro.",
+      "The programme will be opened by designer Amina Avdić and designer Slavimir Stojanović Futro."
+     ]
+    ],
+    [
+     [
+      "Avdić je napravila taktilne verzije Futrovih plakata, odnosno reljefe koji se mogu čitati dodirom.",
+      "Avdić made tactile versions of Futro's posters, that is, reliefs that can be read by touch."
+     ],
+     [
+      "Ona od 2017. godine istražuje kako slijepe i slabovidne osobe doživljavaju slike.",
+      "Since 2017, she has been researching how blind and visually impaired people experience images."
+     ],
+     [
+      "Posjetioci će moći vidjeti originalne plakate s Futrovim potpisom i dodirnuti reljefe s tekstom na Brajevom pismu.",
+      "Visitors will be able to see original posters with Futro's signature and touch reliefs with text in Braille."
+     ],
+     [
+      "Potpisani originali bit će istog dana donirani udruženju „Dajte nam šansu”.",
+      "The signed originals will be donated on the same day to the association \"Dajte nam šansu\" (Give us a chance)."
+     ]
+    ],
+    [
+     [
+      "Dizajneri će također raditi na jednoj poslovnici NLB Banke kako bi slijepim osobama bilo lakše snaći se u prostoru.",
+      "Designers will also work on a branch of NLB Banka so that blind people can find their way in the space more easily."
+     ],
+     [
+      "Rezultati tog rada bit će predstavljeni u februaru 2027. godine.",
+      "The results of that work will be presented in February 2027."
+     ],
+     [
+      "DESIGN UP susreti održavat će se svaki mjesec, a krajem 2027. planirana je velika konferencija o dizajnu.",
+      "DESIGN UP meetings will be held every month, and a big design conference is planned for the end of 2027."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "plakat",
+     "poster"
+    ],
+    [
+     "dodir",
+     "touch"
+    ],
+    [
+     "izložba",
+     "exhibition"
+    ],
+    [
+     "slijep",
+     "blind"
+    ],
+    [
+     "slabovidan",
+     "visually impaired"
+    ],
+    [
+     "potpis",
+     "signature"
+    ],
+    [
+     "udruženje",
+     "association"
+    ],
+    [
+     "poslovnica",
+     "branch (office)"
+    ]
+   ]
+  },
+  {
+   "id": "261129157",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/savjeti/nepoznato-pravilo-sta-ako-je-saobracajni-znak-za-ogranicenje-brzine-prekriven-snijegom/261129157",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261129157.jpg",
+   "published": "2026-11-29T21:17:00+01:00",
+   "title": [
+    "Šta ako je znak za ograničenje brzine prekriven snijegom",
+    "What if a speed limit sign is covered with snow"
+   ],
+   "body": [
+    [
+     [
+      "U Švedskoj je policija zaustavila vozača kamiona koji je vozio 79 kilometara na sat.",
+      "In Sweden, police stopped a truck driver who was driving at 79 kilometres per hour."
+     ],
+     [
+      "Na tom dijelu puta ograničenje je bilo 70 kilometara na sat.",
+      "On that part of the road, the limit was 70 kilometres per hour."
+     ],
+     [
+      "Vozač je rekao da nije vidio znak, jer je bio prekriven snijegom.",
+      "The driver said that he had not seen the sign, because it was covered with snow."
+     ]
+    ],
+    [
+     [
+      "Ipak, sud u gradu Östersundu proglasio ga je krivim i on je morao platiti kaznu.",
+      "Nevertheless, the court in the town of Östersund found him guilty and he had to pay a fine."
+     ],
+     [
+      "Švedska saobraćajna policija kaže da vozač treba poštovati i ograničenje s ranijeg znaka.",
+      "Swedish traffic police say that a driver should also respect the limit from an earlier sign."
+     ],
+     [
+      "Zakoni u BiH nisu isti, ali imaju slična pravila.",
+      "The laws in BiH are not the same, but they have similar rules."
+     ],
+     [
+      "Prema zakonu, znakovi moraju biti postavljeni tako da ih vozači vide na vrijeme, i danju i noću.",
+      "According to the law, signs must be placed so that drivers see them in time, both by day and by night."
+     ],
+     [
+      "Vozač ipak mora prilagoditi brzinu uslovima na putu, vidljivosti i vremenu.",
+      "The driver must still adjust his speed to the conditions on the road, visibility and the weather."
+     ]
+    ],
+    [
+     [
+      "U BiH je u naseljima dozvoljeno 50, a na autoputu 130 kilometara na sat, ako nije drugačije označeno.",
+      "In BiH, 50 kilometres per hour is allowed in built-up areas, and 130 on the motorway, unless marked otherwise."
+     ],
+     [
+      "Kamioni teži od 7.500 kilograma ne smiju voziti brže od 70 kilometara na sat.",
+      "Trucks heavier than 7,500 kilograms must not drive faster than 70 kilometres per hour."
+     ],
+     [
+      "Autor teksta zaključuje da snijeg može prekriti znak, ali ne i odgovornost vozača.",
+      "The author of the text concludes that snow can cover a sign, but not the driver's responsibility."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "znak",
+     "sign"
+    ],
+    [
+     "ograničenje",
+     "limit"
+    ],
+    [
+     "brzina",
+     "speed"
+    ],
+    [
+     "vozač",
+     "driver"
+    ],
+    [
+     "kazna",
+     "fine, punishment"
+    ],
+    [
+     "prilagoditi",
+     "to adjust"
+    ],
+    [
+     "naselje",
+     "settlement, built-up area"
+    ],
+    [
+     "odgovornost",
+     "responsibility"
+    ]
+   ]
+  },
   {
    "id": "261129133",
    "source": "Klix.ba",
@@ -4864,852 +5738,6 @@
     [
      "ubica",
      "killer"
-    ]
-   ]
-  },
-  {
-   "id": "261128008",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/inflacija-u-francuskoj-i-spaniji-pala-vise-od-ocekivanog/261128008",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261128008.jpg",
-   "published": "2026-11-28T07:20:00+01:00",
-   "title": [
-    "Inflacija u Francuskoj i Španiji pala više od očekivanog",
-    "Inflation in France and Spain fell more than expected"
-   ],
-   "body": [
-    [
-     [
-      "Inflacija u Francuskoj i Španiji pala je u novembru više nego što su analitičari očekivali.",
-      "Inflation in France and Spain fell in November more than analysts had expected."
-     ],
-     [
-      "Podatke su u petak objavili statistički zavodi obje zemlje.",
-      "The statistics offices of both countries published the data on Friday."
-     ],
-     [
-      "Glavni razlog su niže cijene energije i goriva.",
-      "The main reason is lower prices of energy and fuel."
-     ]
-    ],
-    [
-     [
-      "U Francuskoj je godišnja inflacija pala na 2,9 posto, a u oktobru je bila 3,4 posto.",
-      "In France annual inflation fell to 2.9 percent, while in October it was 3.4 percent."
-     ],
-     [
-      "Analitičari su očekivali 3,2 posto, a cijene su u odnosu na oktobar pale za 0,7 posto.",
-      "Analysts expected 3.2 percent, and prices fell by 0.7 percent compared with October."
-     ],
-     [
-      "Hrana je ipak malo poskupjela, posebno svježi proizvodi.",
-      "Food, however, became slightly more expensive, especially fresh products."
-     ],
-     [
-      "U Španiji je inflacija pala s 4,9 na 4,1 posto, što je najniži nivo od jula.",
-      "In Spain inflation fell from 4.9 to 4.1 percent, which is the lowest level since July."
-     ]
-    ],
-    [
-     [
-      "Ipak, to je četvrti mjesec zaredom da je inflacija u Španiji iznad 4 posto.",
-      "Still, it is the fourth month in a row that inflation in Spain is above 4 percent."
-     ],
-     [
-      "Član vodstva Evropske centralne banke Primož Dolenc rekao je da dva povećanja kamatnih stopa nisu dovoljna.",
-      "A member of the European Central Bank's leadership, Primož Dolenc, said that two interest rate increases are not enough."
-     ],
-     [
-      "Šef njemačke centralne banke Joachim Nagel očekuje da će inflacija i 2027. godine biti iznad 3 posto.",
-      "The head of the German central bank, Joachim Nagel, expects inflation to be above 3 percent in 2027 as well."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "inflacija",
-     "inflation"
-    ],
-    [
-     "pasti",
-     "to fall"
-    ],
-    [
-     "očekivati",
-     "to expect"
-    ],
-    [
-     "gorivo",
-     "fuel"
-    ],
-    [
-     "cijena",
-     "price"
-    ],
-    [
-     "poskupjeti",
-     "to become more expensive"
-    ],
-    [
-     "kamatna stopa",
-     "interest rate"
-    ],
-    [
-     "centralna banka",
-     "central bank"
-    ]
-   ]
-  },
-  {
-   "id": "261128001",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/diplomatska-bura-nakon-pogibije-italijana-u-kuvajtu-tajani-prozvao-teheran-iran-nudi-zajednicku-istragu/261128001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261128001.jpg",
-   "published": "2026-11-28T07:17:00+01:00",
-   "title": [
-    "Italija krivi Iran za smrt dvojice Italijana u Kuvajtu",
-    "Italy blames Iran for the death of two Italians in Kuwait"
-   ],
-   "body": [
-    [
-     [
-      "Dvojica italijanskih tehničara poginula su u četvrtak u napadu dronova na vojni objekat u Kuvajtu.",
-      "Two Italian technicians were killed on Thursday in a drone attack on a military facility in Kuwait."
-     ],
-     [
-      "Antonio Saccoccio je imao 65 godina, a Emanuele Lo Russo 36 godina.",
-      "Antonio Saccoccio was 65 years old, and Emanuele Lo Russo was 36."
-     ],
-     [
-      "Radili su za kompaniju Rheinmetall Italia i održavali su antene kuvajtske protivzračne odbrane.",
-      "They worked for the company Rheinmetall Italia and maintained the antennas of Kuwait's air defence."
-     ]
-    ],
-    [
-     [
-      "Kuvajtska vojska je saopćila da je više neprijateljskih dronova ušlo u njen zračni prostor.",
-      "The Kuwaiti army announced that several enemy drones had entered its airspace."
-     ],
-     [
-      "Odbrana je presrela dronove, ali su dijelovi teško ranili Italijane, koji su kasnije umrli.",
-      "The defence intercepted the drones, but fragments badly wounded the Italians, who later died."
-     ],
-     [
-      "U napadu su povrijeđeni i jedan Kuvajćanin i jedan Pakistanac.",
-      "A Kuwaiti and a Pakistani were also injured in the attack."
-     ],
-     [
-      "Tužilaštvo u Rimu otvorilo je istragu zbog sumnje na ubistvo.",
-      "The prosecutor's office in Rome opened an investigation on suspicion of murder."
-     ]
-    ],
-    [
-     [
-      "Italijanski ministar vanjskih poslova Antonio Tajani rekao je da su napali dronovi iranske proizvodnje.",
-      "Italian Foreign Minister Antonio Tajani said that Iranian-made drones had attacked."
-     ],
-     [
-      "Kuvajt je napad nazvao činom agresije i uručio je protestnu notu iranskom ambasadoru.",
-      "Kuwait called the attack an act of aggression and handed a protest note to the Iranian ambassador."
-     ],
-     [
-      "Iranski ministar Abbas Araghchi odbacio je optužbe i ponudio zajedničku istragu.",
-      "Iranian minister Abbas Araghchi rejected the accusations and offered a joint investigation."
-     ],
-     [
-      "Prema Al Jazeeri, ovo su prvi evropski civili koji su poginuli u ratu SAD-a i Izraela protiv Irana.",
-      "According to Al Jazeera, these are the first European civilians killed in the war of the USA and Israel against Iran."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "tehničar",
-     "technician"
-    ],
-    [
-     "dron",
-     "drone"
-    ],
-    [
-     "poginuti",
-     "to be killed"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "optužba",
-     "accusation"
-    ],
-    [
-     "odbrana",
-     "defence"
-    ],
-    [
-     "ambasador",
-     "ambassador"
-    ],
-    [
-     "agresija",
-     "aggression"
-    ]
-   ]
-  },
-  {
-   "id": "261128003",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/konacno-povratak-nurkic-se-nakon-povrede-vratio-s-11-asistencija-jokicev-denver-ipak-slavio/261128003",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261128003.jpg",
-   "published": "2026-11-28T07:13:00+01:00",
-   "title": [
-    "Nurkić se vratio nakon povrede, Denver ipak pobijedio Utah",
-    "Nurkić returned after injury, but Denver still beat Utah"
-   ],
-   "body": [
-    [
-     [
-      "Bosanskohercegovački košarkaš Jusuf Nurkić odigrao je prvu utakmicu sezone nakon povrede.",
-      "Bosnian-Herzegovinian basketball player Jusuf Nurkić played his first game of the season after an injury."
-     ],
-     [
-      "Njegov Utah Jazz izgubio je kod kuće od Denver Nuggetsa 107:120 u NBA kupu.",
-      "His Utah Jazz lost at home to the Denver Nuggets 107:120 in the NBA Cup."
-     ],
-     [
-      "Nurkić je imao 11 asistencija, najviše u svom timu, te 5 poena i 5 skokova.",
-      "Nurkić had 11 assists, the most on his team, as well as 5 points and 5 rebounds."
-     ]
-    ],
-    [
-     [
-      "Propustio je prvih 19 utakmica jer je imao povredu nožnog prsta.",
-      "He missed the first 19 games because he had a toe injury."
-     ],
-     [
-      "Povrijedio se 4. oktobra na pripremnoj utakmici protiv Denvera, svog bivšeg kluba.",
-      "He got injured on 4 October in a preseason game against Denver, his former club."
-     ],
-     [
-      "Utah je vodio 102:97 manje od 6 minuta prije kraja, ali je Denver tada napravio veliki preokret.",
-      "Utah led 102:97 less than 6 minutes before the end, but Denver then made a big comeback."
-     ],
-     [
-      "Jamal Murray je postigao 36 poena, a Nikola Jokić je imao 17 poena i 15 asistencija.",
-      "Jamal Murray scored 36 points, and Nikola Jokić had 17 points and 15 assists."
-     ]
-    ],
-    [
-     [
-      "Utah je ove sezone pobijedio samo 3 puta, a izgubio je 17 utakmica.",
-      "Utah has won only 3 times this season and has lost 17 games."
-     ],
-     [
-      "Kod kuće je dobio samo jednu od 11 utakmica.",
-      "At home it has won only one of 11 games."
-     ],
-     [
-      "Denver je grupu u NBA kupu završio s 3 pobjede, ali nije prošao dalje.",
-      "Denver finished its NBA Cup group with 3 wins, but did not go through."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "povreda",
-     "injury"
-    ],
-    [
-     "povratak",
-     "return"
-    ],
-    [
-     "asistencija",
-     "assist"
-    ],
-    [
-     "skok",
-     "rebound"
-    ],
-    [
-     "propustiti",
-     "to miss"
-    ],
-    [
-     "preokret",
-     "comeback, turnaround"
-    ],
-    [
-     "pobjeda",
-     "win, victory"
-    ],
-    [
-     "bivši",
-     "former"
-    ]
-   ]
-  },
-  {
-   "id": "261127233",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/auto/savjeti/cijena-nam-je-cesto-jedini-kriterij-evo-koju-oznaku-na-gumama-treba-gledati-za-bolju-voznju-po-kisi/261127233",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127233.jpg",
-   "published": "2026-11-27T20:16:00+01:00",
-   "title": [
-    "Koju oznaku na gumama gledati za sigurniju vožnju po kiši",
-    "Which tyre label to look at for safer driving in the rain"
-   ],
-   "body": [
-    [
-     [
-      "Mnogi vozači pri kupovini guma gledaju samo cijenu, ali skuplja guma nije uvijek i bolja.",
-      "Many drivers look only at the price when buying tyres, but a more expensive tyre is not always better."
-     ],
-     [
-      "Za vožnju po kiši najvažnija je oznaka na evropskoj naljepnici za gume.",
-      "For driving in the rain the most important thing is the mark on the European tyre label."
-     ],
-     [
-      "Ta naljepnica pokazuje kako se guma ponaša na mokrom putu.",
-      "That label shows how the tyre behaves on a wet road."
-     ]
-    ],
-    [
-     [
-      "Na naljepnici su ocjene za potrošnju goriva i držanje na mokrom putu, od A do E.",
-      "On the label there are grades for fuel consumption and grip on a wet road, from A to E."
-     ],
-     [
-      "Tu je i podatak o buci, s ocjenom od A do C i brojem decibela.",
-      "There is also information about noise, with a grade from A to C and the number of decibels."
-     ],
-     [
-      "Pri brzini od 80 kilometara na sat razlika u kočenju između gume A i gume E može biti i 18 metara.",
-      "At a speed of 80 kilometres per hour the difference in braking between an A tyre and an E tyre can be as much as 18 metres."
-     ],
-     [
-      "Prema podacima kompanije Michelin, razlika između ocjena A i D je oko 9 metara.",
-      "According to data from the company Michelin, the difference between grades A and D is about 9 metres."
-     ]
-    ],
-    [
-     [
-      "Stručnjaci zato savjetuju da vozači biraju gume s ocjenom A ili B.",
-      "Experts therefore advise drivers to choose tyres with an A or B grade."
-     ],
-     [
-      "Takve gume postoje i među jeftinijim modelima, pa ne treba uvijek kupovati poznatu marku.",
-      "Such tyres also exist among cheaper models, so you don't always need to buy a well-known brand."
-     ],
-     [
-      "Važni su i pritisak u gumama, njihovo stanje i brzina vožnje.",
-      "Tyre pressure, their condition and driving speed are also important."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "guma",
-     "tyre"
-    ],
-    [
-     "naljepnica",
-     "label, sticker"
-    ],
-    [
-     "ocjena",
-     "grade"
-    ],
-    [
-     "kočenje",
-     "braking"
-    ],
-    [
-     "mokar",
-     "wet"
-    ],
-    [
-     "buka",
-     "noise"
-    ],
-    [
-     "pritisak",
-     "pressure"
-    ],
-    [
-     "vozač",
-     "driver"
-    ]
-   ]
-  },
-  {
-   "id": "261127252",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/odlaze-nakon-maratonske-sjednice-tri-poslanika-u-skupstini-srbije-podnijela-ostavku-medu-njima-i-dejan-bodiroga/261127252",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127252.jpg",
-   "published": "2026-11-27T18:27:00+01:00",
-   "title": [
-    "Tri poslanika u Skupštini Srbije podnijela ostavke",
-    "Three MPs in Serbia's Assembly have resigned"
-   ],
-   "body": [
-    [
-     [
-      "Tri poslanika u Narodnoj skupštini Srbije podnijela su ostavke, a među njima je i Dejan Bodiroga.",
-      "Three MPs in the National Assembly of Serbia have resigned, and Dejan Bodiroga is among them."
-     ],
-     [
-      "Osim njega, ostavke su dali Marko Korać i Dženan Palamar.",
-      "Apart from him, Marko Korać and Dženan Palamar resigned."
-     ],
-     [
-      "O ostavkama će u ponedjeljak raspravljati jedan skupštinski odbor.",
-      "An Assembly committee will discuss the resignations on Monday."
-     ]
-    ],
-    [
-     [
-      "Korać je ostavku podnio 17. novembra, a Palamar dva dana kasnije, 19. novembra.",
-      "Korać submitted his resignation on 17 November, and Palamar two days later, on 19 November."
-     ],
-     [
-      "Bodiroga je to uradio danas, 27. novembra.",
-      "Bodiroga did it today, 27 November."
-     ],
-     [
-      "Ostavke su prva tačka dnevnog reda sjednice odbora.",
-      "The resignations are the first item on the agenda of the committee session."
-     ],
-     [
-      "Poziv za sjednicu potpisao je predsjednik odbora Stanko Fuštar.",
-      "The invitation to the session was signed by the committee chair Stanko Fuštar."
-     ]
-    ],
-    [
-     [
-      "Odbor će razgovarati i o drugim temama.",
-      "The committee will also talk about other topics."
-     ],
-     [
-      "Jedna od njih je zahtjev poslanika Ahmedina Škrijelja za stan u Beogradu.",
-      "One of them is MP Ahmedin Škrijelj's request for an apartment in Belgrade."
-     ],
-     [
-      "On traži i novac jer živi odvojeno od porodice.",
-      "He is also asking for money because he lives apart from his family."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poslanik",
-     "member of parliament"
-    ],
-    [
-     "skupština",
-     "assembly"
-    ],
-    [
-     "ostavka",
-     "resignation"
-    ],
-    [
-     "odbor",
-     "committee"
-    ],
-    [
-     "dnevni red",
-     "agenda"
-    ],
-    [
-     "zahtjev",
-     "request"
-    ],
-    [
-     "stan",
-     "apartment"
-    ],
-    [
-     "odvojeno",
-     "separately, apart"
-    ]
-   ]
-  },
-  {
-   "id": "261127240",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/snimak-lidije-vukicevic-kako-izlazi-iz-narodne-skupstine-srbije-izazvao-lavinu-reakcija-nizu-se-sale-na-njen-racun/261127240",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127240.jpg",
-   "published": "2026-11-27T18:26:00+01:00",
-   "title": [
-    "Snimak Lidije Vukićević iz Skupštine izazvao mnogo šala",
-    "A video of Lidija Vukićević from the Assembly caused many jokes"
-   ],
-   "body": [
-    [
-     [
-      "Srpska glumica i poslanica Lidija Vukićević postala je tema mnogih šala na društvenim mrežama.",
-      "Serbian actress and MP Lidija Vukićević has become the subject of many jokes on social media."
-     ],
-     [
-      "Na snimku se vidi kako izlazi iz Narodne skupštine Srbije zajedno s kolegama Branislavom Lečićem i Jelenom Đukić.",
-      "The video shows her leaving the National Assembly of Serbia together with colleagues Branislav Lečić and Jelena Đukić."
-     ],
-     [
-      "Ona je poslanica Srpske napredne stranke.",
-      "She is an MP of the Serbian Progressive Party."
-     ]
-    ],
-    [
-     [
-      "Korisnici mreže X pisali su smiješne komentare, na primjer: „Otvara se kasa broj tri”.",
-      "Users of the X network wrote funny comments, for example: \"Till number three is opening\"."
-     ],
-     [
-      "Neki su kritikovali i njenu odjeću, jer su mislili da uska kožna suknja nije za Skupštinu.",
-      "Some also criticised her clothes, because they thought a tight leather skirt is not for the Assembly."
-     ],
-     [
-      "Jedan korisnik napisao je da se i u dobroj kafani ljudi bolje obuku.",
-      "One user wrote that people dress better even in a good tavern."
-     ]
-    ],
-    [
-     [
-      "Prema riječima Aleksandra Vučića, poslanici su izašli iz sale nakon pauze od deset minuta.",
-      "According to Aleksandar Vučić, the MPs left the hall after a ten-minute break."
-     ],
-     [
-      "Otišli su u policijsku stanicu Voždovac u Beogradu.",
-      "They went to the Voždovac police station in Belgrade."
-     ],
-     [
-      "Tamo su htjeli podržati urednika Informera Dragana J. Vučićevića, koji je uhapšen.",
-      "There they wanted to support the editor of Informer, Dragan J. Vučićević, who was arrested."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "snimak",
-     "video, recording"
-    ],
-    [
-     "glumica",
-     "actress"
-    ],
-    [
-     "šala",
-     "joke"
-    ],
-    [
-     "društvene mreže",
-     "social media"
-    ],
-    [
-     "odjeća",
-     "clothes"
-    ],
-    [
-     "suknja",
-     "skirt"
-    ],
-    [
-     "urednik",
-     "editor"
-    ],
-    [
-     "uhapsiti",
-     "to arrest"
-    ]
-   ]
-  },
-  {
-   "id": "261127253",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/uefa-zbog-rasizma-navijaca-djelimicno-zatvara-bilino-polje-savez-mora-platiti-i-30000-eura/261127253",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127253.jpg",
-   "published": "2026-11-27T18:16:00+01:00",
-   "title": [
-    "UEFA kaznila savez BiH zbog rasizma navijača u Zenici",
-    "UEFA punished the BiH association for fans' racism in Zenica"
-   ],
-   "body": [
-    [
-     [
-      "UEFA je kaznila Nogometni savez BiH zbog ponašanja navijača na utakmici protiv Rumunije.",
-      "UEFA punished the Football Association of BiH for the behaviour of fans at the match against Romania."
-     ],
-     [
-      "Reprezentacija BiH je 17. novembra na stadionu Bilino polje u Zenici pobijedila Rumuniju 2:1.",
-      "On 17 November the BiH national team beat Romania 2:1 at the Bilino polje stadium in Zenica."
-     ],
-     [
-      "U 72. minuti igra je kratko prekinuta jer su navijači BiH rasistički vrijeđali rumunske igrače.",
-      "In the 72nd minute play was briefly stopped because BiH fans racially insulted the Romanian players."
-     ]
-    ],
-    [
-     [
-      "Savez mora platiti ukupno 30.000 eura kazne.",
-      "The association must pay a total of 30,000 euros in fines."
-     ],
-     [
-      "Za rasizam je kazna 20.000 eura, a za ometanje himni još 10.000 eura.",
-      "The fine for racism is 20,000 euros, and another 10,000 euros for disrupting the anthems."
-     ],
-     [
-      "Na sljedećoj domaćoj utakmici u takmičenjima UEFA-e bit će zatvoreno 5 posto mjesta na stadionu.",
-      "At the next home match in UEFA competitions 5 percent of the seats at the stadium will be closed."
-     ],
-     [
-      "Ta kazna je ostala od ranije, nakon rasizma navijača na utakmici protiv Poljske.",
-      "That penalty remained from earlier, after fans' racism at the match against Poland."
-     ]
-    ],
-    [
-     [
-      "UEFA je dala i novu uslovnu kaznu od 5 posto mjesta, koja važi dvije godine.",
-      "UEFA also gave a new conditional penalty of 5 percent of the seats, which is valid for two years."
-     ],
-     [
-      "Ona će se primijeniti samo ako navijači ponovo urade nešto slično.",
-      "It will only be applied if fans do something similar again."
-     ],
-     [
-      "Ovo je već četvrta kazna UEFA-e za savez BiH ove jeseni.",
-      "This is already UEFA's fourth penalty for the BiH association this autumn."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kazniti",
-     "to punish"
-    ],
-    [
-     "navijač",
-     "fan"
-    ],
-    [
-     "rasizam",
-     "racism"
-    ],
-    [
-     "kazna",
-     "fine, penalty"
-    ],
-    [
-     "himna",
-     "anthem"
-    ],
-    [
-     "zatvoriti",
-     "to close"
-    ],
-    [
-     "uslovni",
-     "conditional"
-    ],
-    [
-     "jesen",
-     "autumn"
-    ]
-   ]
-  },
-  {
-   "id": "261127230",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/naplatili-pojedine-presude-bhrt-novcem-od-rtrs-a-uplatio-doprinose-svim-penzionisanim-radnicima/261127230",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127230.jpg",
-   "published": "2026-11-27T17:36:00+01:00",
-   "title": [
-    "BHRT novcem od RTRS-a uplatio doprinose bivšim radnicima",
-    "BHRT used money from RTRS to pay contributions for former workers"
-   ],
-   "body": [
-    [
-     [
-      "Radiotelevizija BiH uplatila je doprinose za sve bivše radnike koji su do 2026. godine stekli pravo na penziju.",
-      "Radio-Television of BiH has paid contributions for all former workers who gained the right to a pension by 2026."
-     ],
-     [
-      "Novac je došao od dvije konačne sudske presude koje je BHRT dobio protiv RTRS-a.",
-      "The money came from two final court judgments that BHRT won against RTRS."
-     ],
-     [
-      "O tome je uprava obavijestila radnike, a obavijest je objavila Pejka Medić, bivša direktorica BH Radija 1.",
-      "Management informed the workers about this, and the notice was published by Pejka Medić, former director of BH Radio 1."
-     ]
-    ],
-    [
-     [
-      "U obavijesti nije navedeno koliko je novca uplaćeno ni koliko ljudi je dobilo doprinose.",
-      "The notice did not say how much money was paid or how many people received the contributions."
-     ],
-     [
-      "Uprava kaže da će plaćati doprinose i za radnike koji će kasnije steći pravo na penziju.",
-      "Management says it will also pay contributions for workers who gain the right to a pension later."
-     ],
-     [
-      "Očekuje novac i od drugih presuda i postupaka protiv RTRS-a koji su još u toku.",
-      "It expects money from other judgments and proceedings against RTRS that are still ongoing."
-     ],
-     [
-      "Ako bude dovoljno novca, BHRT bi postepeno počeo plaćati doprinose i za sadašnje radnike.",
-      "If there is enough money, BHRT would gradually start paying contributions for current workers too."
-     ]
-    ],
-    [
-     [
-      "BHRT i RTRS se godinama spore na sudu oko podjele novca od RTV takse.",
-      "BHRT and RTRS have been in a court dispute for years over the division of money from the RTV fee."
-     ],
-     [
-      "U septembru je Vrhovni sud RS-a dao pravo BHRT-u, a računi RTRS-a ponovo su blokirani.",
-      "In September the Supreme Court of RS ruled in favour of BHRT, and the accounts of RTRS were blocked again."
-     ],
-     [
-      "Početkom novembra sud u Banjoj Luci djelimično je deblokirao račune, kako bi radnici RTRS-a dobili dvije plate.",
-      "At the start of November a court in Banja Luka partly unblocked the accounts so that RTRS workers would receive two salaries."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "doprinos",
-     "contribution"
-    ],
-    [
-     "penzija",
-     "pension"
-    ],
-    [
-     "presuda",
-     "judgment, verdict"
-    ],
-    [
-     "uprava",
-     "management"
-    ],
-    [
-     "obavijest",
-     "notice"
-    ],
-    [
-     "taksa",
-     "fee"
-    ],
-    [
-     "račun",
-     "account"
-    ],
-    [
-     "plata",
-     "salary"
-    ]
-   ]
-  },
-  {
-   "id": "261127241",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/zavrseno-snimanje-filma-gospodar-prstenova-lov-na-golluma-u-kinima-od-decembra-naredne-godine/261127241",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261127241.jpg",
-   "published": "2026-11-27T17:25:00+01:00",
-   "title": [
-    "Završeno snimanje novog filma „Gospodar prstenova: Lov na Golluma”",
-    "Filming of the new film \"The Lord of the Rings: The Hunt for Gollum\" has finished"
-   ],
-   "body": [
-    [
-     [
-      "Na Novom Zelandu završeno je snimanje filma „Gospodar prstenova: Lov na Golluma”.",
-      "Filming of \"The Lord of the Rings: The Hunt for Gollum\" has finished in New Zealand."
-     ],
-     [
-      "Studio Warner Bros. objavio je vijest u šaljivom videu na društvenim mrežama.",
-      "The Warner Bros. studio announced the news in a funny video on social media."
-     ],
-     [
-      "U videu Gollum sedmicu nakon kraja snimanja ne želi izaći iz svoje prikolice, jer se navikao na udoban život.",
-      "In the video, a week after the end of filming, Gollum does not want to leave his trailer, because he has got used to a comfortable life."
-     ]
-    ],
-    [
-     [
-      "Film je režirao Andy Serkis, koji ponovo igra Golluma, a producent je Peter Jackson.",
-      "The film was directed by Andy Serkis, who plays Gollum again, and the producer is Peter Jackson."
-     ],
-     [
-      "Elijah Wood se vraća kao Frodo, a Ian McKellen kao Gandalf.",
-      "Elijah Wood returns as Frodo, and Ian McKellen as Gandalf."
-     ],
-     [
-      "Aragorna igra Jamie Dornan, a u filmu su i Anya Taylor-Joy, Kate Winslet i Leo Woodall.",
-      "Aragorn is played by Jamie Dornan, and Anya Taylor-Joy, Kate Winslet and Leo Woodall are also in the film."
-     ],
-     [
-      "Film bi trebao doći u kina 17. decembra 2027. godine.",
-      "The film should come to cinemas on 17 December 2027."
-     ]
-    ],
-    [
-     [
-      "Priča prati Aragorna dok traži Golluma, prije nego što Gollum Sauronu otkrije gdje je Prsten.",
-      "The story follows Aragorn as he searches for Gollum, before Gollum reveals to Sauron where the Ring is."
-     ],
-     [
-      "Radnja se dešava između događaja iz „Hobita” i „Prstena zajedništva”.",
-      "The plot takes place between the events of \"The Hobbit\" and \"The Fellowship of the Ring\"."
-     ],
-     [
-      "Gollum je nekada bio hobit Sméagol, a Prsten je čuvao skoro 500 godina.",
-      "Gollum was once a hobbit, Sméagol, and he kept the Ring for almost 500 years."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "snimanje",
-     "filming"
-    ],
-    [
-     "prikolica",
-     "trailer"
-    ],
-    [
-     "naviknuti se",
-     "to get used to"
-    ],
-    [
-     "udoban",
-     "comfortable"
-    ],
-    [
-     "režirati",
-     "to direct"
-    ],
-    [
-     "kino",
-     "cinema"
-    ],
-    [
-     "radnja",
-     "plot"
-    ],
-    [
-     "čuvati",
-     "to keep, to guard"
     ]
    ]
   }
