@@ -1,18 +1,856 @@
 {
- "updated": "2026-12-01T07:43:00+01:00",
+ "updated": "2026-12-01T13:50:00+01:00",
  "front": [
-  "261201018",
-  "261201019",
-  "261201008",
-  "261201004",
-  "261201002",
-  "261201013",
+  "261201094",
+  "261201163",
+  "261201130",
+  "261201123",
+  "261201151",
+  "261201153",
   "261201016",
-  "261130311",
-  "261130304",
-  "261201003"
+  "261201113",
+  "261201042",
+  "261201135"
  ],
  "articles": [
+  {
+   "id": "261201163",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/stanivukovic-danas-sam-pred-sudom-u-banjoj-luci-osloboden-optuzbi-koje-mi-snsd-vec-godinama-stavlja-na-teret/261201163",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201163.jpg",
+   "published": "2026-12-01T13:33:00+01:00",
+   "title": [
+    "Sud u Banjoj Luci oslobodio Stanivukovića optužbi",
+    "Court in Banja Luka acquits Stanivuković of charges"
+   ],
+   "body": [
+    [
+     [
+      "Gradonačelnik Banje Luke Draško Stanivuković objavio je danas na Facebooku da je oslobođen optužbi.",
+      "Banja Luka mayor Draško Stanivuković announced on Facebook today that he has been acquitted of the charges."
+     ],
+     [
+      "Odluku je donio Osnovni sud u Banjoj Luci, ali to je prvostepena presuda.",
+      "The decision was made by the Basic Court in Banja Luka, but it is a first-instance verdict."
+     ],
+     [
+      "To znači da se na nju još može uložiti žalba.",
+      "This means that an appeal can still be filed against it."
+     ]
+    ],
+    [
+     [
+      "Slučaj je počeo nakon kontrole Ministarstva finansija Republike Srpske.",
+      "The case began after an inspection by the Ministry of Finance of Republika Srpska."
+     ],
+     [
+      "Kontrola je pokazala da je Stanivuković u 2022. godini donio 93 odluke o preraspodjeli novca iz gradskog budžeta.",
+      "The inspection showed that in 2022 Stanivuković made 93 decisions to move money within the city budget."
+     ],
+     [
+      "Tako je premješteno ukupno 11.313.456 KM.",
+      "In this way a total of 11,313,456 KM was moved."
+     ],
+     [
+      "Prema nalazu, o tome je odlučivao gradonačelnik, a ne gradska skupština, kako traže pravila.",
+      "According to the findings, the mayor decided on this, and not the city assembly, as the rules require."
+     ]
+    ],
+    [
+     [
+      "Suđenje je počelo u septembru 2024., tokom kampanje za lokalne izbore.",
+      "The trial began in September 2024, during the campaign for local elections."
+     ],
+     [
+      "Stanivuković je negirao krivicu, a suđenje je nazvao političkim procesom.",
+      "Stanivuković denied guilt and called the trial a political process."
+     ],
+     [
+      "Rekao je da je novac otišao za spomenik, školu, vrtiće, stipendije i čistoću grada.",
+      "He said that the money went to a monument, a school, kindergartens, scholarships and keeping the city clean."
+     ],
+     [
+      "Preraspodjele su godinama glavni spor između njega i većine u skupštini koju vodi SNSD.",
+      "The reallocations have for years been the main dispute between him and the assembly majority led by SNSD."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "oslobođen",
+     "acquitted"
+    ],
+    [
+     "optužba",
+     "charge, accusation"
+    ],
+    [
+     "presuda",
+     "verdict"
+    ],
+    [
+     "žalba",
+     "appeal"
+    ],
+    [
+     "budžet",
+     "budget"
+    ],
+    [
+     "suđenje",
+     "trial"
+    ],
+    [
+     "gradonačelnik",
+     "mayor"
+    ]
+   ]
+  },
+  {
+   "id": "261201094",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/poznato-ko-iz-rs-a-ide-u-dom-naroda-parlamenta-bih-snsd-ima-cetiri-delegata-jedno-mjesto-pripalo-opoziciji/261201094",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201094.jpg",
+   "published": "2026-12-01T13:00:00+01:00",
+   "title": [
+    "SNSD dobio četiri od pet delegata iz RS-a",
+    "SNSD won four of five delegates from RS"
+   ],
+   "body": [
+    [
+     [
+      "Narodna skupština Republike Srpske danas je izabrala pet delegata za Dom naroda Parlamenta BiH.",
+      "The National Assembly of Republika Srpska today elected five delegates to the House of Peoples of the BiH Parliament."
+     ],
+     [
+      "Četiri mjesta dobio je SNSD, a jedno mjesto pripalo je opoziciji.",
+      "SNSD won four seats, and one seat went to the opposition."
+     ],
+     [
+      "Zastupnici su glasali tajno.",
+      "The deputies voted by secret ballot."
+     ]
+    ],
+    [
+     [
+      "Iz SNSD-a su izabrani Radovan Kovačević, Sredoje Nović, Dušica Šolaja i Nikola Dronjak.",
+      "Radovan Kovačević, Sredoje Nović, Dušica Šolaja and Nikola Dronjak were elected from SNSD."
+     ],
+     [
+      "Kovačević i Nović bili su delegati i u prošlom sazivu.",
+      "Kovačević and Nović were also delegates in the previous term."
+     ],
+     [
+      "Opoziciju će predstavljati Miloš Stanišić iz Pokreta Sigurna Srpska, čija je lista dobila 17 glasova.",
+      "The opposition will be represented by Miloš Stanišić from the Pokret Sigurna Srpska, whose list got 17 votes."
+     ],
+     [
+      "Svaka od četiri liste SNSD-a dobila je po 15 glasova, a lista SDS-a samo 5.",
+      "Each of the four SNSD lists got 15 votes, and the SDS list only 5."
+     ],
+     [
+      "Koalicija oko SNSD-a ima 56 od 83 mjesta u skupštini.",
+      "The coalition around SNSD has 56 of the 83 seats in the assembly."
+     ]
+    ],
+    [
+     [
+      "Sa četiri delegata SNSD će imati punu kontrolu nad donošenjem zakona u Domu naroda.",
+      "With four delegates, SNSD will have full control over passing laws in the House of Peoples."
+     ],
+     [
+      "SDS je prvo izabrao svog kandidata Milana Aleksića, ali je predsjedništvo stranke kasnije mjesto prepustilo PSS-u.",
+      "SDS first chose its own candidate, Milan Aleksić, but the party presidency later gave the seat to PSS."
+     ],
+     [
+      "Rekli su da SDS nema dovoljno mandata da sam izabere delegata.",
+      "They said that SDS does not have enough seats to elect a delegate on its own."
+     ],
+     [
+      "Ipak, zastupnik SDS-a Milan Petrović samostalno je predložio Aleksića.",
+      "Still, SDS deputy Milan Petrović proposed Aleksić on his own."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "delegat",
+     "delegate"
+    ],
+    [
+     "dom naroda",
+     "house of peoples"
+    ],
+    [
+     "glasati",
+     "to vote"
+    ],
+    [
+     "tajno",
+     "secretly"
+    ],
+    [
+     "opozicija",
+     "opposition"
+    ],
+    [
+     "mjesto",
+     "seat, place"
+    ],
+    [
+     "mandat",
+     "seat, mandate"
+    ]
+   ]
+  },
+  {
+   "id": "261201153",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/nenad-grkovic-nece-biti-dio-opozicionog-kluba-sds-a-i-pss-a-u-parlamentu-bih-djelovat-ce-samostalno/261201153",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201153.jpg",
+   "published": "2026-12-01T13:00:00+01:00",
+   "title": [
+    "Grković neće ući u klub opozicije u Parlamentu BiH",
+    "Grković will not join the opposition caucus in the BiH Parliament"
+   ],
+   "body": [
+    [
+     [
+      "Nenad Grković, zastupnik Liste za pravdu i red, neće biti dio opozicionog kluba SDS-a i PSS-a.",
+      "Nenad Grković, a deputy of the List for Justice and Order, will not be part of the SDS and PSS opposition caucus."
+     ],
+     [
+      "U Predstavničkom domu Parlamenta BiH djelovat će samostalno.",
+      "In the House of Representatives of the BiH Parliament he will act independently."
+     ],
+     [
+      "Odluku je objasnio u izjavi za televiziju ATV.",
+      "He explained the decision in a statement to ATV television."
+     ]
+    ],
+    [
+     [
+      "Grković je rekao da je saradnja s opozicijom bila dobra, ali da je dio povjerenja narušen.",
+      "Grković said that cooperation with the opposition had been good, but that some of the trust had been damaged."
+     ],
+     [
+      "Nije objasnio šta je dovelo do problema.",
+      "He did not explain what led to the problems."
+     ],
+     [
+      "Kolege iz opozicije o odluci je obavijestio na neformalnom sastanku.",
+      "He informed his opposition colleagues of the decision at an informal meeting."
+     ],
+     [
+      "Neće ući ni u jedan drugi klub, a samostalan će biti dok se odnosi u opoziciji ne poprave.",
+      "He will not join any other caucus, and he will be independent until relations within the opposition are repaired."
+     ]
+    ],
+    [
+     [
+      "U prošlom sazivu bio je u zajedničkom klubu SDS-a, PDP-a i Liste za pravdu i red.",
+      "In the previous term he was in a joint caucus of SDS, PDP and the List for Justice and Order."
+     ],
+     [
+      "Opoziciju iz RS-a u Predstavničkom domu sada čine Grković, dva zastupnika SDS-a i dva zastupnika PSS-a.",
+      "The opposition from RS in the House of Representatives is now made up of Grković, two SDS deputies and two PSS deputies."
+     ],
+     [
+      "Grković je rekao da će ipak podržati kandidata kojeg opozicija predloži za Kolegij doma.",
+      "Grković said that he will still support the candidate the opposition proposes for the House Collegium."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zastupnik",
+     "deputy, MP"
+    ],
+    [
+     "klub",
+     "caucus, club"
+    ],
+    [
+     "samostalno",
+     "independently"
+    ],
+    [
+     "povjerenje",
+     "trust"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ],
+    [
+     "odnos",
+     "relation"
+    ],
+    [
+     "podržati",
+     "to support"
+    ]
+   ]
+  },
+  {
+   "id": "261201151",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/zekic-se-javio-usred-emisije-u-hrvatskoj-i-nasmijao-sve-dobro-je-da-su-dali-gol-jos-bismo-bili-tamo/261201151",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201151.jpg",
+   "published": "2026-12-01T12:56:00+01:00",
+   "title": [
+    "Zekić se našalio o produžecima u Banjoj Luci",
+    "Zekić jokes about the stoppage time in Banja Luka"
+   ],
+   "body": [
+    [
+     [
+      "Trener Sarajeva Zoran Zekić javio se telefonom usred emisije na hrvatskoj televiziji MAX Sport.",
+      "Sarajevo coach Zoran Zekić phoned in during a show on Croatian TV channel MAX Sport."
+     ],
+     [
+      "Voditelj Andrija Cmrečnjak uključio je razgovor uživo, a Zekić je nasmijao sve u studiju.",
+      "Host Andrija Cmrečnjak put the call on air live, and Zekić made everyone in the studio laugh."
+     ],
+     [
+      "Govorio je o derbiju protiv Borca, koji se igrao u nedjelju u Banjoj Luci.",
+      "He talked about the derby against Borac, which was played on Sunday in Banja Luka."
+     ]
+    ],
+    [
+     [
+      "Borac je pobijedio Sarajevo rezultatom 3:2, a o utakmici se i dalje mnogo govori.",
+      "Borac beat Sarajevo 3-2, and the match is still talked about a lot."
+     ],
+     [
+      "Sarajevo je vodilo 2:1 sve do sudijske nadoknade.",
+      "Sarajevo led 2-1 right up to stoppage time."
+     ],
+     [
+      "Borac je izjednačio u 95. minuti, a pobjedu je donio penal u 108. minuti.",
+      "Borac equalised in the 95th minute, and a penalty in the 108th minute brought the win."
+     ],
+     [
+      "Sudija je utakmicu produžio za 11 minuta, što Klix opisuje kao sudijsku farsu.",
+      "The referee extended the match by 11 minutes, which Klix describes as a refereeing farce."
+     ]
+    ],
+    [
+     [
+      "Zekić je kroz smijeh rekao da je i utakmica Manchester Cityja i Arsenala bila problematična, ali ništa slično ovoj.",
+      "Laughing, Zekić said that the Manchester City and Arsenal match had also been problematic, but nothing like this one."
+     ],
+     [
+      "Dodao je da je dobro što je Borac dao gol, jer bi inače još bili na terenu.",
+      "He added that it was good that Borac scored, because otherwise they would still be on the pitch."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "trener",
+     "coach"
+    ],
+    [
+     "emisija",
+     "(TV) show"
+    ],
+    [
+     "derbi",
+     "derby"
+    ],
+    [
+     "sudija",
+     "referee"
+    ],
+    [
+     "nadoknada",
+     "stoppage time"
+    ],
+    [
+     "penal",
+     "penalty"
+    ],
+    [
+     "izjednačiti",
+     "to equalise"
+    ]
+   ]
+  },
+  {
+   "id": "261201123",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/hrana-na-svjetskom-trzistu-pojeftinila-12-posto-u-bh-trgovinama-poskupjela-ombudsman-krivi-marze/261201123",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201123.jpg",
+   "published": "2026-12-01T12:28:00+01:00",
+   "title": [
+    "U svijetu hrana jeftinija, u BiH sve skuplja",
+    "Food cheaper in the world, ever more expensive in BiH"
+   ],
+   "body": [
+    [
+     [
+      "Cijene hrane na svjetskom tržištu u oktobru su pale za 1,2 posto u odnosu na septembar.",
+      "Food prices on the world market fell by 1.2 percent in October compared with September."
+     ],
+     [
+      "To je objavila Organizacija UN-a za hranu i poljoprivredu, poznata kao FAO.",
+      "This was announced by the UN Food and Agriculture Organization, known as the FAO."
+     ],
+     [
+      "U trgovinama u Bosni i Hercegovini hrana je u istom mjesecu ipak poskupjela za 0,6 posto.",
+      "In shops in Bosnia and Herzegovina, however, food became 0.6 percent more expensive in the same month."
+     ]
+    ],
+    [
+     [
+      "U svijetu su najviše pojeftinile žitarice, za 4,5 posto, a meso i mliječni proizvodi za oko 1 posto.",
+      "In the world, grains became cheaper the most, by 4.5 percent, and meat and dairy products by about 1 percent."
+     ],
+     [
+      "Šećer je poskupio za 6,6 posto jer je kiša u Brazilu omela žetvu.",
+      "Sugar rose by 6.6 percent because rain in Brazil disrupted the harvest."
+     ],
+     [
+      "Prema Agenciji za statistiku BiH, ukupna inflacija u oktobru bila je 6,6 posto na godišnjem nivou.",
+      "According to the BiH Agency for Statistics, overall inflation in October was 6.6 percent year on year."
+     ],
+     [
+      "Hrana u BiH sada je za 56,6 posto skuplja nego 2015. godine.",
+      "Food in BiH is now 56.6 percent more expensive than in 2015."
+     ]
+    ],
+    [
+     [
+      "Ombudsman za zaštitu potrošača kaže da cijene kod nas rastu kao raketa, a padaju kao pero.",
+      "The consumer protection ombudsman says that prices here rise like a rocket and fall like a feather."
+     ],
+     [
+      "BiH uvozi više od 80 posto hrane, a uvoznici i distributeri uzimaju visoke marže, odnosno zaradu na cijenu.",
+      "BiH imports more than 80 percent of its food, and importers and distributors take high margins, that is, profit on top of the price."
+     ],
+     [
+      "Građani za hranu troše od trećine do 40 posto prihoda, dok je u razvijenim zemljama to 10 do 15 posto.",
+      "Citizens spend from a third to 40 percent of their income on food, while in developed countries it is 10 to 15 percent."
+     ],
+     [
+      "Ombudsman smatra da potrošači ne trebaju očekivati veće pojeftinjenje u trgovinama.",
+      "The ombudsman believes that consumers should not expect bigger price cuts in shops."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "cijena",
+     "price"
+    ],
+    [
+     "pojeftiniti",
+     "to become cheaper"
+    ],
+    [
+     "poskupjeti",
+     "to become more expensive"
+    ],
+    [
+     "tržište",
+     "market"
+    ],
+    [
+     "žitarice",
+     "grains"
+    ],
+    [
+     "marža",
+     "margin"
+    ],
+    [
+     "potrošač",
+     "consumer"
+    ],
+    [
+     "uvoziti",
+     "to import"
+    ]
+   ]
+  },
+  {
+   "id": "261201130",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/sjecate-li-se-da-bih-ima-visokog-predstavnika-danas-i-sutra-zasjeda-upravni-odbor-pic-a/261201130",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201130.jpg",
+   "published": "2026-12-01T12:26:00+01:00",
+   "title": [
+    "Upravni odbor PIC-a dva dana zasjeda u Sarajevu",
+    "PIC Steering Board meets in Sarajevo for two days"
+   ],
+   "body": [
+    [
+     [
+      "Politički direktori Upravnog odbora Vijeća za provedbu mira, poznatog kao PIC, danas i sutra zasjedaju u Sarajevu.",
+      "Political directors of the Steering Board of the Peace Implementation Council, known as the PIC, are meeting in Sarajevo today and tomorrow."
+     ],
+     [
+      "Prema najavi OHR-a, razgovarat će o trenutnoj situaciji u Bosni i Hercegovini.",
+      "According to the OHR announcement, they will discuss the current situation in Bosnia and Herzegovina."
+     ],
+     [
+      "Vršilac dužnosti visokog predstavnika Louis Crishock u srijedu će održati konferenciju za medije.",
+      "Acting High Representative Louis Crishock will hold a press conference on Wednesday."
+     ]
+    ],
+    [
+     [
+      "Ovo je prva takva sjednica od juna, kada ju je posljednji put vodio Christian Schmidt.",
+      "This is the first such session since June, when it was last chaired by Christian Schmidt."
+     ],
+     [
+      "Schmidt je u maju podnio ostavku, a otišao je 1. jula.",
+      "Schmidt resigned in May, and he left on 1 July."
+     ],
+     [
+      "Amerikanci i Evropljani nisu se mogli dogovoriti o novom visokom predstavniku.",
+      "The Americans and the Europeans could not agree on a new High Representative."
+     ],
+     [
+      "Evropljani su odbili italijanskog diplomatu, a Washington nije podržao francuskog kandidata.",
+      "The Europeans rejected an Italian diplomat, and Washington did not support the French candidate."
+     ]
+    ],
+    [
+     [
+      "Zato je Crishock, koji je bio prvi zamjenik, od 1. jula privremeno preuzeo tu funkciju.",
+      "That is why Crishock, who was the first deputy, temporarily took over the post on 1 July."
+     ],
+     [
+      "Rok za izbor novog visokog predstavnika bio je 14. juli, ali dogovora nije bilo.",
+      "The deadline for choosing a new High Representative was 14 July, but there was no agreement."
+     ],
+     [
+      "Privremeno rješenje tako je postalo trajnije, a o novom imenovanju se mjesecima ne govori.",
+      "The temporary solution has thus become more lasting, and a new appointment has not been talked about for months."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "visoki predstavnik",
+     "high representative"
+    ],
+    [
+     "upravni odbor",
+     "steering board"
+    ],
+    [
+     "zasjedati",
+     "to be in session"
+    ],
+    [
+     "vršilac dužnosti",
+     "acting (official)"
+    ],
+    [
+     "ostavka",
+     "resignation"
+    ],
+    [
+     "dogovor",
+     "agreement"
+    ],
+    [
+     "privremeno",
+     "temporarily"
+    ]
+   ]
+  },
+  {
+   "id": "261201135",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/ford-potvrdio-proizvodnja-automobila-u-kelnu-prestaje-u-junu-2028/261201135",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201135.jpg",
+   "published": "2026-12-01T12:19:00+01:00",
+   "title": [
+    "Ford nakon skoro 100 godina zatvara proizvodnju u Kelnu",
+    "After almost 100 years Ford ends production in Cologne"
+   ],
+   "body": [
+    [
+     [
+      "Ford je potvrdio da će u junu 2028. prestati proizvodnja automobila u fabrici Niehl u Kelnu.",
+      "Ford has confirmed that car production at the Niehl factory in Cologne will stop in June 2028."
+     ],
+     [
+      "U toj fabrici automobili se prave skoro 100 godina.",
+      "Cars have been made in that factory for almost 100 years."
+     ],
+     [
+      "Odluka pogađa oko 2.300 radnih mjesta, uglavnom na montaži.",
+      "The decision affects about 2,300 jobs, mostly in assembly."
+     ]
+    ],
+    [
+     [
+      "Kompanija kaže da tamo više ne može praviti automobile uz zaradu.",
+      "The company says that it can no longer make cars there at a profit."
+     ],
+     [
+      "Kao razloge navodi visoke cijene rada, energije i materijala u Njemačkoj, te konkurenciju iz Kine.",
+      "As reasons it gives high costs of labour, energy and materials in Germany, and competition from China."
+     ],
+     [
+      "Šef Forda za Evropu Jim Baumbick rekao je da je Njemačka najskuplja lokacija na svijetu.",
+      "Ford's head for Europe, Jim Baumbick, said that Germany is the most expensive location in the world."
+     ],
+     [
+      "Ford je 2023. i 2024. uložio skoro dvije milijarde eura u električne automobile u Kelnu.",
+      "In 2023 and 2024 Ford invested almost two billion euros in electric cars in Cologne."
+     ],
+     [
+      "Ipak, prodaja tih modela bila je slabija od očekivanja.",
+      "However, sales of those models were weaker than expected."
+     ]
+    ],
+    [
+     [
+      "Fabrika u Saarlouisu zatvorena je u novembru 2025., pa Ford u Njemačkoj više neće praviti putničke automobile.",
+      "The factory in Saarlouis closed in November 2025, so Ford will no longer make passenger cars in Germany."
+     ],
+     [
+      "U Kelnu će ipak ostati proizvodnja dijelova, a tamo će biti i njemačko sjedište kompanije.",
+      "Parts production will still remain in Cologne, and the company's German headquarters will also be there."
+     ],
+     [
+      "Radnici koji izgube posao dobit će otpremninu, odnosno novac na kraju radnog odnosa.",
+      "Workers who lose their jobs will receive severance pay, that is, money at the end of their employment."
+     ],
+     [
+      "Kamen temeljac za fabriku 1930. godine postavili su Henry Ford i Konrad Adenauer.",
+      "The foundation stone for the factory was laid in 1930 by Henry Ford and Konrad Adenauer."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "fabrika",
+     "factory"
+    ],
+    [
+     "proizvodnja",
+     "production"
+    ],
+    [
+     "radno mjesto",
+     "job"
+    ],
+    [
+     "zarada",
+     "profit, earnings"
+    ],
+    [
+     "uložiti",
+     "to invest"
+    ],
+    [
+     "otpremnina",
+     "severance pay"
+    ],
+    [
+     "konkurencija",
+     "competition"
+    ]
+   ]
+  },
+  {
+   "id": "261201113",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/sjecate-li-se-kome-iz-serije-zauvijek-susjedi-franjo-jurcec-slavi-90-rodendan/261201113",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201113.jpg",
+   "published": "2026-12-01T11:47:00+01:00",
+   "title": [
+    "Kome iz serije Zauvijek susjedi slavi 90. rođendan",
+    "Kome from the series Zauvijek susjedi celebrates his 90th birthday"
+   ],
+   "body": [
+    [
+     [
+      "Hrvatski glumac Franjo Jurčec danas slavi 90. rođendan.",
+      "Croatian actor Franjo Jurčec is celebrating his 90th birthday today."
+     ],
+     [
+      "Publika ga najviše pamti kao Adama Kromera Komu iz serije Zauvijek susjedi.",
+      "Audiences remember him best as Adam Kromer Kome from the series Zauvijek susjedi."
+     ],
+     [
+      "Od kraja serije rijetko se pojavljuje u javnosti.",
+      "Since the series ended he rarely appears in public."
+     ]
+    ],
+    [
+     [
+      "Jurčec je rođen 1. decembra 1936. u mjestu Hodošan u Međimurju.",
+      "Jurčec was born on 1 December 1936 in the village of Hodošan in Međimurje."
+     ],
+     [
+      "Serija Zauvijek susjedi počela se prikazivati u septembru 2007. godine.",
+      "The series Zauvijek susjedi started airing in September 2007."
+     ],
+     [
+      "Glumio je i u serijama Dolina sunca, Mamutica i Bitange i princeze, te u filmovima ZG80 i Metastaze.",
+      "He also acted in the series Dolina sunca, Mamutica and Bitange i princeze, and in the films ZG80 and Metastaze."
+     ],
+     [
+      "Igrao je u Hrvatskom narodnom kazalištu u Zagrebu i posuđivao glas likovima u Disneyjevim crtanim filmovima.",
+      "He played at the Croatian National Theatre in Zagreb and lent his voice to characters in Disney cartoons."
+     ],
+     [
+      "Godine 2012. osnovao je Putujuće kazalište zajedno s Petrom Kriletić.",
+      "In 2012 he founded the Travelling Theatre together with Petra Kriletić."
+     ]
+    ],
+    [
+     [
+      "Posljednji put je fotografisan u javnosti u martu 2023. na jednoj premijeri u Zagrebu.",
+      "He was last photographed in public in March 2023 at a premiere in Zagreb."
+     ],
+     [
+      "U intervjuu iz 2017. rekao je da često zaboravi imena djece i unuka, ali tekst uloge lako zapamti.",
+      "In an interview from 2017 he said that he often forgets the names of his children and grandchildren, but easily remembers the lines of a role."
+     ],
+     [
+      "Rekao je i da je gluma težak posao, ali da je voli i da bi malo šta promijenio u životu.",
+      "He also said that acting is hard work, but that he loves it and would change little in his life."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "rođendan",
+     "birthday"
+    ],
+    [
+     "serija",
+     "(TV) series"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "kazalište",
+     "theatre (Croatian)"
+    ],
+    [
+     "uloga",
+     "role"
+    ],
+    [
+     "premijera",
+     "premiere"
+    ]
+   ]
+  },
+  {
+   "id": "261201042",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/zasto-u-zimskom-periodu-manje-osjecate-zed-uz-ove-savjete-mozete-uvijek-ostati-hidrirani/261201042",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261201042.jpg",
+   "published": "2026-12-01T08:24:00+01:00",
+   "title": [
+    "Zimi manje osjećamo žeđ, ali tijelo i dalje treba vodu",
+    "In winter we feel less thirsty, but the body still needs water"
+   ],
+   "body": [
+    [
+     [
+      "Mnogi ljudi zimi piju manje vode jer ne osjećaju žeđ.",
+      "Many people drink less water in winter because they do not feel thirsty."
+     ],
+     [
+      "Ipak, tijelo i tada gubi tečnost zbog suhog zraka od grijanja i znojenja ispod debele odjeće.",
+      "Still, the body loses fluid even then because of dry air from heating and sweating under thick clothes."
+     ],
+     [
+      "Kada nema dovoljno tečnosti, to osjete usta, probava i koža, koja postaje suha.",
+      "When there is not enough fluid, the mouth, digestion and the skin, which becomes dry, all feel it."
+     ]
+    ],
+    [
+     [
+      "Doktorica Neha Goyal savjetuje da se u stanu prvo poveća vlažnost zraka, na 50 do 55 posto.",
+      "Doctor Neha Goyal advises first increasing the humidity of the air in the flat, to 50 to 55 percent."
+     ],
+     [
+      "Za ispucale usne i suhe ruke preporučuje kreme, jer uzrok nije uvijek manjak vode.",
+      "For chapped lips and dry hands she recommends creams, because the cause is not always a lack of water."
+     ],
+     [
+      "Medicinska sestra Justine Lewis kaže da topli biljni čaj i topla voda s limunom pomažu kao i hladna voda.",
+      "Nurse Justine Lewis says that warm herbal tea and warm water with lemon help just as much as cold water."
+     ],
+     [
+      "Čaj s kofeinom se također računa, ali Goyal preporučuje čajeve bez kofeina.",
+      "Tea with caffeine also counts, but Goyal recommends teas without caffeine."
+     ]
+    ],
+    [
+     [
+      "Stručnjakinje savjetuju da pijenje vode povežete s navikama, na primjer nakon buđenja i uz obroke.",
+      "The experts advise linking drinking water to habits, for example after waking up and with meals."
+     ],
+     [
+      "Svijetložuta boja mokraće obično znači da pijete dovoljno, a tamnija da trebate piti više.",
+      "A pale yellow colour of urine usually means that you are drinking enough, and a darker one that you need to drink more."
+     ],
+     [
+      "Nakon dugog sporta na snijegu mogli bi pomoći i elektroliti, odnosno minerali poput natrija i kalija.",
+      "After a long time of sport in the snow, electrolytes, that is, minerals such as sodium and potassium, could also help."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "žeđ",
+     "thirst"
+    ],
+    [
+     "tečnost",
+     "fluid"
+    ],
+    [
+     "grijanje",
+     "heating"
+    ],
+    [
+     "vlažnost",
+     "humidity"
+    ],
+    [
+     "navika",
+     "habit"
+    ],
+    [
+     "savjetovati",
+     "to advise"
+    ],
+    [
+     "suh",
+     "dry"
+    ]
+   ]
+  },
   {
    "id": "261201019",
    "source": "Klix.ba",
@@ -4844,896 +5682,6 @@
     [
      "animirani",
      "animated"
-    ]
-   ]
-  },
-  {
-   "id": "261128167",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/auto/noviteti/od-danas-na-snazi-euro-7-standard-u-eu-provjerili-smo-sta-novi-propisi-znace-za-uvoz-automobila-u-bih/261128167",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261128167.jpg",
-   "published": "2026-11-29T12:23:00+01:00",
-   "title": [
-    "Euro 7 počinje u EU, za BiH zasad bez promjena",
-    "Euro 7 starts in the EU, no changes for BiH for now"
-   ],
-   "body": [
-    [
-     [
-      "Od danas, 29. novembra, u Evropskoj uniji vrijedi novi ekološki standard Euro 7.",
-      "From today, 29 November, the new environmental standard Euro 7 applies in the European Union."
-     ],
-     [
-      "Za sada se odnosi samo na nove tipove automobila i lakih teretnih vozila.",
-      "For now it applies only to new types of cars and light commercial vehicles."
-     ],
-     [
-      "Za sve nove automobile koji se prodaju u EU vrijedit će od 29. novembra 2027. godine.",
-      "For all new cars sold in the EU it will apply from 29 November 2027."
-     ]
-    ],
-    [
-     [
-      "Bosna i Hercegovina zasad ne mijenja pravila za uvoz novih automobila, pa i dalje vrijedi Euro 6.",
-      "Bosnia and Herzegovina is not changing the rules for importing new cars for now, so Euro 6 still applies."
-     ],
-     [
-      "Euro 7 prvi put mjeri i čestice od kočnica i guma, i to i kod električnih automobila.",
-      "For the first time Euro 7 also measures particles from brakes and tyres, even in electric cars."
-     ],
-     [
-      "Svako takvo vozilo dobit će i digitalni ekološki pasoš sa podacima o emisijama i potrošnji goriva.",
-      "Every such vehicle will also get a digital environmental passport with data on emissions and fuel consumption."
-     ],
-     [
-      "Kod električnih automobila i hibrida pasoš pokazuje i stanje baterije.",
-      "For electric cars and hybrids, the passport also shows the condition of the battery."
-     ]
-    ],
-    [
-     [
-      "Miro Sesar iz firme Guma M rekao je da će novi modeli u BiH stizati već kao Euro 7.",
-      "Miro Sesar from the company Guma M said that new models will already arrive in BiH as Euro 7."
-     ],
-     [
-      "On ne očekuje da će cijene postojećih modela porasti, ali neki motori bi mogli nestati iz ponude.",
-      "He does not expect prices of existing models to rise, but some engines could disappear from the offer."
-     ],
-     [
-      "Ismir Omeragić iz Škode BiH rekao je da Euro 7 ne zabranjuje dizel motore.",
-      "Ismir Omeragić from Škoda BiH said that Euro 7 does not ban diesel engines."
-     ],
-     [
-      "Škoda će i dalje nuditi dizel u modelima Karoq, Kodiaq i Superb.",
-      "Škoda will continue to offer diesel in the Karoq, Kodiaq and Superb models."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "uvoz",
-     "import"
-    ],
-    [
-     "vozilo",
-     "vehicle"
-    ],
-    [
-     "kočnica",
-     "brake"
-    ],
-    [
-     "guma",
-     "tyre"
-    ],
-    [
-     "pasoš",
-     "passport"
-    ],
-    [
-     "potrošnja",
-     "consumption"
-    ],
-    [
-     "ponuda",
-     "offer, range"
-    ],
-    [
-     "zabranjivati",
-     "to ban"
-    ]
-   ]
-  },
-  {
-   "id": "261129047",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/na-danasnji-dan-slavio-se-dan-republike-da-li-je-zivot-u-jugoslaviji-zaista-bio-bolji-ili-je-sve-samo-mit/261129047",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261129047.jpg",
-   "published": "2026-11-29T12:10:00+01:00",
-   "title": [
-    "Dan Republike: da li je život u Jugoslaviji bio bolji?",
-    "Republic Day: was life in Yugoslavia better?"
-   ],
-   "body": [
-    [
-     [
-      "Danas je 29. novembar, dan kada se u bivšoj Jugoslaviji slavio Dan Republike.",
-      "Today is 29 November, the day when Republic Day was celebrated in the former Yugoslavia."
-     ],
-     [
-      "Bio je to jedan od najvećih i najpopularnijih državnih praznika, a slavio se 29. i 30. novembra.",
-      "It was one of the biggest and most popular state holidays, and it was celebrated on 29 and 30 November."
-     ],
-     [
-      "Praznik je podsjećao na Drugo zasjedanje AVNOJ-a, koje je održano u Jajcu 1943. godine.",
-      "The holiday marked the Second Session of AVNOJ, which was held in Jajce in 1943."
-     ]
-    ],
-    [
-     [
-      "Na tom zasjedanju bila su 142 delegata, a odlučili su da nova Jugoslavija bude federacija šest republika.",
-      "There were 142 delegates at that session, and they decided that the new Yugoslavia would be a federation of six republics."
-     ],
-     [
-      "Jedna od tih republika bila je Bosna i Hercegovina, čija je državnost tada potvrđena.",
-      "One of those republics was Bosnia and Herzegovina, whose statehood was confirmed then."
-     ],
-     [
-      "Na isti datum 1945. godine ukinuta je monarhija i proglašena je nova država, FNRJ.",
-      "On the same date in 1945 the monarchy was abolished and a new state, the FPRY, was proclaimed."
-     ],
-     [
-      "Na taj dan su djeca u prvom razredu postajala pioniri i dobijala plave kape i crvene marame.",
-      "On that day children in the first grade became Pioneers and received blue caps and red scarves."
-     ]
-    ],
-    [
-     [
-      "Mnogi ljudi i danas kažu da je život u Jugoslaviji bio bolji.",
-      "Many people still say today that life in Yugoslavia was better."
-     ],
-     [
-      "Oni spominju besplatno zdravstvo i školovanje, sigurne poslove i crveni pasoš za putovanja bez vize.",
-      "They mention free healthcare and education, secure jobs and the red passport for travel without a visa."
-     ],
-     [
-      "Kritičari podsjećaju na vlast jedne partije, manje političkih sloboda, visoku inflaciju i nestašice osamdesetih godina.",
-      "Critics point to one-party rule, fewer political freedoms, high inflation and shortages in the 1980s."
-     ],
-     [
-      "Sociolozi misle da neki ljudi zapravo žale za svojom mladošću, a ne za državom.",
-      "Sociologists think that some people actually miss their youth, not the state."
-     ],
-     [
-      "U Jajcu se i danas svake godine održavaju Dani AVNOJ-a.",
-      "The AVNOJ Days are still held in Jajce every year."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "praznik",
-     "holiday"
-    ],
-    [
-     "zasjedanje",
-     "session"
-    ],
-    [
-     "državnost",
-     "statehood"
-    ],
-    [
-     "ukinuti",
-     "to abolish"
-    ],
-    [
-     "sloboda",
-     "freedom"
-    ],
-    [
-     "nestašica",
-     "shortage"
-    ],
-    [
-     "kritičar",
-     "critic"
-    ],
-    [
-     "mladost",
-     "youth"
-    ]
-   ]
-  },
-  {
-   "id": "261129057",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/pala-odluka-nakon-sastanka-saveznika-pakistan-salje-vojsku-u-saudijsku-arabiju-huti-odmah-reagovali/261129057",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261129057.jpg",
-   "published": "2026-11-29T11:52:00+01:00",
-   "title": [
-    "Pakistan šalje vojnike u Saudijsku Arabiju",
-    "Pakistan is sending soldiers to Saudi Arabia"
-   ],
-   "body": [
-    [
-     [
-      "Pakistanska vojska je u nedjelju objavila da šalje vojnike u Saudijsku Arabiju.",
-      "The Pakistani army announced on Sunday that it is sending soldiers to Saudi Arabia."
-     ],
-     [
-      "Oni bi trebali pomoći u odbrani te zemlje od napada Huta iz Jemena.",
-      "They are supposed to help defend that country against attacks by the Houthis from Yemen."
-     ],
-     [
-      "Vojska nije rekla koliko će vojnika poslati, šta će tačno raditi i koliko dugo će ostati.",
-      "The army did not say how many soldiers it will send, what exactly they will do or how long they will stay."
-     ]
-    ],
-    [
-     [
-      "Dva dana ranije u Islamabadu su se sastali predstavnici odbrane Pakistana, Turske i Saudijske Arabije.",
-      "Two days earlier, defence officials from Pakistan, Turkey and Saudi Arabia met in Islamabad."
-     ],
-     [
-      "Ove tri zemlje su 7. augusta potpisale sporazum o zajedničkoj odbrani.",
-      "These three countries signed an agreement on joint defence on 7 August."
-     ],
-     [
-      "Prema tom sporazumu, napad na jednu zemlju je napad na sve tri.",
-      "According to that agreement, an attack on one country is an attack on all three."
-     ],
-     [
-      "Huti su ovog ljeta napali Saudijsku Arabiju i blokirali njen promet na moru, a to je povećalo cijene goriva u svijetu.",
-      "This summer the Houthis attacked Saudi Arabia and blocked its sea traffic, and that raised fuel prices around the world."
-     ]
-    ],
-    [
-     [
-      "Saudijska Arabija je pod velikim pritiskom otkako je u februaru počeo rat s Iranom.",
-      "Saudi Arabia has been under great pressure since the war with Iran started in February."
-     ],
-     [
-      "Pakistan kaže da sporazum nije usmjeren protiv Irana, koji je njegov susjed.",
-      "Pakistan says that the agreement is not aimed against Iran, which is its neighbour."
-     ],
-     [
-      "Visoki zvaničnik Huta Mohamed Ali al-Houthi rekao je da će svaka buduća koalicija protiv Jemena propasti.",
-      "Senior Houthi official Mohamed Ali al-Houthi said that any future coalition against Yemen will fail."
-     ],
-     [
-      "On je optužio Tursku i Pakistan da ignorišu napade Saudijske Arabije u Jemenu.",
-      "He accused Turkey and Pakistan of ignoring Saudi Arabia's attacks in Yemen."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vojska",
-     "army"
-    ],
-    [
-     "vojnik",
-     "soldier"
-    ],
-    [
-     "odbrana",
-     "defence"
-    ],
-    [
-     "sporazum",
-     "agreement"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "susjed",
-     "neighbour"
-    ],
-    [
-     "zvaničnik",
-     "official"
-    ],
-    [
-     "propasti",
-     "to fail"
-    ]
-   ]
-  },
-  {
-   "id": "261129025",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/stizu-sunce-i-debeli-minusi-na-jugu-danas-do-13-a-u-ostatku-bih-jutarnja-temperatura-pada-na-10-stepeni/261129025",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261129025.jpg",
-   "published": "2026-11-29T08:45:00+01:00",
-   "title": [
-    "Stiže sunce, ali jutra će biti veoma hladna",
-    "Sun is coming, but mornings will be very cold"
-   ],
-   "body": [
-    [
-     [
-      "Nedjelja je u Bosni i Hercegovini počela oblačno, a ponegdje je padao slab snijeg.",
-      "Sunday in Bosnia and Herzegovina began cloudy, and light snow fell in some places."
-     ],
-     [
-      "U 7 sati ujutro najhladnije je bilo na Bjelašnici, gdje je izmjereno -9 stepeni.",
-      "At 7 in the morning it was coldest on Bjelašnica, where -9 degrees was measured."
-     ],
-     [
-      "U Sarajevu je bilo 1, u Banjoj Luci 2, a u Mostaru i Neumu 10 stepeni.",
-      "It was 1 degree in Sarajevo, 2 in Banja Luka, and 10 in Mostar and Neum."
-     ]
-    ],
-    [
-     [
-      "Danas će najviša temperatura biti od -1 do 4 stepena, a na jugu od 9 do 13.",
-      "Today the highest temperature will be from -1 to 4 degrees, and in the south from 9 to 13."
-     ],
-     [
-      "U ponedjeljak se na jugu očekuje sunčano vrijeme, a u ostalim dijelovima više oblaka.",
-      "On Monday sunny weather is expected in the south, and more clouds in other parts."
-     ],
-     [
-      "U dolinama i uz rijeke moguća je magla.",
-      "Fog is possible in valleys and along rivers."
-     ],
-     [
-      "Jutarnja temperatura bit će od -8 do -2 stepena, a dnevna od -4 do 3.",
-      "The morning temperature will be from -8 to -2 degrees, and the daytime one from -4 to 3."
-     ]
-    ],
-    [
-     [
-      "U utorak će se vrijeme postepeno razvedravati.",
-      "On Tuesday the weather will gradually clear up."
-     ],
-     [
-      "Srijeda će biti sunčana, ali jutra će biti vrlo hladna, od -10 do -4 stepena.",
-      "Wednesday will be sunny, but the mornings will be very cold, from -10 to -4 degrees."
-     ],
-     [
-      "Na jugu će ujutro biti od -2 do 2, a tokom dana do 10 stepeni.",
-      "In the south it will be from -2 to 2 in the morning, and up to 10 degrees during the day."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oblačno",
-     "cloudy"
-    ],
-    [
-     "snijeg",
-     "snow"
-    ],
-    [
-     "stepen",
-     "degree"
-    ],
-    [
-     "sunčan",
-     "sunny"
-    ],
-    [
-     "magla",
-     "fog"
-    ],
-    [
-     "dolina",
-     "valley"
-    ],
-    [
-     "razvedravati se",
-     "to clear up"
-    ],
-    [
-     "hladan",
-     "cold"
-    ]
-   ]
-  },
-  {
-   "id": "261129016",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/nevjerovatne-scene-iz-tirane-policija-suzavac-bacala-dronovima-demonstranti-jednu-letjelicu-oborili-i-razlupali/261129016",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261129016.jpg",
-   "published": "2026-11-29T07:38:00+01:00",
-   "title": [
-    "Neredi u Tirani: policija bacala suzavac iz dronova",
-    "Riots in Tirana: police dropped tear gas from drones"
-   ],
-   "body": [
-    [
-     [
-      "U glavnom gradu Albanije Tirani u subotu su održani veliki protesti protiv vlade.",
-      "Big protests against the government were held in Tirana, the capital of Albania, on Saturday."
-     ],
-     [
-      "Bio je to dan kada Albanija slavi 114 godina nezavisnosti.",
-      "It was the day when Albania celebrates 114 years of independence."
-     ],
-     [
-      "Policija je dronovima bacala suzavac na ljude, a demonstranti su jedan dron oborili i razbili.",
-      "Police dropped tear gas on people from drones, and protesters shot down one drone and smashed it."
-     ]
-    ],
-    [
-     [
-      "Policija je koristila i vodene topove i gumene metke.",
-      "Police also used water cannons and rubber bullets."
-     ],
-     [
-      "Ministarstvo zdravlja kaže da je povrijeđeno 30 ljudi, među njima 9 policajaca i 12 demonstranata.",
-      "The Ministry of Health says that 30 people were injured, among them 9 police officers and 12 protesters."
-     ],
-     [
-      "Povrijeđeno je i 6 novinara, a svi su u stabilnom stanju.",
-      "6 journalists were also injured, and all of them are in a stable condition."
-     ],
-     [
-      "Grupe s maskama bacale su kamenje i Molotovljeve koktele na zgrade.",
-      "Groups in masks threw stones and Molotov cocktails at buildings."
-     ],
-     [
-      "Uhapšena su najmanje 3 demonstranta.",
-      "At least 3 protesters were arrested."
-     ]
-    ],
-    [
-     [
-      "Demonstranti traže da premijer Edi Rama, koji je na vlasti od 2013. godine, podnese ostavku.",
-      "The protesters demand that Prime Minister Edi Rama, who has been in power since 2013, resign."
-     ],
-     [
-      "Oni govore o korupciji, siromaštvu i odlasku mladih iz zemlje.",
-      "They speak about corruption, poverty and young people leaving the country."
-     ],
-     [
-      "Neki penzioneri kažu da žive s oko 120 eura mjesečno.",
-      "Some pensioners say that they live on about 120 euros a month."
-     ],
-     [
-      "Evropska unija je tražila istragu o tome da li je policija koristila previše sile.",
-      "The European Union asked for an investigation into whether the police used too much force."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "neredi",
-     "riots"
-    ],
-    [
-     "suzavac",
-     "tear gas"
-    ],
-    [
-     "demonstrant",
-     "protester"
-    ],
-    [
-     "oboriti",
-     "to shoot down"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "ostavka",
-     "resignation"
-    ],
-    [
-     "siromaštvo",
-     "poverty"
-    ]
-   ]
-  },
-  {
-   "id": "261129009",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/izvor-mudrosti-sjeverna-koreja-predstavila-svoj-chatgpt-korisnike-na-ulazu-ceka-zastrasujuce-upozorenje/261129009",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261129009.jpg",
-   "published": "2026-11-29T07:31:00+01:00",
-   "title": [
-    "Sjeverna Koreja predstavila svoj chatbot, ali zabranila politička pitanja",
-    "North Korea presented its own chatbot, but banned political questions"
-   ],
-   "body": [
-    [
-     [
-      "Sjeverna Koreja je predstavila svoj chatbot s umjetnom inteligencijom koji se zove Izvor mudrosti.",
-      "North Korea has presented its own artificial intelligence chatbot called Fountain of Wisdom."
-     ],
-     [
-      "On izgleda vrlo slično kao ChatGPT.",
-      "It looks very similar to ChatGPT."
-     ],
-     [
-      "O tome piše centar za analize 38 North, a vijest je objavila i državna televizija.",
-      "The analysis centre 38 North writes about it, and state television also reported the news."
-     ]
-    ],
-    [
-     [
-      "Chatbot je pokazan na državnoj izložbi o uspjesima u informatici.",
-      "The chatbot was shown at a state exhibition about achievements in IT."
-     ],
-     [
-      "Kada korisnik otvori program, prvo vidi upozorenje.",
-      "When a user opens the program, they first see a warning."
-     ],
-     [
-      "U njemu piše da su dozvoljena samo pitanja o nauci i tehnologiji.",
-      "It says that only questions about science and technology are allowed."
-     ],
-     [
-      "Politička pitanja i pitanja koja se smatraju nepristojnim nisu dozvoljena.",
-      "Political questions and questions that are considered impolite are not allowed."
-     ],
-     [
-      "Korisnik je također sam odgovoran ako program koristi za nešto loše.",
-      "The user is also personally responsible if they use the program for something bad."
-     ]
-    ],
-    [
-     [
-      "Sjeverna Koreja je jedna od najzatvorenijih zemalja na svijetu.",
-      "North Korea is one of the most closed countries in the world."
-     ],
-     [
-      "Većina građana nema pristup internetu, nego koristi samo domaću mrežu Kwangmyong.",
-      "Most citizens have no access to the internet, but use only the domestic network Kwangmyong."
-     ],
-     [
-      "Stručnjaci misle da je chatbot strogo cenzurisan, kao i neki kineski programi.",
-      "Experts think that the chatbot is strictly censored, like some Chinese programs."
-     ],
-     [
-      "Prema 38 North, sjevernokorejski hakeri već koriste umjetnu inteligenciju za kriminal.",
-      "According to 38 North, North Korean hackers already use artificial intelligence for crime."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "umjetna inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "mudrost",
-     "wisdom"
-    ],
-    [
-     "izložba",
-     "exhibition"
-    ],
-    [
-     "upozorenje",
-     "warning"
-    ],
-    [
-     "dozvoljen",
-     "allowed"
-    ],
-    [
-     "nepristojan",
-     "impolite"
-    ],
-    [
-     "pristup",
-     "access"
-    ],
-    [
-     "haker",
-     "hacker"
-    ]
-   ]
-  },
-  {
-   "id": "261129012",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/samsung-u-januaru-predstavlja-svog-prvog-humanoidnog-robota/261129012",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261129012.jpg",
-   "published": "2026-11-29T07:28:00+01:00",
-   "title": [
-    "Samsung u januaru predstavlja svog prvog robota sličnog čovjeku",
-    "Samsung will present its first human-like robot in January"
-   ],
-   "body": [
-    [
-     [
-      "Južnokorejska kompanija Samsung u januaru će predstaviti svog prvog humanoidnog robota, odnosno robota sličnog čovjeku.",
-      "The South Korean company Samsung will present its first humanoid robot, that is a robot similar to a human, in January."
-     ],
-     [
-      "To će biti na sajmu elektronike CES u Las Vegasu.",
-      "That will be at the CES electronics fair in Las Vegas."
-     ],
-     [
-      "Vijest je objavila agencija Reuters, koja se poziva na neimenovani izvor.",
-      "The news was published by the Reuters agency, which cites an unnamed source."
-     ]
-    ],
-    [
-     [
-      "Prototip je u četvrtak pokazan direktorima u Samsungovom centru za robote u Seulu.",
-      "The prototype was shown to directors at Samsung's robotics centre in Seoul on Thursday."
-     ],
-     [
-      "Robot je rukama podizao i premještao predmete.",
-      "The robot lifted and moved objects with its hands."
-     ],
-     [
-      "Samsung se posebno fokusira na rad rukama, jer je to velik izazov za robote u fabrikama.",
-      "Samsung is focusing especially on work with hands, because that is a big challenge for robots in factories."
-     ],
-     [
-      "Jedan stručnjak kompanije rekao je da robot u proizvodnji mora biti pouzdan 99,99 posto.",
-      "One of the company's experts said that a robot in production must be 99.99 percent reliable."
-     ]
-    ],
-    [
-     [
-      "Samsung želi da do 2030. godine ima fabrike koje vodi umjetna inteligencija.",
-      "Samsung wants to have factories run by artificial intelligence by 2030."
-     ],
-     [
-      "Kasnije bi roboti mogli pomagati i u kućnim poslovima i starijim ljudima.",
-      "Later the robots could also help with housework and help older people."
-     ],
-     [
-      "Samsung će se takmičiti s firmama kao što su Tesla, Unitree i Boston Dynamics.",
-      "Samsung will compete with firms such as Tesla, Unitree and Boston Dynamics."
-     ],
-     [
-      "Kompanija nije željela komentarisati ovu vijest.",
-      "The company did not want to comment on this news."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "robot",
-     "robot"
-    ],
-    [
-     "predstaviti",
-     "to present"
-    ],
-    [
-     "sajam",
-     "fair, trade show"
-    ],
-    [
-     "izvor",
-     "source"
-    ],
-    [
-     "predmet",
-     "object"
-    ],
-    [
-     "izazov",
-     "challenge"
-    ],
-    [
-     "fabrika",
-     "factory"
-    ],
-    [
-     "pouzdan",
-     "reliable"
-    ]
-   ]
-  },
-  {
-   "id": "261129007",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/cvekla-moze-pomoci-u-snizavanju-krvnog-pritiska-naucnici-otkrili-vaznu-ulogu-prirodnih-nitrata/261129007",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261129007.jpg",
-   "published": "2026-11-29T07:27:00+01:00",
-   "title": [
-    "Cvekla može malo sniziti krvni pritisak",
-    "Beetroot can lower blood pressure a little"
-   ],
-   "body": [
-    [
-     [
-      "Naučnici kažu da cvekla može pomoći ljudima koji imaju povišen krvni pritisak.",
-      "Scientists say that beetroot can help people who have high blood pressure."
-     ],
-     [
-      "Razlog su prirodni nitrati, tvari koje se nalaze u ovom povrću.",
-      "The reason is natural nitrates, substances found in this vegetable."
-     ],
-     [
-      "U tijelu se nitrati pretvaraju u dušikov oksid, koji opušta i širi krvne žile.",
-      "In the body nitrates turn into nitric oxide, which relaxes and widens blood vessels."
-     ]
-    ],
-    [
-     [
-      "Pregled iz 2024. godine obuhvatio je 11 istraživanja s ukupno 349 ljudi.",
-      "A review from 2024 covered 11 studies with a total of 349 people."
-     ],
-     [
-      "Svi su imali povišen krvni pritisak.",
-      "All of them had high blood pressure."
-     ],
-     [
-      "Kod ljudi koji su pili sok od cvekle gornji pritisak je bio niži za oko 5 mmHg.",
-      "In people who drank beetroot juice the upper blood pressure was lower by about 5 mmHg."
-     ],
-     [
-      "Na donji pritisak sok nije imao važan efekat.",
-      "The juice had no significant effect on the lower blood pressure."
-     ],
-     [
-      "Autori kažu da dokazi nisu jaki, pa rezultate treba uzeti s oprezom.",
-      "The authors say that the evidence is not strong, so the results should be taken with caution."
-     ]
-    ],
-    [
-     [
-      "Cvekla se može jesti sirova, kuhana ili pečena, u salati, supi ili kao sok.",
-      "Beetroot can be eaten raw, cooked or baked, in a salad, soup or as juice."
-     ],
-     [
-      "Ona tijelu daje i vlakna i folnu kiselinu.",
-      "It also gives the body fibre and folic acid."
-     ],
-     [
-      "Ipak, cvekla ne može zamijeniti lijekove, a ljudi s visokim pritiskom trebaju slušati svog ljekara.",
-      "Still, beetroot cannot replace medicine, and people with high blood pressure should listen to their doctor."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "cvekla",
-     "beetroot"
-    ],
-    [
-     "krvni pritisak",
-     "blood pressure"
-    ],
-    [
-     "povrće",
-     "vegetables"
-    ],
-    [
-     "krvna žila",
-     "blood vessel"
-    ],
-    [
-     "istraživanje",
-     "study, research"
-    ],
-    [
-     "sok",
-     "juice"
-    ],
-    [
-     "oprez",
-     "caution"
-    ],
-    [
-     "lijek",
-     "medicine"
-    ]
-   ]
-  },
-  {
-   "id": "261129003",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/kosarkasi-bih-danas-u-zetri-traze-veliki-skalp-protiv-litvanije-fiba-potvrdila-sastave/261129003",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261129003.jpg",
-   "published": "2026-11-29T07:21:00+01:00",
-   "title": [
-    "Košarkaši BiH danas u Zetri igraju protiv Litvanije",
-    "BiH basketball players play Lithuania in Zetra today"
-   ],
-   "body": [
-    [
-     [
-      "Košarkaška reprezentacija BiH danas igra važnu utakmicu protiv Litvanije u sarajevskoj Zetri.",
-      "The BiH basketball team plays an important game against Lithuania in Sarajevo's Zetra today."
-     ],
-     [
-      "Utakmica počinje u 18 sati i dio je kvalifikacija za Svjetsko prvenstvo.",
-      "The game starts at 18:00 and is part of the qualifiers for the World Cup."
-     ],
-     [
-      "FIBA je poslije ponoći potvrdila po 12 igrača za obje ekipe.",
-      "After midnight FIBA confirmed 12 players for each team."
-     ]
-    ],
-    [
-     [
-      "Litvanija je četvrta u grupi, sa 5 pobjeda i 4 poraza.",
-      "Lithuania is fourth in the group, with 5 wins and 4 defeats."
-     ],
-     [
-      "U prošloj utakmici ona je pobijedila Srbiju rezultatom 97:78.",
-      "In its last game it beat Serbia 97:78."
-     ],
-     [
-      "Litvanci su imali problema s letom, ali su u subotu navečer ipak stigli u Sarajevo.",
-      "The Lithuanians had problems with their flight, but they still arrived in Sarajevo on Saturday evening."
-     ],
-     [
-      "Napad BiH će voditi Džanan Musa, a za Litvaniju igra iskusni centar iz NBA lige Jonas Valančiūnas.",
-      "Džanan Musa will lead the BiH attack, and the experienced NBA centre Jonas Valančiūnas plays for Lithuania."
-     ]
-    ],
-    [
-     [
-      "Tim trenera Gjergje računa na podršku domaće publike.",
-      "Coach Gjergja's team is counting on the support of the home crowd."
-     ],
-     [
-      "Prema statistici, BiH ima malu prednost zbog domaćeg terena.",
-      "According to statistics, BiH has a small advantage because of home court."
-     ],
-     [
-      "Ipak, igrači moraju biti disciplinovani i dobro braniti od prve minute.",
-      "Still, the players must be disciplined and defend well from the first minute."
-     ],
-     [
-      "Utakmicu prenosi Arena Sport, a Klix.ba će pisati prijenos uživo.",
-      "Arena Sport is broadcasting the game, and Klix.ba will write a live report."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "košarkaš",
-     "basketball player"
-    ],
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "kvalifikacije",
-     "qualifiers"
-    ],
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "podrška",
-     "support"
-    ],
-    [
-     "prednost",
-     "advantage"
-    ],
-    [
-     "prijenos",
-     "broadcast"
     ]
    ]
   }
