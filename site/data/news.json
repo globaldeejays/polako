@@ -1,18 +1,1002 @@
 {
- "updated": "2026-12-02T18:50:00+01:00",
+ "updated": "2026-12-03T07:50:00+01:00",
  "front": [
-  "261202205",
-  "261202237",
-  "261202242",
-  "261202249",
-  "261202232",
-  "261202192",
-  "261202012",
-  "261202229",
-  "261202245",
-  "261202220"
+  "261203009",
+  "261203001",
+  "261203019",
+  "261203018",
+  "261203007",
+  "261203015",
+  "261203016",
+  "261203011",
+  "261203017",
+  "261202295"
  ],
  "articles": [
+  {
+   "id": "261203016",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/ledeno-jutro-u-bih-u-livnu-i-bugojnu-10-c-tokom-dana-pretezno-suncano/261203016",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203016.jpg",
+   "published": "2026-12-03T07:27:00+01:00",
+   "title": [
+    "Ledeno jutro u BiH, u Livnu i Bugojnu -10 °C",
+    "Icy morning in BiH, -10 °C in Livno and Bugojno"
+   ],
+   "body": [
+    [
+     [
+      "U četvrtak ujutro u Bosni i Hercegovini je bilo vrlo hladno.",
+      "On Thursday morning it was very cold in Bosnia and Herzegovina."
+     ],
+     [
+      "U 7 sati je u Livnu i Bugojnu bilo -10 °C, a u Bihaću -9 °C.",
+      "At 7 o'clock it was -10 °C in Livno and Bugojno, and -9 °C in Bihać."
+     ],
+     [
+      "Sarajevo i Zenica su imali -8 °C, dok je samo u Mostaru bilo toplije, 3 °C.",
+      "Sarajevo and Zenica had -8 °C, while only Mostar was warmer, at 3 °C."
+     ]
+    ],
+    [
+     [
+      "U Bugojnu i Zenici je ujutro bilo magle, a u Sarajevu ima 4 centimetra snijega.",
+      "In Bugojno and Zenica there was fog in the morning, and in Sarajevo there are 4 centimetres of snow."
+     ],
+     [
+      "Tokom dana će biti pretežno sunčano, ali na sjeveru temperatura neće preći nulu.",
+      "During the day it will be mostly sunny, but in the north the temperature will not go above zero."
+     ],
+     [
+      "U Bihaću i Banjoj Luci najviše će biti od -3 do -2 °C.",
+      "In Bihać and Banja Luka it will be at most from -3 to -2 °C."
+     ],
+     [
+      "U Sarajevu i Zenici očekuje se oko 0 °C, a najtoplije će biti u Mostaru, do 11 °C.",
+      "In Sarajevo and Zenica about 0 °C is expected, and it will be warmest in Mostar, up to 11 °C."
+     ]
+    ],
+    [
+     [
+      "Zbog niske temperature na snazi je žuto upozorenje.",
+      "Because of the low temperature a yellow warning is in force."
+     ],
+     [
+      "U petak će vrijeme biti slično.",
+      "On Friday the weather will be similar."
+     ],
+     [
+      "Ujutro će biti od -7 °C u Bihaću do 6 °C u Mostaru.",
+      "In the morning it will be from -7 °C in Bihać to 6 °C in Mostar."
+     ],
+     [
+      "Tokom dana u većini gradova bit će oko 0 °C, a u Mostaru do 10 °C.",
+      "During the day in most towns it will be about 0 °C, and in Mostar up to 10 °C."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "jutro",
+     "morning"
+    ],
+    [
+     "ledeno",
+     "icy"
+    ],
+    [
+     "magla",
+     "fog"
+    ],
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "pretežno",
+     "mostly"
+    ],
+    [
+     "sunčano",
+     "sunny"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "nula",
+     "zero"
+    ]
+   ]
+  },
+  {
+   "id": "261203019",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/bijeljina-od-proslog-vikenda-bez-grijanja-iz-elektro-bijeljina-kazu-da-je-mreza-preopterecena/261203019",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203019.jpg",
+   "published": "2026-12-03T07:24:00+01:00",
+   "title": [
+    "Bijeljina bez grijanja, ljudi griju stanove strujom",
+    "Bijeljina without heating, people heat flats with electricity"
+   ],
+   "body": [
+    [
+     [
+      "Korisnici Gradske toplane u Bijeljini od prošlog vikenda nemaju grijanje.",
+      "Users of the City Heating Plant in Bijeljina have had no heating since last weekend."
+     ],
+     [
+      "Hladni su radijatori u nešto više od 1.000 stanova u centru grada.",
+      "The radiators are cold in just over 1,000 flats in the city centre."
+     ],
+     [
+      "Bez grijanja su i jedna škola, vrtić, Narodna biblioteka i zgrada gradske uprave.",
+      "A school, a kindergarten, the National Library and the city administration building are also without heating."
+     ]
+    ],
+    [
+     [
+      "U Osnovnoj školi \"Sveti Sava\" uči oko 1.300 djece, a u utorak su časovi trajali samo 30 minuta.",
+      "About 1,300 children study at the \"Sveti Sava\" primary school, and on Tuesday lessons lasted only 30 minutes."
+     ],
+     [
+      "Toplana nije objasnila zašto je grijanje stalo i kada će opet raditi.",
+      "The heating plant has not explained why the heating stopped and when it will work again."
+     ],
+     [
+      "Direktor Goran Vučković se ne javlja novinarima.",
+      "Director Goran Vučković does not answer journalists."
+     ],
+     [
+      "Još od ljeta toplana je upozoravala da ne može garantovati stabilnu sezonu, jer ima problema s ugljem.",
+      "Since the summer the heating plant had been warning that it could not guarantee a stable season because it had problems with coal."
+     ]
+    ],
+    [
+     [
+      "Mnogi ljudi sada griju stanove električnim grijalicama, pa je električna mreža preopterećena.",
+      "Many people now heat their flats with electric heaters, so the electricity grid is overloaded."
+     ],
+     [
+      "Direktor Elektro-Bijeljine Bojan Savić rekao je da zbog toga gore podzemni kablovi.",
+      "The director of Elektro-Bijeljina, Bojan Savić, said that underground cables are burning because of this."
+     ],
+     [
+      "Firma je zatražila hitan sastanak s gradskom upravom o budućnosti toplane.",
+      "The company asked for an urgent meeting with the city administration about the future of the heating plant."
+     ],
+     [
+      "Toplana je stala i na početku ove godine, kada nije dobila ugalj iz rudnika Ugljevik.",
+      "The heating plant also stopped at the beginning of this year, when it did not get coal from the Ugljevik mine."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "grijanje",
+     "heating"
+    ],
+    [
+     "toplana",
+     "heating plant"
+    ],
+    [
+     "radijator",
+     "radiator"
+    ],
+    [
+     "ugalj",
+     "coal"
+    ],
+    [
+     "grijalica",
+     "heater"
+    ],
+    [
+     "mreža",
+     "grid, network"
+    ],
+    [
+     "kabl",
+     "cable"
+    ],
+    [
+     "rudnik",
+     "mine"
+    ]
+   ]
+  },
+  {
+   "id": "261203017",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/crveni-kupus-nije-samo-prilog-uz-jelo-bogat-je-antioksidansima-koji-doprinose-zdravlju-krvnih-sudova/261203017",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203017.jpg",
+   "published": "2026-12-03T07:23:00+01:00",
+   "title": [
+    "Crveni kupus može pomoći zdravlju krvnih sudova",
+    "Red cabbage can help the health of blood vessels"
+   ],
+   "body": [
+    [
+     [
+      "Crveni kupus nije samo prilog uz jelo, jer ima tvari koje su dobre za krvne sudove.",
+      "Red cabbage is not just a side dish, because it has substances that are good for blood vessels."
+     ],
+     [
+      "Njegovu ljubičastu boju daju antocijanini, prirodni pigmenti koji djeluju kao antioksidansi.",
+      "Its purple colour comes from anthocyanins, natural pigments that act as antioxidants."
+     ],
+     [
+      "Naučnici ih proučavaju jer bi mogli poboljšati rad endotela, tankog sloja ćelija u krvnim sudovima.",
+      "Scientists study them because they could improve the work of the endothelium, a thin layer of cells in the blood vessels."
+     ]
+    ],
+    [
+     [
+      "Jedan pregled 24 studije pokazao je da hrana bogata antocijaninima može pomoći da se krvni sudovi bolje šire.",
+      "One review of 24 studies showed that food rich in anthocyanins can help blood vessels widen better."
+     ],
+     [
+      "Druga analiza iz 2026. godine obuhvatila je 65 kliničkih istraživanja i 18 dugih studija.",
+      "Another analysis from 2026 included 65 clinical trials and 18 long studies."
+     ],
+     [
+      "Ljudi koji jedu više takve hrane imali su manji rizik od nekih bolesti srca i krvnih sudova.",
+      "People who eat more such food had a lower risk of some diseases of the heart and blood vessels."
+     ],
+     [
+      "Kupus ima i vlakna, koja pomažu probavi, i vitamin C, koji štiti ćelije.",
+      "Cabbage also has fibre, which helps digestion, and vitamin C, which protects cells."
+     ]
+    ],
+    [
+     [
+      "Crveni kupus se može jesti sirov u salati ili u sendviču.",
+      "Red cabbage can be eaten raw in a salad or in a sandwich."
+     ],
+     [
+      "Može se i kratko kuhati kao prilog.",
+      "It can also be cooked briefly as a side dish."
+     ],
+     [
+      "Ipak, autori teksta kažu da nijedna namirnica sama ne može spriječiti bolesti srca.",
+      "However, the authors of the text say that no single food can prevent heart disease on its own."
+     ],
+     [
+      "Najvažnije je redovno jesti različito voće i povrće.",
+      "The most important thing is to regularly eat a variety of fruit and vegetables."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kupus",
+     "cabbage"
+    ],
+    [
+     "krvni sud",
+     "blood vessel"
+    ],
+    [
+     "prilog",
+     "side dish"
+    ],
+    [
+     "boja",
+     "colour"
+    ],
+    [
+     "ćelija",
+     "cell"
+    ],
+    [
+     "rizik",
+     "risk"
+    ],
+    [
+     "vlakna",
+     "fibre"
+    ],
+    [
+     "povrće",
+     "vegetables"
+    ]
+   ]
+  },
+  {
+   "id": "261203018",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/borac-nakon-derbija-u-mostaru-psi-neka-laju-karavani-ce-da-prolaze/261203018",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203018.jpg",
+   "published": "2026-12-03T07:21:00+01:00",
+   "title": [
+    "Borac nakon remija u Mostaru: nećemo odustati",
+    "Borac after the draw in Mostar: we will not give up"
+   ],
+   "body": [
+    [
+     [
+      "Fudbaleri Borca igrali su 1:1 protiv Zrinjskog u derbiju 16. kola Premijer lige BiH.",
+      "Borac's footballers drew 1-1 against Zrinjski in the derby of round 16 of the Premier League of BiH."
+     ],
+     [
+      "Utakmica je igrana u Mostaru, na stadionu Pod Bijelim brijegom.",
+      "The match was played in Mostar, at the Pod Bijelim brijegom stadium."
+     ]
+    ],
+    [
+     [
+      "Zrinjski je poveo u 38. minuti, kada je gol dao Čuić.",
+      "Zrinjski took the lead in the 38th minute, when Čuić scored a goal."
+     ],
+     [
+      "Borac je izjednačio u 74. minuti, a gol glavom je postigao Matej Deket.",
+      "Borac equalised in the 74th minute, and Matej Deket scored a goal with a header."
+     ],
+     [
+      "Navijači Borca su putovali u Mostar, ali ih je policija vratila zbog spornog spiska.",
+      "Borac's fans travelled to Mostar, but the police sent them back because of a disputed list."
+     ],
+     [
+      "Zato nisu mogli gledati utakmicu na stadionu.",
+      "That is why they could not watch the match at the stadium."
+     ]
+    ],
+    [
+     [
+      "Nakon utakmice klub je na Facebooku napisao poruku \"Psi neka laju, karavani će da prolaze\".",
+      "After the match the club wrote the message \"Let the dogs bark, the caravans will pass\" on Facebook."
+     ],
+     [
+      "U poruci piše da je tim u Mostar došao oslabljen, jer je nekoliko igrača bolesno ili povrijeđeno.",
+      "The message says that the team came to Mostar weakened, because several players are ill or injured."
+     ],
+     [
+      "Klub je rekao da će i dalje igrati kao šampion i da neće odustati.",
+      "The club said that it will keep playing like a champion and that it will not give up."
+     ],
+     [
+      "Poruka je odgovor na kritike nakon pobjede protiv Sarajeva, kada su sudije donijele sporne odluke.",
+      "The message is an answer to the criticism after the win against Sarajevo, when the referees made disputed decisions."
+     ],
+     [
+      "Borac se zahvalio i navijačima za podršku.",
+      "Borac also thanked the fans for their support."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "remi",
+     "draw (in sport)"
+    ],
+    [
+     "kolo",
+     "round"
+    ],
+    [
+     "izjednačiti",
+     "to equalise"
+    ],
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "spisak",
+     "list"
+    ],
+    [
+     "oslabljen",
+     "weakened"
+    ],
+    [
+     "odustati",
+     "to give up"
+    ],
+    [
+     "sudija",
+     "referee"
+    ]
+   ]
+  },
+  {
+   "id": "261203015",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/doncic-s-45-poena-odveo-lakerse-do-preokreta-u-new-orleansu-upisao-je-prvi-triple-double-u-sezoni/261203015",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203015.jpg",
+   "published": "2026-12-03T07:17:00+01:00",
+   "title": [
+    "Dončić s 45 poena donio Lakersima pobjedu u New Orleansu",
+    "Dončić brings the Lakers a win in New Orleans with 45 points"
+   ],
+   "body": [
+    [
+     [
+      "Luka Dončić je postigao 45 poena i predvodio Los Angeles Lakerse do pobjede u New Orleansu.",
+      "Luka Dončić scored 45 points and led the Los Angeles Lakers to a win in New Orleans."
+     ],
+     [
+      "Lakersi su pobijedili Pelicanse rezultatom 129:123.",
+      "The Lakers beat the Pelicans 129-123."
+     ],
+     [
+      "Dončić je imao i 12 skokova i 11 asistencija, pa je upisao prvi triple-double u ovoj sezoni.",
+      "Dončić also had 12 rebounds and 11 assists, so he recorded his first triple-double of this season."
+     ]
+    ],
+    [
+     [
+      "Pelicansi su vodili veći dio utakmice.",
+      "The Pelicans led for most of the game."
+     ],
+     [
+      "Kada se Dončić vratio u igru na početku četvrte četvrtine, domaći tim je vodio 101:97.",
+      "When Dončić returned to the game at the start of the fourth quarter, the home team was leading 101-97."
+     ],
+     [
+      "Lakersi su onda preuzeli kontrolu u posljednjim minutama.",
+      "The Lakers then took control in the last minutes."
+     ],
+     [
+      "Dončić je ubacio sedam trica, iako je u prvom poluvremenu imao problem s desnom nogom.",
+      "Dončić made seven three-pointers, although in the first half he had a problem with his right leg."
+     ]
+    ],
+    [
+     [
+      "Ovo mu je osma utakmica u sezoni s više od 40 poena.",
+      "This is his eighth game of the season with more than 40 points."
+     ],
+     [
+      "U karijeri je već 11 puta imao triple-double s najmanje 40 poena.",
+      "In his career he has already had a triple-double with at least 40 points 11 times."
+     ],
+     [
+      "Najbolji igrač Pelicansa bio je Bryce McGowens, koji je postigao 22 poena.",
+      "The best player of the Pelicans was Bryce McGowens, who scored 22 points."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "poen",
+     "point"
+    ],
+    [
+     "pobjeda",
+     "win, victory"
+    ],
+    [
+     "skok",
+     "rebound (in basketball)"
+    ],
+    [
+     "asistencija",
+     "assist"
+    ],
+    [
+     "trica",
+     "three-pointer"
+    ],
+    [
+     "četvrtina",
+     "quarter"
+    ],
+    [
+     "poluvrijeme",
+     "half (of a game)"
+    ]
+   ]
+  },
+  {
+   "id": "261203011",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/preminuo-glumac-chi-mcbride-poznat-po-serijama-hawaii-five-0-i-boston-public/261203011",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203011.jpg",
+   "published": "2026-12-03T07:03:00+01:00",
+   "title": [
+    "Umro glumac Chi McBride iz serije \"Hawaii Five-0\"",
+    "Actor Chi McBride from the series \"Hawaii Five-0\" has died"
+   ],
+   "body": [
+    [
+     [
+      "Američki glumac Chi McBride umro je u Los Angelesu u 65. godini.",
+      "American actor Chi McBride died in Los Angeles at the age of 65."
+     ],
+     [
+      "Njegov sin Courtney je za portal TMZ rekao da je smrt bila vrlo neočekivana.",
+      "His son Courtney told the TMZ portal that the death was very unexpected."
+     ],
+     [
+      "Uzrok smrti nije objavljen.",
+      "The cause of death has not been published."
+     ]
+    ],
+    [
+     [
+      "Publika ga najviše pamti kao Loua Grovera u seriji \"Hawaii Five-0\", koju je snimao od 2013. do 2020. godine.",
+      "The audience remembers him most as Lou Grover in the series \"Hawaii Five-0\", which he filmed from 2013 to 2020."
+     ],
+     [
+      "Bio je poznat i kao direktor škole u seriji \"Boston Public\".",
+      "He was also known as a school principal in the series \"Boston Public\"."
+     ],
+     [
+      "Igrao je u filmovima \"The Terminal\", \"Gone in 60 Seconds\" i \"I, Robot\".",
+      "He played in the films \"The Terminal\", \"Gone in 60 Seconds\" and \"I, Robot\"."
+     ],
+     [
+      "Pojavio se i u serijama \"The Fresh Prince of Bel-Air\", \"Monk\" i \"House\", a radio je i u crtanim serijama.",
+      "He also appeared in the series \"The Fresh Prince of Bel-Air\", \"Monk\" and \"House\", and he also worked in cartoon series."
+     ]
+    ],
+    [
+     [
+      "Rođen je u Chicagu, pa je zato dobio nadimak \"Chi\".",
+      "He was born in Chicago, which is why he got the nickname \"Chi\"."
+     ],
+     [
+      "Prije glume je pjevao u horu, svirao nekoliko instrumenata i radio kao službenik.",
+      "Before acting he sang in a choir, played several instruments and worked as a clerk."
+     ],
+     [
+      "Bio je član muzičke grupe KSL, koja je imala jedan hit.",
+      "He was a member of the music group KSL, which had one hit."
+     ],
+     [
+      "I ove godine je glumio u nekoliko serija.",
+      "This year too he acted in several series."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "umrijeti",
+     "to die"
+    ],
+    [
+     "serija",
+     "TV series"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "nadimak",
+     "nickname"
+    ],
+    [
+     "hor",
+     "choir"
+    ],
+    [
+     "glas",
+     "voice"
+    ],
+    [
+     "neočekivan",
+     "unexpected"
+    ]
+   ]
+  },
+  {
+   "id": "261203009",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/pedro-sanchez-nakon-izbornog-poraza-optuzen-da-je-stajao-iza-mreze-koja-je-ucjenjivala-sudije-i-tuzioce/261203009",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203009.jpg",
+   "published": "2026-12-03T06:53:00+01:00",
+   "title": [
+    "Policija optužuje Pedra Sancheza za plan protiv sudija",
+    "Police accuse Pedro Sanchez of a plan against judges"
+   ],
+   "body": [
+    [
+     [
+      "Španska policija Guardia Civil tvrdi da je premijer Pedro Sanchez imao važnu ulogu u planu jedne kriminalne mreže.",
+      "The Spanish police force Guardia Civil claims that Prime Minister Pedro Sanchez had an important role in the plan of a criminal network."
+     ],
+     [
+      "Ta mreža je navodno skupljala loše informacije o sudijama, tužiocima i policajcima.",
+      "That network allegedly collected damaging information about judges, prosecutors and police officers."
+     ],
+     [
+      "Tako je htjela zaustaviti istrage o korupciji u vladi.",
+      "In this way it wanted to stop investigations into corruption in the government."
+     ],
+     [
+      "Sanchez je kazao da su te optužbe potpuno lažne.",
+      "Sanchez said that these accusations are completely false."
+     ]
+    ],
+    [
+     [
+      "Izvještaj policije je dobio sudija Santiago Pedraz, koji vodi slučaj.",
+      "The police report was given to judge Santiago Pedraz, who is leading the case."
+     ],
+     [
+      "Prema izvještaju, plan je počeo krajem aprila 2024. godine, kada je sud otvorio istragu protiv Sanchezove supruge.",
+      "According to the report, the plan began at the end of April 2024, when a court opened an investigation against Sanchez's wife."
+     ],
+     [
+      "Policija navodi poruke iz telefona bivše članice njegove stranke Leire Diez i biznismena Javiera Pereza Dolseta.",
+      "The police cite messages from the phones of a former member of his party, Leire Diez, and businessman Javier Perez Dolset."
+     ],
+     [
+      "Perez Dolset je pisao da se sastaje s \"velikim šefom\", a kasnije je rekao da je to Sanchez.",
+      "Perez Dolset wrote that he was meeting the \"big boss\", and later he said that this was Sanchez."
+     ]
+    ],
+    [
+     [
+      "Sanchez je prošle sedmice izgubio izbore i sada vodi vladu samo do izbora nove.",
+      "Sanchez lost the elections last week and now leads the government only until a new one is chosen."
+     ],
+     [
+      "Nakon poraza dao je ostavku na mjesto lidera stranke PSOE.",
+      "After the defeat he resigned as leader of the PSOE party."
+     ],
+     [
+      "Kao premijer još ima imunitet, pa ga policija ne može istraživati bez odobrenja Vrhovnog suda.",
+      "As prime minister he still has immunity, so the police cannot investigate him without the approval of the Supreme Court."
+     ],
+     [
+      "On je rekao da nikada nije sreo ljude iz izvještaja.",
+      "He said that he has never met the people from the report."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "optužba",
+     "accusation"
+    ],
+    [
+     "mreža",
+     "network"
+    ],
+    [
+     "sudija",
+     "judge"
+    ],
+    [
+     "tužilac",
+     "prosecutor"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ],
+    [
+     "korupcija",
+     "corruption"
+    ],
+    [
+     "imunitet",
+     "immunity"
+    ],
+    [
+     "poraz",
+     "defeat"
+    ]
+   ]
+  },
+  {
+   "id": "261203007",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/evropa-placa-najskuplju-struju-od-2022-godine-u-bih-je-i-dalje-mnogo-jeftinija-dok-se-ceka-poskupljenje/261203007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203007.jpg",
+   "published": "2026-12-03T06:40:00+01:00",
+   "title": [
+    "Struja u Evropi najskuplja od 2022, u BiH mnogo jeftinija",
+    "Electricity in Europe the most expensive since 2022, much cheaper in BiH"
+   ],
+   "body": [
+    [
+     [
+      "Cijene struje u Evropi su najviše u posljednje četiri godine.",
+      "Electricity prices in Europe are the highest in the last four years."
+     ],
+     [
+      "Razlog su hladno vrijeme i slab vjetar, pa se više struje proizvodi u skupim plinskim elektranama.",
+      "The reason is the cold weather and weak wind, so more electricity is produced in expensive gas power plants."
+     ],
+     [
+      "U Njemačkoj je cijena za četvrtak porasla na 558 eura po megavat-satu, više nego dvostruko.",
+      "In Germany the price for Thursday rose to 558 euros per megawatt-hour, more than double."
+     ]
+    ],
+    [
+     [
+      "Skladišta plina u EU su puna oko 64 posto, a obično su u ovo doba puna 83 posto.",
+      "Gas storage in the EU is about 64 percent full, and at this time of year it is usually 83 percent full."
+     ],
+     [
+      "U BiH su domaćinstva u prvih šest mjeseci ove godine plaćala prosječno 19,46 KM za 100 kWh.",
+      "In BiH, households paid on average 19.46 KM for 100 kWh in the first six months of this year."
+     ],
+     [
+      "To je 6,5 posto više nego godinu ranije.",
+      "That is 6.5 percent more than a year earlier."
+     ],
+     [
+      "Prosjek u EU je bio oko 55,4 KM, što je skoro tri puta više.",
+      "The average in the EU was about 55.4 KM, which is almost three times more."
+     ]
+    ],
+    [
+     [
+      "Ipak, i u BiH se očekuje poskupljenje.",
+      "Still, a price increase is also expected in BiH."
+     ],
+     [
+      "Elektroprivreda BiH će 17. decembra odlučivati o planu za naredne tri godine.",
+      "Elektroprivreda BiH will decide on the plan for the next three years on 17 December."
+     ],
+     [
+      "Nakon toga bi trebalo biti jasno hoće li struja poskupjeti i za domaćinstva.",
+      "After that it should be clear whether electricity will become more expensive for households too."
+     ],
+     [
+      "Elektroprivreda RS je najavila da će struja za industriju od januara biti skuplja 23,3 posto.",
+      "Elektroprivreda RS announced that electricity for industry will be 23.3 percent more expensive from January."
+     ],
+     [
+      "Cijena za domaćinstva u RS ostaje ista.",
+      "The price for households in RS stays the same."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "struja",
+     "electricity"
+    ],
+    [
+     "cijena",
+     "price"
+    ],
+    [
+     "vjetar",
+     "wind"
+    ],
+    [
+     "elektrana",
+     "power plant"
+    ],
+    [
+     "plin",
+     "gas"
+    ],
+    [
+     "skladište",
+     "storage"
+    ],
+    [
+     "domaćinstvo",
+     "household"
+    ],
+    [
+     "poskupljenje",
+     "price increase"
+    ]
+   ]
+  },
+  {
+   "id": "261203001",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/iz-sindikata-kjkp-rad-upozoravaju-da-nemaju-goriva-i-vozila-za-zimu-traze-vece-cijene-komunalnih-usluga/261203001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203001.jpg",
+   "published": "2026-12-03T06:22:00+01:00",
+   "title": [
+    "Sindikat firme \"Rad\" upozorava da nema goriva za zimu",
+    "The union of the company \"Rad\" warns there is no fuel for winter"
+   ],
+   "body": [
+    [
+     [
+      "Sindikat sarajevskog javnog preduzeća KJKP \"Rad\" upozorava da su zimska služba i odvoz smeća u opasnosti.",
+      "The union of the Sarajevo public company KJKP \"Rad\" warns that the winter service and rubbish collection are in danger."
+     ],
+     [
+      "Firma nema dovoljno vozila, goriva i opreme, a cijela uprava je dala ostavku.",
+      "The company does not have enough vehicles, fuel and equipment, and the whole management has resigned."
+     ],
+     [
+      "Direktor Emir Dobrača i izvršni direktor Elmir Gojak otišli su 26. novembra, jer se mijenja vlada Kantona Sarajevo.",
+      "Director Emir Dobrača and executive director Elmir Gojak left on 26 November because the government of Sarajevo Canton is changing."
+     ]
+    ],
+    [
+     [
+      "Kanton firmi duguje skoro 3 miliona KM.",
+      "The canton owes the company almost 3 million KM."
+     ],
+     [
+      "Za zimu su potrebni radnici, mašine, gorivo, so i drugi materijal za ceste.",
+      "For winter, workers, machines, fuel, salt and other material for the roads are needed."
+     ],
+     [
+      "Bez toga firma možda neće moći dobro raditi kada padne snijeg i kada se ceste zalede.",
+      "Without that the company may not be able to work well when snow falls and when the roads freeze."
+     ],
+     [
+      "Ako stanu kamioni za smeće, mogli bi nastati ozbiljni problemi s higijenom.",
+      "If the rubbish trucks stop, serious hygiene problems could arise."
+     ]
+    ],
+    [
+     [
+      "Sindikat traži od vlade da odobri veće cijene komunalnih usluga i kupi nove mašine.",
+      "The union asks the government to approve higher prices for utility services and to buy new machines."
+     ],
+     [
+      "Radnici kažu da ne traže privilegije za sebe.",
+      "The workers say that they are not asking for privileges for themselves."
+     ],
+     [
+      "Prema njihovim riječima, nije fer očekivati dobru uslugu, a ne plaćati njene stvarne troškove.",
+      "According to their words, it is not fair to expect a good service and not pay its real costs."
+     ],
+     [
+      "Stare i nove stranke na vlasti pozvali su da problem ne postane politička svađa.",
+      "They called on the old and new parties in power not to let the problem become a political quarrel."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "gorivo",
+     "fuel"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "smeće",
+     "rubbish, garbage"
+    ],
+    [
+     "ostavka",
+     "resignation"
+    ],
+    [
+     "dugovati",
+     "to owe"
+    ],
+    [
+     "usluga",
+     "service"
+    ],
+    [
+     "trošak",
+     "cost"
+    ]
+   ]
+  },
+  {
+   "id": "261202295",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/novembarska-temperatura-zemlje-dostigla-nivoe-koje-su-modeli-ocekivali-tek-2030-ih/261202295",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261202295.jpg",
+   "published": "2026-12-02T23:56:00+01:00",
+   "title": [
+    "Novembar bio topliji nego što su naučnici očekivali",
+    "November was warmer than scientists expected"
+   ],
+   "body": [
+    [
+     [
+      "Evropska služba za klimu Copernicus objavila je da je novembar bio rekordno topao.",
+      "The European climate service Copernicus announced that November was record warm."
+     ],
+     [
+      "Prosječna temperatura Zemlje bila je više od 2,05 °C iznad nivoa prije industrijske revolucije.",
+      "The average temperature of the Earth was more than 2.05 °C above the level before the industrial revolution."
+     ],
+     [
+      "Tako je prvi put jedan mjesec prešao granicu od 2 °C iz Pariškog sporazuma o klimi.",
+      "In this way, for the first time, one month crossed the 2 °C limit from the Paris climate agreement."
+     ]
+    ],
+    [
+     [
+      "Prethodni rekord iz decembra 2023. godine je oboren za više od četvrtine stepena.",
+      "The previous record from December 2023 was broken by more than a quarter of a degree."
+     ],
+     [
+      "Naučnici kažu da su razlog klimatske promjene zbog nafte i plina, ali i jak El Niño.",
+      "Scientists say that the reason is climate change because of oil and gas, but also a strong El Niño."
+     ],
+     [
+      "El Niño je prirodno zagrijavanje Tihog okeana koje mijenja vrijeme u cijelom svijetu.",
+      "El Niño is a natural warming of the Pacific Ocean that changes the weather all over the world."
+     ],
+     [
+      "Klimatolog Andrew Dessler je uporedio podatke s 45 klimatskih modela, koji su ovaj nivo očekivali tek 2034. godine.",
+      "Climatologist Andrew Dessler compared the data with 45 climate models, which expected this level only in 2034."
+     ]
+    ],
+    [
+     [
+      "Prvi mjesec s 1,5 °C više došao je 26 godina nakon prvog s 1 °C.",
+      "The first month with 1.5 °C more came 26 years after the first with 1 °C."
+     ],
+     [
+      "Do prvog mjeseca s 2 °C prošlo je samo još oko 10 godina.",
+      "Only about 10 more years passed until the first month with 2 °C."
+     ],
+     [
+      "Na Arktiku je jesen bila čak 12 do 16 °C toplija nego obično.",
+      "In the Arctic the autumn was as much as 12 to 16 °C warmer than usual."
+     ],
+     [
+      "Klimatologinja Kim Cobb rekla je da je šokantno preći ovaj prag, makar samo na jedan mjesec.",
+      "Climatologist Kim Cobb said that it is shocking to cross this threshold, even for just one month."
+     ],
+     [
+      "Upozorila je da će ga svijet uskoro preći i za cijelu godinu.",
+      "She warned that the world will soon cross it for a whole year too."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "temperatura",
+     "temperature"
+    ],
+    [
+     "rekord",
+     "record"
+    ],
+    [
+     "granica",
+     "limit, border"
+    ],
+    [
+     "sporazum",
+     "agreement"
+    ],
+    [
+     "zagrijavanje",
+     "warming"
+    ],
+    [
+     "okean",
+     "ocean"
+    ],
+    [
+     "prag",
+     "threshold"
+    ],
+    [
+     "jesen",
+     "autumn"
+    ]
+   ]
+  },
   {
    "id": "261202205",
    "source": "Klix.ba",
@@ -4718,934 +5702,6 @@
     [
      "zamjenik",
      "deputy (substitute)"
-    ]
-   ]
-  },
-  {
-   "id": "261201008",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/kim-jong-un-vozom-krenuo-u-prvu-posjetu-kini-peking-ga-ceka-pod-jakim-osiguranjem/261201008",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201008.jpg",
-   "published": "2026-12-01T06:47:00+01:00",
-   "title": [
-    "Kim Jong-un vozom putuje u državnu posjetu Kini",
-    "Kim Jong-un travels by train on a state visit to China"
-   ],
-   "body": [
-    [
-     [
-      "Sjevernokorejski lider Kim Jong-un krenuo je u ponedjeljak navečer vozom iz Pjongjanga prema Kini.",
-      "North Korean leader Kim Jong-un set off by train from Pyongyang towards China on Monday evening."
-     ],
-     [
-      "Državna televizija potvrdila je putovanje u utorak i objavila fotografiju Kima ispred voza.",
-      "State television confirmed the trip on Tuesday and published a photo of Kim in front of the train."
-     ],
-     [
-      "S njim putuju supruga Ri Sol-ju, ministrica vanjskih poslova i drugi visoki zvaničnici.",
-      "Travelling with him are his wife Ri Sol-ju, the foreign minister and other senior officials."
-     ]
-    ],
-    [
-     [
-      "Kineska agencija Xinhua kaže da je ovo prva državna posjeta sjevernokorejskog lidera od 1982. godine.",
-      "The Chinese agency Xinhua says this is the first state visit by a North Korean leader since 1982."
-     ],
-     [
-      "Tada je Kinu posjetio Kimov djed Kim Il-sung.",
-      "At that time Kim's grandfather Kim Il-sung visited China."
-     ],
-     [
-      "Kimov oklopni voz ranije je putovao oko 20 sati do Pekinga, koji je udaljen oko 1.300 kilometara.",
-      "Kim's armoured train used to travel about 20 hours to Beijing, which is about 1,300 kilometres away."
-     ],
-     [
-      "U Pekingu su postavljene zastave obje zemlje, a na ulicama ima mnogo policije.",
-      "Flags of both countries have been put up in Beijing, and there are many police on the streets."
-     ]
-    ],
-    [
-     [
-      "Ovo je Kimov drugi susret s kineskim predsjednikom Xi Jinpingom ove godine.",
-      "This is Kim's second meeting with Chinese President Xi Jinping this year."
-     ],
-     [
-      "Južnokorejska obavještajna služba očekuje da se Kim vrati kući 3. decembra.",
-      "South Korean intelligence expects Kim to return home on 3 December."
-     ],
-     [
-      "Prema njoj, Kim će s Kinezima dogovoriti poruku za Sjedinjene Američke Države.",
-      "According to it, Kim will agree on a message for the United States with the Chinese."
-     ],
-     [
-      "Japan je saopćio da pažljivo prati odnose Kine i Sjeverne Koreje.",
-      "Japan said that it is closely following relations between China and North Korea."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "voz",
-     "train"
-    ],
-    [
-     "posjeta",
-     "visit"
-    ],
-    [
-     "lider",
-     "leader"
-    ],
-    [
-     "zvaničnik",
-     "official"
-    ],
-    [
-     "zastava",
-     "flag"
-    ],
-    [
-     "susret",
-     "meeting"
-    ],
-    [
-     "poruka",
-     "message"
-    ]
-   ]
-  },
-  {
-   "id": "261201004",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/izrael-prvi-put-nakon-usvajanja-novog-zakona-trazi-smrtnu-kaznu-za-37-godisnjeg-palestinca/261201004",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201004.jpg",
-   "published": "2026-12-01T06:42:00+01:00",
-   "title": [
-    "Izrael prvi put po novom zakonu traži smrtnu kaznu",
-    "Israel seeks the death penalty for the first time under the new law"
-   ],
-   "body": [
-    [
-     [
-      "Izraelsko vojno tužilaštvo tražit će smrtnu kaznu za 37-godišnjeg Palestinca Qadrija Samaru.",
-      "The Israeli military prosecution will seek the death penalty for 37-year-old Palestinian Qadri Samara."
-     ],
-     [
-      "On je optužen da je 20. septembra na Zapadnoj obali ubio izraelskog doseljenika Netanela Shukruna.",
-      "He is accused of killing Israeli settler Netanel Shukrun on the West Bank on 20 September."
-     ],
-     [
-      "Ovo je prvi takav slučaj otkako je Izrael uveo smrtnu kaznu za Palestince.",
-      "This is the first such case since Israel introduced the death penalty for Palestinians."
-     ]
-    ],
-    [
-     [
-      "Kneset, izraelski parlament, usvojio je zakon 30. marta sa 62 glasa za i 48 protiv.",
-      "The Knesset, the Israeli parliament, passed the law on 30 March with 62 votes for and 48 against."
-     ],
-     [
-      "Po zakonu, vojni sudovi moraju izreći smrtnu kaznu Palestincima koji ubiju Izraelce u terorističkom napadu.",
-      "Under the law, military courts must impose the death penalty on Palestinians who kill Israelis in a terrorist attack."
-     ],
-     [
-      "Zakon ne važi za Izraelce koji ubiju Palestince.",
-      "The law does not apply to Israelis who kill Palestinians."
-     ],
-     [
-      "Prema organizaciji B'Tselem, pred vojnim sudovima osuđeno je oko 96 posto Palestinaca.",
-      "According to the organisation B'Tselem, about 96 percent of Palestinians are convicted before military courts."
-     ]
-    ],
-    [
-     [
-      "Ministar odbrane Israel Katz napisao je da se nova politika sada primjenjuje u praksi.",
-      "Defence Minister Israel Katz wrote that the new policy is now being applied in practice."
-     ],
-     [
-      "Visoki komesar UN-a za ljudska prava Volker Türk ranije je rekao da je zakon duboko diskriminirajući.",
-      "UN High Commissioner for Human Rights Volker Türk said earlier that the law is deeply discriminatory."
-     ],
-     [
-      "Ako Samara bude pogubljen, to bi bilo prvo pogubljenje u Izraelu od 1962. godine.",
-      "If Samara is executed, it would be the first execution in Israel since 1962."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "smrtna kazna",
-     "death penalty"
-    ],
-    [
-     "tužilaštvo",
-     "prosecution"
-    ],
-    [
-     "optužen",
-     "accused"
-    ],
-    [
-     "doseljenik",
-     "settler"
-    ],
-    [
-     "usvojiti",
-     "to pass, adopt"
-    ],
-    [
-     "sud",
-     "court"
-    ],
-    [
-     "pogubljenje",
-     "execution"
-    ]
-   ]
-  },
-  {
-   "id": "261201003",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/apple-tvrdi-da-mu-je-openai-ukrao-najmanje-481-poslovnu-tajnu/261201003",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201003.jpg",
-   "published": "2026-12-01T06:31:00+01:00",
-   "title": [
-    "Apple tvrdi da mu je OpenAI ukrao 481 poslovnu tajnu",
-    "Apple claims OpenAI stole 481 of its trade secrets"
-   ],
-   "body": [
-    [
-     [
-      "Apple je zatražio od suda u Kaliforniji da proširi tužbu protiv kompanije OpenAI.",
-      "Apple has asked a court in California to expand its lawsuit against the company OpenAI."
-     ],
-     [
-      "Apple sada tvrdi da je OpenAI preko bivših radnika dobio najmanje 481 poslovnu tajnu.",
-      "Apple now claims that OpenAI got at least 481 trade secrets through former workers."
-     ],
-     [
-      "Ranije je u tužbi bilo navedeno 104 tajne, a Apple kaže da je to samo vrh ledenog brijega.",
-      "Earlier the lawsuit listed 104 secrets, and Apple says that this is only the tip of the iceberg."
-     ]
-    ],
-    [
-     [
-      "Glavna osoba u sporu je Tang Tan, koji je u Appleu radio 24 godine.",
-      "The main person in the dispute is Tang Tan, who worked at Apple for 24 years."
-     ],
-     [
-      "On je vodio dizajn iPhonea i Apple Watcha, a sada je šef za hardver u OpenAI-ju.",
-      "He led the design of the iPhone and Apple Watch, and now he is head of hardware at OpenAI."
-     ],
-     [
-      "Apple tvrdi da je prije odlaska prebacio desetine hiljada povjerljivih dokumenata na privatni računar.",
-      "Apple claims that before leaving he moved tens of thousands of confidential documents to a private computer."
-     ],
-     [
-      "Inženjer Chang Liu navodno nije vratio Appleov računar nakon prelaska u OpenAI.",
-      "Engineer Chang Liu allegedly did not return Apple's computer after moving to OpenAI."
-     ]
-    ],
-    [
-     [
-      "Tužba je podnesena u julu, a suđenje je zakazano za juli 2027. godine.",
-      "The lawsuit was filed in July, and the trial is scheduled for July 2027."
-     ],
-     [
-      "OpenAI i ostali optuženi tvrde da nisu ništa ukrali.",
-      "OpenAI and the other defendants claim that they did not steal anything."
-     ],
-     [
-      "OpenAI je podnio i svoju tužbu, u kojoj tvrdi da je jedan bivši radnik odnio njegove podatke u Apple.",
-      "OpenAI has also filed its own lawsuit, in which it claims that one former worker took its data to Apple."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "tužba",
-     "lawsuit"
-    ],
-    [
-     "poslovna tajna",
-     "trade secret"
-    ],
-    [
-     "ukrasti",
-     "to steal"
-    ],
-    [
-     "bivši",
-     "former"
-    ],
-    [
-     "povjerljiv",
-     "confidential"
-    ],
-    [
-     "računar",
-     "computer"
-    ],
-    [
-     "suđenje",
-     "trial"
-    ]
-   ]
-  },
-  {
-   "id": "261201002",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/americka-vojska-iz-zraka-napala-gliser-na-karibima-ubijeno-sest-osoba/261201002",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201002.jpg",
-   "published": "2026-12-01T06:25:00+01:00",
-   "title": [
-    "Američka vojska napala gliser na Karibima, šest mrtvih",
-    "US military strikes a speedboat in the Caribbean, six dead"
-   ],
-   "body": [
-    [
-     [
-      "Američka vojska je u ponedjeljak iz zraka napala gliser na Karibima i ubila šest osoba.",
-      "On Monday the US military attacked a speedboat in the Caribbean from the air and killed six people."
-     ],
-     [
-      "Gliser je brzi motorni čamac.",
-      "A speedboat (\"gliser\") is a fast motorboat."
-     ],
-     [
-      "Južna komanda američke vojske tvrdi da su na čamcu bili krijumčari droge.",
-      "The US military's Southern Command claims that there were drug smugglers on the boat."
-     ]
-    ],
-    [
-     [
-      "Komanda kaže da je čamac plovio poznatim rutama za krijumčarenje droge.",
-      "The command says that the boat was sailing on known drug-smuggling routes."
-     ],
-     [
-      "Ipak, nije objavila tačno mjesto napada, imena ubijenih ni dokaze da je na čamcu bila droga.",
-      "However, it did not publish the exact place of the attack, the names of those killed or proof that there were drugs on the boat."
-     ],
-     [
-      "Objavila je samo crno-bijeli video napada.",
-      "It only published a black-and-white video of the attack."
-     ],
-     [
-      "Agencija Reuters nije mogla potvrditi gdje i kada je video snimljen.",
-      "The Reuters agency could not confirm where and when the video was recorded."
-     ]
-    ],
-    [
-     [
-      "Prema UPI-ju, ovo je prvi javno objavljeni napad te vrste nakon više od mjesec dana.",
-      "According to UPI, this is the first publicly announced attack of that kind in more than a month."
-     ],
-     [
-      "To je već 73. napad otkako je kampanja počela u septembru 2025. pod vladom Donalda Trumpa.",
-      "It is already the 73rd attack since the campaign began in September 2025 under Donald Trump's government."
-     ],
-     [
-      "Američki mediji pišu da je u tim napadima do sada ubijeno više od 240 ljudi.",
-      "US media write that more than 240 people have been killed in those attacks so far."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vojska",
-     "army, military"
-    ],
-    [
-     "napasti",
-     "to attack"
-    ],
-    [
-     "čamac",
-     "boat"
-    ],
-    [
-     "krijumčar",
-     "smuggler"
-    ],
-    [
-     "droga",
-     "drug(s)"
-    ],
-    [
-     "dokaz",
-     "proof, evidence"
-    ],
-    [
-     "ubiti",
-     "to kill"
-    ]
-   ]
-  },
-  {
-   "id": "261130311",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/preminuo-richard-drummie-gitarista-i-suosnivac-grupe-go-west/261130311",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261130311.jpg",
-   "published": "2026-11-30T22:58:00+01:00",
-   "title": [
-    "Umro Richard Drummie, gitarista grupe Go West",
-    "Richard Drummie, guitarist of the band Go West, has died"
-   ],
-   "body": [
-    [
-     [
-      "Britanski gitarista Richard Drummie umro je u nedjelju u 67. godini.",
-      "British guitarist Richard Drummie died on Sunday at the age of 67."
-     ],
-     [
-      "On je 1982. godine s pjevačem Peterom Coxom osnovao pop duo Go West.",
-      "In 1982 he founded the pop duo Go West with singer Peter Cox."
-     ],
-     [
-      "Njegova porodica saopćila je da je mirno umro u bolnici, ali uzrok smrti nije poznat.",
-      "His family said that he died peacefully in hospital, but the cause of death is not known."
-     ]
-    ],
-    [
-     [
-      "U grupi je Cox bio glavni pjevač, a Drummie je svirao gitaru i pjevao prateće vokale.",
-      "In the band Cox was the lead singer, and Drummie played guitar and sang backing vocals."
-     ],
-     [
-      "Njihova pjesma \"We Close Our Eyes\" 1985. godine ušla je među pet najboljih u Velikoj Britaniji.",
-      "Their song \"We Close Our Eyes\" entered the top five in Great Britain in 1985."
-     ],
-     [
-      "Godinu kasnije dobili su nagradu Brit za najboljeg novog izvođača.",
-      "A year later they won the Brit award for best new artist."
-     ],
-     [
-      "U Americi je najveći uspjeh bila pjesma \"King of Wishful Thinking\" iz filma \"Zgodna žena\".",
-      "In America their biggest success was the song \"King of Wishful Thinking\" from the film \"Pretty Woman\"."
-     ]
-    ],
-    [
-     [
-      "Cox je smrt prijatelja objavio na Instagramu.",
-      "Cox announced his friend's death on Instagram."
-     ],
-     [
-      "Napisao je da se poznaju 52 godine i da su bili potpune suprotnosti.",
-      "He wrote that they had known each other for 52 years and that they were complete opposites."
-     ],
-     [
-      "Ipak, kako je rekao, povezala ih je ljubav prema muzici.",
-      "Still, as he said, their love of music connected them."
-     ],
-     [
-      "Zahvalio mu je i na samopouzdanju, koje je njemu često nedostajalo.",
-      "He also thanked him for his self-confidence, which he himself often lacked."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "gitarista",
-     "guitarist"
-    ],
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "osnovati",
-     "to found"
-    ],
-    [
-     "pjesma",
-     "song"
-    ],
-    [
-     "nagrada",
-     "award"
-    ],
-    [
-     "uspjeh",
-     "success"
-    ],
-    [
-     "suprotnost",
-     "opposite"
-    ]
-   ]
-  },
-  {
-   "id": "261130304",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/prirodni-sok-od-brusnice-moze-usporiti-stvaranje-zubnog-kamenca-i-smanjiti-kiselost-u-usnoj-supljini/261130304",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261130304.jpg",
-   "published": "2026-11-30T22:40:00+01:00",
-   "title": [
-    "Čisti sok od brusnice mogao bi čuvati zube",
-    "Pure cranberry juice could protect teeth"
-   ],
-   "body": [
-    [
-     [
-      "Naučnici iz Chicaga istražili su kako sok od brusnice djeluje na zubni plak.",
-      "Scientists from Chicago studied how cranberry juice affects dental plaque."
-     ],
-     [
-      "Plak je tanak sloj bakterija koji se stvara na zubima.",
-      "Plaque is a thin layer of bacteria that forms on the teeth."
-     ],
-     [
-      "Istraživanje je vodila profesorica Christine Wu, a objavljeno je u oktobru.",
-      "The study was led by professor Christine Wu, and it was published in October."
-     ]
-    ],
-    [
-     [
-      "U istraživanju su učestvovale 22 osobe, 14 djece i 8 odraslih.",
-      "22 people took part in the study, 14 children and 8 adults."
-     ],
-     [
-      "Ispirali su usta čistim sokom bez šećera, zaslađenim sokom ili vodom.",
-      "They rinsed their mouths with pure juice without sugar, sweetened juice or water."
-     ],
-     [
-      "Nakon pola sata plak se kod čistog soka sporije stvarao.",
-      "After half an hour the plaque formed more slowly with the pure juice."
-     ],
-     [
-      "Bilo je i manje kiseline, koja oštećuje zube i izaziva karijes.",
-      "There was also less acid, which damages teeth and causes tooth decay."
-     ],
-     [
-      "Kod zaslađenog soka razlika nije bila dovoljno velika.",
-      "With the sweetened juice the difference was not big enough."
-     ]
-    ],
-    [
-     [
-      "Naučnici misle da tvari iz brusnice sprečavaju da se bakterije zalijepe za zube.",
-      "The scientists think that substances from cranberries stop bacteria from sticking to the teeth."
-     ],
-     [
-      "Ipak, istraživanje je malo i pratilo je efekt samo 30 minuta.",
-      "However, the study is small and it followed the effect for only 30 minutes."
-     ],
-     [
-      "Wu je rekla da se čisti sok ponekad može koristiti za ispiranje usta.",
-      "Wu said that pure juice can sometimes be used for rinsing the mouth."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sok",
-     "juice"
-    ],
-    [
-     "brusnica",
-     "cranberry"
-    ],
-    [
-     "zub",
-     "tooth"
-    ],
-    [
-     "bakterija",
-     "bacterium"
-    ],
-    [
-     "kiselina",
-     "acid"
-    ],
-    [
-     "ispirati",
-     "to rinse"
-    ],
-    [
-     "istraživanje",
-     "study, research"
-    ]
-   ]
-  },
-  {
-   "id": "261130267",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/plivanje/lana-pudar-sutra-pocinje-nastup-na-svjetskom-prvenstvu-u-pekingu/261130267",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261130267.jpg",
-   "published": "2026-11-30T18:21:00+01:00",
-   "title": [
-    "Lana Pudar od utorka pliva na Svjetskom prvenstvu u Pekingu",
-    "Lana Pudar swims at the World Championships in Beijing from Tuesday"
-   ],
-   "body": [
-    [
-     [
-      "Bosanskohercegovačka plivačica Lana Pudar u utorak počinje nastup na Svjetskom prvenstvu u Pekingu.",
-      "Bosnian-Herzegovinian swimmer Lana Pudar starts competing at the World Championships in Beijing on Tuesday."
-     ],
-     [
-      "Takmičenje se održava u bazenima od 25 metara.",
-      "The competition takes place in 25-metre pools."
-     ],
-     [
-      "Njen trener je Damir Đedović.",
-      "Her coach is Damir Đedović."
-     ]
-    ],
-    [
-     [
-      "Pudar će prvog dana plivati 50 metara delfin.",
-      "On the first day Pudar will swim the 50 metres butterfly."
-     ],
-     [
-      "U četvrtak, 3. decembra, pliva 200 metara, a u petak, 4. decembra, 100 metara delfin.",
-      "On Thursday, 3 December, she swims 200 metres, and on Friday, 4 December, 100 metres butterfly."
-     ],
-     [
-      "Ove sezone se uglavnom pripremala za američko univerzitetsko takmičenje na Univerzitetu Virginia.",
-      "This season she mainly prepared for the American university competition at the University of Virginia."
-     ],
-     [
-      "U posljednjim mjesecima je jasno napredovala, a na prvenstvo je došla jer želi predstavljati svoju zemlju.",
-      "In recent months she has clearly improved, and she came to the championships because she wants to represent her country."
-     ]
-    ],
-    [
-     [
-      "Trener Đedović rekao je da tim nije došao pod velikim pritiskom niti s posebnim očekivanjima.",
-      "Coach Đedović said that the team did not come under great pressure or with special expectations."
-     ],
-     [
-      "Dodao je da je glavni cilj da Lana uživa i da u svakoj trci da maksimum.",
-      "He added that the main goal is for Lana to enjoy herself and give her maximum in every race."
-     ],
-     [
-      "Na prvenstvu pliva i Amina Kajtaz Pinjo iz Orke Mostar, ali za Hrvatsku.",
-      "Amina Kajtaz Pinjo from Orka Mostar also swims at the championships, but for Croatia."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "plivačica",
-     "swimmer (female)"
-    ],
-    [
-     "prvenstvo",
-     "championship"
-    ],
-    [
-     "bazen",
-     "pool"
-    ],
-    [
-     "delfin",
-     "butterfly (stroke)"
-    ],
-    [
-     "trener",
-     "coach"
-    ],
-    [
-     "pritisak",
-     "pressure"
-    ],
-    [
-     "očekivanje",
-     "expectation"
-    ],
-    [
-     "trka",
-     "race"
-    ]
-   ]
-  },
-  {
-   "id": "261130245",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/ella-langley-s-pjesmom-choosin-texas-zauzela-prvo-mjesto-na-svjetskoj-listi-apple-musica/261130245",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261130245.jpg",
-   "published": "2026-11-30T18:02:00+01:00",
-   "title": [
-    "Pjesma Elle Langley najslušanija na Apple Musicu u 2026.",
-    "Ella Langley's song the most played on Apple Music in 2026"
-   ],
-   "body": [
-    [
-     [
-      "Country pjesma \"Choosin' Texas\" pjevačice Elle Langley prva je na godišnjoj svjetskoj listi Apple Musica.",
-      "The country song \"Choosin' Texas\" by singer Ella Langley is first on Apple Music's annual global chart."
-     ],
-     [
-      "Apple Music je listu najslušanijih pjesama za 2026. godinu objavio u ponedjeljak.",
-      "Apple Music published the list of the most played songs for 2026 on Monday."
-     ],
-     [
-      "Pjesma je nominovana i za nagradu Grammy.",
-      "The song is also nominated for a Grammy award."
-     ]
-    ],
-    [
-     [
-      "Ranije je više od 50 dana bila na vrhu dnevne liste 100 najboljih pjesama.",
-      "Earlier it spent more than 50 days at the top of the daily top 100 chart."
-     ],
-     [
-      "Drugo mjesto zauzela je Olivia Dean s pjesmom \"Man I Need\", a treći je Drake.",
-      "Second place went to Olivia Dean with the song \"Man I Need\", and Drake is third."
-     ],
-     [
-      "Na četvrtom mjestu je pjesma \"Golden\" iz filma \"KPop Demon Hunters\", a peta je Taylor Swift.",
-      "In fourth place is the song \"Golden\" from the film \"KPop Demon Hunters\", and Taylor Swift is fifth."
-     ],
-     [
-      "Drake i Morgan Wallen imaju po devet pjesama na listi, više od svih drugih izvođača.",
-      "Drake and Morgan Wallen each have nine songs on the list, more than all other performers."
-     ]
-    ],
-    [
-     [
-      "Langley je prva i na listi tekstova pjesama koje ljudi najviše čitaju.",
-      "Langley is also first on the list of song lyrics that people read the most."
-     ],
-     [
-      "Rachel Newman iz Apple Musica rekla je da pjesma pokazuje kako muzika prelazi granice bez obzira na žanr.",
-      "Rachel Newman from Apple Music said that the song shows how music crosses borders regardless of genre."
-     ],
-     [
-      "Dodala je da je Ella na trenutak zaustavila svijet.",
-      "She added that Ella stopped the world for a moment."
-     ],
-     [
-      "Apple Music je ranije ovog mjeseca Oliviju Dean proglasio izvođačicom godine.",
-      "Earlier this month Apple Music named Olivia Dean artist of the year."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjesma",
-     "song"
-    ],
-    [
-     "pjevačica",
-     "singer (female)"
-    ],
-    [
-     "lista",
-     "chart, list"
-    ],
-    [
-     "najslušaniji",
-     "most listened to"
-    ],
-    [
-     "izvođač",
-     "performer"
-    ],
-    [
-     "tekst",
-     "lyrics, text"
-    ],
-    [
-     "nagrada",
-     "award"
-    ]
-   ]
-  },
-  {
-   "id": "261130263",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/dodik-odusevljen-padom-sancheza-cestitao-feijoou-i-voxu-zbog-suverenizma-i-zastite-granica/261130263",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261130263.jpg",
-   "published": "2026-11-30T17:47:00+01:00",
-   "title": [
-    "Dodik čestitao španskim desničarima na pobjedi na izborima",
-    "Dodik congratulates Spanish right-wingers on their election win"
-   ],
-   "body": [
-    [
-     [
-      "Lider SNSD-a Milorad Dodik čestitao je Narodnoj stranci i njenom lideru Albertu Núñezu Feijóou na pobjedi u Španiji.",
-      "SNSD leader Milorad Dodik congratulated the People's Party and its leader Alberto Núñez Feijóo on their victory in Spain."
-     ],
-     [
-      "Čestitao je i stranci Vox i njenom lideru Santiagu Abascalu.",
-      "He also congratulated the Vox party and its leader Santiago Abascal."
-     ],
-     [
-      "Španija je u nedjelju, 29. novembra, imala prijevremene parlamentarne izbore.",
-      "Spain held early parliamentary elections on Sunday, 29 November."
-     ]
-    ],
-    [
-     [
-      "Prema podacima ministarstva, Narodna stranka je osvojila 134 od 350 mjesta u parlamentu.",
-      "According to ministry data, the People's Party won 134 of 350 seats in parliament."
-     ],
-     [
-      "Vox ima 52 mjesta, pa dvije stranke zajedno imaju 186 mjesta.",
-      "Vox has 52 seats, so the two parties together have 186 seats."
-     ],
-     [
-      "To je više od 176 mjesta koja su potrebna za većinu.",
-      "That is more than the 176 seats needed for a majority."
-     ],
-     [
-      "Socijalisti premijera Pedra Sáncheza osvojili su 116 mjesta.",
-      "Prime Minister Pedro Sánchez's Socialists won 116 seats."
-     ]
-    ],
-    [
-     [
-      "Dodik je na mreži X napisao da mu je blizu politika suvereniteta i zaštite granica od migranata.",
-      "Dodik wrote on X that a policy of sovereignty and protecting borders from migrants is close to him."
-     ],
-     [
-      "Rekao je da njegova stranka podržava takvu politiku i da vidi prostor za bolju saradnju.",
-      "He said that his party supports such a policy and that he sees room for better cooperation."
-     ],
-     [
-      "Sánchez vodi špansku vladu od 2018. godine.",
-      "Sánchez has led the Spanish government since 2018."
-     ],
-     [
-      "Priznao je poraz i čestitao Feijóou.",
-      "He admitted defeat and congratulated Feijóo."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "čestitati",
-     "to congratulate"
-    ],
-    [
-     "pobjeda",
-     "victory"
-    ],
-    [
-     "prijevremeni izbori",
-     "early elections"
-    ],
-    [
-     "osvojiti",
-     "to win"
-    ],
-    [
-     "granica",
-     "border"
-    ],
-    [
-     "saradnja",
-     "cooperation"
-    ],
-    [
-     "poraz",
-     "defeat"
-    ]
-   ]
-  },
-  {
-   "id": "261130256",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/nova-naredba-putina-podmornice-moraju-biti-spremne-za-napad-u-svakom-kutku-svijeta/261130256",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261130256.jpg",
-   "published": "2026-11-30T17:19:00+01:00",
-   "title": [
-    "Putin: podmornice moraju biti spremne za borbu u cijelom svijetu",
-    "Putin: submarines must be ready for combat all over the world"
-   ],
-   "body": [
-    [
-     [
-      "Ruski predsjednik Vladimir Putin rekao je da ruska mornarica mora imati bolje oružje na podmornicama.",
-      "Russian President Vladimir Putin said that the Russian navy must have better weapons on its submarines."
-     ],
-     [
-      "To je izjavio na sastanku u gradu Severodvinsku, na sjeveru Rusije.",
-      "He said this at a meeting in the city of Severodvinsk, in the north of Russia."
-     ],
-     [
-      "Prema njegovim riječima, podmornice moraju moći izvršavati zadatke u svim okeanima svijeta.",
-      "According to his words, submarines must be able to carry out tasks in all the oceans of the world."
-     ]
-    ],
-    [
-     [
-      "Putin je tražio bolje rakete velikog dometa i rakete protiv brodova.",
-      "Putin asked for better long-range missiles and missiles against ships."
-     ],
-     [
-      "Rekao je i da brodovi, podmornice i obalne jedinice moraju biti spremni odbiti prijetnje s mora.",
-      "He also said that ships, submarines and coastal units must be ready to repel threats from the sea."
-     ],
-     [
-      "Istog dana bio je na ceremoniji za novu nuklearnu podmornicu \"Perm\".",
-      "On the same day he was at a ceremony for the new nuclear submarine \"Perm\"."
-     ],
-     [
-      "Putin je rekao da takve podmornice mogu tajno ploviti i nositi hipersonične rakete Cirkon.",
-      "Putin said that such submarines can sail secretly and carry Zircon hypersonic missiles."
-     ]
-    ],
-    [
-     [
-      "Nezavisni ruski portal Agentstvo piše da ove naredbe idu dalje od rata u Ukrajini.",
-      "The independent Russian portal Agentstvo writes that these orders go beyond the war in Ukraine."
-     ],
-     [
-      "Portal smatra da bi to mogla biti priprema za veće sukobe.",
-      "The portal thinks that this could be preparation for bigger conflicts."
-     ],
-     [
-      "Ukrajina je ranije napadala ruske brodove u Finskom zaljevu i Sredozemnom moru.",
-      "Ukraine earlier attacked Russian ships in the Gulf of Finland and the Mediterranean Sea."
-     ],
-     [
-      "Putin je u oktobru rekao da bi Rusija mogla odgovoriti i u drugim okeanima.",
-      "In October Putin said that Russia could respond in other oceans too."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "podmornica",
-     "submarine"
-    ],
-    [
-     "mornarica",
-     "navy"
-    ],
-    [
-     "oružje",
-     "weapon"
-    ],
-    [
-     "raketa",
-     "missile"
-    ],
-    [
-     "brod",
-     "ship"
-    ],
-    [
-     "prijetnja",
-     "threat"
-    ],
-    [
-     "sukob",
-     "conflict"
     ]
    ]
   }
