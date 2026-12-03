@@ -1,17 +1,843 @@
 {
- "updated": "2026-12-03T13:45:00+01:00",
+ "updated": "2026-12-03T18:50:00+01:00",
  "front": [
-  "261129028",
-  "261203125",
-  "261203128",
-  "261203143",
-  "261203127",
-  "261203118",
-  "261202111",
-  "261203133",
-  "261203074"
+  "261203236",
+  "261203069",
+  "261203243",
+  "261203228",
+  "261203241",
+  "261203255",
+  "261203251",
+  "261203250",
+  "261203044"
  ],
  "articles": [
+  {
+   "id": "261203228",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/haos-na-pumpama-u-rusiji-vozaci-cekaju-i-po-dva-sata-u-redovima-proizvodnja-benzina-pala-za-cetvrtinu/261203228",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203228.jpg",
+   "published": "2026-12-03T18:33:00+01:00",
+   "title": [
+    "Dugi redovi na benzinskim pumpama u Rusiji",
+    "Long queues at petrol stations in Russia"
+   ],
+   "body": [
+    [
+     [
+      "U nekim dijelovima Rusije vozači satima čekaju u redovima na benzinskim pumpama.",
+      "In some parts of Russia, drivers wait for hours in queues at petrol stations."
+     ],
+     [
+      "Agencija Reuters piše da je razlog to što Ukrajina i dalje napada ruske rafinerije.",
+      "The Reuters agency writes that the reason is that Ukraine keeps attacking Russian refineries."
+     ],
+     [
+      "Rafinerija je postrojenje u kojem se od nafte proizvodi benzin.",
+      "A refinery is a plant in which petrol is produced from oil."
+     ]
+    ],
+    [
+     [
+      "Prema dva izvora, Rusija je u novembru proizvodila 24 posto manje benzina nego u oktobru.",
+      "According to two sources, Russia produced 24 percent less petrol in November than in October."
+     ],
+     [
+      "Velike rafinerije morale su prestati s radom nakon napada dronovima.",
+      "Large refineries had to stop working after drone attacks."
+     ],
+     [
+      "Ukrajina je pojačala napade krajem oktobra, kada nije uspjelo energetsko primirje.",
+      "Ukraine stepped up its attacks at the end of October, when an energy ceasefire failed."
+     ],
+     [
+      "U nekim regijama prodaja goriva ponovo je ograničena.",
+      "In some regions, fuel sales have been restricted again."
+     ]
+    ],
+    [
+     [
+      "Vozači u gradu Rostov na Donu kažu da čekaju i do dva sata.",
+      "Drivers in the city of Rostov-on-Don say they wait up to two hours."
+     ],
+     [
+      "Jedan od njih rekao je da je prošla sedmica bila užasna.",
+      "One of them said that last week had been terrible."
+     ],
+     [
+      "Rusija sada uvozi više goriva i pokušava pokrenuti druge rafinerije.",
+      "Russia is now importing more fuel and trying to start up other refineries."
+     ],
+     [
+      "Vladimir Putin rekao je krajem novembra da je situacija teška, ali da su cijene benzina stabilne.",
+      "Vladimir Putin said at the end of November that the situation is difficult, but that petrol prices are stable."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "benzinska pumpa",
+     "petrol station"
+    ],
+    [
+     "red",
+     "queue"
+    ],
+    [
+     "rafinerija",
+     "refinery"
+    ],
+    [
+     "benzin",
+     "petrol"
+    ],
+    [
+     "gorivo",
+     "fuel"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "uvoziti",
+     "to import"
+    ]
+   ]
+  },
+  {
+   "id": "261203255",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/deket-golom-zaludio-atalantu-za-17-godisnjim-talentom-borca-trce-chelsea-i-salzburg/261203255",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203255.jpg",
+   "published": "2026-12-03T18:28:00+01:00",
+   "title": [
+    "Atalanta, Chelsea i Salzburg žele mladog napadača Borca",
+    "Atalanta, Chelsea and Salzburg want Borac's young striker"
+   ],
+   "body": [
+    [
+     [
+      "Italijanska Atalanta razmišlja o dovođenju Mateja Deketa, napadača Borca koji ima 17 godina.",
+      "Italy's Atalanta is thinking about signing Matej Deket, a Borac striker who is 17 years old."
+     ],
+     [
+      "Za njega se zanimaju i Chelsea, Salzburg i Twente.",
+      "Chelsea, Salzburg and Twente are also interested in him."
+     ],
+     [
+      "Italijanski portal CalcioAtalanta piše da klub u januaru želi dovesti jednog napadača i jednog odbrambenog igrača.",
+      "The Italian portal CalcioAtalanta writes that the club wants to bring in one striker and one defender in January."
+     ]
+    ],
+    [
+     [
+      "Atalanta je nedavno igrala u Banjoj Luci protiv Borca u Konferencijskoj ligi.",
+      "Atalanta recently played Borac in Banja Luka in the Conference League."
+     ],
+     [
+      "Deket je u 29. minuti postigao gol za vodstvo Borca od 2:0.",
+      "Deket scored in the 29th minute to give Borac a 2-0 lead."
+     ],
+     [
+      "Ipak, Atalanta je na kraju pobijedila 3:2, a jedan gol dao je Sead Kolašinac.",
+      "However, Atalanta won 3-2 in the end, and Sead Kolašinac scored one goal."
+     ],
+     [
+      "Prije utakmice trener Maurizio Sarri rekao je da će se za Deketa i golmana Mladena Jurkasa tek čuti.",
+      "Before the match, coach Maurizio Sarri said that people would yet hear about Deket and goalkeeper Mladen Jurkas."
+     ]
+    ],
+    [
+     [
+      "Italijanski mediji pišu da je Deket ljevak s dobrom tehnikom.",
+      "Italian media write that Deket is a left-footer with good technique."
+     ],
+     [
+      "Porede ga s Charlesom De Ketelaereom, igračem Atalante kojem se Deket najviše divi.",
+      "They compare him to Charles De Ketelaere, the Atalanta player Deket admires most."
+     ],
+     [
+      "Nedavno je dobio i prvi poziv u seniorsku reprezentaciju BiH.",
+      "He recently also received his first call-up to the senior BiH national team."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "napadač",
+     "striker"
+    ],
+    [
+     "golman",
+     "goalkeeper"
+    ],
+    [
+     "gol",
+     "goal"
+    ],
+    [
+     "vodstvo",
+     "lead"
+    ],
+    [
+     "trener",
+     "coach"
+    ],
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "porediti",
+     "to compare"
+    ]
+   ]
+  },
+  {
+   "id": "261203251",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/jodie-foster-se-prijetila-karijernih-pocetaka-probudila-sam-se-na-klupi-i-otisla-na-posao-u-sest-ujutro/261203251",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203251.jpg",
+   "published": "2026-12-03T18:26:00+01:00",
+   "title": [
+    "Jodie Foster se sjetila noći provedene na klupi u parku",
+    "Jodie Foster remembers a night spent on a park bench"
+   ],
+   "body": [
+    [
+     [
+      "Američka glumica Jodie Foster gostovala je u emisiji Great Chat Show koju vodi Josh Smith.",
+      "American actress Jodie Foster was a guest on the Great Chat Show, hosted by Josh Smith."
+     ],
+     [
+      "Ispričala je zgodu iz svojih dvadesetih godina, dok je snimala jedan film.",
+      "She told a story from her twenties, while she was shooting a film."
+     ],
+     [
+      "Tada je cijelu noć provela vani s ekipom i zaspala u parku.",
+      "At that time she spent the whole night out with the crew and fell asleep in a park."
+     ]
+    ],
+    [
+     [
+      "Probudila se na klupi i u šest ujutro došla na snimanje.",
+      "She woke up on a bench and arrived at the shoot at six in the morning."
+     ],
+     [
+      "Reditelj ju je odveo na stranu i rekao joj da to više nikada ne smije ponoviti.",
+      "The director took her aside and told her that she must never repeat it."
+     ],
+     [
+      "Foster danas ima 64 godine, a karijeru je počela kada je imala samo tri godine.",
+      "Foster is 64 today, and she began her career when she was only three years old."
+     ],
+     [
+      "Osvojila je dva Oscara, za filmove The Accused i The Silence of the Lambs.",
+      "She won two Oscars, for the films The Accused and The Silence of the Lambs."
+     ]
+    ],
+    [
+     [
+      "Glumica je rekla da su pedesete godine teške za žene jer se porede sa sobom kada su bile mlađe.",
+      "The actress said that the fifties are hard for women because they compare themselves with who they were when younger."
+     ],
+     [
+      "U tim godinama prestala je glumiti jer se nije pronalazila ni u jednoj ulozi.",
+      "At that age she stopped acting because she did not find herself in any role."
+     ],
+     [
+      "Kaže da su šezdesete sjajne i da sada s radošću igra karakterne uloge.",
+      "She says that the sixties are great and that she now plays character roles with joy."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumica",
+     "actress"
+    ],
+    [
+     "klupa",
+     "bench"
+    ],
+    [
+     "snimanje",
+     "filming, shoot"
+    ],
+    [
+     "reditelj",
+     "director"
+    ],
+    [
+     "uloga",
+     "role"
+    ],
+    [
+     "ekipa",
+     "crew"
+    ],
+    [
+     "probuditi se",
+     "to wake up"
+    ]
+   ]
+  },
+  {
+   "id": "261203069",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/finansije/ko-je-steve-eisman-zaradivao-je-na-grijesima-sistema-koji-je-prozivao/261203069",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203069.jpg",
+   "published": "2026-12-03T18:16:00+01:00",
+   "title": [
+    "Ko je Steve Eisman, investitor koji je kritikovao Wall Street",
+    "Who is Steve Eisman, the investor who criticised Wall Street"
+   ],
+   "body": [
+    [
+     [
+      "Američki investitor Steve Eisman postao je poznat kao junak knjige i filma The Big Short.",
+      "American investor Steve Eisman became famous as a hero of the book and film The Big Short."
+     ],
+     [
+      "Krajem novembra oštro je kritikovao upravu Nvidije jer je Jensena Huanga vratila na mjesto direktora.",
+      "At the end of November he sharply criticised Nvidia's board because it returned Jensen Huang to the post of CEO."
+     ],
+     [
+      "Rekao je da se tako nije osjećao od 2008. godine i da pravila ne važe za one na vrhu.",
+      "He said he had not felt this way since 2008 and that the rules do not apply to those at the top."
+     ]
+    ],
+    [
+     [
+      "Eisman je rođen 1962. u New Yorku i završio je pravo na Harvardu.",
+      "Eisman was born in 1962 in New York and graduated in law from Harvard."
+     ],
+     [
+      "Od 2006. godine kladio se protiv obveznica koje su bile napravljene od rizičnih kredita za kuće.",
+      "From 2006 he bet against bonds that were made from risky home loans."
+     ],
+     [
+      "Kada je 2008. došla kriza, zaradio je mnogo novca, a 2010. upravljao je s više od milijardu dolara.",
+      "When the crisis came in 2008, he earned a lot of money, and in 2010 he managed more than a billion dollars."
+     ],
+     [
+      "Kasnije je kritikovao privatne univerzitete, a neki od njih su se zaista zatvorili.",
+      "Later he criticised private for-profit universities, and some of them really did close."
+     ]
+    ],
+    [
+     [
+      "Eisman je imao i kontroverze, pa ga je firma Neuberger Berman 2024. poslala na neodređeno odsustvo.",
+      "Eisman also had controversies, so the firm Neuberger Berman sent him on indefinite leave in 2024."
+     ],
+     [
+      "Od juna 2025. vodi sedmični podcast o investiranju.",
+      "Since June 2025 he has hosted a weekly podcast about investing."
+     ],
+     [
+      "On procjenjuje da je najmanje 60 posto indeksa S&P 500 povezano s vještačkom inteligencijom.",
+      "He estimates that at least 60 percent of the S&P 500 index is linked to artificial intelligence."
+     ],
+     [
+      "Upozorio je da bi naglo zaustavljanje ulaganja u AI moglo dovesti SAD u recesiju.",
+      "He warned that a sudden halt to AI investment could push the US into recession."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "investitor",
+     "investor"
+    ],
+    [
+     "kladiti se",
+     "to bet"
+    ],
+    [
+     "obveznica",
+     "bond"
+    ],
+    [
+     "kredit",
+     "loan"
+    ],
+    [
+     "kriza",
+     "crisis"
+    ],
+    [
+     "ulaganje",
+     "investment"
+    ],
+    [
+     "recesija",
+     "recession"
+    ]
+   ]
+  },
+  {
+   "id": "261203044",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/instagram-i-facebook-vise-nece-preporucivati-ai-fotografije-bez-oznake/261203044",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203044.jpg",
+   "published": "2026-12-03T18:08:00+01:00",
+   "title": [
+    "Instagram i Facebook neće preporučivati AI fotografije bez oznake",
+    "Instagram and Facebook will not recommend AI photos without a label"
+   ],
+   "body": [
+    [
+     [
+      "Kompanija Meta proširila je pravila o označavanju sadržaja koji je napravila vještačka inteligencija.",
+      "The company Meta has extended its rules on labelling content made by artificial intelligence."
+     ],
+     [
+      "Realistične AI fotografije bez oznake više se neće preporučivati na Instagramu i Facebooku.",
+      "Realistic AI photos without a label will no longer be recommended on Instagram and Facebook."
+     ],
+     [
+      "Do sada je to pravilo važilo samo za videe i zvuk.",
+      "Until now this rule applied only to videos and audio."
+     ]
+    ],
+    [
+     [
+      "Oznaka je potrebna kada se AI sadržaj lako može zamijeniti za pravu fotografiju ili snimak.",
+      "A label is needed when AI content could easily be mistaken for a real photo or recording."
+     ],
+     [
+      "Autori sami označavaju svoje objave, a Instagram ih upozorava ako primijeti znakove AI-ja.",
+      "Creators label their posts themselves, and Instagram warns them if it notices signs of AI."
+     ],
+     [
+      "Ako sadržaj nema oznaku, autor dobiva obavijest da je njegov doseg ograničen.",
+      "If the content has no label, the creator gets a notice that their reach has been limited."
+     ],
+     [
+      "Za crtane filmove i male AI izmjene oznaka nije potrebna.",
+      "For cartoons and small AI edits no label is needed."
+     ]
+    ],
+    [
+     [
+      "Profili koji često objavljuju sadržaj bez oznake mogli bi potpuno nestati iz preporuka.",
+      "Profiles that often post content without a label could disappear completely from recommendations."
+     ],
+     [
+      "Meta priznaje da njen sistem može pogriješiti i propustiti neke objave.",
+      "Meta admits that its system can make mistakes and miss some posts."
+     ],
+     [
+      "Kompanija nije rekla kada nova pravila počinju važiti.",
+      "The company did not say when the new rules take effect."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "oznaka",
+     "label"
+    ],
+    [
+     "označiti",
+     "to label"
+    ],
+    [
+     "vještačka inteligencija",
+     "artificial intelligence"
+    ],
+    [
+     "preporučivati",
+     "to recommend"
+    ],
+    [
+     "objava",
+     "post"
+    ],
+    [
+     "doseg",
+     "reach"
+    ],
+    [
+     "pravilo",
+     "rule"
+    ]
+   ]
+  },
+  {
+   "id": "261203250",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/zagaden-zrak-ne-steti-samo-plucima-pogada-i-srce-i-psihu/261203250",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203250.jpg",
+   "published": "2026-12-03T18:04:00+01:00",
+   "title": [
+    "Zagađen zrak šteti i srcu i mentalnom zdravlju",
+    "Polluted air harms the heart and mental health too"
+   ],
+   "body": [
+    [
+     [
+      "Zagađen zrak ljudi najčešće povezuju s kašljem i teškim disanjem.",
+      "People most often link polluted air with coughing and difficult breathing."
+     ],
+     [
+      "Stručnjaci upozoravaju da on šteti i srcu i psihi, a da su djeca najugroženija.",
+      "Experts warn that it also harms the heart and the mind, and that children are the most at risk."
+     ],
+     [
+      "Zagađenje prvo pogađa pluća, ali većina smrti dolazi zbog bolesti srca i krvnih sudova.",
+      "Pollution affects the lungs first, but most deaths come from diseases of the heart and blood vessels."
+     ]
+    ],
+    [
+     [
+      "Prema Svjetskoj zdravstvenoj organizaciji, 68 posto prijevremenih smrti 2019. godine bilo je zbog bolesti srca i moždanog udara.",
+      "According to the World Health Organization, 68 percent of premature deaths in 2019 were due to heart disease and stroke."
+     ],
+     [
+      "Hronična bolest pluća i infekcije disajnih puteva imale su po 14 posto.",
+      "Chronic lung disease and respiratory infections each accounted for 14 percent."
+     ],
+     [
+      "Postoje i dokazi o vezi zagađenog zraka s dijabetesom i bolestima mozga.",
+      "There is also evidence of a link between polluted air and diabetes and brain diseases."
+     ]
+    ],
+    [
+     [
+      "Istraživači iz Londona su 2019. pregledali studije iz 16 država.",
+      "In 2019, researchers in London reviewed studies from 16 countries."
+     ],
+     [
+      "Otkrili su da je više sitnih čestica u zraku povezano s oko 10 posto većim rizikom od depresije.",
+      "They found that more fine particles in the air are linked to an about 10 percent higher risk of depression."
+     ],
+     [
+      "To ipak ne znači da zagađenje direktno izaziva depresiju.",
+      "That does not mean, however, that pollution directly causes depression."
+     ],
+     [
+      "Stručnjakinja Mokayes rekla je da djeca nisu mali odrasli i da ih treba posebno zaštititi.",
+      "Expert Mokayes said that children are not small adults and that they need special protection."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zagađen",
+     "polluted"
+    ],
+    [
+     "zrak",
+     "air"
+    ],
+    [
+     "pluća",
+     "lungs"
+    ],
+    [
+     "srce",
+     "heart"
+    ],
+    [
+     "moždani udar",
+     "stroke"
+    ],
+    [
+     "čestica",
+     "particle"
+    ],
+    [
+     "rizik",
+     "risk"
+    ],
+    [
+     "zaštititi",
+     "to protect"
+    ]
+   ]
+  },
+  {
+   "id": "261203243",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/albin-muslic-iznenaden-sam-sto-borenovic-nije-glasao-za-babalja-ovo-otvara-nove-pravce-djelovanja-snsd-u/261203243",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203243.jpg",
+   "published": "2026-12-03T17:59:00+01:00",
+   "title": [
+    "Muslić: Novo Vijeće ministara tek početkom iduće godine",
+    "Muslić: New Council of Ministers only early next year"
+   ],
+   "body": [
+    [
+     [
+      "Zastupnik SDP-a Albin Muslić gostovao je u emisiji Špica na TV Sarajevo.",
+      "SDP MP Albin Muslić was a guest on the programme Špica on TV Sarajevo."
+     ],
+     [
+      "Govorio je o izboru kolegija Predstavničkog doma Parlamentarne skupštine BiH.",
+      "He talked about the election of the collegium of the House of Representatives of the Parliamentary Assembly of BiH."
+     ],
+     [
+      "U kolegij nije izabran Darko Babalj iz SDS-a.",
+      "Darko Babalj of the SDS was not elected to the collegium."
+     ]
+    ],
+    [
+     [
+      "Muslić je rekao da je iznenađen što Branislav Borenović nije glasao za Babalja.",
+      "Muslić said he was surprised that Branislav Borenović did not vote for Babalj."
+     ],
+     [
+      "Očekivao je da će ga podržati svi opozicijski zastupnici iz RS-a.",
+      "He had expected all opposition MPs from the RS to support him."
+     ],
+     [
+      "Prema njegovim riječima, SNSD sada ima punu kontrolu u Predstavničkom domu.",
+      "In his words, SNSD now has full control in the House of Representatives."
+     ],
+     [
+      "Kolegij je važan jer određuje dnevni red i pomaže kada zakon ne prođe u prvom krugu.",
+      "The collegium is important because it sets the agenda and helps when a law does not pass in the first round."
+     ]
+    ],
+    [
+     [
+      "Muslić očekuje da će novo Vijeće ministara biti potvrđeno krajem januara ili u februaru.",
+      "Muslić expects the new Council of Ministers to be confirmed at the end of January or in February."
+     ],
+     [
+      "Najave da će Narodna skupština RS-a prekinuti rad nazvao je besmislicom.",
+      "He called the announcements that the RS National Assembly will stop working nonsense."
+     ],
+     [
+      "Rekao je da se odluke Ustavnog suda BiH moraju poštovati i da ih parlament ne može poništiti.",
+      "He said that the decisions of the Constitutional Court of BiH must be respected and that parliament cannot annul them."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zastupnik",
+     "member of parliament"
+    ],
+    [
+     "kolegij",
+     "collegium, leadership board"
+    ],
+    [
+     "glasati",
+     "to vote"
+    ],
+    [
+     "opozicija",
+     "opposition"
+    ],
+    [
+     "dnevni red",
+     "agenda"
+    ],
+    [
+     "potvrditi",
+     "to confirm"
+    ],
+    [
+     "poništiti",
+     "to annul"
+    ]
+   ]
+  },
+  {
+   "id": "261203241",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/ratko-varda-prijavio-suprugu-za-nasilje-u-porodici-s-djecom-napustio-zajednicki-dom/261203241",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203241.jpg",
+   "published": "2026-12-03T17:30:00+01:00",
+   "title": [
+    "Ratko Varda s djecom napustio porodični dom",
+    "Ratko Varda leaves the family home with his children"
+   ],
+   "body": [
+    [
+     [
+      "Bivši košarkaš reprezentacije BiH Ratko Varda objavio je na Instagramu poruke sa svojim advokatom.",
+      "Former BiH national team basketball player Ratko Varda posted messages with his lawyer on Instagram."
+     ],
+     [
+      "Iz poruka se vidi da je s djecom napustio zajednički dom i da se želi boriti za starateljstvo.",
+      "The messages show that he left the shared home with his children and wants to fight for custody."
+     ],
+     [
+      "Beogradski list Kurir piše da je Varda prijavio suprugu za nasilje u porodici.",
+      "The Belgrade newspaper Kurir writes that Varda reported his wife for domestic violence."
+     ]
+    ],
+    [
+     [
+      "Advokat mu je napisao da su prijetnje koje dobiva prazne.",
+      "The lawyer wrote to him that the threats he is receiving are empty."
+     ],
+     [
+      "Savjetovao ga je da ode u centar za socijalni rad, a zatim u policiju.",
+      "He advised him to go to the social work centre, and then to the police."
+     ],
+     [
+      "Prema portalu 24sedam, upućen je i u savjetovalište za borbu protiv nasilja u porodici.",
+      "According to the portal 24sedam, he was also referred to a counselling centre for fighting domestic violence."
+     ],
+     [
+      "Mediji podsjećaju da je policija u novembru 2024. privela Vardu zbog nasilja u porodici.",
+      "The media recall that police detained Varda in November 2024 over domestic violence."
+     ]
+    ],
+    [
+     [
+      "Varda je rođen 1979. godine u Bosanskoj Gradišci.",
+      "Varda was born in 1979 in Bosanska Gradiška."
+     ],
+     [
+      "Karijeru je počeo u Partizanu, a u NBA ligi igrao je za Detroit i Washington.",
+      "He started his career at Partizan, and in the NBA he played for Detroit and Washington."
+     ],
+     [
+      "Nastupao je i za Real Madrid, Bešiktaš i Olimpiju.",
+      "He also played for Real Madrid, Beşiktaş and Olimpija."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarkaš",
+     "basketball player"
+    ],
+    [
+     "advokat",
+     "lawyer"
+    ],
+    [
+     "starateljstvo",
+     "custody"
+    ],
+    [
+     "nasilje u porodici",
+     "domestic violence"
+    ],
+    [
+     "prijaviti",
+     "to report"
+    ],
+    [
+     "prijetnja",
+     "threat"
+    ],
+    [
+     "savjetovati",
+     "to advise"
+    ]
+   ]
+  },
+  {
+   "id": "261203236",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/burno-saslusanje-jensena-huanga-u-senatu-sad-a-senatori-nemilosrdni-s-pitanjima-on-porucio-kako-je-varao-suprugu/261203236",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261203236.jpg",
+   "published": "2026-12-03T17:28:00+01:00",
+   "title": [
+    "Šef Nvidije Jensen Huang odgovarao na teška pitanja u Senatu",
+    "Nvidia boss Jensen Huang answered tough questions in the Senate"
+   ],
+   "body": [
+    [
+     [
+      "Direktor kompanije Nvidia Jensen Huang u četvrtak je govorio pred bankarskim odborom američkog Senata.",
+      "Nvidia CEO Jensen Huang spoke before the US Senate Banking Committee on Thursday."
+     ],
+     [
+      "Senatori su ga prvi put javno ispitivali o poslovima Nvidije s Kinom.",
+      "Senators questioned him publicly for the first time about Nvidia's business with China."
+     ],
+     [
+      "Saslušanje je bilo oko mjesec dana nakon što je priznao vezu s Alice Huang.",
+      "The hearing came about a month after he admitted a relationship with Alice Huang."
+     ]
+    ],
+    [
+     [
+      "U pisanoj izjavi Huang je rekao da je bio nevjeran supruzi i da mu je jako žao.",
+      "In a written statement, Huang said he had been unfaithful to his wife and was very sorry."
+     ],
+     [
+      "Dodao je da mu Alice Huang nikada nije dala tajne informacije.",
+      "He added that Alice Huang had never given him secret information."
+     ],
+     [
+      "Senatorica Elizabeth Warren rekla je da Huang laže o tome gdje završavaju čipovi Nvidije.",
+      "Senator Elizabeth Warren said that Huang was lying about where Nvidia's chips end up."
+     ],
+     [
+      "Ona je navela izvještaje da je firma Megaspeed iz Singapura kupila čipove vrijedne skoro 12 milijardi dolara.",
+      "She cited reports that the Singapore firm Megaspeed bought chips worth almost 12 billion dollars."
+     ],
+     [
+      "Huang je odgovorio da ne vjeruje da je Megaspeed slao čipove u Kinu.",
+      "Huang replied that he does not believe Megaspeed sent chips to China."
+     ]
+    ],
+    [
+     [
+      "Ipak, priznao je da se računari s čipovima Nvidije vjerovatno krijumčare.",
+      "However, he admitted that computers with Nvidia chips are probably being smuggled."
+     ],
+     [
+      "Rekao je da je kompanija uvela nove ljude i tehnologiju koja treba otkriti krijumčarenje.",
+      "He said the company had brought in new people and technology meant to detect smuggling."
+     ],
+     [
+      "Prema CNBC-u, Huang je djelovao napeto, a umjesto kožne jakne nosio je odijelo.",
+      "According to CNBC, Huang seemed tense, and instead of his leather jacket he wore a suit."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "direktor",
+     "director, CEO"
+    ],
+    [
+     "saslušanje",
+     "hearing"
+    ],
+    [
+     "odbor",
+     "committee"
+    ],
+    [
+     "čip",
+     "chip"
+    ],
+    [
+     "krijumčariti",
+     "to smuggle"
+    ],
+    [
+     "supruga",
+     "wife"
+    ],
+    [
+     "izjava",
+     "statement"
+    ]
+   ]
+  },
   {
    "id": "261129028",
    "source": "Klix.ba",
@@ -4863,832 +5689,6 @@
     [
      "prijetiti",
      "to threaten"
-    ]
-   ]
-  },
-  {
-   "id": "261201264",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/seka-aleksic-stize-u-sarajevo-turneja-ne-daj-se-kraljice-5-juna-u-zetri/261201264",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201264.jpg",
-   "published": "2026-12-01T18:07:00+01:00",
-   "title": [
-    "Seka Aleksić u junu pjeva u sarajevskoj Zetri",
-    "Seka Aleksić sings in Sarajevo's Zetra in June"
-   ],
-   "body": [
-    [
-     [
-      "Pjevačica Seka Aleksić nastavlja turneju „Ne daj se, kraljice” u Bosni i Hercegovini.",
-      "Singer Seka Aleksić is continuing her tour “Ne daj se, kraljice” in Bosnia and Herzegovina."
-     ],
-     [
-      "Koncert u Sarajevu bit će održan 5. juna 2027. u Olimpijskoj dvorani Zetra.",
-      "The concert in Sarajevo will be held on 5 June 2027 in the Zetra Olympic Hall."
-     ],
-     [
-      "Prije toga imala je dva velika koncerta u zagrebačkoj Areni.",
-      "Before that she had two big concerts in Zagreb's Arena."
-     ]
-    ],
-    [
-     [
-      "Show u Sarajevu bit će sličan onom u Zagrebu, sa scenografijom, plesačima i efektima.",
-      "The show in Sarajevo will be similar to the one in Zagreb, with stage design, dancers and effects."
-     ],
-     [
-      "Seka je pripremala produkciju skoro godinu dana.",
-      "Seka prepared the production for almost a year."
-     ],
-     [
-      "Snimci koncerata iz Zagreba brzo su se proširili društvenim mrežama.",
-      "Videos of the concerts in Zagreb spread quickly on social networks."
-     ],
-     [
-      "Publika će čuti hitove kao što su „Aspirin” i „Crno i zlatno”, ali i pjesme s novog albuma.",
-      "The audience will hear hits such as “Aspirin” and “Crno i zlatno”, as well as songs from the new album."
-     ]
-    ],
-    [
-     [
-      "Novi album zove se „Femme Fatale”.",
-      "The new album is called “Femme Fatale”."
-     ],
-     [
-      "Seka i sarajevska publika imaju posebnu vezu već godinama, pa njeni koncerti u gradu uvijek privlače mnogo ljudi.",
-      "Seka and the Sarajevo audience have had a special connection for years, so her concerts in the city always attract many people."
-     ],
-     [
-      "Ulaznice se već prodaju preko stranice Ulaznica.org.",
-      "Tickets are already on sale through the website Ulaznica.org."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevačica",
-     "singer (female)"
-    ],
-    [
-     "turneja",
-     "tour"
-    ],
-    [
-     "koncert",
-     "concert"
-    ],
-    [
-     "dvorana",
-     "hall"
-    ],
-    [
-     "plesač",
-     "dancer"
-    ],
-    [
-     "ulaznica",
-     "ticket"
-    ],
-    [
-     "publika",
-     "audience"
-    ]
-   ]
-  },
-  {
-   "id": "261201248",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/sanja-vulic-nakon-izbora-u-rukovodstvo-parlamenta-bih-ovi-sto-su-slusali-murphyja-nisu-vrijedni-nikakvog-komentara/261201248",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201248.jpg",
-   "published": "2026-12-01T17:23:00+01:00",
-   "title": [
-    "Sanja Vulić odgovorila na kritike nakon izbora",
-    "Sanja Vulić responded to criticism after her election"
-   ],
-   "body": [
-    [
-     [
-      "Sanja Vulić iz SNSD-a izabrana je danas u rukovodstvo Predstavničkog doma Parlamenta BiH.",
-      "Sanja Vulić from SNSD was elected today to the leadership of the House of Representatives of the BiH Parliament."
-     ],
-     [
-      "Nakon izbora govorila je o novoj ulozi i odgovorila na kritike.",
-      "After the election she spoke about her new role and responded to criticism."
-     ],
-     [
-      "Rekla je da njen izbor poštuje Ustav, jer u rukovodstvu mora biti predstavnik srpskog naroda.",
-      "She said that her election respects the Constitution, because a representative of the Serb people must be in the leadership."
-     ]
-    ],
-    [
-     [
-      "Vulić je obećala da će ispuniti sve što je rekla u zakletvi.",
-      "Vulić promised that she would fulfil everything she said in her oath."
-     ],
-     [
-      "Željela bi da rad parlamenta u sljedećim godinama bude drugačiji nego u prethodne 4.",
-      "She would like the work of parliament in the coming years to be different than in the previous 4."
-     ],
-     [
-      "Ne želi da se ponove blokade i nametanje odluka, koje povezuje s Murphyjem.",
-      "She does not want the blockades and the imposing of decisions, which she connects with Murphy, to be repeated."
-     ],
-     [
-      "Spomenula je i glas Branislava Borenovića, koji je bio važan za njen izbor.",
-      "She also mentioned the vote of Branislav Borenović, which was important for her election."
-     ]
-    ],
-    [
-     [
-      "Prema njenim riječima, pred strankama je period razgovora i dijaloga.",
-      "According to her, a period of talks and dialogue lies ahead of the parties."
-     ],
-     [
-      "Rekla je da pobjednike izbora treba suditi po tome da li slušaju svoje građane.",
-      "She said that election winners should be judged by whether they listen to their citizens."
-     ],
-     [
-      "Na kraju je kritičarima poručila da oni koji su slušali Murphyja nisu vrijedni komentara.",
-      "At the end she told her critics that those who listened to Murphy are not worth a comment."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "izbor",
-     "election"
-    ],
-    [
-     "kritika",
-     "criticism"
-    ],
-    [
-     "zakletva",
-     "oath"
-    ],
-    [
-     "obećati",
-     "to promise"
-    ],
-    [
-     "blokada",
-     "blockade, deadlock"
-    ],
-    [
-     "dijalog",
-     "dialogue"
-    ],
-    [
-     "pobjednik",
-     "winner"
-    ]
-   ]
-  },
-  {
-   "id": "261201253",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/edina-gabela-adnan-efendic-i-slaven-zeljko-izabrani-u-rukovodstvo-predstavnickog-doma-parlamenta-fbih/261201253",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201253.jpg",
-   "published": "2026-12-01T17:11:00+01:00",
-   "title": [
-    "Edina Gabela vodit će Predstavnički dom Parlamenta FBiH",
-    "Edina Gabela will lead the House of Representatives of the FBiH Parliament"
-   ],
-   "body": [
-    [
-     [
-      "Predstavnički dom Parlamenta Federacije BiH održao je danas u Sarajevu konstituirajuću sjednicu.",
-      "The House of Representatives of the Parliament of the Federation of BiH held its constituent session in Sarajevo today."
-     ],
-     [
-      "Za predsjedavajuću je izabrana Edina Gabela iz Stranke za BiH.",
-      "Edina Gabela from the Party for BiH was elected chair."
-     ],
-     [
-      "Na toj sjednici počinje rad novog saziva doma.",
-      "The work of the new convocation of the house begins at that session."
-     ]
-    ],
-    [
-     [
-      "Adnan Efendić iz SDA izabran je za prvog zamjenika iz reda bošnjačkog naroda.",
-      "Adnan Efendić from SDA was elected first deputy from the Bosniak people."
-     ],
-     [
-      "Drugi zamjenik je Slaven Zeljko, kojeg je predložio HDZ.",
-      "The second deputy is Slaven Zeljko, who was proposed by HDZ."
-     ],
-     [
-      "Za ovaj prijedlog glasalo je 64 zastupnika, a 27 ih je bilo suzdržano.",
-      "64 members voted for this proposal, and 27 abstained."
-     ],
-     [
-      "Zastupnici su na početku jednoglasno usvojili dnevni red.",
-      "At the start, the members unanimously adopted the agenda."
-     ]
-    ],
-    [
-     [
-      "Nakon toga su potvrdili mandate novih zastupnika i formirali privremene komisije.",
-      "After that, they confirmed the mandates of the new members and formed temporary committees."
-     ],
-     [
-      "Posljednja tačka bila je izbor radnih tijela.",
-      "The last item was the election of working bodies."
-     ],
-     [
-      "Ova sjednica otvara put za formiranje nove vlasti u Federaciji BiH.",
-      "This session opens the way for forming a new government in the Federation of BiH."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "predsjedavajuća",
-     "chairwoman"
-    ],
-    [
-     "zamjenik",
-     "deputy"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "suzdržan",
-     "abstaining"
-    ],
-    [
-     "dnevni red",
-     "agenda"
-    ],
-    [
-     "saziv",
-     "convocation, term"
-    ],
-    [
-     "komisija",
-     "committee"
-    ]
-   ]
-  },
-  {
-   "id": "261201243",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/fitness/trening-snage-moze-pomoci-zenama-u-ocuvanju-misica-i-kostiju-tokom-menopauze/261201243",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201243.jpg",
-   "published": "2026-12-01T16:36:00+01:00",
-   "title": [
-    "Trening snage pomaže ženama u menopauzi",
-    "Strength training helps women in menopause"
-   ],
-   "body": [
-    [
-     [
-      "Trening snage može pomoći ženama da tokom menopauze sačuvaju mišiće i kosti.",
-      "Strength training can help women keep their muscles and bones during menopause."
-     ],
-     [
-      "To pokazuje nova studija Univerziteta u Calgaryju u Kanadi.",
-      "This is shown by a new study from the University of Calgary in Canada."
-     ],
-     [
-      "U studiji je učestvovalo 40 žena između 45 i 60 godina.",
-      "40 women between 45 and 60 years old took part in the study."
-     ]
-    ],
-    [
-     [
-      "Polovina žena trenirala je dva puta sedmično tokom 9 mjeseci, uz nadzor stručnjaka.",
-      "Half of the women trained twice a week for 9 months, under the supervision of experts."
-     ],
-     [
-      "Radile su čučnjeve, mrtvo dizanje i druge vježbe, a težinu su postepeno povećavale.",
-      "They did squats, deadlifts and other exercises, and they gradually increased the weight."
-     ],
-     [
-      "Njihova snaga porasla je od 12,6 do 30,5 posto.",
-      "Their strength rose by 12.6 to 30.5 percent."
-     ],
-     [
-      "Imale su i više mišića, jače noge i gušće kosti u donjem dijelu leđa.",
-      "They also had more muscle, stronger legs and denser bones in the lower back."
-     ]
-    ],
-    [
-     [
-      "Svih 20 žena iz te grupe završilo je program, a simptomi menopauze su se smanjili.",
-      "All 20 women in that group completed the program, and the symptoms of menopause decreased."
-     ],
-     [
-      "Autori kažu da je studija mala i da su potrebna veća istraživanja.",
-      "The authors say that the study is small and that larger studies are needed."
-     ],
-     [
-      "Tokom menopauze tijelo ima manje estrogena, pa se kosti i mišići brže gube.",
-      "During menopause the body has less oestrogen, so bones and muscles are lost faster."
-     ],
-     [
-      "Ako se to spriječi na vrijeme, kasnije bi moglo biti manje padova i prijeloma.",
-      "If this is prevented in time, there could later be fewer falls and fractures."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "trening",
-     "training, workout"
-    ],
-    [
-     "snaga",
-     "strength"
-    ],
-    [
-     "mišić",
-     "muscle"
-    ],
-    [
-     "kost",
-     "bone"
-    ],
-    [
-     "vježba",
-     "exercise"
-    ],
-    [
-     "studija",
-     "study"
-    ],
-    [
-     "prijelom",
-     "fracture"
-    ]
-   ]
-  },
-  {
-   "id": "261201213",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/viagra-bi-mogla-usporiti-sirenje-tumora-celije-raka-ostaju-bez-holesterola-za-sirenje/261201213",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201213.jpg",
-   "published": "2026-12-01T15:28:00+01:00",
-   "title": [
-    "Lijek iz Viagre mogao bi usporiti širenje raka",
-    "The drug in Viagra could slow the spread of cancer"
-   ],
-   "body": [
-    [
-     [
-      "Sildenafil, aktivna tvar u Viagri, mogao bi ćelijama raka otežati širenje u druge organe.",
-      "Sildenafil, the active substance in Viagra, could make it harder for cancer cells to spread to other organs."
-     ],
-     [
-      "To pokazuje istraživanje Instituta Weizmann iz Izraela.",
-      "This is shown by research from the Weizmann Institute in Israel."
-     ],
-     [
-      "Rezultati dolaze iz testova na miševima i ćelijama u laboratoriji, pa je za ljude još rano govoriti o liječenju.",
-      "The results come from tests on mice and cells in the laboratory, so it is still too early to talk about treatment for people."
-     ]
-    ],
-    [
-     [
-      "Naučnici su otkrili da lijek zadržava holesterol unutar ćelije, pa ga ona ne može koristiti.",
-      "The scientists discovered that the drug keeps cholesterol trapped inside the cell, so the cell cannot use it."
-     ],
-     [
-      "Ćelijama raka holesterol treba za gradnju membrane, odnosno vanjskog omotača.",
-      "Cancer cells need cholesterol to build the membrane, that is, the outer layer."
-     ],
-     [
-      "Kod miševa i ljudskih ćelija tako je bilo manje metastaza, novih tumora u drugim dijelovima tijela.",
-      "In mice and human cells there were therefore fewer metastases, new tumours in other parts of the body."
-     ],
-     [
-      "Efekat je bio još jači kada su lijek kombinovali sa statinima, lijekovima za smanjenje holesterola.",
-      "The effect was even stronger when they combined the drug with statins, drugs for lowering cholesterol."
-     ]
-    ],
-    [
-     [
-      "Istraživači su pregledali i podatke o oko 5 miliona pacijenata iz Izraela.",
-      "The researchers also looked at data on about 5 million patients from Israel."
-     ],
-     [
-      "Pacijenti s rakom koji su uzimali sildenafil živjeli su duže, ali to još nije dokaz.",
-      "Cancer patients who took sildenafil lived longer, but that is not yet proof."
-     ],
-     [
-      "Samo kliničko istraživanje na ljudima može pokazati da li lijek zaista pomaže.",
-      "Only a clinical study on people can show whether the drug really helps."
-     ],
-     [
-      "Viagra je prvo bila razvijena za visok krvni pritisak i bol u grudima.",
-      "Viagra was first developed for high blood pressure and chest pain."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "lijek",
-     "medicine, drug"
-    ],
-    [
-     "rak",
-     "cancer"
-    ],
-    [
-     "ćelija",
-     "cell"
-    ],
-    [
-     "širenje",
-     "spread"
-    ],
-    [
-     "istraživanje",
-     "research, study"
-    ],
-    [
-     "holesterol",
-     "cholesterol"
-    ],
-    [
-     "dokaz",
-     "proof"
-    ]
-   ]
-  },
-  {
-   "id": "261201163",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/stanivukovic-danas-sam-pred-sudom-u-banjoj-luci-osloboden-optuzbi-koje-mi-snsd-vec-godinama-stavlja-na-teret/261201163",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201163.jpg",
-   "published": "2026-12-01T13:33:00+01:00",
-   "title": [
-    "Sud u Banjoj Luci oslobodio Stanivukovića optužbi",
-    "Court in Banja Luka acquits Stanivuković of charges"
-   ],
-   "body": [
-    [
-     [
-      "Gradonačelnik Banje Luke Draško Stanivuković objavio je danas na Facebooku da je oslobođen optužbi.",
-      "Banja Luka mayor Draško Stanivuković announced on Facebook today that he has been acquitted of the charges."
-     ],
-     [
-      "Odluku je donio Osnovni sud u Banjoj Luci, ali to je prvostepena presuda.",
-      "The decision was made by the Basic Court in Banja Luka, but it is a first-instance verdict."
-     ],
-     [
-      "To znači da se na nju još može uložiti žalba.",
-      "This means that an appeal can still be filed against it."
-     ]
-    ],
-    [
-     [
-      "Slučaj je počeo nakon kontrole Ministarstva finansija Republike Srpske.",
-      "The case began after an inspection by the Ministry of Finance of Republika Srpska."
-     ],
-     [
-      "Kontrola je pokazala da je Stanivuković u 2022. godini donio 93 odluke o preraspodjeli novca iz gradskog budžeta.",
-      "The inspection showed that in 2022 Stanivuković made 93 decisions to move money within the city budget."
-     ],
-     [
-      "Tako je premješteno ukupno 11.313.456 KM.",
-      "In this way a total of 11,313,456 KM was moved."
-     ],
-     [
-      "Prema nalazu, o tome je odlučivao gradonačelnik, a ne gradska skupština, kako traže pravila.",
-      "According to the findings, the mayor decided on this, and not the city assembly, as the rules require."
-     ]
-    ],
-    [
-     [
-      "Suđenje je počelo u septembru 2024., tokom kampanje za lokalne izbore.",
-      "The trial began in September 2024, during the campaign for local elections."
-     ],
-     [
-      "Stanivuković je negirao krivicu, a suđenje je nazvao političkim procesom.",
-      "Stanivuković denied guilt and called the trial a political process."
-     ],
-     [
-      "Rekao je da je novac otišao za spomenik, školu, vrtiće, stipendije i čistoću grada.",
-      "He said that the money went to a monument, a school, kindergartens, scholarships and keeping the city clean."
-     ],
-     [
-      "Preraspodjele su godinama glavni spor između njega i većine u skupštini koju vodi SNSD.",
-      "The reallocations have for years been the main dispute between him and the assembly majority led by SNSD."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oslobođen",
-     "acquitted"
-    ],
-    [
-     "optužba",
-     "charge, accusation"
-    ],
-    [
-     "presuda",
-     "verdict"
-    ],
-    [
-     "žalba",
-     "appeal"
-    ],
-    [
-     "budžet",
-     "budget"
-    ],
-    [
-     "suđenje",
-     "trial"
-    ],
-    [
-     "gradonačelnik",
-     "mayor"
-    ]
-   ]
-  },
-  {
-   "id": "261201094",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/poznato-ko-iz-rs-a-ide-u-dom-naroda-parlamenta-bih-snsd-ima-cetiri-delegata-jedno-mjesto-pripalo-opoziciji/261201094",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201094.jpg",
-   "published": "2026-12-01T13:00:00+01:00",
-   "title": [
-    "SNSD dobio četiri od pet delegata iz RS-a",
-    "SNSD won four of five delegates from RS"
-   ],
-   "body": [
-    [
-     [
-      "Narodna skupština Republike Srpske danas je izabrala pet delegata za Dom naroda Parlamenta BiH.",
-      "The National Assembly of Republika Srpska today elected five delegates to the House of Peoples of the BiH Parliament."
-     ],
-     [
-      "Četiri mjesta dobio je SNSD, a jedno mjesto pripalo je opoziciji.",
-      "SNSD won four seats, and one seat went to the opposition."
-     ],
-     [
-      "Zastupnici su glasali tajno.",
-      "The deputies voted by secret ballot."
-     ]
-    ],
-    [
-     [
-      "Iz SNSD-a su izabrani Radovan Kovačević, Sredoje Nović, Dušica Šolaja i Nikola Dronjak.",
-      "Radovan Kovačević, Sredoje Nović, Dušica Šolaja and Nikola Dronjak were elected from SNSD."
-     ],
-     [
-      "Kovačević i Nović bili su delegati i u prošlom sazivu.",
-      "Kovačević and Nović were also delegates in the previous term."
-     ],
-     [
-      "Opoziciju će predstavljati Miloš Stanišić iz Pokreta Sigurna Srpska, čija je lista dobila 17 glasova.",
-      "The opposition will be represented by Miloš Stanišić from the Pokret Sigurna Srpska, whose list got 17 votes."
-     ],
-     [
-      "Svaka od četiri liste SNSD-a dobila je po 15 glasova, a lista SDS-a samo 5.",
-      "Each of the four SNSD lists got 15 votes, and the SDS list only 5."
-     ],
-     [
-      "Koalicija oko SNSD-a ima 56 od 83 mjesta u skupštini.",
-      "The coalition around SNSD has 56 of the 83 seats in the assembly."
-     ]
-    ],
-    [
-     [
-      "Sa četiri delegata SNSD će imati punu kontrolu nad donošenjem zakona u Domu naroda.",
-      "With four delegates, SNSD will have full control over passing laws in the House of Peoples."
-     ],
-     [
-      "SDS je prvo izabrao svog kandidata Milana Aleksića, ali je predsjedništvo stranke kasnije mjesto prepustilo PSS-u.",
-      "SDS first chose its own candidate, Milan Aleksić, but the party presidency later gave the seat to PSS."
-     ],
-     [
-      "Rekli su da SDS nema dovoljno mandata da sam izabere delegata.",
-      "They said that SDS does not have enough seats to elect a delegate on its own."
-     ],
-     [
-      "Ipak, zastupnik SDS-a Milan Petrović samostalno je predložio Aleksića.",
-      "Still, SDS deputy Milan Petrović proposed Aleksić on his own."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "delegat",
-     "delegate"
-    ],
-    [
-     "dom naroda",
-     "house of peoples"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "tajno",
-     "secretly"
-    ],
-    [
-     "opozicija",
-     "opposition"
-    ],
-    [
-     "mjesto",
-     "seat, place"
-    ],
-    [
-     "mandat",
-     "seat, mandate"
-    ]
-   ]
-  },
-  {
-   "id": "261201153",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/nenad-grkovic-nece-biti-dio-opozicionog-kluba-sds-a-i-pss-a-u-parlamentu-bih-djelovat-ce-samostalno/261201153",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201153.jpg",
-   "published": "2026-12-01T13:00:00+01:00",
-   "title": [
-    "Grković neće ući u klub opozicije u Parlamentu BiH",
-    "Grković will not join the opposition caucus in the BiH Parliament"
-   ],
-   "body": [
-    [
-     [
-      "Nenad Grković, zastupnik Liste za pravdu i red, neće biti dio opozicionog kluba SDS-a i PSS-a.",
-      "Nenad Grković, a deputy of the List for Justice and Order, will not be part of the SDS and PSS opposition caucus."
-     ],
-     [
-      "U Predstavničkom domu Parlamenta BiH djelovat će samostalno.",
-      "In the House of Representatives of the BiH Parliament he will act independently."
-     ],
-     [
-      "Odluku je objasnio u izjavi za televiziju ATV.",
-      "He explained the decision in a statement to ATV television."
-     ]
-    ],
-    [
-     [
-      "Grković je rekao da je saradnja s opozicijom bila dobra, ali da je dio povjerenja narušen.",
-      "Grković said that cooperation with the opposition had been good, but that some of the trust had been damaged."
-     ],
-     [
-      "Nije objasnio šta je dovelo do problema.",
-      "He did not explain what led to the problems."
-     ],
-     [
-      "Kolege iz opozicije o odluci je obavijestio na neformalnom sastanku.",
-      "He informed his opposition colleagues of the decision at an informal meeting."
-     ],
-     [
-      "Neće ući ni u jedan drugi klub, a samostalan će biti dok se odnosi u opoziciji ne poprave.",
-      "He will not join any other caucus, and he will be independent until relations within the opposition are repaired."
-     ]
-    ],
-    [
-     [
-      "U prošlom sazivu bio je u zajedničkom klubu SDS-a, PDP-a i Liste za pravdu i red.",
-      "In the previous term he was in a joint caucus of SDS, PDP and the List for Justice and Order."
-     ],
-     [
-      "Opoziciju iz RS-a u Predstavničkom domu sada čine Grković, dva zastupnika SDS-a i dva zastupnika PSS-a.",
-      "The opposition from RS in the House of Representatives is now made up of Grković, two SDS deputies and two PSS deputies."
-     ],
-     [
-      "Grković je rekao da će ipak podržati kandidata kojeg opozicija predloži za Kolegij doma.",
-      "Grković said that he will still support the candidate the opposition proposes for the House Collegium."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zastupnik",
-     "deputy, MP"
-    ],
-    [
-     "klub",
-     "caucus, club"
-    ],
-    [
-     "samostalno",
-     "independently"
-    ],
-    [
-     "povjerenje",
-     "trust"
-    ],
-    [
-     "saradnja",
-     "cooperation"
-    ],
-    [
-     "odnos",
-     "relation"
-    ],
-    [
-     "podržati",
-     "to support"
-    ]
-   ]
-  },
-  {
-   "id": "261201151",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/zekic-se-javio-usred-emisije-u-hrvatskoj-i-nasmijao-sve-dobro-je-da-su-dali-gol-jos-bismo-bili-tamo/261201151",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261201151.jpg",
-   "published": "2026-12-01T12:56:00+01:00",
-   "title": [
-    "Zekić se našalio o produžecima u Banjoj Luci",
-    "Zekić jokes about the stoppage time in Banja Luka"
-   ],
-   "body": [
-    [
-     [
-      "Trener Sarajeva Zoran Zekić javio se telefonom usred emisije na hrvatskoj televiziji MAX Sport.",
-      "Sarajevo coach Zoran Zekić phoned in during a show on Croatian TV channel MAX Sport."
-     ],
-     [
-      "Voditelj Andrija Cmrečnjak uključio je razgovor uživo, a Zekić je nasmijao sve u studiju.",
-      "Host Andrija Cmrečnjak put the call on air live, and Zekić made everyone in the studio laugh."
-     ],
-     [
-      "Govorio je o derbiju protiv Borca, koji se igrao u nedjelju u Banjoj Luci.",
-      "He talked about the derby against Borac, which was played on Sunday in Banja Luka."
-     ]
-    ],
-    [
-     [
-      "Borac je pobijedio Sarajevo rezultatom 3:2, a o utakmici se i dalje mnogo govori.",
-      "Borac beat Sarajevo 3-2, and the match is still talked about a lot."
-     ],
-     [
-      "Sarajevo je vodilo 2:1 sve do sudijske nadoknade.",
-      "Sarajevo led 2-1 right up to stoppage time."
-     ],
-     [
-      "Borac je izjednačio u 95. minuti, a pobjedu je donio penal u 108. minuti.",
-      "Borac equalised in the 95th minute, and a penalty in the 108th minute brought the win."
-     ],
-     [
-      "Sudija je utakmicu produžio za 11 minuta, što Klix opisuje kao sudijsku farsu.",
-      "The referee extended the match by 11 minutes, which Klix describes as a refereeing farce."
-     ]
-    ],
-    [
-     [
-      "Zekić je kroz smijeh rekao da je i utakmica Manchester Cityja i Arsenala bila problematična, ali ništa slično ovoj.",
-      "Laughing, Zekić said that the Manchester City and Arsenal match had also been problematic, but nothing like this one."
-     ],
-     [
-      "Dodao je da je dobro što je Borac dao gol, jer bi inače još bili na terenu.",
-      "He added that it was good that Borac scored, because otherwise they would still be on the pitch."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "trener",
-     "coach"
-    ],
-    [
-     "emisija",
-     "(TV) show"
-    ],
-    [
-     "derbi",
-     "derby"
-    ],
-    [
-     "sudija",
-     "referee"
-    ],
-    [
-     "nadoknada",
-     "stoppage time"
-    ],
-    [
-     "penal",
-     "penalty"
-    ],
-    [
-     "izjednačiti",
-     "to equalise"
     ]
    ]
   }
