@@ -1,18 +1,790 @@
 {
- "updated": "2026-12-04T13:50:00+01:00",
+ "updated": "2026-12-04T18:50:00+01:00",
  "front": [
-  "261204124",
-  "261204133",
-  "261204135",
-  "261204017",
-  "261204131",
-  "261204119",
+  "261204221",
+  "261204202",
+  "261204207",
+  "261204218",
+  "261204186",
+  "261204210",
   "261204010",
-  "261204136",
-  "261204019",
-  "261204060"
+  "261204217",
+  "261204161",
+  "261204048"
  ],
  "articles": [
+  {
+   "id": "261204221",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/kako-je-jedan-senator-obiljezio-saslusanje-jensena-huanga-i-ismijao-sefa-nvidije-sta-ti-je-bio-prvi-trag-sherlock/261204221",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204221.jpg",
+   "published": "2026-12-04T18:29:00+01:00",
+   "title": [
+    "Američki senator oštro ispitivao šefa Nvidije Jensena Huanga",
+    "US senator sharply questioned Nvidia boss Jensen Huang"
+   ],
+   "body": [
+    [
+     [
+      "Republikanski senator John Kennedy oštro je ispitivao direktora kompanije Nvidia Jensena Huanga na saslušanju u američkom Senatu.",
+      "Republican senator John Kennedy sharply questioned Nvidia's director Jensen Huang at a hearing in the US Senate."
+     ],
+     [
+      "Republikanci su bili jednako oštri kao demokrati, iako predsjednik Donald Trump podržava Huanga.",
+      "The Republicans were just as sharp as the Democrats, although President Donald Trump supports Huang."
+     ],
+     [
+      "Huang je na saslušanju prvi put javno priznao da je imao vezu sa jednom zaposlenicom Nvidije.",
+      "At the hearing, Huang publicly admitted for the first time that he had a relationship with an Nvidia employee."
+     ]
+    ],
+    [
+     [
+      "Kennedy je rekao da je Alice Huang kupila Nvidijinu tehnologiju vrijednu milijardu dolara.",
+      "Kennedy said that Alice Huang bought Nvidia technology worth a billion dollars."
+     ],
+     [
+      "Njeni glavni kupci bile su kineske kompanije koje američka vojska smatra vojnim kompanijama.",
+      "Her main customers were Chinese companies that the US military considers military companies."
+     ],
+     [
+      "Huang je rekao da ne vjeruje da je ona špijun, ali da je trebao biti oprezniji.",
+      "Huang said that he does not believe she is a spy, but that he should have been more careful."
+     ],
+     [
+      "Senator ga je tada ismijao pitanjem: \"Šta ti je bio prvi trag, Sherlock?\"",
+      "The senator then mocked him with the question: \"What was your first clue, Sherlock?\""
+     ],
+     [
+      "Huang je rekao da je veza trajala do početka 2026. godine i da joj nije davao važne podatke.",
+      "Huang said that the relationship lasted until the start of 2026 and that he did not give her important data."
+     ]
+    ],
+    [
+     [
+      "Američki zvaničnici sumnjaju da je Alice Huang povezana sa kineskom obavještajnom službom, a Peking to negira.",
+      "US officials suspect that Alice Huang is linked to the Chinese intelligence service, and Beijing denies it."
+     ],
+     [
+      "Kennedy je novinarima rekao da je veoma uznemiren jer je Huang ignorisao mnoge znakove upozorenja.",
+      "Kennedy told journalists that he is very upset because Huang ignored many warning signs."
+     ],
+     [
+      "Huang je zbog skandala u novembru podnio ostavku.",
+      "Because of the scandal, Huang resigned in November."
+     ],
+     [
+      "Uprava Nvidije vratila ga je na mjesto direktora samo nekoliko dana prije saslušanja, nakon što je to tražio Trump.",
+      "Nvidia's board returned him to the director's position only a few days before the hearing, after Trump asked for it."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "senator",
+     "senator"
+    ],
+    [
+     "saslušanje",
+     "hearing"
+    ],
+    [
+     "ispitivati",
+     "to question"
+    ],
+    [
+     "priznati",
+     "to admit"
+    ],
+    [
+     "veza",
+     "relationship"
+    ],
+    [
+     "špijun",
+     "spy"
+    ],
+    [
+     "oprezan",
+     "careful"
+    ],
+    [
+     "ostavka",
+     "resignation"
+    ]
+   ]
+  },
+  {
+   "id": "261204217",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/film-dolina-cupova-ce-7-decembra-biti-besplatno-prikazan-u-opcini-novi-grad-povodom-39-rodendana-manijaka/261204217",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204217.jpg",
+   "published": "2026-12-04T18:09:00+01:00",
+   "title": [
+    "Film o Željezničaru besplatno u Sarajevu 7. decembra",
+    "Film about Željezničar free in Sarajevo on 7 December"
+   ],
+   "body": [
+    [
+     [
+      "Dokumentarni film \"Dolina ćupova\" biće besplatno prikazan u ponedjeljak, 7. decembra, u 19:00.",
+      "The documentary film \"Dolina ćupova\" will be shown for free on Monday, 7 December, at 19:00."
+     ],
+     [
+      "Projekcija će biti u kino-sali Općine Novi Grad Sarajevo.",
+      "The screening will be in the cinema hall of the Novi Grad Sarajevo Municipality."
+     ],
+     [
+      "Film je napisala i režirala Lejla Zvizdić, a producent je udruženje PLATFORMA.",
+      "The film was written and directed by Lejla Zvizdić, and the producer is the association PLATFORMA."
+     ]
+    ],
+    [
+     [
+      "Projekcija je poklon rediteljke navijačima FK Željezničar za 39. rođendan grupe Manijaci.",
+      "The screening is the director's gift to FK Željezničar fans for the 39th birthday of the group Manijaci."
+     ],
+     [
+      "Dobrodošli su i svi drugi građani kojima su važni historija, kultura i sport Sarajeva.",
+      "All other citizens who care about the history, culture and sport of Sarajevo are also welcome."
+     ],
+     [
+      "Film govori o ljubavi prema klubu i stadionu Grbavica, ali i o razvoju muzike i života u gradu.",
+      "The film is about love for the club and the Grbavica stadium, but also about the development of music and life in the city."
+     ],
+     [
+      "Na festivalu sportskog filma u Milanu 2024. godine dobio je posebno priznanje.",
+      "At the sports film festival in Milan in 2024 it received a special award."
+     ]
+    ],
+    [
+     [
+      "Zvizdić je rekla da klub sada prolazi kroz težak period i da je željela nešto uraditi za navijače.",
+      "Zvizdić said that the club is now going through a hard period and that she wanted to do something for the fans."
+     ],
+     [
+      "Prema njenim riječima, to će biti noć sjećanja na vrijeme kada je Sarajevo bilo centar jugoslovenskog fudbala.",
+      "In her words, it will be a night of remembering the time when Sarajevo was the centre of Yugoslav football."
+     ],
+     [
+      "Organizatori su zahvalili općini koja je brzo osigurala salu i tehničku podršku.",
+      "The organisers thanked the municipality, which quickly provided the hall and technical support."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "film",
+     "film"
+    ],
+    [
+     "prikazati",
+     "to show, to screen"
+    ],
+    [
+     "besplatno",
+     "for free"
+    ],
+    [
+     "poklon",
+     "gift"
+    ],
+    [
+     "rediteljka",
+     "director (female)"
+    ],
+    [
+     "rođendan",
+     "birthday"
+    ],
+    [
+     "priznanje",
+     "award, recognition"
+    ],
+    [
+     "sjećanje",
+     "memory, remembrance"
+    ]
+   ]
+  },
+  {
+   "id": "261204218",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/horde-zla-porucile-celnicima-nogometnog-saveza-bih-gospodo-granica-je-predena/261204218",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204218.jpg",
+   "published": "2026-12-04T17:57:00+01:00",
+   "title": [
+    "Navijači Sarajeva oštro kritikuju Nogometni savez BiH",
+    "Sarajevo fans sharply criticise the Football Association of BiH"
+   ],
+   "body": [
+    [
+     [
+      "Horde zla, navijači FK Sarajevo, danas su objavili saopćenje protiv Nogometnog saveza BiH.",
+      "Horde zla, the fans of FK Sarajevo, published a statement against the Football Association of BiH today."
+     ],
+     [
+      "Saopćenje se zove \"Gospodo, granica je pređena!\" i upućeno je rukovodstvu saveza.",
+      "The statement is called \"Gentlemen, the line has been crossed!\" and is addressed to the leadership of the association."
+     ],
+     [
+      "Savez vodi predsjednik Vico Zeljković.",
+      "The association is led by president Vico Zeljković."
+     ]
+    ],
+    [
+     [
+      "Navijači kažu da godinama gledaju kako se nogomet u BiH uništava.",
+      "The fans say that for years they have been watching football in BiH being destroyed."
+     ],
+     [
+      "Kao primjere navode loše suđenje, nejednaka pravila za klubove i nacionalizam na tribinama.",
+      "As examples they mention bad refereeing, unequal rules for clubs and nationalism in the stands."
+     ],
+     [
+      "Spominju i posljednju utakmicu Borca, gdje su se, kako kažu, slavili osuđeni ratni zločinci.",
+      "They also mention the latest Borac match, where, as they say, convicted war criminals were celebrated."
+     ],
+     [
+      "Prema njima, savez ne radi ništa da to spriječi.",
+      "According to them, the association does nothing to prevent it."
+     ]
+    ],
+    [
+     [
+      "Navijači pitaju kome rukovodstvo odgovara i čije interese zastupa.",
+      "The fans ask who the leadership answers to and whose interests it represents."
+     ],
+     [
+      "Upozoravaju da nezadovoljstvo hiljada ljudi neće prestati nakon nekoliko izjava i transparenata.",
+      "They warn that the dissatisfaction of thousands of people will not stop after a few statements and banners."
+     ],
+     [
+      "Na kraju su napisali da savez nije iznad klubova, navijača i zakona.",
+      "At the end they wrote that the association is not above the clubs, the fans and the law."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "saopćenje",
+     "statement"
+    ],
+    [
+     "savez",
+     "association"
+    ],
+    [
+     "suđenje",
+     "refereeing; trial"
+    ],
+    [
+     "tribina",
+     "stand (in a stadium)"
+    ],
+    [
+     "nezadovoljstvo",
+     "dissatisfaction"
+    ],
+    [
+     "upozoravati",
+     "to warn"
+    ],
+    [
+     "zakon",
+     "law"
+    ]
+   ]
+  },
+  {
+   "id": "261204202",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/sta-se-ceka-u-slucaju-mevlida-jasarevica-kazna-mu-istekla-prije-gotovo-mjesec-i-po-ali-je-i-dalje-iza-resetaka/261204202",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204202.jpg",
+   "published": "2026-12-04T17:56:00+01:00",
+   "title": [
+    "Jašarević i dalje u pritvoru iako mu je kazna istekla",
+    "Jašarević still in custody although his sentence has expired"
+   ],
+   "body": [
+    [
+     [
+      "Mevlid Jašarević, koji je napao američku ambasadu u Sarajevu, još je u pritvoru.",
+      "Mevlid Jašarević, who attacked the US embassy in Sarajevo, is still in custody."
+     ],
+     [
+      "Njegova kazna od 15 godina zatvora istekla je 27. oktobra.",
+      "His 15-year prison sentence expired on 27 October."
+     ],
+     [
+      "Ipak, on nije pušten jer SAD traži da bude izručen Americi.",
+      "However, he was not released because the USA is asking for him to be extradited to America."
+     ]
+    ],
+    [
+     [
+      "Optužnica protiv njega podignuta je u Washingtonu još 2012. godine i ima 10 tačaka.",
+      "The indictment against him was filed in Washington back in 2012 and has 10 counts."
+     ],
+     [
+      "Među njima su pokušaj ubistva američkih zvaničnika i upotreba oružja.",
+      "Among them are the attempted murder of US officials and the use of a weapon."
+     ],
+     [
+      "Sud BiH je prvo odredio pritvor od 18 dana, a 13. novembra ga je produžio do 27. decembra.",
+      "The Court of BiH first ordered 18 days of custody, and on 13 November it extended it to 27 December."
+     ],
+     [
+      "Njegova advokatica Alma Tabaković kaže da SAD još nije poslao potrebne dokumente.",
+      "His lawyer Alma Tabaković says that the USA has still not sent the necessary documents."
+     ]
+    ],
+    [
+     [
+      "Ona je rekla da bi Jašarević morao biti pušten ako dokumenti ne stignu do 27. decembra.",
+      "She said that Jašarević would have to be released if the documents do not arrive by 27 December."
+     ],
+     [
+      "Kada dokumenti stignu, sud bi brzo trebao održati ročište i odlučiti o izručenju.",
+      "When the documents arrive, the court should quickly hold a hearing and decide on the extradition."
+     ],
+     [
+      "Jašarević je 28. oktobra 2011. pucao na zgradu ambasade i teško ranio policajca Mirsada Velića.",
+      "On 28 October 2011, Jašarević fired at the embassy building and seriously wounded police officer Mirsad Velić."
+     ],
+     [
+      "Zbog terorizma je 2013. godine pravosnažno osuđen na 15 godina zatvora.",
+      "In 2013 he received a final sentence of 15 years in prison for terrorism."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pritvor",
+     "custody, detention"
+    ],
+    [
+     "kazna",
+     "sentence, punishment"
+    ],
+    [
+     "isteći",
+     "to expire"
+    ],
+    [
+     "izručiti",
+     "to extradite"
+    ],
+    [
+     "optužnica",
+     "indictment"
+    ],
+    [
+     "advokatica",
+     "lawyer (female)"
+    ],
+    [
+     "ambasada",
+     "embassy"
+    ],
+    [
+     "pustiti",
+     "to release"
+    ]
+   ]
+  },
+  {
+   "id": "261204207",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/reis-nedzad-grabus-ugostio-delegaciju-hrvatske-plenkovicu-drago-sto-ga-je-upoznao-grlic-radman-mu-nazvao-selam/261204207",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204207.jpg",
+   "published": "2026-12-04T17:20:00+01:00",
+   "title": [
+    "Reis Grabus u Sarajevu primio delegaciju Hrvatske",
+    "Reis Grabus received a Croatian delegation in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Novi reisul-ulema Islamske zajednice u BiH Nedžad Grabus danas je u Sarajevu primio delegaciju Hrvatske.",
+      "The new reisul-ulema of the Islamic Community in BiH, Nedžad Grabus, received a Croatian delegation in Sarajevo today."
+     ],
+     [
+      "Delegaciju je predvodio hrvatski premijer Andrej Plenković.",
+      "The delegation was led by Croatian Prime Minister Andrej Plenković."
+     ],
+     [
+      "Plenković je rekao da mu je drago što ga je upoznao.",
+      "Plenković said he was glad to meet him."
+     ],
+     [
+      "Ministar Gordan Grlić Radman pozdravio ga je sa \"Selam alejkum\".",
+      "Minister Gordan Grlić Radman greeted him with \"Selam alejkum\"."
+     ]
+    ],
+    [
+     [
+      "Sastanak je bio u zgradi Rijaseta, a u delegaciji su bili i Armin Hodžić i muftija Aziz Hasanović.",
+      "The meeting was in the Rijaset building, and Armin Hodžić and mufti Aziz Hasanović were also in the delegation."
+     ],
+     [
+      "Grabus je rekao da je svaki razgovor o pravima muslimana za zajednicu važan.",
+      "Grabus said that every conversation about the rights of Muslims is important for the community."
+     ],
+     [
+      "On smatra da je suživot muslimana i katolika u regiji dobra osnova za buduću saradnju.",
+      "He believes that the coexistence of Muslims and Catholics in the region is a good basis for future cooperation."
+     ],
+     [
+      "Također je pohvalio položaj Islamske zajednice u Hrvatskoj i saradnju sa Katoličkom crkvom.",
+      "He also praised the position of the Islamic Community in Croatia and the cooperation with the Catholic Church."
+     ]
+    ],
+    [
+     [
+      "Obje strane podržale su dobre odnose među vjerskim zajednicama.",
+      "Both sides supported good relations between religious communities."
+     ],
+     [
+      "Govorili su i o zaštiti ljudskog dostojanstva, slobode i jednakosti.",
+      "They also talked about protecting human dignity, freedom and equality."
+     ],
+     [
+      "Plenković će posjetu Sarajevu završiti u 18:00 na svečanoj akademiji u obnovljenoj crkvi svetih Ćirila i Metoda.",
+      "Plenković will end his visit to Sarajevo at 18:00 at a ceremonial event in the renovated Church of Saints Cyril and Methodius."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "delegacija",
+     "delegation"
+    ],
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "zajednica",
+     "community"
+    ],
+    [
+     "suživot",
+     "coexistence"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ],
+    [
+     "vjerski",
+     "religious"
+    ],
+    [
+     "posjeta",
+     "visit"
+    ],
+    [
+     "crkva",
+     "church"
+    ]
+   ]
+  },
+  {
+   "id": "261204210",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/bajraktarevicu-skocila-cijena-na-transfermarktu-vrijedi-tri-miliona-vise-nego-dosad/261204210",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204210.jpg",
+   "published": "2026-12-04T17:16:00+01:00",
+   "title": [
+    "Bajraktarević sada vrijedi 13 miliona eura",
+    "Bajraktarević is now worth 13 million euros"
+   ],
+   "body": [
+    [
+     [
+      "Vrijednost bh. reprezentativca Esmira Bajraktarevića na stranici Transfermarkt porasla je na 13 miliona eura.",
+      "The value of Bosnian national team player Esmir Bajraktarević on the Transfermarkt website has risen to 13 million euros."
+     ],
+     [
+      "To je 3 miliona više nego prije, a ovo je njegov drugi rast za nekoliko mjeseci.",
+      "That is 3 million more than before, and this is his second rise in a few months."
+     ],
+     [
+      "Igrač od 21 godine igra za nizozemski PSV.",
+      "The 21-year-old player plays for Dutch club PSV."
+     ]
+    ],
+    [
+     [
+      "On je i dalje peti najvredniji igrač reprezentacije BiH.",
+      "He is still the fifth most valuable player of the BiH national team."
+     ],
+     [
+      "Ispred njega su Tarik Muharemović sa 40 miliona, Kerim Alajbegović, Amar Dedić i Ermedin Demirović.",
+      "Ahead of him are Tarik Muharemović with 40 million, Kerim Alajbegović, Amar Dedić and Ermedin Demirović."
+     ],
+     [
+      "Kod trenera Petera Bosza Bajraktarević sada dobija više prilika.",
+      "Under coach Peter Bosz, Bajraktarević is now getting more chances."
+     ],
+     [
+      "Protiv Go Ahead Eaglesa igrao je cijelu utakmicu, a PSV je pobijedio 4:0.",
+      "Against Go Ahead Eagles he played the whole match, and PSV won 4-0."
+     ]
+    ],
+    [
+     [
+      "PSV je nakon 14 kola prvi u ligi sa 32 boda, 4 više od Ajaxa.",
+      "After 14 rounds PSV is first in the league with 32 points, 4 more than Ajax."
+     ],
+     [
+      "Italijanski list piše da bi Roma u januaru mogla kupiti Ivana Perišića.",
+      "An Italian newspaper writes that Roma could buy Ivan Perišić in January."
+     ],
+     [
+      "Ako Perišić ode, Bajraktarević bi mogao češće igrati na lijevoj strani.",
+      "If Perišić leaves, Bajraktarević could play more often on the left side."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vrijednost",
+     "value"
+    ],
+    [
+     "porasti",
+     "to rise"
+    ],
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "igrač",
+     "player"
+    ],
+    [
+     "prilika",
+     "chance, opportunity"
+    ],
+    [
+     "bod",
+     "point"
+    ],
+    [
+     "kolo",
+     "round (of a league)"
+    ],
+    [
+     "vrijedan",
+     "valuable; worth"
+    ]
+   ]
+  },
+  {
+   "id": "261204186",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/otkrivene-plate-u-crnogorskoj-sutjesci-coric-navodno-ima-8000-eura-boljevic-najplaceniji-u-klubu/261204186",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204186.jpg",
+   "published": "2026-12-04T16:00:00+01:00",
+   "title": [
+    "Objavljene plate u crnogorskom klubu Sutjeska",
+    "Salaries at the Montenegrin club Sutjeska published"
+   ],
+   "body": [
+    [
+     [
+      "Crnogorski prvak Sutjeska iz Nikšića u prvih 9 mjeseci ove godine potrošio je 1,48 miliona eura na plate.",
+      "Montenegrin champion Sutjeska from Nikšić spent 1.48 million euros on salaries in the first 9 months of this year."
+     ],
+     [
+      "Podaci su objavljeni na sjednici skupštine Općine Nikšić.",
+      "The data were published at a session of the Nikšić Municipal Assembly."
+     ],
+     [
+      "Odbornik Rajko Perović tvrdi da trener Denis Ćorić, bivši trener Željezničara, ima platu od 8.000 eura.",
+      "Councillor Rajko Perović claims that coach Denis Ćorić, a former Željezničar coach, has a salary of 8,000 euros."
+     ]
+    ],
+    [
+     [
+      "Najveću platu u klubu ima Aleksandar Boljević, 9.500 eura mjesečno.",
+      "Aleksandar Boljević has the highest salary at the club, 9,500 euros a month."
+     ],
+     [
+      "Slijedi Slobodan Babić sa 7.500 eura, dok najmanja plata iznosi 800 eura.",
+      "Next is Slobodan Babić with 7,500 euros, while the lowest salary is 800 euros."
+     ],
+     [
+      "Boljević je u 17 utakmica dao 2 gola, a Babić nije dao nijedan gol u 13 utakmica.",
+      "Boljević scored 2 goals in 17 matches, and Babić did not score a single goal in 13 matches."
+     ],
+     [
+      "Općina je klubu ove godine dala 590.000 eura, a Elektroprivreda Crne Gore još 250.000 eura.",
+      "The municipality gave the club 590,000 euros this year, and Elektroprivreda Crne Gore another 250,000 euros."
+     ]
+    ],
+    [
+     [
+      "Klub još nije isplatio plate za oktobar, a plate za novembar treba isplatiti do 15. decembra.",
+      "The club has not yet paid the salaries for October, and the salaries for November must be paid by 15 December."
+     ],
+     [
+      "S druge strane, drugi klubovi duguju Sutjesci 231.000 eura, a FK Sarajevo 45.000 eura od toga.",
+      "On the other hand, other clubs owe Sutjeska 231,000 euros, with FK Sarajevo owing 45,000 euros of that."
+     ],
+     [
+      "Perović je rekao da nije dobio sve informacije i traži posebnu sjednicu o klubu.",
+      "Perović said that he did not get all the information and is asking for a special session about the club."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "plata",
+     "salary"
+    ],
+    [
+     "prvak",
+     "champion"
+    ],
+    [
+     "sjednica",
+     "session"
+    ],
+    [
+     "odbornik",
+     "councillor"
+    ],
+    [
+     "mjesečno",
+     "monthly"
+    ],
+    [
+     "isplatiti",
+     "to pay out"
+    ],
+    [
+     "dugovati",
+     "to owe"
+    ],
+    [
+     "trener",
+     "coach"
+    ]
+   ]
+  },
+  {
+   "id": "261204161",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/muci-vas-zatvor-dva-kivija-dnevno-mogu-pomoci-u-regulisanju-probave/261204161",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204161.jpg",
+   "published": "2026-12-04T14:42:00+01:00",
+   "title": [
+    "Dva kivija dnevno mogu pomoći probavi",
+    "Two kiwis a day can help digestion"
+   ],
+   "body": [
+    [
+     [
+      "Novo istraživanje pokazuje da dva zelena kivija dnevno mogu pomoći ljudima koji imaju zatvor.",
+      "A new study shows that two green kiwis a day can help people who have constipation."
+     ],
+     [
+      "Rezultati su objavljeni u američkom stručnom časopisu za bolesti probavnog sistema.",
+      "The results were published in an American professional journal for diseases of the digestive system."
+     ],
+     [
+      "Kivi ima mnogo vlakana i vode, a to je važno za redovnu probavu.",
+      "Kiwi has a lot of fibre and water, and that is important for regular digestion."
+     ]
+    ],
+    [
+     [
+      "U istraživanju je učestvovalo 184 ljudi.",
+      "184 people took part in the study."
+     ],
+     [
+      "Četiri sedmice su jeli dva kivija dnevno ili uzimali dodatak sa vlaknima, a onda su zamijenili grupe.",
+      "For four weeks they ate two kiwis a day or took a fibre supplement, and then they switched groups."
+     ],
+     [
+      "Ljudi sa zatvorom su uz kivi imali u prosjeku 1,53 više odlazaka u toalet sedmično.",
+      "With kiwi, people with constipation had on average 1.53 more trips to the toilet per week."
+     ],
+     [
+      "Kod ljudi sa sindromom iritabilnog crijeva rast je bio 1,73 sedmično.",
+      "In people with irritable bowel syndrome the increase was 1.73 per week."
+     ],
+     [
+      "Kivi ima i enzim aktinidin, koji bi mogao pomoći u probavi proteina.",
+      "Kiwi also has the enzyme actinidin, which could help in the digestion of protein."
+     ]
+    ],
+    [
+     [
+      "Ipak, kivi neće riješiti problem kod svakoga.",
+      "However, kiwi will not solve the problem for everyone."
+     ],
+     [
+      "Kod dugog zatvora preporučuje se zdrava ishrana, dovoljno tečnosti i redovna fizička aktivnost.",
+      "For long-term constipation, a healthy diet, enough fluids and regular physical activity are recommended."
+     ],
+     [
+      "Ako problemi traju duže ili se pojavi bol, treba otići ljekaru.",
+      "If the problems last longer or pain appears, you should go to a doctor."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kivi",
+     "kiwi"
+    ],
+    [
+     "probava",
+     "digestion"
+    ],
+    [
+     "zatvor",
+     "constipation; prison"
+    ],
+    [
+     "vlakno",
+     "fibre"
+    ],
+    [
+     "istraživanje",
+     "study, research"
+    ],
+    [
+     "sedmično",
+     "weekly, per week"
+    ],
+    [
+     "ishrana",
+     "diet, nutrition"
+    ],
+    [
+     "ljekar",
+     "doctor"
+    ]
+   ]
+  },
   {
    "id": "261204135",
    "source": "Klix.ba",
@@ -402,6 +1174,100 @@
     [
      "crkva",
      "church"
+    ]
+   ]
+  },
+  {
+   "id": "261204048",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/google-uvodi-opciju-da-vase-pretrage-ne-koristi-za-trening-ai-ja/261204048",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204048.jpg",
+   "published": "2026-12-04T13:10:00+01:00",
+   "title": [
+    "Google će dozvoliti da pretrage ne koristi za AI",
+    "Google will allow searches not to be used for AI"
+   ],
+   "body": [
+    [
+     [
+      "Google uvodi novu opciju koja će ljudima dati više kontrole nad njihovim podacima.",
+      "Google is introducing a new option that will give people more control over their data."
+     ],
+     [
+      "Korisnici će moći zadržati historiju pretrage, a ipak zabraniti da se ona koristi za trening umjetne inteligencije.",
+      "Users will be able to keep their search history and still forbid it from being used to train artificial intelligence."
+     ],
+     [
+      "To se odnosi na aktivnosti u Google pretrazi, Mapama i Shoppingu.",
+      "This applies to activities in Google Search, Maps and Shopping."
+     ]
+    ],
+    [
+     [
+      "Do sada su korisnici morali potpuno isključiti historiju pretrage ako nisu htjeli da se koristi za AI.",
+      "Until now, users had to switch off search history completely if they did not want it to be used for AI."
+     ],
+     [
+      "Nova opcija biće dostupna u cijelom svijetu u narednim mjesecima.",
+      "The new option will be available around the world in the coming months."
+     ],
+     [
+      "Biće u postavkama Google računa, na stranici za aktivnosti.",
+      "It will be in the Google account settings, on the activity page."
+     ],
+     [
+      "Tamo treba isključiti trening modela, a historiju ostaviti uključenu.",
+      "There you need to switch off model training and leave history switched on."
+     ]
+    ],
+    [
+     [
+      "Opcija vrijedi samo za buduće aktivnosti, a starije pretrage Google i dalje može koristiti.",
+      "The option only applies to future activity, and Google can still use older searches."
+     ],
+     [
+      "Kompanija nije objasnila zašto je tako.",
+      "The company did not explain why this is so."
+     ],
+     [
+      "Google ove godine u historiju pretrage sprema i slike, fajlove te audio i video snimke.",
+      "This year Google also saves images, files and audio and video recordings in search history."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pretraga",
+     "search"
+    ],
+    [
+     "historija",
+     "history"
+    ],
+    [
+     "korisnik",
+     "user"
+    ],
+    [
+     "opcija",
+     "option"
+    ],
+    [
+     "umjetna inteligencija",
+     "artificial intelligence"
+    ],
+    [
+     "isključiti",
+     "to switch off"
+    ],
+    [
+     "postavke",
+     "settings"
+    ],
+    [
+     "dostupan",
+     "available"
     ]
    ]
   },
@@ -4848,876 +5714,6 @@
     [
      "istraga",
      "investigation"
-    ]
-   ]
-  },
-  {
-   "id": "261202229",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/pocast-legendarnom-glumcu-lik-michaela-cainea-krasi-bilborde-u-srcu-londona-dan-nakon-njegove-smrti/261202229",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202229.jpg",
-   "published": "2026-12-02T17:16:00+01:00",
-   "title": [
-    "London odao počast Michaelu Caineu na velikim bilbordima",
-    "London pays tribute to Michael Caine on big billboards"
-   ],
-   "body": [
-    [
-     [
-      "Fotografije glumca Michaela Cainea u srijedu su se pojavile na bilbordima u centru Londona.",
-      "Photos of actor Michael Caine appeared on Wednesday on billboards in the centre of London."
-     ],
-     [
-      "Mogle su se vidjeti na Piccadilly Circusu i Leicester Squareu, a mnogi prolaznici su ih fotografisali.",
-      "They could be seen at Piccadilly Circus and Leicester Square, and many passers-by photographed them."
-     ],
-     [
-      "Britanski glumac preminuo je dan ranije, u 93. godini.",
-      "The British actor died a day earlier, at the age of 92."
-     ]
-    ],
-    [
-     [
-      "Porodica je saopćila da je umro mirno u utorak ujutro, kod kuće, uz suprugu Shakiru, djecu i unuke.",
-      "The family announced that he died peacefully on Tuesday morning, at home, with his wife Shakira, children and grandchildren."
-     ],
-     [
-      "Caine je dva puta osvojio Oscara, za filmove \"Hannah and Her Sisters\" i \"The Cider House Rules\".",
-      "Caine won the Oscar twice, for the films \"Hannah and Her Sisters\" and \"The Cider House Rules\"."
-     ],
-     [
-      "Proslavio se ulogama u filmovima \"Zulu\" i \"Alfie\", a karijera mu je trajala više od 70 godina.",
-      "He became famous for roles in the films \"Zulu\" and \"Alfie\", and his career lasted more than 70 years."
-     ],
-     [
-      "Kraljica Elizabeta II proglasila ga je vitezom 2000. godine, a glumu je napustio 2023.",
-      "Queen Elizabeth II knighted him in 2000, and he left acting in 2023."
-     ]
-    ],
-    [
-     [
-      "Pravo ime bilo mu je Maurice Joseph Micklewhite, a odrastao je u radničkoj porodici.",
-      "His real name was Maurice Joseph Micklewhite, and he grew up in a working-class family."
-     ],
-     [
-      "Britanski premijer Andy Burnham odao mu je počast u Donjem domu parlamenta.",
-      "British Prime Minister Andy Burnham paid tribute to him in the House of Commons."
-     ],
-     [
-      "Rekao je da je Caine bio velika britanska ikona koja je otvorila vrata glumcima iz radničke klase.",
-      "He said that Caine was a great British icon who opened the door for actors from the working class."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "počast",
-     "tribute"
-    ],
-    [
-     "bilbord",
-     "billboard"
-    ],
-    [
-     "preminuti",
-     "to die, pass away"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "karijera",
-     "career"
-    ],
-    [
-     "vitez",
-     "knight"
-    ],
-    [
-     "radnička klasa",
-     "working class"
-    ]
-   ]
-  },
-  {
-   "id": "261202232",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/konakovic-pisao-celnicima-eu-osce-a-i-ministrima-vanjskih-poslova-drzava-clanica-un-a-zbog-dvije-odluke-iz-nsrs/261202232",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202232.jpg",
-   "published": "2026-12-02T17:01:00+01:00",
-   "title": [
-    "Konaković pisao EU i UN-u zbog odluka skupštine RS-a",
-    "Konaković writes to the EU and UN over decisions of the RS assembly"
-   ],
-   "body": [
-    [
-     [
-      "Ministar vanjskih poslova BiH Elmedin Konaković poslao je pisma evropskim i svjetskim zvaničnicima.",
-      "BiH Foreign Minister Elmedin Konaković sent letters to European and world officials."
-     ],
-     [
-      "Pisma su dobili Antonio Costa, Ursula von der Leyen, Kaja Kallas, šef OSCE-a i ministri vanjskih poslova država UN-a.",
-      "The letters were received by Antonio Costa, Ursula von der Leyen, Kaja Kallas, the head of the OSCE and the foreign ministers of UN states."
-     ],
-     [
-      "Povod su dvije odluke koje je u srijedu donijela Narodna skupština Republike Srpske.",
-      "The reason is two decisions that the National Assembly of Republika Srpska made on Wednesday."
-     ]
-    ],
-    [
-     [
-      "Prva odluka traži da tri strana sudije Ustavnog suda BiH podnesu ostavke u roku od 30 dana.",
-      "The first decision demands that the three foreign judges of the Constitutional Court of BiH resign within 30 days."
-     ],
-     [
-      "Skupština je spomenula i mogućnost da se suspendira Aneks 4 Dejtonskog sporazuma, a Konaković podsjeća da je to Ustav BiH.",
-      "The assembly also mentioned the possibility of suspending Annex 4 of the Dayton Agreement, and Konaković points out that it is the Constitution of BiH."
-     ],
-     [
-      "Druga odluka treba zaštititi RTRS od naplate duga prema BHRT-u, koji je veći od 110 miliona KM.",
-      "The second decision is meant to protect RTRS from the collection of its debt to BHRT, which is over 110 million KM."
-     ],
-     [
-      "Konaković kaže da to ugrožava sudske presude i opstanak BHRT-a.",
-      "Konaković says this threatens court judgments and the survival of BHRT."
-     ]
-    ],
-    [
-     [
-      "U pismu navodi da iza ovih odluka stoji Milorad Dodik, koji je blizak Rusiji.",
-      "In the letter he states that Milorad Dodik, who is close to Russia, is behind these decisions."
-     ],
-     [
-      "Prema njegovim riječima, cilj je oslabiti državu i njene institucije.",
-      "According to him, the goal is to weaken the state and its institutions."
-     ],
-     [
-      "Konaković traži od partnera da jasno podrže suverenitet i ustavni poredak BiH.",
-      "Konaković asks partners to clearly support the sovereignty and constitutional order of BiH."
-     ],
-     [
-      "Pozvao je na snažan i jedinstven odgovor međunarodne zajednice.",
-      "He called for a strong and united response from the international community."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pismo",
-     "letter"
-    ],
-    [
-     "odluka",
-     "decision"
-    ],
-    [
-     "sudija",
-     "judge"
-    ],
-    [
-     "Ustavni sud",
-     "Constitutional Court"
-    ],
-    [
-     "dug",
-     "debt"
-    ],
-    [
-     "presuda",
-     "judgment, verdict"
-    ],
-    [
-     "suverenitet",
-     "sovereignty"
-    ],
-    [
-     "međunarodna zajednica",
-     "international community"
-    ]
-   ]
-  },
-  {
-   "id": "261202220",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/teleskop-gaia-pronasao-23-nove-crne-rupe-najbliza-650-svjetlosnih-godina-od-nas/261202220",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202220.jpg",
-   "published": "2026-12-02T16:07:00+01:00",
-   "title": [
-    "Teleskop Gaia otkrio 23 nove crne rupe u našoj galaksiji",
-    "The Gaia telescope discovers 23 new black holes in our galaxy"
-   ],
-   "body": [
-    [
-     [
-      "Evropska svemirska agencija ESA objavila je najveći dosadašnji skup podataka teleskopa Gaia.",
-      "The European Space Agency ESA has published the largest data set so far from the Gaia telescope."
-     ],
-     [
-      "U tim podacima astronomi su pronašli 23 nove crne rupe u Mliječnom putu.",
-      "In this data astronomers found 23 new black holes in the Milky Way."
-     ],
-     [
-      "Ukupno je Gaia do sada otkrila 26 takvih crnih rupa.",
-      "In total, Gaia has so far discovered 26 such black holes."
-     ]
-    ],
-    [
-     [
-      "Podaci sadrže oko 1,5 biliona mjerenja skoro dvije milijarde zvijezda, a arhiva ima više od 400 terabajta.",
-      "The data contains about 1.5 trillion measurements of almost two billion stars, and the archive is more than 400 terabytes."
-     ],
-     [
-      "Ove crne rupe su \"uspavane\", što znači da ne gutaju materiju oko sebe i ne šalju rendgensko zračenje.",
-      "These black holes are \"dormant\", which means they do not swallow matter around them and do not send out X-rays."
-     ],
-     [
-      "Zato ih naučnici pronalaze tako što prate kako se kreću zvijezde koje kruže oko njih.",
-      "That is why scientists find them by following how the stars that orbit them move."
-     ],
-     [
-      "Najveća ima oko 37 Sunčevih masa, a najbliža je udaljena oko 650 svjetlosnih godina od Zemlje.",
-      "The biggest has about 37 solar masses, and the closest is about 650 light years from Earth."
-     ]
-    ],
-    [
-     [
-      "Oko najbliže crne rupe kruži bijeli patuljak, a to je prvi pouzdan primjer takvog para.",
-      "A white dwarf orbits the closest black hole, and this is the first reliable example of such a pair."
-     ],
-     [
-      "Jedan od autora, Kareem El-Badry s Caltecha, rekao je da su pregledali samo najočitije primjere.",
-      "One of the authors, Kareem El-Badry of Caltech, said that they looked only at the most obvious examples."
-     ],
-     [
-      "Smatra da bi detaljnija pretraga mogla otkriti još crnih rupa.",
-      "He believes a more detailed search could reveal more black holes."
-     ],
-     [
-      "Podaci su od sada besplatno dostupni naučnicima širom svijeta.",
-      "The data is now freely available to scientists around the world."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "teleskop",
-     "telescope"
-    ],
-    [
-     "crna rupa",
-     "black hole"
-    ],
-    [
-     "zvijezda",
-     "star"
-    ],
-    [
-     "podaci",
-     "data"
-    ],
-    [
-     "mjerenje",
-     "measurement"
-    ],
-    [
-     "naučnik",
-     "scientist"
-    ],
-    [
-     "svjetlosna godina",
-     "light year"
-    ],
-    [
-     "otkriti",
-     "to discover"
-    ]
-   ]
-  },
-  {
-   "id": "261202162",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/nista-od-zaokreta-u-beogradu-prema-rusima-cupic-potvrdio-ruskom-ambasadoru-da-srbija-nece-uvesti-sankcije/261202162",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202162.jpg",
-   "published": "2026-12-02T13:38:00+01:00",
-   "title": [
-    "Čupić ruskom ambasadoru: Srbija neće uvesti sankcije Rusiji",
-    "Čupić to the Russian ambassador: Serbia will not impose sanctions on Russia"
-   ],
-   "body": [
-    [
-     [
-      "Aleksandar Čupić, predsjednik Narodne skupštine i vršilac dužnosti predsjednika Srbije, sastao se u Beogradu s ruskim ambasadorom.",
-      "Aleksandar Čupić, the speaker of the National Assembly and acting president of Serbia, met the Russian ambassador in Belgrade."
-     ],
-     [
-      "Rekao mu je da Srbija neće mijenjati politiku i da neće uvesti sankcije Rusiji.",
-      "He told him that Serbia will not change its policy and will not impose sanctions on Russia."
-     ],
-     [
-      "Obje strane su potvrdile da se ne očekuju promjene u snabdijevanju Srbije gasom.",
-      "Both sides confirmed that no changes are expected in Serbia's gas supply."
-     ]
-    ],
-    [
-     [
-      "Čupić je rekao da je unutrašnja politika sada prioritet za Srbiju.",
-      "Čupić said that domestic politics is now the priority for Serbia."
-     ],
-     [
-      "Dodao je da će vanjska politika ostati predvidljiva, posebno prema partnerima kao što je Rusija.",
-      "He added that foreign policy will remain predictable, especially towards partners such as Russia."
-     ],
-     [
-      "Ambasador Aleksandar Bocan-Harčenko mu je čestitao na izboru i predložio da se sljedeći sastanak zajedničkog komiteta održi u Moskvi.",
-      "Ambassador Aleksandar Bocan-Harčenko congratulated him on his election and proposed that the next meeting of the joint committee be held in Moscow."
-     ],
-     [
-      "Rekao je i da Rusija neće tražiti od Srbije korake koji nisu u njenom interesu.",
-      "He also said that Russia will not ask Serbia for steps that are not in its interest."
-     ]
-    ],
-    [
-     [
-      "Ambasador je najavio da će Rusija pratiti predsjedničke izbore u Srbiji.",
-      "The ambassador announced that Russia will monitor the presidential election in Serbia."
-     ],
-     [
-      "Čupić se istog dana sastao i s ambasadorom Kine Li Mingom.",
-      "On the same day, Čupić also met the Chinese ambassador Li Ming."
-     ],
-     [
-      "Rekao je da je Kina drugi najveći trgovinski partner Srbije, nakon Njemačke.",
-      "He said that China is Serbia's second largest trade partner, after Germany."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sankcija",
-     "sanction"
-    ],
-    [
-     "ambasador",
-     "ambassador"
-    ],
-    [
-     "politika",
-     "policy, politics"
-    ],
-    [
-     "gas",
-     "gas"
-    ],
-    [
-     "prioritet",
-     "priority"
-    ],
-    [
-     "predvidljiv",
-     "predictable"
-    ],
-    [
-     "izbori",
-     "election"
-    ],
-    [
-     "partner",
-     "partner"
-    ]
-   ]
-  },
-  {
-   "id": "261202154",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/radovan-viskovic-jedini-iz-snsd-a-nije-glasao-protiv-sds-ovca-darka-babalja/261202154",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202154.jpg",
-   "published": "2026-12-02T13:28:00+01:00",
-   "title": [
-    "Višković jedini iz SNSD-a nije glasao protiv Babalja",
-    "Višković the only SNSD member who did not vote against Babalj"
-   ],
-   "body": [
-    [
-     [
-      "Na konstituirajućoj sjednici Predstavničkog doma Parlamentarne skupštine BiH birano je novo rukovodstvo doma.",
-      "At the constituent session of the House of Representatives of the Parliamentary Assembly of BiH, the new leadership of the house was elected."
-     ],
-     [
-      "Kandidat SDS-a Darko Babalj nije dobio dovoljno glasova, iako ga je podržala većina zastupnika iz Federacije.",
-      "SDS candidate Darko Babalj did not get enough votes, although most representatives from the Federation supported him."
-     ],
-     [
-      "Radovan Višković, bivši premijer RS-a, bio je jedini od šest zastupnika SNSD-a koji nije glasao protiv njega.",
-      "Radovan Višković, a former prime minister of RS, was the only one of six SNSD representatives who did not vote against him."
-     ]
-    ],
-    [
-     [
-      "Na sjednici je bilo prisutno svih 42 zastupnika.",
-      "All 42 representatives were present at the session."
-     ],
-     [
-      "Babalj je dobio 17 glasova, 15 zastupnika je bilo protiv, a 10 je bilo suzdržano.",
-      "Babalj got 17 votes, 15 representatives were against, and 10 abstained."
-     ],
-     [
-      "Za izbor mu je trebalo najmanje 5 glasova iz RS-a, a dobio je samo 4.",
-      "He needed at least 5 votes from RS to be elected, but he got only 4."
-     ],
-     [
-      "Iz RS-a su bila suzdržana samo dvojica, Višković i Branislav Borenović.",
-      "Only two from RS abstained, Višković and Branislav Borenović."
-     ],
-     [
-      "Da je jedan od njih glasao za Babalja, on bi bio izabran.",
-      "If one of them had voted for Babalj, he would have been elected."
-     ]
-    ],
-    [
-     [
-      "Minutu kasnije u rukovodstvo je izabrana Sanja Vulić iz SNSD-a, sa 22 glasa.",
-      "A minute later, Sanja Vulić of SNSD was elected to the leadership with 22 votes."
-     ],
-     [
-      "Višković je glasao za nju, kao i svi zastupnici njegove stranke.",
-      "Višković voted for her, as did all the representatives of his party."
-     ],
-     [
-      "Opozicija iz RS-a oštro je kritikovala Borenovića, a on je rekao da nije želio birati stranu.",
-      "The opposition from RS sharply criticised Borenović, and he said that he did not want to choose a side."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sjednica",
-     "session"
-    ],
-    [
-     "zastupnik",
-     "representative, MP"
-    ],
-    [
-     "glas",
-     "vote"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "suzdržan",
-     "abstaining"
-    ],
-    [
-     "rukovodstvo",
-     "leadership"
-    ],
-    [
-     "stranka",
-     "party"
-    ],
-    [
-     "opozicija",
-     "opposition"
-    ]
-   ]
-  },
-  {
-   "id": "261202145",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/ljubimci/japanski-otok-na-kojem-je-macaka-27-puta-vise-nego-ljudi-od-2018-nije-roden-nijedan-macic/261202145",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202145.jpg",
-   "published": "2026-12-02T13:26:00+01:00",
-   "title": [
-    "Na japanskom otoku Aoshima mačke su brojnije od ljudi",
-    "On the Japanese island of Aoshima, cats outnumber people"
-   ],
-   "body": [
-    [
-     [
-      "Aoshima je mali japanski otok na kojem živi oko 80 mačaka i samo troje ljudi.",
-      "Aoshima is a small Japanese island where about 80 cats and only three people live."
-     ],
-     [
-      "To je najpoznatiji od 11 „mačjih otoka“ u Japanu.",
-      "It is the best known of the 11 \"cat islands\" in Japan."
-     ],
-     [
-      "Brodom se do njega s kopna stiže za oko 30 minuta.",
-      "It takes about 30 minutes to reach it by boat from the mainland."
-     ]
-    ],
-    [
-     [
-      "Nekada je na otoku živjelo skoro 900 ribara i njihovih porodica.",
-      "Once almost 900 fishermen and their families lived on the island."
-     ],
-     [
-      "Ribari su donijeli mačke da love miševe, koji su oštećivali mreže.",
-      "The fishermen brought cats to hunt mice, which were damaging the nets."
-     ],
-     [
-      "Kada je ribolov propao, ljudi su se odselili, a mnogi su ostavili mačke.",
-      "When fishing collapsed, people moved away, and many left their cats behind."
-     ],
-     [
-      "Od 2018. godine mačke se sterilišu, zato od tada nije rođen nijedan mačić.",
-      "Since 2018 the cats have been sterilised, so not a single kitten has been born since then."
-     ],
-     [
-      "Sve mačke su starije od 7 godina, a trećina ima bolesti.",
-      "All the cats are older than 7, and a third have illnesses."
-     ]
-    ],
-    [
-     [
-      "O mačkama brine Naoko Kamimoto, koja ih hrani dva puta dnevno i daje im lijekove.",
-      "Naoko Kamimoto takes care of the cats; she feeds them twice a day and gives them medicine."
-     ],
-     [
-      "Ljudi iz cijelog Japana šalju hranu, a posjetioci pomažu kada dođu na otok.",
-      "People from all over Japan send food, and visitors help when they come to the island."
-     ],
-     [
-      "Mještani misle da bi otok mogao ostati bez ljudi za 5 godina, a tada bi mačke dobile nove domove.",
-      "Locals think that the island could be left without people in 5 years, and then the cats would get new homes."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "otok",
-     "island"
-    ],
-    [
-     "mačka",
-     "cat"
-    ],
-    [
-     "mačić",
-     "kitten"
-    ],
-    [
-     "ribar",
-     "fisherman"
-    ],
-    [
-     "miš",
-     "mouse"
-    ],
-    [
-     "mreža",
-     "net"
-    ],
-    [
-     "hraniti",
-     "to feed"
-    ],
-    [
-     "mještanin",
-     "local resident"
-    ]
-   ]
-  },
-  {
-   "id": "261202129",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/historijski-zaokret-nakon-decenija-rata-alijev-porucio-azerbejdzan-i-armenija-vise-nisu-neprijatelji-sada-trguju/261202129",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202129.jpg",
-   "published": "2026-12-02T13:25:00+01:00",
-   "title": [
-    "Alijev: Azerbejdžan i Armenija više nisu neprijatelji",
-    "Aliyev: Azerbaijan and Armenia are no longer enemies"
-   ],
-   "body": [
-    [
-     [
-      "Predsjednik Azerbejdžana Ilham Alijev rekao je jučer u Bijeloj kući da njegova zemlja i Armenija sada trguju.",
-      "Azerbaijan's President Ilham Aliyev said yesterday at the White House that his country and Armenia now trade."
-     ],
-     [
-      "Rekao je Donaldu Trumpu da se dvije zemlje više ne vide kao neprijatelji i da na granici nema žrtava.",
-      "He told Donald Trump that the two countries no longer see each other as enemies and that there are no casualties on the border."
-     ],
-     [
-      "Nije rekao koliko je velika ta trgovina.",
-      "He did not say how big this trade is."
-     ]
-    ],
-    [
-     [
-      "Alijev je govorio i o putu TRIPP, koji nosi Trumpovo ime.",
-      "Aliyev also spoke about the TRIPP route, which bears Trump's name."
-     ],
-     [
-      "Na strani Azerbejdžana put je završen oko 80 posto.",
-      "On Azerbaijan's side, the route is about 80 percent finished."
-     ],
-     [
-      "Dio u Armeniji dug je 42 kilometra i mogao bi biti gotov za manje od godinu.",
-      "The part in Armenia is 42 kilometres long and could be finished in less than a year."
-     ],
-     [
-      "Alijev je rekao da su novi sporazumi sa SAD-om vrijedni više od milijardu dolara.",
-      "Aliyev said that the new agreements with the USA are worth more than a billion dollars."
-     ],
-     [
-      "Oni uključuju energiju, umjetnu inteligenciju i nuklearna istraživanja, a Azerbejdžan ponovo može kupovati američko oružje.",
-      "They include energy, artificial intelligence and nuclear research, and Azerbaijan can again buy American weapons."
-     ]
-    ],
-    [
-     [
-      "Prema riječima Alijeva, ti sporazumi ne bi bili mogući bez mira s Armenijom.",
-      "According to Aliyev, these agreements would not have been possible without peace with Armenia."
-     ],
-     [
-      "Trump je u augustu 2025. ugostio Alijeva i premijera Armenije Nikola Pašinjana, koji su tada potpisali deklaraciju o miru.",
-      "In August 2025, Trump hosted Aliyev and Armenia's Prime Minister Nikol Pashinyan, who then signed a declaration on peace."
-     ],
-     [
-      "Dvije zemlje su skoro 40 godina bile u sukobu zbog Nagorno-Karabaha.",
-      "The two countries were in conflict for almost 40 years over Nagorno-Karabakh."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "neprijatelj",
-     "enemy"
-    ],
-    [
-     "trgovati",
-     "to trade"
-    ],
-    [
-     "granica",
-     "border"
-    ],
-    [
-     "žrtva",
-     "victim, casualty"
-    ],
-    [
-     "sporazum",
-     "agreement"
-    ],
-    [
-     "oružje",
-     "weapons"
-    ],
-    [
-     "mir",
-     "peace"
-    ],
-    [
-     "sukob",
-     "conflict"
-    ]
-   ]
-  },
-  {
-   "id": "261202151",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/lepa-brena-nije-za-mene-prevara-kad-zavrsis-u-krevetu-s-nekim-drugim-vec-kad-neko-izda-svoju-porodicu/261202151",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202151.jpg",
-   "published": "2026-12-02T13:08:00+01:00",
-   "title": [
-    "Lepa Brena: Za mene je prevara kada neko izda porodicu",
-    "Lepa Brena: For me, cheating is when someone betrays their family"
-   ],
-   "body": [
-    [
-     [
-      "Pjevačica Lepa Brena govorila je u novom razgovoru o braku, karijeri i prevari.",
-      "Singer Lepa Brena talked in a new interview about marriage, career and cheating."
-     ],
-     [
-      "Ona je već decenijama u braku s bivšim teniserom Bobom Živojinovićem, a imaju dva sina.",
-      "She has been married for decades to former tennis player Boba Živojinović, and they have two sons."
-     ],
-     [
-      "Ranije je objasnila kako su sačuvali mir u porodici, iako oboje imaju zahtjevne karijere.",
-      "Earlier she explained how they kept peace in the family, although both have demanding careers."
-     ]
-    ],
-    [
-     [
-      "Brena smatra da je kompromis najvažniji za dobar brak.",
-      "Brena believes that compromise is the most important thing for a good marriage."
-     ],
-     [
-      "Rekla je da bez kompromisa ne može biti uspješan ni posao, a kamoli brak.",
-      "She said that without compromise not even a job can be successful, let alone a marriage."
-     ],
-     [
-      "Prema njenim riječima, porodica bez toga ne može funkcionisati.",
-      "According to her, a family cannot function without it."
-     ],
-     [
-      "Dodala je da je svaki par imao teške trenutke.",
-      "She added that every couple has had difficult moments."
-     ]
-    ],
-    [
-     [
-      "Pjevačica ima i svoje mišljenje o prevari.",
-      "The singer also has her own opinion about cheating."
-     ],
-     [
-      "Rekla je da za nju prevara nije kada neko završi u krevetu s drugom osobom.",
-      "She said that for her cheating is not when someone ends up in bed with another person."
-     ],
-     [
-      "Prava prevara je, kako kaže, kada neko izda svoju porodicu.",
-      "Real cheating, as she says, is when someone betrays their family."
-     ],
-     [
-      "Smatra i da niko ne može biti uspješan u poslu bez stabilnog privatnog života.",
-      "She also believes that no one can be successful at work without a stable private life."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevačica",
-     "singer (female)"
-    ],
-    [
-     "brak",
-     "marriage"
-    ],
-    [
-     "prevara",
-     "cheating, infidelity"
-    ],
-    [
-     "izdati",
-     "to betray"
-    ],
-    [
-     "porodica",
-     "family"
-    ],
-    [
-     "kompromis",
-     "compromise"
-    ],
-    [
-     "uspješan",
-     "successful"
-    ],
-    [
-     "stabilan",
-     "stable"
-    ]
-   ]
-  },
-  {
-   "id": "261202143",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/zvonku-veselinovicu-na-aerodromu-u-sarajevu-pronadeni-noz-i-metak-nakon-sto-je-odletio-proglasen-prijetnjom-za-bih/261202143",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202143.jpg",
-   "published": "2026-12-02T12:43:00+01:00",
-   "title": [
-    "Veselinoviću na aerodromu u Sarajevu pronađeni nož i metak",
-    "A knife and a bullet found on Veselinović at Sarajevo airport"
-   ],
-   "body": [
-    [
-     [
-      "Srbijanski biznismen Zvonko Veselinović zadržan je 11. novembra na aerodromu u Sarajevu, prije leta za Tursku.",
-      "Serbian businessman Zvonko Veselinović was held on 11 November at Sarajevo airport, before a flight to Turkey."
-     ],
-     [
-      "U njegovom prtljagu pronađeni su nož, metak i dijelovi lovačke opreme.",
-      "A knife, a bullet and parts of hunting equipment were found in his luggage."
-     ],
-     [
-      "Ispitali su ga službenici OSA-e, a zatim je pušten i odletio je u Istanbul.",
-      "OSA officers questioned him, and then he was released and flew to Istanbul."
-     ]
-    ],
-    [
-     [
-      "Dva dana kasnije OSA ga je proglasila prijetnjom za sigurnost BiH i zabranila mu ulazak u zemlju.",
-      "Two days later, OSA declared him a threat to the security of BiH and banned him from entering the country."
-     ],
-     [
-      "Ista zabrana važi i za njegovog brata Žarka i za Milana Radoičića.",
-      "The same ban applies to his brother Žarko and to Milan Radoičić."
-     ],
-     [
-      "Oni su porijeklom s Kosova i smatraju se bliskim vlasti Aleksandra Vučića.",
-      "They are originally from Kosovo and are considered close to Aleksandar Vučić's government."
-     ],
-     [
-      "Aerodrom nije želio potvrditi detalje, a Granična policija nije odgovorila na pitanja više od 10 dana.",
-      "The airport did not want to confirm the details, and the Border Police did not answer questions for more than 10 days."
-     ]
-    ],
-    [
-     [
-      "Portal Capital piše da je Veselinović povezan s firmom Drvo-Eksport iz Teslića.",
-      "The Capital portal writes that Veselinović is connected to the company Drvo-Eksport from Teslić."
-     ],
-     [
-      "Ta firma od novembra isporučuje ugalj termoelektrani Ugljevik.",
-      "Since November, this company has been delivering coal to the Ugljevik power plant."
-     ],
-     [
-      "Direktor termoelektrane upozorio je vladu RS-a da je ugalj toliko loš da bi mogao izazvati kvar.",
-      "The director of the power plant warned the RS government that the coal is so bad that it could cause a breakdown."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "aerodrom",
-     "airport"
-    ],
-    [
-     "nož",
-     "knife"
-    ],
-    [
-     "metak",
-     "bullet"
-    ],
-    [
-     "prtljag",
-     "luggage"
-    ],
-    [
-     "prijetnja",
-     "threat"
-    ],
-    [
-     "zabrana",
-     "ban"
-    ],
-    [
-     "ugalj",
-     "coal"
-    ],
-    [
-     "termoelektrana",
-     "thermal power plant"
     ]
    ]
   }
