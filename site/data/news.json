@@ -1,17 +1,802 @@
 {
- "updated": "2026-12-04T07:50:00+01:00",
+ "updated": "2026-12-04T13:50:00+01:00",
  "front": [
-  "261204002",
-  "261204006",
-  "261204007",
+  "261204124",
+  "261204133",
+  "261204135",
+  "261204017",
+  "261204131",
+  "261204119",
   "261204010",
-  "261204001",
-  "261204020",
-  "261203306",
+  "261204136",
   "261204019",
-  "261203297"
+  "261204060"
  ],
  "articles": [
+  {
+   "id": "261204135",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/ovo-su-teme-o-kojima-ce-se-raspravljati-na-vanrednom-kongresu-sdp-a-obratit-ce-se-i-denis-becirovic/261204135",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204135.jpg",
+   "published": "2026-12-04T13:31:00+01:00",
+   "title": [
+    "SDP u nedjelju održava vanredni kongres, govori i Bećirović",
+    "SDP holds an extraordinary congress on Sunday, Bećirović will also speak"
+   ],
+   "body": [
+    [
+     [
+      "SDP će u nedjelju, 6. decembra, održati vanredni kongres na Ilidži.",
+      "SDP will hold an extraordinary congress in Ilidža on Sunday, 6 December."
+     ],
+     [
+      "Kongres će biti u hotelu Hills, a na njemu će govoriti i Denis Bećirović.",
+      "The congress will be at the Hills hotel, and Denis Bećirović will also speak there."
+     ],
+     [
+      "Bećirović je član Predsjedništva BiH i član ove stranke.",
+      "Bećirović is a member of the Presidency of BiH and a member of this party."
+     ]
+    ],
+    [
+     [
+      "Njegov govor će biti o položaju BiH u današnjoj svjetskoj politici.",
+      "His speech will be about the position of BiH in today's world politics."
+     ],
+     [
+      "Druga važna tema je analiza rezultata ovogodišnjih općih izbora.",
+      "Another important topic is the analysis of the results of this year's general elections."
+     ],
+     [
+      "Stranka će razgovarati i o smjernicama za svoj budući rad.",
+      "The party will also discuss guidelines for its future work."
+     ],
+     [
+      "Smjernice su glavni planovi i pravila koja će stranka pratiti.",
+      "Guidelines are the main plans and rules that the party will follow."
+     ]
+    ],
+    [
+     [
+      "Na kongresu se očekuje odluka da li će SDP ući u vlast ako dobije priliku.",
+      "A decision is expected at the congress on whether SDP will enter government if it gets the chance."
+     ],
+     [
+      "Druga mogućnost je da stranka ostane u opoziciji.",
+      "The other option is for the party to stay in opposition."
+     ],
+     [
+      "Bećirović nije došao na kongrese stranke 2023. i 2025. godine.",
+      "Bećirović did not come to the party's congresses in 2023 and 2025."
+     ],
+     [
+      "Tada njegovi odnosi sa vodstvom stranke nisu bili dobri.",
+      "At that time his relations with the party leadership were not good."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kongres",
+     "congress"
+    ],
+    [
+     "vanredni",
+     "extraordinary"
+    ],
+    [
+     "stranka",
+     "political party"
+    ],
+    [
+     "izbori",
+     "elections"
+    ],
+    [
+     "rezultat",
+     "result"
+    ],
+    [
+     "vlast",
+     "government, power"
+    ],
+    [
+     "opozicija",
+     "opposition"
+    ],
+    [
+     "vodstvo",
+     "leadership"
+    ]
+   ]
+  },
+  {
+   "id": "261204136",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/nubbih-pokrece-platformu-za-bh-knjizevnost-na-stranim-jezicima/261204136",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204136.jpg",
+   "published": "2026-12-04T13:28:00+01:00",
+   "title": [
+    "Nova platforma za bh. knjige na stranim jezicima",
+    "A new platform for Bosnian books in foreign languages"
+   ],
+   "body": [
+    [
+     [
+      "Nacionalna i univerzitetska biblioteka BiH pokreće novu digitalnu biblioteku Borderless BH.",
+      "The National and University Library of BiH is launching a new digital library, Borderless BH."
+     ],
+     [
+      "Na njoj će biti djela autora iz BiH i dijaspore koja su napisana na stranim jezicima.",
+      "It will hold works by authors from BiH and the diaspora that are written in foreign languages."
+     ],
+     [
+      "Projekat podržava federalno ministarstvo za raseljene osobe i izbjeglice.",
+      "The project is supported by the federal ministry for displaced persons and refugees."
+     ]
+    ],
+    [
+     [
+      "Sve više pisaca iz BiH danas piše na engleskom, njemačkom, francuskom i drugim jezicima.",
+      "More and more writers from BiH today write in English, German, French and other languages."
+     ],
+     [
+      "Biblioteka kaže da je ovo prvi način da se takva djela čuvaju i trajno objave.",
+      "The library says this is the first way for such works to be preserved and permanently published."
+     ],
+     [
+      "Autori mogu slati svoja djela stalno, preko javnog poziva.",
+      "Authors can send their works at any time, through a public call."
+     ],
+     [
+      "Prihvaćena djela bit će objavljena digitalno i uvijek dostupna čitaocima.",
+      "Accepted works will be published digitally and always available to readers."
+     ]
+    ],
+    [
+     [
+      "Prema biblioteci, cilj je da bh. književnost ne ostane nevidljiva zbog jezika ili tržišta.",
+      "According to the library, the goal is that Bosnian literature does not stay invisible because of language or the market."
+     ],
+     [
+      "Platforma bi trebala pomoći da bh. autori budu poznatiji u svijetu.",
+      "The platform should help Bosnian authors become better known in the world."
+     ],
+     [
+      "Želi i povezati kulturu u zemlji s kulturom dijaspore.",
+      "It also wants to connect culture in the country with the culture of the diaspora."
+     ],
+     [
+      "Sve informacije o pozivu nalaze se na web stranici biblioteke.",
+      "All information about the call can be found on the library's website."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "biblioteka",
+     "library"
+    ],
+    [
+     "književnost",
+     "literature"
+    ],
+    [
+     "djelo",
+     "work (of art)"
+    ],
+    [
+     "pisac",
+     "writer"
+    ],
+    [
+     "dijaspora",
+     "diaspora"
+    ],
+    [
+     "strani jezik",
+     "foreign language"
+    ],
+    [
+     "javni poziv",
+     "public call"
+    ],
+    [
+     "dostupan",
+     "available"
+    ]
+   ]
+  },
+  {
+   "id": "261204131",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/muskarac-preskocio-ogradu-i-nasrnuo-na-chrisa-hemswortha-na-premijeri-filma/261204131",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204131.jpg",
+   "published": "2026-12-04T13:26:00+01:00",
+   "title": [
+    "Muškarac na premijeri filma potrčao prema Chrisu Hemsworthu",
+    "A man ran towards Chris Hemsworth at a film premiere"
+   ],
+   "body": [
+    [
+     [
+      "Australski glumac Chris Hemsworth u petak je doživio neugodan trenutak na premijeri filma.",
+      "Australian actor Chris Hemsworth had an unpleasant moment at a film premiere on Friday."
+     ],
+     [
+      "Događaj za novi film Avengers: Doomsday održan je na Gold Coastu u Australiji.",
+      "The event for the new film Avengers: Doomsday was held on the Gold Coast in Australia."
+     ],
+     [
+      "Dok je pozdravljao fanove ispred kina, jedan muškarac je preskočio ogradu i potrčao prema njemu.",
+      "While he was greeting fans in front of the cinema, a man jumped over the fence and ran towards him."
+     ]
+    ],
+    [
+     [
+      "Obezbjeđenje ga je zaustavilo prije nego što je stigao do glumca.",
+      "Security stopped him before he reached the actor."
+     ],
+     [
+      "Čuvari su ga oborili na zemlju i odmah odveli sa događaja.",
+      "The guards knocked him to the ground and immediately took him away from the event."
+     ],
+     [
+      "Sve su snimile kamere, jer je Hemsworth tada davao intervjue novinarima.",
+      "Cameras recorded everything, because Hemsworth was giving interviews to journalists at the time."
+     ],
+     [
+      "Voditeljica koja je razgovarala s njim rekla je da je glumac bio pomalo uznemiren.",
+      "The presenter who was talking with him said that the actor was a little upset."
+     ]
+    ],
+    [
+     [
+      "Hemsworth je kasnije rekao da se sve desilo jako brzo.",
+      "Hemsworth later said that everything happened very fast."
+     ],
+     [
+      "Dodao je da je prvo mislio da ga muškarac želi zagrliti.",
+      "He added that he first thought the man wanted to hug him."
+     ],
+     [
+      "U novom Marvelovom filmu on ponovo igra Thora.",
+      "In the new Marvel film he plays Thor again."
+     ],
+     [
+      "Film dolazi u australska kina 17. decembra.",
+      "The film comes to Australian cinemas on 17 December."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "premijera",
+     "premiere"
+    ],
+    [
+     "ograda",
+     "fence, barrier"
+    ],
+    [
+     "preskočiti",
+     "to jump over"
+    ],
+    [
+     "obezbjeđenje",
+     "security"
+    ],
+    [
+     "uznemiren",
+     "upset"
+    ],
+    [
+     "zagrliti",
+     "to hug"
+    ],
+    [
+     "kino",
+     "cinema"
+    ]
+   ]
+  },
+  {
+   "id": "261204133",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/andrej-plenkovic-nakon-tri-sata-kasnjenja-stigao-u-sarajevo-docekala-ga-borjana-kristo/261204133",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204133.jpg",
+   "published": "2026-12-04T13:18:00+01:00",
+   "title": [
+    "Plenković zbog magle stigao u Sarajevo tri sata kasnije",
+    "Plenković arrived in Sarajevo three hours late because of fog"
+   ],
+   "body": [
+    [
+     [
+      "Hrvatski premijer Andrej Plenković danas je stigao u Sarajevo sa zakašnjenjem od oko 3 sata.",
+      "Croatian Prime Minister Andrej Plenković arrived in Sarajevo today about 3 hours late."
+     ],
+     [
+      "Njegov avion ujutro nije mogao poletjeti iz Zagreba zbog guste magle.",
+      "His plane could not take off from Zagreb in the morning because of thick fog."
+     ],
+     [
+      "Dočekala ga je Borjana Krišto, predsjedavajuća Vijeća ministara BiH.",
+      "He was welcomed by Borjana Krišto, Chair of the Council of Ministers of BiH."
+     ],
+     [
+      "Nakon fotografisanja ispred zastava BiH, Hrvatske i EU otišli su na sastanak.",
+      "After taking photos in front of the flags of BiH, Croatia and the EU, they went to a meeting."
+     ]
+    ],
+    [
+     [
+      "U delegaciji je i ministar vanjskih poslova Gordan Grlić Radman.",
+      "Foreign Minister Gordan Grlić Radman is also in the delegation."
+     ],
+     [
+      "Sa Plenkovićem su došli i muftija Aziz Hasanović i nekoliko hrvatskih zastupnika.",
+      "Mufti Aziz Hasanović and several Croatian MPs also came with Plenković."
+     ],
+     [
+      "Plenković će se danas sastati sa članovima Predsjedništva BiH i novim zastupnicima.",
+      "Plenković will meet members of the Presidency of BiH and the new MPs today."
+     ],
+     [
+      "Prema agenciji Hina, to je njegov prvi sastanak sa Predsjedništvom nakon skoro 10 godina.",
+      "According to the Hina agency, this is his first meeting with the Presidency in almost 10 years."
+     ]
+    ],
+    [
+     [
+      "U programu posjete je i sastanak sa reisul-ulemom Nedžadom ef. Grabusom.",
+      "The programme of the visit also includes a meeting with Reis-ul-ulema Nedžad ef. Grabus."
+     ],
+     [
+      "Posjeta će se završiti svečanošću u obnovljenoj crkvi Svetog Ćirila i Metodija.",
+      "The visit will end with a ceremony in the renovated Church of St. Cyril and Methodius."
+     ],
+     [
+      "Plenković bi tamo trebao održati govor.",
+      "Plenković is due to give a speech there."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "magla",
+     "fog"
+    ],
+    [
+     "kašnjenje",
+     "delay"
+    ],
+    [
+     "poletjeti",
+     "to take off"
+    ],
+    [
+     "dočekati",
+     "to welcome, meet"
+    ],
+    [
+     "zastava",
+     "flag"
+    ],
+    [
+     "posjeta",
+     "visit"
+    ],
+    [
+     "crkva",
+     "church"
+    ]
+   ]
+  },
+  {
+   "id": "261204119",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/alajbegovic-se-nakon-tri-utakmice-vraca-u-prvi-sastav-juventusa-evo-kada-i-gdje-gledati-vazan-duel-serije-a/261204119",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204119.jpg",
+   "published": "2026-12-04T12:55:00+01:00",
+   "title": [
+    "Alajbegović se vraća u prvi sastav Juventusa",
+    "Alajbegović returns to Juventus's starting line-up"
+   ],
+   "body": [
+    [
+     [
+      "Kerim Alajbegović bi u nedjelju trebao početi utakmicu za Juventus protiv Udinesea.",
+      "Kerim Alajbegović should start the match for Juventus against Udinese on Sunday."
+     ],
+     [
+      "To bi bio njegov prvi start nakon tri utakmice, jer se oporavljao od povrede.",
+      "That would be his first start after three matches, because he was recovering from an injury."
+     ],
+     [
+      "Tako piše italijanski portal Juve Oggi.",
+      "That is what the Italian portal Juve Oggi writes."
+     ]
+    ],
+    [
+     [
+      "Trener Luciano Spalletti planira ga staviti na lijevo krilo.",
+      "Coach Luciano Spalletti plans to put him on the left wing."
+     ],
+     [
+      "On će zamijeniti Randala Kolo Muanija, koji ne može igrati zbog crvenog kartona.",
+      "He will replace Randal Kolo Muani, who cannot play because of a red card."
+     ],
+     [
+      "Kolo Muani je karton dobio već u 5. minuti protiv Coma, a klub ga je kaznio sa 100.000 eura.",
+      "Kolo Muani got the card already in the 5th minute against Como, and the club fined him 100,000 euros."
+     ],
+     [
+      "Utakmica 14. kola Serije A igra se u Torinu u nedjelju u 18:00.",
+      "The Serie A round 14 match is played in Turin on Sunday at 18:00."
+     ]
+    ],
+    [
+     [
+      "Alajbegović je posljednji put počeo utakmicu protiv Venezije, ali je na poluvremenu izašao zbog problema s nogom.",
+      "Alajbegović last started a match against Venezia, but he went off at half-time because of a leg problem."
+     ],
+     [
+      "Protiv Coma je ušao u 70. minuti, a Juventus je izgubio 3:0.",
+      "Against Como he came on in the 70th minute, and Juventus lost 3-0."
+     ],
+     [
+      "U srijedu je igrao i u Kupu Italije, gdje je Juventus pobijedio Sassuolo 2:1.",
+      "On Wednesday he also played in the Italian Cup, where Juventus beat Sassuolo 2-1."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sastav",
+     "line-up"
+    ],
+    [
+     "utakmica",
+     "match"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "oporavljati se",
+     "to recover"
+    ],
+    [
+     "trener",
+     "coach"
+    ],
+    [
+     "krilo",
+     "wing"
+    ],
+    [
+     "crveni karton",
+     "red card"
+    ],
+    [
+     "kazniti",
+     "to fine, punish"
+    ]
+   ]
+  },
+  {
+   "id": "261204017",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/merkel-upozorava-evropu-rusija-ne-nestaje-pregovore-s-putinom-ne-smijemo-prepustiti-samo-amerikancima/261204017",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204017.jpg",
+   "published": "2026-12-04T12:51:00+01:00",
+   "title": [
+    "Merkel: Evropa mora i sama pregovarati s Rusijom",
+    "Merkel: Europe must also negotiate with Russia itself"
+   ],
+   "body": [
+    [
+     [
+      "Bivša njemačka kancelarka Angela Merkel rekla je da Evropa treba imati veću ulogu u pregovorima o Ukrajini.",
+      "Former German Chancellor Angela Merkel said that Europe should have a bigger role in the negotiations on Ukraine."
+     ],
+     [
+      "Govorila je u srijedu navečer u jednom pozorištu u Berlinu.",
+      "She spoke on Wednesday evening at a theatre in Berlin."
+     ],
+     [
+      "Razgovor je organizovao njemački list Tagesspiegel.",
+      "The conversation was organised by the German newspaper Tagesspiegel."
+     ]
+    ],
+    [
+     [
+      "Merkel je rekla da je uvijek bila protiv toga da pregovore vode samo Amerikanci.",
+      "Merkel said that she was always against only the Americans leading the negotiations."
+     ],
+     [
+      "Smatra da nije dobro što sa Putinom razgovaraju samo američki pregovarači Kushner i Witkoff.",
+      "She thinks it is not good that only the American negotiators Kushner and Witkoff talk with Putin."
+     ],
+     [
+      "Prema njenim riječima, Rusija je susjed Evrope i neće nestati, zato Evropa treba zajednički stav.",
+      "In her words, Russia is Europe's neighbour and will not disappear, so Europe needs a common position."
+     ],
+     [
+      "Dodala je da su naoružanje i odvraćanje potrebni, ali da ratovi rijetko završe bez diplomatije.",
+      "She added that armament and deterrence are necessary, but that wars rarely end without diplomacy."
+     ]
+    ],
+    [
+     [
+      "Pozdravila je nedavni sastanak njemačkog i ruskog ministra vanjskih poslova.",
+      "She welcomed the recent meeting of the German and Russian foreign ministers."
+     ],
+     [
+      "Rekla je i da ne želi putovati u Ukrajinu, jer to ne bi ništa pomoglo.",
+      "She also said she does not want to travel to Ukraine, because it would not help at all."
+     ],
+     [
+      "Ranije ove godine spominjala se kao moguća evropska pregovaračica s Rusijom.",
+      "Earlier this year she was mentioned as a possible European negotiator with Russia."
+     ],
+     [
+      "Ona je tada odbila tu ideju.",
+      "She rejected that idea at the time."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kancelarka",
+     "chancellor (female)"
+    ],
+    [
+     "pregovori",
+     "negotiations"
+    ],
+    [
+     "pregovarač",
+     "negotiator"
+    ],
+    [
+     "susjed",
+     "neighbour"
+    ],
+    [
+     "nestati",
+     "to disappear"
+    ],
+    [
+     "stav",
+     "position, stance"
+    ],
+    [
+     "rat",
+     "war"
+    ],
+    [
+     "odbiti",
+     "to reject"
+    ]
+   ]
+  },
+  {
+   "id": "261204124",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/iranski-hakeri-izveli-jedan-od-najvecih-napada-na-sad-ukradeno-130-gigabjata-vaznih-podataka/261204124",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204124.jpg",
+   "published": "2026-12-04T12:33:00+01:00",
+   "title": [
+    "Iranski hakeri ukrali podatke iz američkih zatvora",
+    "Iranian hackers stole data from American prisons"
+   ],
+   "body": [
+    [
+     [
+      "Hakerska grupa Handala ukrala je podatke o zatvorenicima u nekoliko američkih saveznih država.",
+      "The hacker group Handala stole data about prisoners in several US states."
+     ],
+     [
+      "Američka vlada povezuje ovu grupu sa iranskim ministarstvom obavještajnih poslova.",
+      "The US government links this group to the Iranian intelligence ministry."
+     ],
+     [
+      "Hakeri su preko tableta za zatvorenike slali i prijetnje bombom u zatvore.",
+      "Through tablets for prisoners, the hackers also sent bomb threats to prisons."
+     ],
+     [
+      "O napadu je pisala agencija Reuters, koja je pregledala ukradene podatke.",
+      "The agency Reuters, which reviewed the stolen data, wrote about the attack."
+     ]
+    ],
+    [
+     [
+      "Grupa je kao dokaz poslala oko 130 gigabajta podataka i rekla da ima još.",
+      "As proof, the group sent about 130 gigabytes of data and said it has more."
+     ],
+     [
+      "Među podacima su fotografije, skoro 1.000 poruka zatvorenika i oko 1.300 audio i video snimaka.",
+      "Among the data are photos, almost 1,000 prisoners' messages and about 1,300 audio and video recordings."
+     ],
+     [
+      "Tu je i spisak od 1.644 potjernice sa imenima i adresama ljudi.",
+      "There is also a list of 1,644 arrest warrants with people's names and addresses."
+     ],
+     [
+      "Službenici u Teksasu, Iowi i Oklahomi potvrdili su da su prijetnje stigle u tri zatvora.",
+      "Officials in Texas, Iowa and Oklahoma confirmed that the threats reached three prisons."
+     ]
+    ],
+    [
+     [
+      "Prema lokalnim šerifima, slučaj sada istražuje FBI, ali FBI nije želio dati komentar.",
+      "According to local sheriffs, the FBI is now investigating the case, but the FBI did not want to comment."
+     ],
+     [
+      "Hakeri su rekli da žele pokazati da je američka sigurnost samo iluzija.",
+      "The hackers said they want to show that American security is only an illusion."
+     ],
+     [
+      "Ista grupa je u martu napala jednu američku kompaniju za medicinsku opremu.",
+      "The same group attacked an American medical equipment company in March."
+     ],
+     [
+      "Napad se desio u vrijeme kada su odnosi SAD-a i Irana veoma napeti.",
+      "The attack happened at a time when relations between the US and Iran are very tense."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "haker",
+     "hacker"
+    ],
+    [
+     "zatvorenik",
+     "prisoner"
+    ],
+    [
+     "podatak",
+     "piece of data"
+    ],
+    [
+     "prijetnja",
+     "threat"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "potjernica",
+     "arrest warrant"
+    ],
+    [
+     "istraživati",
+     "to investigate"
+    ],
+    [
+     "sigurnost",
+     "security"
+    ]
+   ]
+  },
+  {
+   "id": "261204060",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/objavljen-digitalni-bosansko-njemacki-rjecnik-uraden-uz-pomoc-ai/261204060",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261204060.jpg",
+   "published": "2026-12-04T09:30:00+01:00",
+   "title": [
+    "Novi bosansko-njemački rječnik napravljen uz pomoć AI",
+    "A new Bosnian-German dictionary made with the help of AI"
+   ],
+   "body": [
+    [
+     [
+      "Profesor Vedad Smailagić objavio je digitalni bosansko-njemački rječnik.",
+      "Professor Vedad Smailagić has published a digital Bosnian-German dictionary."
+     ],
+     [
+      "Najveći dio posla uradila je umjetna inteligencija, prema njegovim uputama.",
+      "Most of the work was done by artificial intelligence, according to his instructions."
+     ],
+     [
+      "Rječnik je besplatno dostupan na internetu.",
+      "The dictionary is available for free on the internet."
+     ]
+    ],
+    [
+     [
+      "Rječnik ima 67.769 riječi, 108.876 značenja i 161.482 primjera.",
+      "The dictionary has 67,769 words, 108,876 meanings and 161,482 examples."
+     ],
+     [
+      "Smailagić kaže da je AI sam uradio oko 95 posto posla.",
+      "Smailagić says that the AI did about 95 percent of the work on its own."
+     ],
+     [
+      "Cijeli proces trajao je oko 3 mjeseca, a on je lično radio najviše 2 dana.",
+      "The whole process took about 3 months, and he personally worked at most 2 days."
+     ],
+     [
+      "Korisnici mogu predlagati nove riječi, a njihova imena stoje uz prihvaćene prijedloge.",
+      "Users can suggest new words, and their names appear next to accepted suggestions."
+     ]
+    ],
+    [
+     [
+      "Smailagić kaže da mašinsko prevođenje daje gotov prijevod, a rječnik objašnjava zašto je neka riječ prava.",
+      "Smailagić says that machine translation gives a finished translation, while a dictionary explains why a word is the right one."
+     ],
+     [
+      "Sljedeći projekat mu je veliki rječnik bosanskog jezika sa novim i stranim riječima.",
+      "His next project is a big dictionary of the Bosnian language with new and foreign words."
+     ],
+     [
+      "Planira i bosansko-engleski rječnik, za koji bi mu trebalo oko 10 dana.",
+      "He also plans a Bosnian-English dictionary, for which he would need about 10 days."
+     ],
+     [
+      "Smatra da BiH treba više stručnjaka koji znaju koristiti umjetnu inteligenciju.",
+      "He believes BiH needs more experts who know how to use artificial intelligence."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "rječnik",
+     "dictionary"
+    ],
+    [
+     "umjetna inteligencija",
+     "artificial intelligence"
+    ],
+    [
+     "značenje",
+     "meaning"
+    ],
+    [
+     "primjer",
+     "example"
+    ],
+    [
+     "uputa",
+     "instruction"
+    ],
+    [
+     "prijedlog",
+     "suggestion"
+    ],
+    [
+     "prijevod",
+     "translation"
+    ],
+    [
+     "stručnjak",
+     "expert"
+    ]
+   ]
+  },
   {
    "id": "261204019",
    "source": "Klix.ba",
@@ -4933,762 +5718,6 @@
     [
      "termoelektrana",
      "thermal power plant"
-    ]
-   ]
-  },
-  {
-   "id": "261202140",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/kultura/otvorena-instalacija-its-coming-soon-ispred-austrijske-ambasade-upucuje-na-dogadaje-koje-svijet-prolazi/261202140",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202140.jpg",
-   "published": "2026-12-02T12:33:00+01:00",
-   "title": [
-    "Ukrajinske umjetnice postavile instalaciju na Austrijsku ambasadu",
-    "Ukrainian artists put up an installation on the Austrian Embassy"
-   ],
-   "body": [
-    [
-     [
-      "Ispred Austrijske ambasade u Sarajevu otvorena je umjetnička instalacija „It's Coming Soon“.",
-      "The art installation \"It's Coming Soon\" has been opened in front of the Austrian Embassy in Sarajevo."
-     ],
-     [
-      "Djelo su napravile Anna Khodkova i Kristina Yarosh iz ukrajinskog kolektiva Etching Room 1.",
-      "The work was made by Anna Khodkova and Kristina Yarosh from the Ukrainian collective Etching Room 1."
-     ],
-     [
-      "Velika slika postavljena je na skele, jer se fasada zgrade upravo renovira.",
-      "The large picture has been put on the scaffolding, because the building's facade is being renovated."
-     ]
-    ],
-    [
-     [
-      "Glavni lik je vila s naočalama, koja možda ne vidi jasno šta se dešava.",
-      "The main character is a fairy with glasses, who may not see clearly what is happening."
-     ],
-     [
-      "Ipak, ona pokušava spasiti situaciju koliko može.",
-      "Still, she tries to save the situation as much as she can."
-     ],
-     [
-      "Umjetnice kažu da se cijelo društvo danas tako osjeća.",
-      "The artists say that the whole of society feels this way today."
-     ],
-     [
-      "Naziv znači da se čeka kraj radova, ali govori i o nepredvidivim događajima u svijetu.",
-      "The title means that the end of the works is awaited, but it also speaks about unpredictable events in the world."
-     ]
-    ],
-    [
-     [
-      "Na otvaranju je govorio austrijski ambasador Georg Diwald.",
-      "Austrian Ambassador Georg Diwald spoke at the opening."
-     ],
-     [
-      "Rekao je da djelo na igriv način govori o ratu i miru i da je Evropa solidarna s Ukrajinom.",
-      "He said that the work speaks about war and peace in a playful way and that Europe stands in solidarity with Ukraine."
-     ],
-     [
-      "Kolektiv je osnovan u Kijevu 2016. godine, a danas radi u Berlinu.",
-      "The collective was founded in Kyiv in 2016, and today it works in Berlin."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "instalacija",
-     "installation"
-    ],
-    [
-     "ambasada",
-     "embassy"
-    ],
-    [
-     "umjetnica",
-     "artist (female)"
-    ],
-    [
-     "djelo",
-     "work (of art)"
-    ],
-    [
-     "vila",
-     "fairy"
-    ],
-    [
-     "naočale",
-     "glasses"
-    ],
-    [
-     "društvo",
-     "society"
-    ],
-    [
-     "rat",
-     "war"
-    ]
-   ]
-  },
-  {
-   "id": "261202119",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/iran-uputio-protest-bih-zbog-diplomata-porucuju-da-trece-strane-lazima-ne-smiju-narusiti-dugogodisnje-prijateljstvo/261202119",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202119.jpg",
-   "published": "2026-12-02T11:45:00+01:00",
-   "title": [
-    "Iran uputio protest BiH zbog protjerivanja diplomata",
-    "Iran sends a protest to BiH over the expulsion of diplomats"
-   ],
-   "body": [
-    [
-     [
-      "Ministarstvo vanjskih poslova Irana pozvalo je na razgovor ambasadora BiH u Teheranu Nijaza Čardakliju.",
-      "Iran's Ministry of Foreign Affairs called BiH's ambassador in Tehran, Nijaz Čardaklija, in for talks."
-     ],
-     [
-      "Iran je uputio oštar protest jer je BiH četiri iranska diplomata proglasila nepoželjnim.",
-      "Iran sent a sharp protest because BiH declared four Iranian diplomats unwelcome."
-     ],
-     [
-      "To je objavila iranska novinska agencija Mehr.",
-      "The Iranian news agency Mehr reported this."
-     ]
-    ],
-    [
-     [
-      "Iranski diplomata Mehdi Akučekijan rekao je da su optužbe bez osnova.",
-      "Iranian diplomat Mehdi Akučekijan said that the accusations are groundless."
-     ],
-     [
-      "Prema njegovim riječima, vlasti BiH ne bi trebale donositi odluke na osnovu laži koje šire treće strane.",
-      "According to him, the authorities of BiH should not make decisions based on lies spread by third parties."
-     ],
-     [
-      "Dodao je da Iran zadržava pravo da odgovori istim mjerama.",
-      "He added that Iran reserves the right to respond with the same measures."
-     ],
-     [
-      "Čardaklija je rekao da će protest prenijeti vladi u Sarajevu.",
-      "Čardaklija said that he will pass the protest on to the government in Sarajevo."
-     ]
-    ],
-    [
-     [
-      "Ministarstvo vanjskih poslova BiH donijelo je odluku na zahtjev Obavještajno-sigurnosne agencije, OSA.",
-      "BiH's Ministry of Foreign Affairs made the decision at the request of the Intelligence-Security Agency, OSA."
-     ],
-     [
-      "Nepoželjnim je proglašeno ukupno šest iranskih državljana, a dvojica još nisu ni došla u BiH.",
-      "A total of six Iranian citizens were declared unwelcome, and two of them have not even arrived in BiH yet."
-     ],
-     [
-      "OSA je navela da ima informacije o sumnjivim aktivnostima iranskih obavještajnih službi u zemlji.",
-      "OSA stated that it has information about suspicious activities of Iranian intelligence services in the country."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "protest",
-     "protest"
-    ],
-    [
-     "diplomata",
-     "diplomat"
-    ],
-    [
-     "nepoželjan",
-     "unwelcome"
-    ],
-    [
-     "optužba",
-     "accusation"
-    ],
-    [
-     "laž",
-     "lie"
-    ],
-    [
-     "mjera",
-     "measure"
-    ],
-    [
-     "državljanin",
-     "citizen"
-    ],
-    [
-     "obavještajni",
-     "intelligence (adj.)"
-    ]
-   ]
-  },
-  {
-   "id": "261202079",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/da-li-je-preporucljivo-popiti-casu-vode-nakon-budenja-iako-niste-zedni/261202079",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202079.jpg",
-   "published": "2026-12-02T10:23:00+01:00",
-   "title": [
-    "Treba li popiti čašu vode odmah nakon buđenja",
-    "Should you drink a glass of water right after waking up"
-   ],
-   "body": [
-    [
-     [
-      "Nutricionistkinja Callie Krajcir objasnila je za magazin Real Simple da li treba piti vodu odmah ujutro.",
-      "Nutritionist Callie Krajcir explained to Real Simple magazine whether you should drink water first thing in the morning."
-     ],
-     [
-      "Ona kaže da je čaša vode ujutro dobra navika, ali da je ne treba piti na silu.",
-      "She says that a glass of water in the morning is a good habit, but that you shouldn't force yourself to drink it."
-     ],
-     [
-      "Tijelo tokom noći gubi nešto tečnosti, a jutarnja čaša može nadoknaditi dio toga.",
-      "The body loses some fluid during the night, and a morning glass can make up for part of it."
-     ]
-    ],
-    [
-     [
-      "Krajcir nije vidjela dokaze da je voda ujutro korisnija nego kasnije tokom dana.",
-      "Krajcir has not seen evidence that water in the morning is more useful than later in the day."
-     ],
-     [
-      "Prema njenim riječima, tijelo vrlo dobro kontroliše ravnotežu tečnosti, a žeđ je dobar znak.",
-      "According to her, the body controls fluid balance very well, and thirst is a good sign."
-     ],
-     [
-      "Ženama treba oko 2,1 litar tečnosti dnevno, a muškarcima oko 3,1 litar.",
-      "Women need about 2.1 litres of fluid a day, and men about 3.1 litres."
-     ],
-     [
-      "Ko voli vodu ujutro, može popiti jednu čašu od 250 do 350 mililitara.",
-      "Whoever likes water in the morning can drink one glass of 250 to 350 millilitres."
-     ]
-    ],
-    [
-     [
-      "Starije osobe ne bi se trebale oslanjati samo na žeđ, jer je ona kod njih često slabija.",
-      "Older people should not rely on thirst alone, because it is often weaker in them."
-     ],
-     [
-      "Osobe s bolestima srca ili bubrega trebaju posebne savjete ljekara.",
-      "People with heart or kidney diseases need special advice from a doctor."
-     ],
-     [
-      "Krajcir kaže da se i kafa i čaj računaju u dnevnu količinu tečnosti.",
-      "Krajcir says that both coffee and tea count towards the daily amount of fluid."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "buđenje",
-     "waking up"
-    ],
-    [
-     "čaša",
-     "glass"
-    ],
-    [
-     "navika",
-     "habit"
-    ],
-    [
-     "tečnost",
-     "fluid"
-    ],
-    [
-     "žeđ",
-     "thirst"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "ravnoteža",
-     "balance"
-    ],
-    [
-     "bubreg",
-     "kidney"
-    ]
-   ]
-  },
-  {
-   "id": "261202026",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/finansije/buffettova-strpljivost-odoljela-je-i-eri-tiktoka-i-meme-dionica/261202026",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202026.jpg",
-   "published": "2026-12-02T07:30:00+01:00",
-   "title": [
-    "Buffettovi savjeti o strpljenju i danas važe za mlade ulagače",
-    "Buffett's advice on patience still applies to young investors today"
-   ],
-   "body": [
-    [
-     [
-      "Warren Buffett preminuo je u utorak u 96. godini, ali njegovi savjeti o novcu i dalje su poznati.",
-      "Warren Buffett died on Tuesday at the age of 96, but his advice about money is still well known."
-     ],
-     [
-      "Poznaju ih i mladi ulagači koji dionice kupuju preko aplikacija i internet foruma.",
-      "Young investors who buy shares through apps and internet forums also know it."
-     ],
-     [
-      "Buffett je decenijama bio simbol strpljivog i pažljivog ulaganja.",
-      "For decades Buffett was a symbol of patient and careful investing."
-     ]
-    ],
-    [
-     [
-      "Njegovo pravilo je bilo jednostavno: kupiti dobre kompanije kada su jeftine i biti strpljiv.",
-      "His rule was simple: buy good companies when they are cheap and be patient."
-     ],
-     [
-      "Na godišnji skup kompanije Berkshire Hathaway u Omahi dolazilo je više od 40.000 ljudi.",
-      "More than 40,000 people came to the annual meeting of Berkshire Hathaway in Omaha."
-     ],
-     [
-      "Kritikovao je zlato, jer prema njegovim riječima samo po sebi ništa ne stvara.",
-      "He criticised gold, because in his words it creates nothing on its own."
-     ],
-     [
-      "Prevaranti su koristili vještačku inteligenciju da bi pravili lažne videe s njegovim licem.",
-      "Fraudsters used artificial intelligence to make fake videos with his face."
-     ]
-    ],
-    [
-     [
-      "Čak i na forumu WallStreetBets ljudi znaju njegov savjet da se treba bojati kada su drugi pohlepni.",
-      "Even on the WallStreetBets forum people know his advice to be fearful when others are greedy."
-     ],
-     [
-      "Profesor Bob Miles rekao je da je Buffettovo prvo pravilo bilo da nikad ne treba gubiti novac.",
-      "Professor Bob Miles said that Buffett's first rule was never to lose money."
-     ],
-     [
-      "Profesor David Musto smatra da je takav način ulaganja važan i danas, kada mnogi kupuju meme dionice.",
-      "Professor David Musto believes that this way of investing is important today too, when many people buy meme stocks."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "strpljenje",
-     "patience"
-    ],
-    [
-     "ulagač",
-     "investor"
-    ],
-    [
-     "savjet",
-     "advice"
-    ],
-    [
-     "jeftin",
-     "cheap"
-    ],
-    [
-     "zlato",
-     "gold"
-    ],
-    [
-     "prevarant",
-     "fraudster"
-    ],
-    [
-     "lažan",
-     "fake"
-    ],
-    [
-     "pohlepan",
-     "greedy"
-    ]
-   ]
-  },
-  {
-   "id": "261202021",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/kimmich-zabio-direktno-iz-kornera-bayern-pregazio-herthu-i-prosao-u-cetvrtfinale-kupa/261202021",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202021.jpg",
-   "published": "2026-12-02T07:20:00+01:00",
-   "title": [
-    "Kimmich dao gol iz kornera, Bayern pobijedio Herthu 6:1",
-    "Kimmich scored from a corner, Bayern beat Hertha 6:1"
-   ],
-   "body": [
-    [
-     [
-      "Bayern je u osmini finala Kupa Njemačke pobijedio Herthu iz Berlina rezultatom 6:1.",
-      "In the round of 16 of the German Cup, Bayern beat Hertha from Berlin 6:1."
-     ],
-     [
-      "Utakmica je igrana u Münchenu, a Bayern je s ovom pobjedom prošao u četvrtfinale.",
-      "The match was played in Munich, and with this win Bayern went through to the quarter-finals."
-     ],
-     [
-      "Najviše pažnje privukao je gol Joshue Kimmicha direktno iz kornera.",
-      "A goal by Joshua Kimmich directly from a corner attracted the most attention."
-     ]
-    ],
-    [
-     [
-      "Michael Olise je Bayernu donio vodstvo već u 2. minuti.",
-      "Michael Olise gave Bayern the lead already in the 2nd minute."
-     ],
-     [
-      "Kimmich je zabio u 12. minuti, jer golman Herthe nije uspio izbaciti loptu s linije.",
-      "Kimmich scored in the 12th minute, because Hertha's goalkeeper did not manage to clear the ball off the line."
-     ],
-     [
-      "Aleksandar Pavlović dao je tri gola, što mu je prvi het-trik u karijeri.",
-      "Aleksandar Pavlović scored three goals, his first hat-trick of his career."
-     ],
-     [
-      "Pogodio je i Dayot Upamecano, a za Herthu je pred kraj poluvremena zabio Kevin Sessa.",
-      "Dayot Upamecano also scored, and Kevin Sessa scored for Hertha just before half-time."
-     ]
-    ],
-    [
-     [
-      "Bayern je ovom pobjedom prekinuo niz od tri utakmice bez pobjede.",
-      "With this win Bayern ended a run of three matches without a win."
-     ],
-     [
-      "Trener Vincent Kompany trenutno ima mnogo povrijeđenih igrača.",
-      "Coach Vincent Kompany currently has many injured players."
-     ],
-     [
-      "Njemački nogometni savez dan ranije je kaznio Kimmicha jer je protivnika povukao za kosu.",
-      "The day before, the German Football Association punished Kimmich because he pulled an opponent by the hair."
-     ],
-     [
-      "Zato do kraja godine neće igrati u Bundesligi, ali u Kupu smije igrati.",
-      "Because of that he will not play in the Bundesliga until the end of the year, but he may play in the Cup."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "korner",
-     "corner kick"
-    ],
-    [
-     "zabiti",
-     "to score"
-    ],
-    [
-     "golman",
-     "goalkeeper"
-    ],
-    [
-     "vodstvo",
-     "lead"
-    ],
-    [
-     "četvrtfinale",
-     "quarter-final"
-    ],
-    [
-     "niz",
-     "run, series"
-    ],
-    [
-     "kazniti",
-     "to punish"
-    ],
-    [
-     "protivnik",
-     "opponent"
-    ]
-   ]
-  },
-  {
-   "id": "261202016",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/hanka-paldum-povodom-dana-rudara-pjeva-u-brezi-kaknju-i-varesu/261202016",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202016.jpg",
-   "published": "2026-12-02T07:20:00+01:00",
-   "title": [
-    "Hanka Paldum za Dan rudara pjeva u Brezi, Kaknju i Varešu",
-    "Hanka Paldum sings in Breza, Kakanj and Vareš for Miners' Day"
-   ],
-   "body": [
-    [
-     [
-      "Pjevačica Hanka Paldum održat će tri koncerta povodom Dana rudara.",
-      "The singer Hanka Paldum will hold three concerts for Miners' Day."
-     ],
-     [
-      "Pjevat će u Brezi 18. decembra, u Kaknju 19. decembra i u Varešu 21. decembra.",
-      "She will sing in Breza on 18 December, in Kakanj on 19 December and in Vareš on 21 December."
-     ],
-     [
-      "Svi koncerti počinju u 18 sati.",
-      "All the concerts start at 18:00."
-     ]
-    ],
-    [
-     [
-      "Koncerte je najavila na Instagramu, a organizira ih kompanija DPM Metals.",
-      "She announced the concerts on Instagram, and the company DPM Metals is organising them."
-     ],
-     [
-      "Nastupe je posvetila rudarima, njihovim porodicama i svim stanovnicima ova tri grada.",
-      "She dedicated the performances to the miners, their families and all residents of these three towns."
-     ],
-     [
-      "Rekla je da joj je velika čast biti s rudarima i njihovim porodicama.",
-      "She said that it is a great honour for her to be with the miners and their families."
-     ]
-    ],
-    [
-     [
-      "Hanka je pisala i o rudarskom pozdravu „Sretno!“.",
-      "Hanka also wrote about the miners' greeting \"Sretno!\" (Good luck!)."
-     ],
-     [
-      "Prema njenim riječima, taj pozdrav govori o hrabrosti i brizi jednih za druge.",
-      "According to her, that greeting speaks of courage and care for one another."
-     ],
-     [
-      "Govori i o želji svake porodice da se njihovi najmiliji vrate kući živi i zdravi.",
-      "It also speaks of every family's wish that their loved ones return home alive and healthy."
-     ],
-     [
-      "Rudarima je poželjela sreću i zdravlje u svakoj smjeni.",
-      "She wished the miners luck and health in every shift."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevačica",
-     "singer (female)"
-    ],
-    [
-     "rudar",
-     "miner"
-    ],
-    [
-     "koncert",
-     "concert"
-    ],
-    [
-     "nastup",
-     "performance"
-    ],
-    [
-     "posvetiti",
-     "to dedicate"
-    ],
-    [
-     "čast",
-     "honour"
-    ],
-    [
-     "pozdrav",
-     "greeting"
-    ],
-    [
-     "smjena",
-     "shift"
-    ]
-   ]
-  },
-  {
-   "id": "261202024",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/promjene-na-rukama-koje-mogu-ukazivati-na-ozbiljan-zdravstveni-problem/261202024",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202024.jpg",
-   "published": "2026-12-02T07:20:00+01:00",
-   "title": [
-    "Pet promjena na rukama koje mogu biti znak bolesti",
-    "Five changes on the hands that can be a sign of illness"
-   ],
-   "body": [
-    [
-     [
-      "Neke promjene na rukama mogu biti znak ozbiljnog zdravstvenog problema.",
-      "Some changes on the hands can be a sign of a serious health problem."
-     ],
-     [
-      "O tome je za britanski portal Metro govorio ljekar Donald Grant.",
-      "Doctor Donald Grant spoke about this to the British news site Metro."
-     ],
-     [
-      "Kaže da rano prepoznavanje znači i ranije liječenje.",
-      "He says that early recognition also means earlier treatment."
-     ]
-    ],
-    [
-     [
-      "Male rupice na noktima mogu ukazivati na psorijazu, a žuti nokti na gljivičnu infekciju.",
-      "Small pits in the nails can point to psoriasis, and yellow nails to a fungal infection."
-     ],
-     [
-      "Crveni dlanovi ponekad su znak bolesti jetre, a suha koža može biti posljedica alergije.",
-      "Red palms are sometimes a sign of liver disease, and dry skin can be the result of an allergy."
-     ],
-     [
-      "Ukočeni zglobovi na prstima najčešće govore o artritisu, odnosno upali zglobova.",
-      "Stiff finger joints most often point to arthritis, that is, inflammation of the joints."
-     ],
-     [
-      "Hladne ruke mogu značiti anemiju ili lošu cirkulaciju, ali i dijabetes.",
-      "Cold hands can mean anaemia or poor circulation, but also diabetes."
-     ]
-    ],
-    [
-     [
-      "Najviše treba paziti ako prsti postanu deblji ili otečeni.",
-      "You need to be most careful if the fingers become thicker or swollen."
-     ],
-     [
-      "To može biti znak bolesti pluća, tuberkuloze ili bakterijske infekcije.",
-      "That can be a sign of lung disease, tuberculosis or a bacterial infection."
-     ],
-     [
-      "Grant je rekao da kod svake promjene na prstima treba odmah otići ljekaru.",
-      "Grant said that with any change on the fingers you should go to a doctor straight away."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ruka",
-     "hand, arm"
-    ],
-    [
-     "nokat",
-     "nail"
-    ],
-    [
-     "dlan",
-     "palm"
-    ],
-    [
-     "zglob",
-     "joint"
-    ],
-    [
-     "prst",
-     "finger"
-    ],
-    [
-     "upala",
-     "inflammation"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "otečen",
-     "swollen"
-    ]
-   ]
-  },
-  {
-   "id": "261202022",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/nurkic-bocnuo-golden-state-curryjevom-proslavom-bio-je-odlican-u-preokretu-utaha-i-povratku-s-21/261202022",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261202022.jpg",
-   "published": "2026-12-02T07:15:00+01:00",
-   "title": [
-    "Nurkić pomogao Utahu da preokrene utakmicu protiv Golden Statea",
-    "Nurkić helped Utah turn around the game against Golden State"
-   ],
-   "body": [
-    [
-     [
-      "Košarkaši Utah Jazza pobijedili su Golden State Warriorse u San Franciscu rezultatom 114:110.",
-      "The Utah Jazz basketball players beat the Golden State Warriors in San Francisco 114:110."
-     ],
-     [
-      "Utah je u prvom poluvremenu gubio i sa 21 poen razlike, ali je na kraju slavio.",
-      "Utah trailed by as many as 21 points in the first half, but won in the end."
-     ],
-     [
-      "Bosanskohercegovački centar Jusuf Nurkić bio je jedan od važnih igrača u tom preokretu.",
-      "The Bosnian-Herzegovinian centre Jusuf Nurkić was one of the important players in that comeback."
-     ]
-    ],
-    [
-     [
-      "Nurkić je za 20 minuta postigao 9 poena i imao 7 skokova.",
-      "In 20 minutes Nurkić scored 9 points and had 7 rebounds."
-     ],
-     [
-      "Dao je i 9 asistencija, više od bilo kojeg igrača na utakmici.",
-      "He also made 9 assists, more than any other player in the game."
-     ],
-     [
-      "Dvije minute prije kraja ubacio je trojku i proslavio je gestom „laku noć“.",
-      "Two minutes before the end he hit a three-pointer and celebrated it with the \"good night\" gesture."
-     ],
-     [
-      "Taj gest je poznat po Stephenu Curryju, koji zbog povrede nije igrao.",
-      "That gesture is known from Stephen Curry, who did not play because of an injury."
-     ]
-    ],
-    [
-     [
-      "Najbolji strijelac Utaha bio je Ace Bailey s 26 poena, što mu je rekord sezone.",
-      "Utah's top scorer was Ace Bailey with 26 points, his season best."
-     ],
-     [
-      "Utah sada ima 5 pobjeda i 17 poraza, a Golden State 11 pobjeda i 10 poraza.",
-      "Utah now has 5 wins and 17 losses, and Golden State 11 wins and 10 losses."
-     ],
-     [
-      "Golden State do ove utakmice nije izgubio kod kuće još od oktobra.",
-      "Until this game Golden State had not lost at home since October."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "košarkaš",
-     "basketball player"
-    ],
-    [
-     "preokret",
-     "comeback, turnaround"
-    ],
-    [
-     "poen",
-     "point"
-    ],
-    [
-     "skok",
-     "rebound"
-    ],
-    [
-     "asistencija",
-     "assist"
-    ],
-    [
-     "trojka",
-     "three-pointer"
-    ],
-    [
-     "proslaviti",
-     "to celebrate"
-    ],
-    [
-     "povreda",
-     "injury"
     ]
    ]
   }
