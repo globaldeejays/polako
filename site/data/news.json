@@ -1,18 +1,899 @@
 {
- "updated": "2026-12-05T18:45:00+01:00",
+ "updated": "2026-12-06T07:50:00+01:00",
  "front": [
-  "261205129",
-  "261205140",
-  "261205122",
-  "261205145",
-  "261205125",
-  "261205134",
-  "261204010",
-  "261205120",
-  "261205065",
-  "261205141"
+  "261205124",
+  "261206004",
+  "261206014",
+  "261206015",
+  "261206011",
+  "261206008",
+  "261205161",
+  "261205166",
+  "261205115"
  ],
  "articles": [
+  {
+   "id": "261206015",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/povjerenje-amerikanaca-u-vojsku-palo-na-rekordnih-41-posto-trump-srozao-sve-rezultate-anketa/261206015",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261206015.jpg",
+   "published": "2026-12-06T07:37:00+01:00",
+   "title": [
+    "Povjerenje Amerikanaca u vojsku palo na 41 posto",
+    "Americans' trust in the military has fallen to 41 percent"
+   ],
+   "body": [
+    [
+     [
+      "Samo 41 posto Amerikanaca ima veliko povjerenje u američku vojsku.",
+      "Only 41 percent of Americans have great trust in the US military."
+     ],
+     [
+      "To pokazuje nova anketa Instituta Ronald Reagan, koja je urađena od 4. do 12. novembra.",
+      "This is shown by a new survey of the Ronald Reagan Institute, which was carried out from 4 to 12 November."
+     ],
+     [
+      "Ovo je najslabiji rezultat otkako institut radi ovo istraživanje, od 2018. godine.",
+      "This is the weakest result since the institute began doing this research, in 2018."
+     ]
+    ],
+    [
+     [
+      "Prije godinu dana povjerenje je bilo 49 posto, a 2018. čak 70 posto.",
+      "A year ago trust was 49 percent, and in 2018 as much as 70 percent."
+     ],
+     [
+      "Čak 54 posto ljudi reklo je da im je Donald Trump kao vrhovni komandant smanjio povjerenje.",
+      "As many as 54 percent of people said that Donald Trump as commander-in-chief had reduced their trust."
+     ],
+     [
+      "Samo 39 posto čvrsto vjeruje da bi vojska pobijedila u ratu u inostranstvu.",
+      "Only 39 percent firmly believe that the military would win a war abroad."
+     ],
+     [
+      "Također, 51 posto ljudi savjetovalo bi prijatelju ili članu porodice da ide u vojsku.",
+      "Also, 51 percent of people would advise a friend or family member to join the military."
+     ]
+    ],
+    [
+     [
+      "Za 74 posto Amerikanaca Kina je neprijatelj i najveća prijetnja.",
+      "For 74 percent of Americans, China is an enemy and the greatest threat."
+     ],
+     [
+      "Ipak, samo 49 posto misli da je američka vojska jača od kineske.",
+      "However, only 49 percent think the US military is stronger than China's."
+     ],
+     [
+      "U anketi je učestvovalo 2.508 ljudi, a rezultati su objavljeni prije foruma o odbrani.",
+      "2,508 people took part in the survey, and the results were published before a defence forum."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "povjerenje",
+     "trust, confidence"
+    ],
+    [
+     "vojska",
+     "military, army"
+    ],
+    [
+     "anketa",
+     "survey, poll"
+    ],
+    [
+     "vrhovni komandant",
+     "commander-in-chief"
+    ],
+    [
+     "neprijatelj",
+     "enemy"
+    ],
+    [
+     "prijetnja",
+     "threat"
+    ],
+    [
+     "inostranstvo",
+     "abroad, foreign countries"
+    ],
+    [
+     "odbrana",
+     "defence"
+    ]
+   ]
+  },
+  {
+   "id": "261206011",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/zaradivali-i-do-300000-eura-po-jednom-camcu-razbijena-mreza-krijumcara-migranata-voda-upravljao-iz-zatvora/261206011",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261206011.jpg",
+   "published": "2026-12-06T07:27:00+01:00",
+   "title": [
+    "Policija u četiri države razbila mrežu krijumčara migranata",
+    "Police in four countries broke up a network of migrant smugglers"
+   ],
+   "body": [
+    [
+     [
+      "Policija iz Francuske, Njemačke, Holandije i Velike Britanije razbila je veliku kriminalnu mrežu.",
+      "Police from France, Germany, the Netherlands and Great Britain broke up a large criminal network."
+     ],
+     [
+      "Mreža je čamcima i kamionima prebacivala migrante preko kanala La Manche u Britaniju.",
+      "The network moved migrants across the English Channel to Britain by boats and trucks."
+     ],
+     [
+      "Akciju su 1. decembra pomogli Europol i Eurojust, agencije Evropske unije.",
+      "The operation on 1 December was helped by Europol and Eurojust, agencies of the European Union."
+     ]
+    ],
+    [
+     [
+      "Policija je pretresla 12 lokacija i uhapsila 12 osoba, od toga sedam u Francuskoj.",
+      "The police searched 12 locations and arrested 12 people, seven of them in France."
+     ],
+     [
+      "Vođa mreže upravljao je poslom iz zatvora, a glavni organizatori bili su u Francuskoj.",
+      "The leader of the network ran the business from prison, and the main organisers were in France."
+     ],
+     [
+      "Migranti su za mjesto u prepunom gumenom čamcu plaćali od 700 do 5.000 eura.",
+      "Migrants paid from 700 to 5,000 euros for a place in an overcrowded rubber boat."
+     ],
+     [
+      "Prema Europolu, krijumčari su na jednom čamcu zarađivali od 100.000 do 300.000 eura.",
+      "According to Europol, the smugglers earned from 100,000 to 300,000 euros on one boat."
+     ],
+     [
+      "Policija je oduzela motore za čamce, luksuzni automobil, drogu i više od 37.000 eura.",
+      "The police seized boat engines, a luxury car, drugs and more than 37,000 euros."
+     ]
+    ],
+    [
+     [
+      "Istraga je počela u maju 2024, nakon napada na tri migranta u kampu na sjeveru Francuske.",
+      "The investigation began in May 2024, after an attack on three migrants in a camp in northern France."
+     ],
+     [
+      "Sebastiano Bartolotta iz Europola rekao je da je cilj uzeti krijumčarima zaradu.",
+      "Sebastiano Bartolotta from Europol said that the goal is to take the profit away from the smugglers."
+     ],
+     [
+      "Europol upozorava da krijumčari sada najčešće koriste duge čamce od 16 do 18 metara.",
+      "Europol warns that smugglers now most often use long boats of 16 to 18 metres."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "krijumčar",
+     "smuggler"
+    ],
+    [
+     "mreža",
+     "network"
+    ],
+    [
+     "čamac",
+     "boat"
+    ],
+    [
+     "uhapsiti",
+     "to arrest"
+    ],
+    [
+     "vođa",
+     "leader"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "zarađivati",
+     "to earn"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ]
+   ]
+  },
+  {
+   "id": "261206014",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/mercedes-zadrzava-sve-fabrike-u-njemackoj-radnici-ce-raditi-25-sata-duze-sedmicno/261206014",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261206014.jpg",
+   "published": "2026-12-06T07:25:00+01:00",
+   "title": [
+    "Mercedes zadržava fabrike u Njemačkoj, ali radnici rade duže",
+    "Mercedes keeps its factories in Germany, but workers will work longer"
+   ],
+   "body": [
+    [
+     [
+      "Kompanija Mercedes-Benz i njeni radnici u subotu su objavili novi dogovor.",
+      "The company Mercedes-Benz and its workers announced a new agreement on Saturday."
+     ],
+     [
+      "Sve fabrike kompanije u Njemačkoj ostat će otvorene.",
+      "All of the company's factories in Germany will stay open."
+     ],
+     [
+      "Zauzvrat će radnici raditi 2,5 sata duže sedmično, ali bez veće plate.",
+      "In return, the workers will work 2.5 hours longer per week, but without higher pay."
+     ]
+    ],
+    [
+     [
+      "Radna sedmica tako će trajati 37,5 sati umjesto 35 sati.",
+      "The working week will thus last 37.5 hours instead of 35 hours."
+     ],
+     [
+      "Mercedes će u njemačke fabrike uložiti više od 7 milijardi eura.",
+      "Mercedes will invest more than 7 billion euros in its German factories."
+     ],
+     [
+      "Dogovor su potpisali kompanija, radničko vijeće i sindikat IG Metall.",
+      "The agreement was signed by the company, the works council and the IG Metall union."
+     ],
+     [
+      "Oni kažu da je cilj sačuvati radna mjesta i proizvodnju u Njemačkoj.",
+      "They say the goal is to save jobs and production in Germany."
+     ]
+    ],
+    [
+     [
+      "Prije dogovora uprava i radnici su sedmicama imali težak spor.",
+      "Before the agreement, the management and the workers had a difficult dispute for weeks."
+     ],
+     [
+      "Sredinom novembra šef proizvodnje upozorio je da bi dvije fabrike mogle biti zatvorene.",
+      "In mid-November the head of production warned that two factories could be closed."
+     ],
+     [
+      "Uprava tvrdi da je rad u Njemačkoj do pet puta skuplji nego u istočnoj Evropi, na primjer u Mađarskoj.",
+      "The management claims that labour in Germany is up to five times more expensive than in Eastern Europe, for example in Hungary."
+     ],
+     [
+      "Mercedes već dvije godine ima finansijske probleme, jer je prodaja u Kini pala za skoro trećinu.",
+      "Mercedes has had financial problems for two years, because sales in China fell by almost a third."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "fabrika",
+     "factory"
+    ],
+    [
+     "radnik",
+     "worker"
+    ],
+    [
+     "dogovor",
+     "agreement"
+    ],
+    [
+     "sedmično",
+     "per week, weekly"
+    ],
+    [
+     "plata",
+     "salary, pay"
+    ],
+    [
+     "uložiti",
+     "to invest"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "proizvodnja",
+     "production"
+    ]
+   ]
+  },
+  {
+   "id": "261206008",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/massimova-supruga-strahovito-zivim-bez-njega-bili-smo-kao-jedno-bice/261206008",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261206008.jpg",
+   "published": "2026-12-06T07:14:00+01:00",
+   "title": [
+    "Massimova supruga: Bez njega živim strahovito teško",
+    "Massimo's wife: Life without him is terribly hard"
+   ],
+   "body": [
+    [
+     [
+      "Eni Kondić, supruga pjevača Massima Savića, govorila je o životu bez svog muža.",
+      "Eni Kondić, the wife of the singer Massimo Savić, spoke about life without her husband."
+     ],
+     [
+      "Razgovarala je s portalom Telegraf.rs u Zagrebu, prije koncerta Željka Joksimovića u Areni Zagreb.",
+      "She talked to the portal Telegraf.rs in Zagreb, before Željko Joksimović's concert at Arena Zagreb."
+     ],
+     [
+      "Massimo Savić umro je 23. decembra 2022. godine u Zagrebu.",
+      "Massimo Savić died on 23 December 2022 in Zagreb."
+     ]
+    ],
+    [
+     [
+      "Kada su je pitali kako živi bez njega, rekla je da živi strahovito.",
+      "When they asked her how she lives without him, she said she lives terribly."
+     ],
+     [
+      "Dodala je da su ona i Massimo bili kao jedno biće.",
+      "She added that she and Massimo were like one being."
+     ],
+     [
+      "Rekla je da su joj ovi mjeseci pred kraj godine posebno teški.",
+      "She said that these months before the end of the year are especially hard for her."
+     ],
+     [
+      "Par se vjenčao 1992. godine i ima kćerku Mirnu.",
+      "The couple married in 1992 and have a daughter, Mirna."
+     ],
+     [
+      "Eni Kondić kaže da život pored velikog umjetnika nije bio teret, jer mu je posvetila život.",
+      "Eni Kondić says that life beside a great artist was not a burden, because she devoted her life to him."
+     ]
+    ],
+    [
+     [
+      "O Željku Joksimoviću govorila je kao o bliskom prijatelju porodice.",
+      "She spoke about Željko Joksimović as a close friend of the family."
+     ],
+     [
+      "Rekla je da su Joksimović i Massimo zajedno bili puni muzike, humora i radosti.",
+      "She said that Joksimović and Massimo together were full of music, humour and joy."
+     ],
+     [
+      "Joksimović je na koncertu u Zagrebu otpjevao i pjesmu \"Stranac u noći\".",
+      "At the concert in Zagreb, Joksimović also sang the song \"Stranac u noći\"."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "supruga",
+     "wife"
+    ],
+    [
+     "pjevač",
+     "singer"
+    ],
+    [
+     "strahovito",
+     "terribly"
+    ],
+    [
+     "biće",
+     "being, creature"
+    ],
+    [
+     "vjenčati se",
+     "to get married"
+    ],
+    [
+     "teret",
+     "burden"
+    ],
+    [
+     "posvetiti",
+     "to devote"
+    ],
+    [
+     "radost",
+     "joy"
+    ]
+   ]
+  },
+  {
+   "id": "261206004",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/sukobi-u-francuskoj-zbog-kontroverznog-banketa-policija-upotrijebila-vodene-topove-pronadene-sjekire/261206004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261206004.jpg",
+   "published": "2026-12-06T07:07:00+01:00",
+   "title": [
+    "Sukobi u Francuskoj zbog banketa koji kritičari vežu za desnicu",
+    "Clashes in France over a banquet that critics link to the far right"
+   ],
+   "body": [
+    [
+     [
+      "U francuskom gradu Vannesu u subotu je došlo do sukoba policije i demonstranata.",
+      "In the French town of Vannes, there were clashes between police and demonstrators on Saturday."
+     ],
+     [
+      "Ljudi su protestovali protiv velikog banketa koji je organizovala firma Le Canon français.",
+      "People protested against a large banquet organised by the company Le Canon français."
+     ],
+     [
+      "Kritičari kažu da su takvi banketi samo maska za krajnju desnicu.",
+      "Critics say that such banquets are only a mask for the far right."
+     ]
+    ],
+    [
+     [
+      "Na banketu u izložbenom centru bilo je oko 3.000 gostiju.",
+      "About 3,000 guests were at the banquet in the exhibition centre."
+     ],
+     [
+      "Prefekt je procijenio da je ispred policijskog kordona bilo oko 1.000 demonstranata.",
+      "The prefect estimated that there were about 1,000 demonstrators in front of the police cordon."
+     ],
+     [
+      "Kada su neki bacali predmete na policiju, policija je upotrijebila vodeni top i suzavac.",
+      "When some threw objects at the police, the police used a water cannon and tear gas."
+     ],
+     [
+      "Policija je od ranog jutra kontrolisala ceste i stanice i oduzela sjekire, noževe i biber sprejeve.",
+      "From early morning the police checked roads and stations and seized axes, knives and pepper sprays."
+     ],
+     [
+      "Sličan banket bio je 28. novembra u Biarritzu, gdje je povrijeđeno sedam policajaca i pet gostiju.",
+      "A similar banquet was held on 28 November in Biarritz, where seven police officers and five guests were injured."
+     ]
+    ],
+    [
+     [
+      "Na banketima se jede pečena svinjetina i pjevaju se pjesme, a ulaznica košta oko 80 eura.",
+      "At the banquets people eat roast pork and sing songs, and a ticket costs about 80 euros."
+     ],
+     [
+      "Jedan od vlasnika firme je ultrakonzervativni milijarder Pierre-Édouard Stérin.",
+      "One of the company's owners is the ultra-conservative billionaire Pierre-Édouard Stérin."
+     ],
+     [
+      "Organizatori kažu da banketi nisu politički, ali oko 50 sindikata i udruženja tvrdi suprotno.",
+      "The organisers say the banquets are not political, but about 50 unions and associations claim the opposite."
+     ],
+     [
+      "Neki ljevičarski političari tražili su da se banket u Vannesu zabrani.",
+      "Some left-wing politicians demanded that the banquet in Vannes be banned."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sukob",
+     "clash, conflict"
+    ],
+    [
+     "banket",
+     "banquet"
+    ],
+    [
+     "demonstrant",
+     "demonstrator"
+    ],
+    [
+     "desnica",
+     "the (political) right"
+    ],
+    [
+     "suzavac",
+     "tear gas"
+    ],
+    [
+     "sjekira",
+     "axe"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ]
+   ]
+  },
+  {
+   "id": "261205124",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/zmajevi-veceras-u-belfastu-saznaju-rivale-u-kvalifikacijama-za-euro-2028/261205124",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261205124.jpg",
+   "published": "2026-12-06T07:02:00+01:00",
+   "title": [
+    "Zmajevi večeras saznaju protivnike u kvalifikacijama za Euro 2028",
+    "The Dragons find out their opponents in the Euro 2028 qualifiers tonight"
+   ],
+   "body": [
+    [
+     [
+      "Reprezentacija Bosne i Hercegovine večeras će saznati protivnike u kvalifikacijama za Evropsko prvenstvo 2028.",
+      "The national team of Bosnia and Herzegovina will find out its opponents in the qualifiers for the 2028 European Championship tonight."
+     ],
+     [
+      "Žrijeb počinje u 18 sati u Belfastu, glavnom gradu Sjeverne Irske.",
+      "The draw starts at 6 pm in Belfast, the capital of Northern Ireland."
+     ],
+     [
+      "Prijenos uživo bit će na BHRT-u, a Klix.ba će pratiti žrijeb u tekstu.",
+      "There will be a live broadcast on BHRT, and Klix.ba will follow the draw in text."
+     ]
+    ],
+    [
+     [
+      "U kvalifikacijama igra 54 reprezentacije, koje će biti podijeljene u 12 grupa.",
+      "54 national teams play in the qualifiers, and they will be divided into 12 groups."
+     ],
+     [
+      "Šest grupa imat će po četiri ekipe, a šest grupa po pet ekipa.",
+      "Six groups will have four teams each, and six groups five teams each."
+     ],
+     [
+      "BiH je u drugom šeširu, zato ne može igrati protiv Srbije, Švedske, Austrije ili Turske.",
+      "BiH is in the second pot, so it cannot play against Serbia, Sweden, Austria or Turkey."
+     ],
+     [
+      "Iz prvog šešira mogla bi dobiti, na primjer, Englesku, Francusku, Njemačku ili Hrvatsku.",
+      "From the first pot it could get, for example, England, France, Germany or Croatia."
+     ],
+     [
+      "Prema pravilima UEFA-e, Kosovo ne može biti u istoj grupi s BiH.",
+      "According to UEFA rules, Kosovo cannot be in the same group as BiH."
+     ]
+    ],
+    [
+     [
+      "Grupe s pet ekipa počinju igrati 26. marta 2027, a ostale u septembru.",
+      "The five-team groups start playing on 26 March 2027, and the others in September."
+     ],
+     [
+      "Pobjednici svih 12 grupa i osam najboljih drugoplasiranih ekipa idu direktno na turnir.",
+      "The winners of all 12 groups and the eight best second-placed teams go directly to the tournament."
+     ],
+     [
+      "Ostala mjesta odlučit će baraž u martu 2028. godine.",
+      "The remaining places will be decided by a play-off in March 2028."
+     ],
+     [
+      "Prvenstvo se igra od 9. juna do 9. jula 2028. u Engleskoj, Irskoj, Škotskoj i Velsu.",
+      "The championship is played from 9 June to 9 July 2028 in England, Ireland, Scotland and Wales."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "žrijeb",
+     "draw (in sport)"
+    ],
+    [
+     "protivnik",
+     "opponent"
+    ],
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "kvalifikacije",
+     "qualifiers"
+    ],
+    [
+     "šešir",
+     "pot (in a draw); hat"
+    ],
+    [
+     "grupa",
+     "group"
+    ],
+    [
+     "prvenstvo",
+     "championship"
+    ],
+    [
+     "baraž",
+     "play-off"
+    ]
+   ]
+  },
+  {
+   "id": "261205161",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/trosatna-svirka-za-pamcenje-u-sarajevu-zabranjeno-pusenje-kao-neustekani-ponovo-odusevili-bkc/261205161",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261205161.jpg",
+   "published": "2026-12-05T23:39:00+01:00",
+   "title": [
+    "Zabranjeno pušenje kao Neuštekani tri sata sviralo u Sarajevu",
+    "Zabranjeno pušenje as Neuštekani played for three hours in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Grupa Zabranjeno pušenje održala je u Bosanskom kulturnom centru u Sarajevu još jedan akustični koncert.",
+      "The band Zabranjeno pušenje held another acoustic concert at the Bosnian Cultural Centre in Sarajevo."
+     ],
+     [
+      "Bend je nastupio kao \"Neuštekani\", što znači da svira bez električnih instrumenata.",
+      "The band performed as \"Neuštekani\", which means it plays without electric instruments."
+     ],
+     [
+      "Bio je to drugi koncert u BKC-u, a sve karte su bile prodane.",
+      "It was the second concert at BKC, and all the tickets were sold."
+     ]
+    ],
+    [
+     [
+      "Koncert je trajao oko tri sata, a publika je pjevala gotovo svaku pjesmu.",
+      "The concert lasted about three hours, and the audience sang almost every song."
+     ],
+     [
+      "Između pjesama Sejo Sexon pričao je šale i nasmijao ljude.",
+      "Between the songs Sejo Sexon told jokes and made people laugh."
+     ],
+     [
+      "Bend je svirao poznate pjesme kao što su \"Lijepa Alma\", \"Fikreta\" i \"Zenica Blues\".",
+      "The band played well-known songs such as \"Lijepa Alma\", \"Fikreta\" and \"Zenica Blues\"."
+     ],
+     [
+      "Neke pjesme svirao je i gudački kvartet, a pjevačica Angie otpjevala je \"Pismo Elvisu\".",
+      "Some songs were also played by a string quartet, and the singer Angie sang \"Pismo Elvisu\"."
+     ]
+    ],
+    [
+     [
+      "Neuštekani su prvi put nastupili pred publikom upravo u BKC-u krajem 2024. godine.",
+      "Neuštekani first performed in front of an audience at BKC itself at the end of 2024."
+     ],
+     [
+      "Projekt je trebao imati šest do osam koncerata, ali je bend za dvije godine održao desetine.",
+      "The project was supposed to have six to eight concerts, but in two years the band has held dozens."
+     ],
+     [
+      "Rasprodani koncerti bili su u Beogradu, Zagrebu, Ljubljani, Splitu i Tuzli.",
+      "There were sold-out concerts in Belgrade, Zagreb, Ljubljana, Split and Tuzla."
+     ],
+     [
+      "Sljedeći koncerti planirani su u Sloveniji, Hrvatskoj, Austriji i Švedskoj.",
+      "The next concerts are planned in Slovenia, Croatia, Austria and Sweden."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "koncert",
+     "concert"
+    ],
+    [
+     "svirati",
+     "to play (an instrument)"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "šala",
+     "joke"
+    ],
+    [
+     "karta",
+     "ticket"
+    ],
+    [
+     "nastupiti",
+     "to perform"
+    ],
+    [
+     "rasprodan",
+     "sold out"
+    ]
+   ]
+  },
+  {
+   "id": "261205166",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/budi-vas-ostar-bol-u-listu-strucnjaci-otkrivaju-uzroke-nocnih-grceva-i-trikove-za-brzo-olaksanje/261205166",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261205166.jpg",
+   "published": "2026-12-05T21:32:00+01:00",
+   "title": [
+    "Zašto noću dobijamo grčeve u nogama i kako pomoći",
+    "Why we get leg cramps at night and how to help"
+   ],
+   "body": [
+    [
+     [
+      "Mnoge ljude noću probudi oštar bol u listu, a to su obično noćni grčevi.",
+      "Many people are woken at night by a sharp pain in the calf, and these are usually night cramps."
+     ],
+     [
+      "Grč je kada se mišić naglo i sam stegne, najčešće u listu, ali i u stopalu ili butini.",
+      "A cramp is when a muscle suddenly tightens by itself, most often in the calf, but also in the foot or thigh."
+     ],
+     [
+      "Može trajati od nekoliko sekundi do nekoliko minuta.",
+      "It can last from a few seconds to a few minutes."
+     ]
+    ],
+    [
+     [
+      "Prema američkoj klinici Mayo, kod većine ljudi tačan uzrok nije poznat.",
+      "According to the American Mayo Clinic, the exact cause is not known in most people."
+     ],
+     [
+      "Rizik raste s godinama, a grčevi su češći i u trudnoći.",
+      "The risk grows with age, and cramps are also more common in pregnancy."
+     ],
+     [
+      "Mogu ih izazvati premalo tečnosti, malo kretanja, umorni mišići i neki lijekovi.",
+      "They can be caused by too little fluid, little movement, tired muscles and some medicines."
+     ],
+     [
+      "Grčevi su povezani i s bolestima kao što su dijabetes, anemija i bolesti bubrega.",
+      "Cramps are also linked with diseases such as diabetes, anaemia and kidney disease."
+     ]
+    ],
+    [
+     [
+      "Kada grč počne, najbolje je ispraviti nogu i povući stopalo prema licu.",
+      "When a cramp starts, it is best to straighten the leg and pull the foot towards the face."
+     ],
+     [
+      "Pomažu i masaža, hodanje te topao tuš ili kupka.",
+      "Massage, walking and a warm shower or bath also help."
+     ],
+     [
+      "Stručnjaci savjetuju da pijemo dovoljno vode i da prije spavanja istegnemo mišiće nogu.",
+      "Experts advise that we drink enough water and stretch our leg muscles before sleeping."
+     ],
+     [
+      "Ako se grčevi često ponavljaju, treba otići ljekaru, jer mogu biti znak opasnog ugruška u nozi.",
+      "If the cramps are often repeated, you should go to a doctor, because they can be a sign of a dangerous clot in the leg."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "grč",
+     "cramp"
+    ],
+    [
+     "list",
+     "calf (of the leg); leaf"
+    ],
+    [
+     "mišić",
+     "muscle"
+    ],
+    [
+     "bol",
+     "pain"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "stopalo",
+     "foot"
+    ],
+    [
+     "ljekar",
+     "doctor"
+    ],
+    [
+     "ugrušak",
+     "(blood) clot"
+    ]
+   ]
+  },
+  {
+   "id": "261205115",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/njemacka-vratila-grckoj-vise-od-8000-artefakata-iz-kamenog-doba-koje-je-1941-iskopao-nacisticki-arheolog/261205115",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261205115.jpg",
+   "published": "2026-12-05T19:28:00+01:00",
+   "title": [
+    "Njemačka vratila Grčkoj više od 8.000 predmeta iz kamenog doba",
+    "Germany returned more than 8,000 Stone Age objects to Greece"
+   ],
+   "body": [
+    [
+     [
+      "Njemačka pokrajina Saska-Anhalt vratila je Grčkoj više od 8.000 predmeta iz kamenog doba.",
+      "The German state of Saxony-Anhalt has returned more than 8,000 Stone Age objects to Greece."
+     ],
+     [
+      "Predmete je 1941. godine iskopao nacistički arheolog, a decenijama su se smatrali izgubljenim.",
+      "The objects were dug up in 1941 by a Nazi archaeologist, and for decades they were considered lost."
+     ],
+     [
+      "Predati su grčkom ambasadoru u Berlinu.",
+      "They were handed over to the Greek ambassador in Berlin."
+     ]
+    ],
+    [
+     [
+      "Među njima je 8.086 kamenih predmeta, 29 komada keramike i 677 komada kostiju.",
+      "Among them are 8,086 stone objects, 29 pieces of pottery and 677 pieces of bone."
+     ],
+     [
+      "Pronađeni su nedavno, kada je muzej u gradu Halleu pregledao svoju zbirku.",
+      "They were found recently, when the museum in the town of Halle went through its collection."
+     ],
+     [
+      "Potiču iz pećine Seidi u blizini grada Tebe, gdje su ih iskopali za vrijeme njemačke okupacije Grčke.",
+      "They come from Seidi Cave near the town of Thebes, where they were dug up during the German occupation of Greece."
+     ],
+     [
+      "Ljudi su tu pećinu koristili prije otprilike 24.000 do 42.000 godina.",
+      "People used that cave roughly 24,000 to 42,000 years ago."
+     ]
+    ],
+    [
+     [
+      "Predmeti će biti u Arheološkom muzeju u Tebi, zajedno s drugim nalazima iz iste pećine.",
+      "The objects will be in the Archaeological Museum in Thebes, together with other finds from the same cave."
+     ],
+     [
+      "Grčka ministrica kulture Lina Mendoni rekla je da je to izuzetno važan trenutak za grčko naslijeđe.",
+      "The Greek culture minister Lina Mendoni said that this is an extremely important moment for Greek heritage."
+     ],
+     [
+      "Njemački ministar Jan Riedel rekao je da je povratak znak poštovanja prema Grčkoj.",
+      "The German minister Jan Riedel said that the return is a sign of respect towards Greece."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vratiti",
+     "to return, give back"
+    ],
+    [
+     "predmet",
+     "object"
+    ],
+    [
+     "kameno doba",
+     "Stone Age"
+    ],
+    [
+     "iskopati",
+     "to dig up, excavate"
+    ],
+    [
+     "arheolog",
+     "archaeologist"
+    ],
+    [
+     "pećina",
+     "cave"
+    ],
+    [
+     "zbirka",
+     "collection"
+    ],
+    [
+     "naslijeđe",
+     "heritage"
+    ]
+   ]
+  },
   {
    "id": "261205145",
    "source": "Klix.ba",
@@ -4908,832 +5789,6 @@
     [
      "put",
      "journey"
-    ]
-   ]
-  },
-  {
-   "id": "261203228",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/haos-na-pumpama-u-rusiji-vozaci-cekaju-i-po-dva-sata-u-redovima-proizvodnja-benzina-pala-za-cetvrtinu/261203228",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203228.jpg",
-   "published": "2026-12-03T18:33:00+01:00",
-   "title": [
-    "Dugi redovi na benzinskim pumpama u Rusiji",
-    "Long queues at petrol stations in Russia"
-   ],
-   "body": [
-    [
-     [
-      "U nekim dijelovima Rusije vozači satima čekaju u redovima na benzinskim pumpama.",
-      "In some parts of Russia, drivers wait for hours in queues at petrol stations."
-     ],
-     [
-      "Agencija Reuters piše da je razlog to što Ukrajina i dalje napada ruske rafinerije.",
-      "The Reuters agency writes that the reason is that Ukraine keeps attacking Russian refineries."
-     ],
-     [
-      "Rafinerija je postrojenje u kojem se od nafte proizvodi benzin.",
-      "A refinery is a plant in which petrol is produced from oil."
-     ]
-    ],
-    [
-     [
-      "Prema dva izvora, Rusija je u novembru proizvodila 24 posto manje benzina nego u oktobru.",
-      "According to two sources, Russia produced 24 percent less petrol in November than in October."
-     ],
-     [
-      "Velike rafinerije morale su prestati s radom nakon napada dronovima.",
-      "Large refineries had to stop working after drone attacks."
-     ],
-     [
-      "Ukrajina je pojačala napade krajem oktobra, kada nije uspjelo energetsko primirje.",
-      "Ukraine stepped up its attacks at the end of October, when an energy ceasefire failed."
-     ],
-     [
-      "U nekim regijama prodaja goriva ponovo je ograničena.",
-      "In some regions, fuel sales have been restricted again."
-     ]
-    ],
-    [
-     [
-      "Vozači u gradu Rostov na Donu kažu da čekaju i do dva sata.",
-      "Drivers in the city of Rostov-on-Don say they wait up to two hours."
-     ],
-     [
-      "Jedan od njih rekao je da je prošla sedmica bila užasna.",
-      "One of them said that last week had been terrible."
-     ],
-     [
-      "Rusija sada uvozi više goriva i pokušava pokrenuti druge rafinerije.",
-      "Russia is now importing more fuel and trying to start up other refineries."
-     ],
-     [
-      "Vladimir Putin rekao je krajem novembra da je situacija teška, ali da su cijene benzina stabilne.",
-      "Vladimir Putin said at the end of November that the situation is difficult, but that petrol prices are stable."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "benzinska pumpa",
-     "petrol station"
-    ],
-    [
-     "red",
-     "queue"
-    ],
-    [
-     "rafinerija",
-     "refinery"
-    ],
-    [
-     "benzin",
-     "petrol"
-    ],
-    [
-     "gorivo",
-     "fuel"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "uvoziti",
-     "to import"
-    ]
-   ]
-  },
-  {
-   "id": "261203255",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/deket-golom-zaludio-atalantu-za-17-godisnjim-talentom-borca-trce-chelsea-i-salzburg/261203255",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203255.jpg",
-   "published": "2026-12-03T18:28:00+01:00",
-   "title": [
-    "Atalanta, Chelsea i Salzburg žele mladog napadača Borca",
-    "Atalanta, Chelsea and Salzburg want Borac's young striker"
-   ],
-   "body": [
-    [
-     [
-      "Italijanska Atalanta razmišlja o dovođenju Mateja Deketa, napadača Borca koji ima 17 godina.",
-      "Italy's Atalanta is thinking about signing Matej Deket, a Borac striker who is 17 years old."
-     ],
-     [
-      "Za njega se zanimaju i Chelsea, Salzburg i Twente.",
-      "Chelsea, Salzburg and Twente are also interested in him."
-     ],
-     [
-      "Italijanski portal CalcioAtalanta piše da klub u januaru želi dovesti jednog napadača i jednog odbrambenog igrača.",
-      "The Italian portal CalcioAtalanta writes that the club wants to bring in one striker and one defender in January."
-     ]
-    ],
-    [
-     [
-      "Atalanta je nedavno igrala u Banjoj Luci protiv Borca u Konferencijskoj ligi.",
-      "Atalanta recently played Borac in Banja Luka in the Conference League."
-     ],
-     [
-      "Deket je u 29. minuti postigao gol za vodstvo Borca od 2:0.",
-      "Deket scored in the 29th minute to give Borac a 2-0 lead."
-     ],
-     [
-      "Ipak, Atalanta je na kraju pobijedila 3:2, a jedan gol dao je Sead Kolašinac.",
-      "However, Atalanta won 3-2 in the end, and Sead Kolašinac scored one goal."
-     ],
-     [
-      "Prije utakmice trener Maurizio Sarri rekao je da će se za Deketa i golmana Mladena Jurkasa tek čuti.",
-      "Before the match, coach Maurizio Sarri said that people would yet hear about Deket and goalkeeper Mladen Jurkas."
-     ]
-    ],
-    [
-     [
-      "Italijanski mediji pišu da je Deket ljevak s dobrom tehnikom.",
-      "Italian media write that Deket is a left-footer with good technique."
-     ],
-     [
-      "Porede ga s Charlesom De Ketelaereom, igračem Atalante kojem se Deket najviše divi.",
-      "They compare him to Charles De Ketelaere, the Atalanta player Deket admires most."
-     ],
-     [
-      "Nedavno je dobio i prvi poziv u seniorsku reprezentaciju BiH.",
-      "He recently also received his first call-up to the senior BiH national team."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napadač",
-     "striker"
-    ],
-    [
-     "golman",
-     "goalkeeper"
-    ],
-    [
-     "gol",
-     "goal"
-    ],
-    [
-     "vodstvo",
-     "lead"
-    ],
-    [
-     "trener",
-     "coach"
-    ],
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "porediti",
-     "to compare"
-    ]
-   ]
-  },
-  {
-   "id": "261203251",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/jodie-foster-se-prijetila-karijernih-pocetaka-probudila-sam-se-na-klupi-i-otisla-na-posao-u-sest-ujutro/261203251",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203251.jpg",
-   "published": "2026-12-03T18:26:00+01:00",
-   "title": [
-    "Jodie Foster se sjetila noći provedene na klupi u parku",
-    "Jodie Foster remembers a night spent on a park bench"
-   ],
-   "body": [
-    [
-     [
-      "Američka glumica Jodie Foster gostovala je u emisiji Great Chat Show koju vodi Josh Smith.",
-      "American actress Jodie Foster was a guest on the Great Chat Show, hosted by Josh Smith."
-     ],
-     [
-      "Ispričala je zgodu iz svojih dvadesetih godina, dok je snimala jedan film.",
-      "She told a story from her twenties, while she was shooting a film."
-     ],
-     [
-      "Tada je cijelu noć provela vani s ekipom i zaspala u parku.",
-      "At that time she spent the whole night out with the crew and fell asleep in a park."
-     ]
-    ],
-    [
-     [
-      "Probudila se na klupi i u šest ujutro došla na snimanje.",
-      "She woke up on a bench and arrived at the shoot at six in the morning."
-     ],
-     [
-      "Reditelj ju je odveo na stranu i rekao joj da to više nikada ne smije ponoviti.",
-      "The director took her aside and told her that she must never repeat it."
-     ],
-     [
-      "Foster danas ima 64 godine, a karijeru je počela kada je imala samo tri godine.",
-      "Foster is 64 today, and she began her career when she was only three years old."
-     ],
-     [
-      "Osvojila je dva Oscara, za filmove The Accused i The Silence of the Lambs.",
-      "She won two Oscars, for the films The Accused and The Silence of the Lambs."
-     ]
-    ],
-    [
-     [
-      "Glumica je rekla da su pedesete godine teške za žene jer se porede sa sobom kada su bile mlađe.",
-      "The actress said that the fifties are hard for women because they compare themselves with who they were when younger."
-     ],
-     [
-      "U tim godinama prestala je glumiti jer se nije pronalazila ni u jednoj ulozi.",
-      "At that age she stopped acting because she did not find herself in any role."
-     ],
-     [
-      "Kaže da su šezdesete sjajne i da sada s radošću igra karakterne uloge.",
-      "She says that the sixties are great and that she now plays character roles with joy."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumica",
-     "actress"
-    ],
-    [
-     "klupa",
-     "bench"
-    ],
-    [
-     "snimanje",
-     "filming, shoot"
-    ],
-    [
-     "reditelj",
-     "director"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "ekipa",
-     "crew"
-    ],
-    [
-     "probuditi se",
-     "to wake up"
-    ]
-   ]
-  },
-  {
-   "id": "261203069",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/finansije/ko-je-steve-eisman-zaradivao-je-na-grijesima-sistema-koji-je-prozivao/261203069",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203069.jpg",
-   "published": "2026-12-03T18:16:00+01:00",
-   "title": [
-    "Ko je Steve Eisman, investitor koji je kritikovao Wall Street",
-    "Who is Steve Eisman, the investor who criticised Wall Street"
-   ],
-   "body": [
-    [
-     [
-      "Američki investitor Steve Eisman postao je poznat kao junak knjige i filma The Big Short.",
-      "American investor Steve Eisman became famous as a hero of the book and film The Big Short."
-     ],
-     [
-      "Krajem novembra oštro je kritikovao upravu Nvidije jer je Jensena Huanga vratila na mjesto direktora.",
-      "At the end of November he sharply criticised Nvidia's board because it returned Jensen Huang to the post of CEO."
-     ],
-     [
-      "Rekao je da se tako nije osjećao od 2008. godine i da pravila ne važe za one na vrhu.",
-      "He said he had not felt this way since 2008 and that the rules do not apply to those at the top."
-     ]
-    ],
-    [
-     [
-      "Eisman je rođen 1962. u New Yorku i završio je pravo na Harvardu.",
-      "Eisman was born in 1962 in New York and graduated in law from Harvard."
-     ],
-     [
-      "Od 2006. godine kladio se protiv obveznica koje su bile napravljene od rizičnih kredita za kuće.",
-      "From 2006 he bet against bonds that were made from risky home loans."
-     ],
-     [
-      "Kada je 2008. došla kriza, zaradio je mnogo novca, a 2010. upravljao je s više od milijardu dolara.",
-      "When the crisis came in 2008, he earned a lot of money, and in 2010 he managed more than a billion dollars."
-     ],
-     [
-      "Kasnije je kritikovao privatne univerzitete, a neki od njih su se zaista zatvorili.",
-      "Later he criticised private for-profit universities, and some of them really did close."
-     ]
-    ],
-    [
-     [
-      "Eisman je imao i kontroverze, pa ga je firma Neuberger Berman 2024. poslala na neodređeno odsustvo.",
-      "Eisman also had controversies, so the firm Neuberger Berman sent him on indefinite leave in 2024."
-     ],
-     [
-      "Od juna 2025. vodi sedmični podcast o investiranju.",
-      "Since June 2025 he has hosted a weekly podcast about investing."
-     ],
-     [
-      "On procjenjuje da je najmanje 60 posto indeksa S&P 500 povezano s vještačkom inteligencijom.",
-      "He estimates that at least 60 percent of the S&P 500 index is linked to artificial intelligence."
-     ],
-     [
-      "Upozorio je da bi naglo zaustavljanje ulaganja u AI moglo dovesti SAD u recesiju.",
-      "He warned that a sudden halt to AI investment could push the US into recession."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "investitor",
-     "investor"
-    ],
-    [
-     "kladiti se",
-     "to bet"
-    ],
-    [
-     "obveznica",
-     "bond"
-    ],
-    [
-     "kredit",
-     "loan"
-    ],
-    [
-     "kriza",
-     "crisis"
-    ],
-    [
-     "ulaganje",
-     "investment"
-    ],
-    [
-     "recesija",
-     "recession"
-    ]
-   ]
-  },
-  {
-   "id": "261203044",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/instagram-i-facebook-vise-nece-preporucivati-ai-fotografije-bez-oznake/261203044",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203044.jpg",
-   "published": "2026-12-03T18:08:00+01:00",
-   "title": [
-    "Instagram i Facebook neće preporučivati AI fotografije bez oznake",
-    "Instagram and Facebook will not recommend AI photos without a label"
-   ],
-   "body": [
-    [
-     [
-      "Kompanija Meta proširila je pravila o označavanju sadržaja koji je napravila vještačka inteligencija.",
-      "The company Meta has extended its rules on labelling content made by artificial intelligence."
-     ],
-     [
-      "Realistične AI fotografije bez oznake više se neće preporučivati na Instagramu i Facebooku.",
-      "Realistic AI photos without a label will no longer be recommended on Instagram and Facebook."
-     ],
-     [
-      "Do sada je to pravilo važilo samo za videe i zvuk.",
-      "Until now this rule applied only to videos and audio."
-     ]
-    ],
-    [
-     [
-      "Oznaka je potrebna kada se AI sadržaj lako može zamijeniti za pravu fotografiju ili snimak.",
-      "A label is needed when AI content could easily be mistaken for a real photo or recording."
-     ],
-     [
-      "Autori sami označavaju svoje objave, a Instagram ih upozorava ako primijeti znakove AI-ja.",
-      "Creators label their posts themselves, and Instagram warns them if it notices signs of AI."
-     ],
-     [
-      "Ako sadržaj nema oznaku, autor dobiva obavijest da je njegov doseg ograničen.",
-      "If the content has no label, the creator gets a notice that their reach has been limited."
-     ],
-     [
-      "Za crtane filmove i male AI izmjene oznaka nije potrebna.",
-      "For cartoons and small AI edits no label is needed."
-     ]
-    ],
-    [
-     [
-      "Profili koji često objavljuju sadržaj bez oznake mogli bi potpuno nestati iz preporuka.",
-      "Profiles that often post content without a label could disappear completely from recommendations."
-     ],
-     [
-      "Meta priznaje da njen sistem može pogriješiti i propustiti neke objave.",
-      "Meta admits that its system can make mistakes and miss some posts."
-     ],
-     [
-      "Kompanija nije rekla kada nova pravila počinju važiti.",
-      "The company did not say when the new rules take effect."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oznaka",
-     "label"
-    ],
-    [
-     "označiti",
-     "to label"
-    ],
-    [
-     "vještačka inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "preporučivati",
-     "to recommend"
-    ],
-    [
-     "objava",
-     "post"
-    ],
-    [
-     "doseg",
-     "reach"
-    ],
-    [
-     "pravilo",
-     "rule"
-    ]
-   ]
-  },
-  {
-   "id": "261203250",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/zagaden-zrak-ne-steti-samo-plucima-pogada-i-srce-i-psihu/261203250",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203250.jpg",
-   "published": "2026-12-03T18:04:00+01:00",
-   "title": [
-    "Zagađen zrak šteti i srcu i mentalnom zdravlju",
-    "Polluted air harms the heart and mental health too"
-   ],
-   "body": [
-    [
-     [
-      "Zagađen zrak ljudi najčešće povezuju s kašljem i teškim disanjem.",
-      "People most often link polluted air with coughing and difficult breathing."
-     ],
-     [
-      "Stručnjaci upozoravaju da on šteti i srcu i psihi, a da su djeca najugroženija.",
-      "Experts warn that it also harms the heart and the mind, and that children are the most at risk."
-     ],
-     [
-      "Zagađenje prvo pogađa pluća, ali većina smrti dolazi zbog bolesti srca i krvnih sudova.",
-      "Pollution affects the lungs first, but most deaths come from diseases of the heart and blood vessels."
-     ]
-    ],
-    [
-     [
-      "Prema Svjetskoj zdravstvenoj organizaciji, 68 posto prijevremenih smrti 2019. godine bilo je zbog bolesti srca i moždanog udara.",
-      "According to the World Health Organization, 68 percent of premature deaths in 2019 were due to heart disease and stroke."
-     ],
-     [
-      "Hronična bolest pluća i infekcije disajnih puteva imale su po 14 posto.",
-      "Chronic lung disease and respiratory infections each accounted for 14 percent."
-     ],
-     [
-      "Postoje i dokazi o vezi zagađenog zraka s dijabetesom i bolestima mozga.",
-      "There is also evidence of a link between polluted air and diabetes and brain diseases."
-     ]
-    ],
-    [
-     [
-      "Istraživači iz Londona su 2019. pregledali studije iz 16 država.",
-      "In 2019, researchers in London reviewed studies from 16 countries."
-     ],
-     [
-      "Otkrili su da je više sitnih čestica u zraku povezano s oko 10 posto većim rizikom od depresije.",
-      "They found that more fine particles in the air are linked to an about 10 percent higher risk of depression."
-     ],
-     [
-      "To ipak ne znači da zagađenje direktno izaziva depresiju.",
-      "That does not mean, however, that pollution directly causes depression."
-     ],
-     [
-      "Stručnjakinja Mokayes rekla je da djeca nisu mali odrasli i da ih treba posebno zaštititi.",
-      "Expert Mokayes said that children are not small adults and that they need special protection."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zagađen",
-     "polluted"
-    ],
-    [
-     "zrak",
-     "air"
-    ],
-    [
-     "pluća",
-     "lungs"
-    ],
-    [
-     "srce",
-     "heart"
-    ],
-    [
-     "moždani udar",
-     "stroke"
-    ],
-    [
-     "čestica",
-     "particle"
-    ],
-    [
-     "rizik",
-     "risk"
-    ],
-    [
-     "zaštititi",
-     "to protect"
-    ]
-   ]
-  },
-  {
-   "id": "261203243",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/albin-muslic-iznenaden-sam-sto-borenovic-nije-glasao-za-babalja-ovo-otvara-nove-pravce-djelovanja-snsd-u/261203243",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203243.jpg",
-   "published": "2026-12-03T17:59:00+01:00",
-   "title": [
-    "Muslić: Novo Vijeće ministara tek početkom iduće godine",
-    "Muslić: New Council of Ministers only early next year"
-   ],
-   "body": [
-    [
-     [
-      "Zastupnik SDP-a Albin Muslić gostovao je u emisiji Špica na TV Sarajevo.",
-      "SDP MP Albin Muslić was a guest on the programme Špica on TV Sarajevo."
-     ],
-     [
-      "Govorio je o izboru kolegija Predstavničkog doma Parlamentarne skupštine BiH.",
-      "He talked about the election of the collegium of the House of Representatives of the Parliamentary Assembly of BiH."
-     ],
-     [
-      "U kolegij nije izabran Darko Babalj iz SDS-a.",
-      "Darko Babalj of the SDS was not elected to the collegium."
-     ]
-    ],
-    [
-     [
-      "Muslić je rekao da je iznenađen što Branislav Borenović nije glasao za Babalja.",
-      "Muslić said he was surprised that Branislav Borenović did not vote for Babalj."
-     ],
-     [
-      "Očekivao je da će ga podržati svi opozicijski zastupnici iz RS-a.",
-      "He had expected all opposition MPs from the RS to support him."
-     ],
-     [
-      "Prema njegovim riječima, SNSD sada ima punu kontrolu u Predstavničkom domu.",
-      "In his words, SNSD now has full control in the House of Representatives."
-     ],
-     [
-      "Kolegij je važan jer određuje dnevni red i pomaže kada zakon ne prođe u prvom krugu.",
-      "The collegium is important because it sets the agenda and helps when a law does not pass in the first round."
-     ]
-    ],
-    [
-     [
-      "Muslić očekuje da će novo Vijeće ministara biti potvrđeno krajem januara ili u februaru.",
-      "Muslić expects the new Council of Ministers to be confirmed at the end of January or in February."
-     ],
-     [
-      "Najave da će Narodna skupština RS-a prekinuti rad nazvao je besmislicom.",
-      "He called the announcements that the RS National Assembly will stop working nonsense."
-     ],
-     [
-      "Rekao je da se odluke Ustavnog suda BiH moraju poštovati i da ih parlament ne može poništiti.",
-      "He said that the decisions of the Constitutional Court of BiH must be respected and that parliament cannot annul them."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zastupnik",
-     "member of parliament"
-    ],
-    [
-     "kolegij",
-     "collegium, leadership board"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "opozicija",
-     "opposition"
-    ],
-    [
-     "dnevni red",
-     "agenda"
-    ],
-    [
-     "potvrditi",
-     "to confirm"
-    ],
-    [
-     "poništiti",
-     "to annul"
-    ]
-   ]
-  },
-  {
-   "id": "261203241",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/ratko-varda-prijavio-suprugu-za-nasilje-u-porodici-s-djecom-napustio-zajednicki-dom/261203241",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203241.jpg",
-   "published": "2026-12-03T17:30:00+01:00",
-   "title": [
-    "Ratko Varda s djecom napustio porodični dom",
-    "Ratko Varda leaves the family home with his children"
-   ],
-   "body": [
-    [
-     [
-      "Bivši košarkaš reprezentacije BiH Ratko Varda objavio je na Instagramu poruke sa svojim advokatom.",
-      "Former BiH national team basketball player Ratko Varda posted messages with his lawyer on Instagram."
-     ],
-     [
-      "Iz poruka se vidi da je s djecom napustio zajednički dom i da se želi boriti za starateljstvo.",
-      "The messages show that he left the shared home with his children and wants to fight for custody."
-     ],
-     [
-      "Beogradski list Kurir piše da je Varda prijavio suprugu za nasilje u porodici.",
-      "The Belgrade newspaper Kurir writes that Varda reported his wife for domestic violence."
-     ]
-    ],
-    [
-     [
-      "Advokat mu je napisao da su prijetnje koje dobiva prazne.",
-      "The lawyer wrote to him that the threats he is receiving are empty."
-     ],
-     [
-      "Savjetovao ga je da ode u centar za socijalni rad, a zatim u policiju.",
-      "He advised him to go to the social work centre, and then to the police."
-     ],
-     [
-      "Prema portalu 24sedam, upućen je i u savjetovalište za borbu protiv nasilja u porodici.",
-      "According to the portal 24sedam, he was also referred to a counselling centre for fighting domestic violence."
-     ],
-     [
-      "Mediji podsjećaju da je policija u novembru 2024. privela Vardu zbog nasilja u porodici.",
-      "The media recall that police detained Varda in November 2024 over domestic violence."
-     ]
-    ],
-    [
-     [
-      "Varda je rođen 1979. godine u Bosanskoj Gradišci.",
-      "Varda was born in 1979 in Bosanska Gradiška."
-     ],
-     [
-      "Karijeru je počeo u Partizanu, a u NBA ligi igrao je za Detroit i Washington.",
-      "He started his career at Partizan, and in the NBA he played for Detroit and Washington."
-     ],
-     [
-      "Nastupao je i za Real Madrid, Bešiktaš i Olimpiju.",
-      "He also played for Real Madrid, Beşiktaş and Olimpija."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "košarkaš",
-     "basketball player"
-    ],
-    [
-     "advokat",
-     "lawyer"
-    ],
-    [
-     "starateljstvo",
-     "custody"
-    ],
-    [
-     "nasilje u porodici",
-     "domestic violence"
-    ],
-    [
-     "prijaviti",
-     "to report"
-    ],
-    [
-     "prijetnja",
-     "threat"
-    ],
-    [
-     "savjetovati",
-     "to advise"
-    ]
-   ]
-  },
-  {
-   "id": "261203236",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/burno-saslusanje-jensena-huanga-u-senatu-sad-a-senatori-nemilosrdni-s-pitanjima-on-porucio-kako-je-varao-suprugu/261203236",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261203236.jpg",
-   "published": "2026-12-03T17:28:00+01:00",
-   "title": [
-    "Šef Nvidije Jensen Huang odgovarao na teška pitanja u Senatu",
-    "Nvidia boss Jensen Huang answered tough questions in the Senate"
-   ],
-   "body": [
-    [
-     [
-      "Direktor kompanije Nvidia Jensen Huang u četvrtak je govorio pred bankarskim odborom američkog Senata.",
-      "Nvidia CEO Jensen Huang spoke before the US Senate Banking Committee on Thursday."
-     ],
-     [
-      "Senatori su ga prvi put javno ispitivali o poslovima Nvidije s Kinom.",
-      "Senators questioned him publicly for the first time about Nvidia's business with China."
-     ],
-     [
-      "Saslušanje je bilo oko mjesec dana nakon što je priznao vezu s Alice Huang.",
-      "The hearing came about a month after he admitted a relationship with Alice Huang."
-     ]
-    ],
-    [
-     [
-      "U pisanoj izjavi Huang je rekao da je bio nevjeran supruzi i da mu je jako žao.",
-      "In a written statement, Huang said he had been unfaithful to his wife and was very sorry."
-     ],
-     [
-      "Dodao je da mu Alice Huang nikada nije dala tajne informacije.",
-      "He added that Alice Huang had never given him secret information."
-     ],
-     [
-      "Senatorica Elizabeth Warren rekla je da Huang laže o tome gdje završavaju čipovi Nvidije.",
-      "Senator Elizabeth Warren said that Huang was lying about where Nvidia's chips end up."
-     ],
-     [
-      "Ona je navela izvještaje da je firma Megaspeed iz Singapura kupila čipove vrijedne skoro 12 milijardi dolara.",
-      "She cited reports that the Singapore firm Megaspeed bought chips worth almost 12 billion dollars."
-     ],
-     [
-      "Huang je odgovorio da ne vjeruje da je Megaspeed slao čipove u Kinu.",
-      "Huang replied that he does not believe Megaspeed sent chips to China."
-     ]
-    ],
-    [
-     [
-      "Ipak, priznao je da se računari s čipovima Nvidije vjerovatno krijumčare.",
-      "However, he admitted that computers with Nvidia chips are probably being smuggled."
-     ],
-     [
-      "Rekao je da je kompanija uvela nove ljude i tehnologiju koja treba otkriti krijumčarenje.",
-      "He said the company had brought in new people and technology meant to detect smuggling."
-     ],
-     [
-      "Prema CNBC-u, Huang je djelovao napeto, a umjesto kožne jakne nosio je odijelo.",
-      "According to CNBC, Huang seemed tense, and instead of his leather jacket he wore a suit."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "direktor",
-     "director, CEO"
-    ],
-    [
-     "saslušanje",
-     "hearing"
-    ],
-    [
-     "odbor",
-     "committee"
-    ],
-    [
-     "čip",
-     "chip"
-    ],
-    [
-     "krijumčariti",
-     "to smuggle"
-    ],
-    [
-     "supruga",
-     "wife"
-    ],
-    [
-     "izjava",
-     "statement"
     ]
    ]
   }
