@@ -1,18 +1,848 @@
 {
- "updated": "2026-12-07T07:50:00+01:00",
+ "updated": "2026-12-07T13:50:00+01:00",
  "front": [
-  "261207003",
-  "261207009",
-  "261207015",
-  "261207016",
-  "261207020",
-  "261207025",
+  "261207086",
+  "261207134",
+  "261207142",
+  "261207101",
+  "261207088",
+  "261207126",
   "261207012",
-  "261206175",
-  "261207024",
-  "261206099"
+  "261207122",
+  "261207148",
+  "261207052"
  ],
  "articles": [
+  {
+   "id": "261207148",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/stalno-vam-zuji-u-usima-ovo-su-moguci-uzroci-i-znakovi-koje-ne-treba-zanemariti/261207148",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207148.jpg",
+   "published": "2026-12-07T13:36:00+01:00",
+   "title": [
+    "Zujanje u ušima: mogući uzroci i kada ići ljekaru",
+    "Ringing in the ears: possible causes and when to see a doctor"
+   ],
+   "body": [
+    [
+     [
+      "Mnogi ljudi ponekad čuju zujanje ili zviždanje u ušima, iako oko njih nema zvuka.",
+      "Many people sometimes hear buzzing or whistling in their ears, although there is no sound around them."
+     ],
+     [
+      "To se zove tinitus i nije bolest, nego znak nekog drugog problema.",
+      "This is called tinnitus and it is not a disease, but a sign of some other problem."
+     ],
+     [
+      "Kratko zujanje često samo prođe, ali stalni tinitus ne treba zanemariti.",
+      "Short buzzing often goes away by itself, but constant tinnitus should not be ignored."
+     ]
+    ],
+    [
+     [
+      "Prema Svjetskoj zdravstvenoj organizaciji, čest uzrok je glasna muzika ili buka na poslu.",
+      "According to the World Health Organization, a common cause is loud music or noise at work."
+     ],
+     [
+      "Tinitus mogu izazvati i gubitak sluha, ušni vosak ili upala uha.",
+      "Tinnitus can also be caused by hearing loss, earwax or an ear infection."
+     ],
+     [
+      "Ponekad su uzrok neki lijekovi, povreda glave ili napetost mišića vilice i vrata.",
+      "Sometimes the cause is certain medicines, a head injury or tension in the jaw and neck muscles."
+     ],
+     [
+      "Ljekaru treba ići ako zujanje stalno traje, ako je samo u jednom uhu ili ako pulsira kao srce.",
+      "You should go to a doctor if the buzzing lasts constantly, if it is only in one ear or if it pulses like the heart."
+     ]
+    ],
+    [
+     [
+      "Ako naglo izgubite sluh, potrebna je hitna pomoć ljekara.",
+      "If you suddenly lose your hearing, urgent medical help is needed."
+     ],
+     [
+      "Liječenje zavisi od uzroka, a nekad je dovoljno ukloniti vosak ili liječiti upalu.",
+      "Treatment depends on the cause, and sometimes it is enough to remove the wax or treat the infection."
+     ],
+     [
+      "Stručnjaci kažu da ne postoji jedna terapija za sve, ali simptomi se mogu smanjiti.",
+      "Experts say there is no single therapy for everyone, but the symptoms can be reduced."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zujanje",
+     "buzzing, ringing"
+    ],
+    [
+     "uho",
+     "ear"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "buka",
+     "noise"
+    ],
+    [
+     "sluh",
+     "hearing"
+    ],
+    [
+     "upala",
+     "inflammation, infection"
+    ],
+    [
+     "zanemariti",
+     "to ignore"
+    ],
+    [
+     "liječenje",
+     "treatment"
+    ]
+   ]
+  },
+  {
+   "id": "261207142",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/decembar-je-a-sarajevu-vec-nedostaje-plina-skladiste-ne-postoji-a-ovakve-situacije-bi-se-mogle-ponavljati/261207142",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207142.jpg",
+   "published": "2026-12-07T13:28:00+01:00",
+   "title": [
+    "Sarajevu nedostaje plina, dvije kotlovnice prešle na mazut",
+    "Sarajevo is short of gas, two boiler plants switched to fuel oil"
+   ],
+   "body": [
+    [
+     [
+      "Sarajevu već u decembru nedostaje plina, pa su dvije kotlovnice prešle na mazut.",
+      "Sarajevo is already short of gas in December, so two boiler plants switched to fuel oil."
+     ],
+     [
+      "Mazut je teško ulje koje se koristi za grijanje kada nema plina.",
+      "Mazut is a heavy oil that is used for heating when there is no gas."
+     ],
+     [
+      "Kotlovnice Hrasno i K5 griju 12.709 stanova i 286 poslovnih prostora.",
+      "The Hrasno and K5 boiler plants heat 12,709 apartments and 286 business premises."
+     ]
+    ],
+    [
+     [
+      "Sarajevogas kaže da u decembru dnevno troši oko 938.000 kubnih metara plina.",
+      "Sarajevogas says that in December it uses about 938,000 cubic metres of gas a day."
+     ],
+     [
+      "Plan je bio 770.000 kubika dnevno, a više plina kompanija ne može dobiti.",
+      "The plan was 770,000 cubic metres a day, and the company cannot get more gas."
+     ],
+     [
+      "Od početka mjeseca potrošeno je oko 1,24 miliona kubika više nego što je planirano.",
+      "Since the beginning of the month about 1.24 million cubic metres more than planned have been used."
+     ],
+     [
+      "Energoinvest, jedini uvoznik plina u FBiH, kaže da isporučuje sav ugovoreni plin.",
+      "Energoinvest, the only gas importer in the Federation of BiH, says it delivers all the contracted gas."
+     ],
+     [
+      "Prema njima, potrošnja je veća jer su temperature stalno niske.",
+      "According to them, consumption is higher because temperatures are constantly low."
+     ]
+    ],
+    [
+     [
+      "Sarajevogas je rekao da Federacija BiH nema skladište za plin.",
+      "Sarajevogas said that the Federation of BiH has no gas storage."
+     ],
+     [
+      "Zato bi se ovakve situacije mogle ponavljati tokom sezone grijanja.",
+      "That is why such situations could repeat during the heating season."
+     ],
+     [
+      "Kompanija očekuje da se kotlovnice nakon 15 sati postepeno vrate na plin.",
+      "The company expects the boiler plants to gradually return to gas after 3 p.m."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "plin",
+     "gas"
+    ],
+    [
+     "kotlovnica",
+     "boiler plant"
+    ],
+    [
+     "grijanje",
+     "heating"
+    ],
+    [
+     "potrošnja",
+     "consumption"
+    ],
+    [
+     "uvoznik",
+     "importer"
+    ],
+    [
+     "skladište",
+     "storage"
+    ],
+    [
+     "isporučivati",
+     "to deliver"
+    ]
+   ]
+  },
+  {
+   "id": "261207086",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/zmajevi-kvalifikacije-za-euro-pocinju-duelom-protiv-italije-poznat-je-kompletan-raspored/261207086",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207086.jpg",
+   "published": "2026-12-07T12:52:00+01:00",
+   "title": [
+    "Zmajevi kvalifikacije za Euro počinju protiv Italije",
+    "The Dragons start Euro qualifiers against Italy"
+   ],
+   "body": [
+    [
+     [
+      "UEFA je u ponedjeljak objavila kompletan raspored kvalifikacija za Evropsko prvenstvo 2028. godine.",
+      "On Monday UEFA published the complete schedule of qualifiers for the 2028 European Championship."
+     ],
+     [
+      "Žrijeb je održan dan ranije u Belfastu, a BiH je u grupi K.",
+      "The draw was held a day earlier in Belfast, and Bosnia and Herzegovina is in Group K."
+     ],
+     [
+      "Protivnici Zmajeva bit će Italija, Albanija, Finska i Andora.",
+      "The Dragons' opponents will be Italy, Albania, Finland and Andorra."
+     ]
+    ],
+    [
+     [
+      "Sve utakmice kvalifikacija igraju se tokom 2027. godine.",
+      "All qualifying matches will be played during 2027."
+     ],
+     [
+      "Reprezentacija BiH počinje 11. juna kod kuće protiv Italije.",
+      "The national team of Bosnia and Herzegovina starts at home against Italy on June 11."
+     ],
+     [
+      "Nakon toga igra u Andori 14. juna, a u septembru gostuje u Albaniji.",
+      "After that it plays in Andorra on June 14, and in September it plays away in Albania."
+     ],
+     [
+      "Finska dolazi u BiH 26. septembra, a Zmajevi četiri dana kasnije igraju u Italiji.",
+      "Finland comes to Bosnia and Herzegovina on September 26, and four days later the Dragons play in Italy."
+     ],
+     [
+      "U oktobru BiH dočekuje Andoru, a u novembru putuje u Finsku.",
+      "In October Bosnia and Herzegovina hosts Andorra, and in November it travels to Finland."
+     ]
+    ],
+    [
+     [
+      "Kvalifikacije će završiti 16. novembra utakmicom protiv Albanije kod kuće.",
+      "The qualifiers will end on November 16 with a home match against Albania."
+     ],
+     [
+      "Pobjednici svih 12 grupa i osam najboljih drugoplasiranih timova idu direktno na prvenstvo.",
+      "The winners of all 12 groups and the eight best second-placed teams go directly to the championship."
+     ],
+     [
+      "Ostala mjesta dobit će se u baražu, koji se igra od 23. do 28. marta 2028. godine.",
+      "The remaining places will be won in the play-offs, which are played from March 23 to 28, 2028."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kvalifikacije",
+     "qualifiers"
+    ],
+    [
+     "raspored",
+     "schedule"
+    ],
+    [
+     "žrijeb",
+     "draw"
+    ],
+    [
+     "protivnik",
+     "opponent"
+    ],
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "gostovati",
+     "to play away"
+    ],
+    [
+     "baraž",
+     "play-off"
+    ]
+   ]
+  },
+  {
+   "id": "261207134",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/preminuo-legendarni-interpretator-sevdalinki-nedzad-salkovic/261207134",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207134.jpg",
+   "published": "2026-12-07T12:33:00+01:00",
+   "title": [
+    "Preminuo je pjevač sevdalinki Nedžad Salković",
+    "Sevdalinka singer Nedžad Salković has died"
+   ],
+   "body": [
+    [
+     [
+      "Legendarni pjevač sevdalinki Nedžad Salković preminuo je u 85. godini nakon duge bolesti.",
+      "The legendary sevdalinka singer Nedžad Salković died at the age of 85 after a long illness."
+     ],
+     [
+      "Vijest je potvrdila Fondacija SEVDAH.",
+      "The news was confirmed by the SEVDAH Foundation."
+     ],
+     [
+      "Sevdalinka je tradicionalna bosanska pjesma, često o ljubavi i čežnji.",
+      "Sevdalinka is a traditional Bosnian song, often about love and longing."
+     ]
+    ],
+    [
+     [
+      "Salković je prvi put pjevao na Radiju Tuzla 1. aprila 1958. godine.",
+      "Salković sang on Radio Tuzla for the first time on April 1, 1958."
+     ],
+     [
+      "Četiri godine kasnije postao je solista Radio-televizije Beograd, a zatim i Radija Sarajevo.",
+      "Four years later he became a soloist of Radio-Television Belgrade, and then of Radio Sarajevo."
+     ],
+     [
+      "Za više od 60 godina karijere snimio je skoro 80 albuma i ploča.",
+      "In a career of more than 60 years he recorded almost 80 albums and records."
+     ],
+     [
+      "Na festivalima je osvojio više od 30 nagrada.",
+      "He won more than 30 awards at festivals."
+     ],
+     [
+      "Dobio je i Muzičku nagradu Jugoslavije 1986. godine, koja je tada bila najveće priznanje za umjetnike.",
+      "He also received the Music Award of Yugoslavia in 1986, which was then the highest honour for artists."
+     ]
+    ],
+    [
+     [
+      "Kolege su ga zvale princ sevdalinke zbog elegancije na sceni.",
+      "His colleagues called him the prince of sevdalinka because of his elegance on stage."
+     ],
+     [
+      "U oktobru 2018. godine proslavio je 60 godina rada koncertom u Narodnom pozorištu u Tuzli.",
+      "In October 2018 he celebrated 60 years of work with a concert at the National Theatre in Tuzla."
+     ],
+     [
+      "Fondacija je rekla da će vrijeme komemoracije i dženaze biti objavljeno kasnije.",
+      "The foundation said that the time of the commemoration and funeral would be announced later."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "preminuti",
+     "to pass away"
+    ],
+    [
+     "pjevač",
+     "singer"
+    ],
+    [
+     "bolest",
+     "illness"
+    ],
+    [
+     "solista",
+     "soloist"
+    ],
+    [
+     "nagrada",
+     "award"
+    ],
+    [
+     "priznanje",
+     "honour, recognition"
+    ],
+    [
+     "dženaza",
+     "Muslim funeral"
+    ]
+   ]
+  },
+  {
+   "id": "261207126",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/predsjednistvo-bih-ponistilo-tender-za-avio-karte-vrijedan-800000-km/261207126",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207126.jpg",
+   "published": "2026-12-07T12:07:00+01:00",
+   "title": [
+    "Predsjedništvo BiH poništilo tender za avionske karte",
+    "The BiH Presidency cancelled a tender for plane tickets"
+   ],
+   "body": [
+    [
+     [
+      "Predsjedništvo BiH poništilo je tender za kupovinu avionskih karata i organizaciju službenih putovanja.",
+      "The BiH Presidency cancelled a tender for buying plane tickets and organising official trips."
+     ],
+     [
+      "Tender je bio vrijedan 800.000 KM bez PDV-a, odnosno 936.000 KM s PDV-om.",
+      "The tender was worth 800,000 KM without VAT, or 936,000 KM with VAT."
+     ],
+     [
+      "Kao razlog su naveli da nijedna ponuda nije bila prihvatljiva.",
+      "As the reason, they stated that no offer was acceptable."
+     ]
+    ],
+    [
+     [
+      "Tender je objavljen 30. juna, a ponude su se mogle predati do 17. augusta.",
+      "The tender was published on June 30, and offers could be submitted until August 17."
+     ],
+     [
+      "Odluka o poništenju donesena je 18. novembra, a obavijest je objavljena 2. decembra.",
+      "The decision to cancel was made on November 18, and the notice was published on December 2."
+     ],
+     [
+      "U obavijesti ne piše koliko je firmi poslalo ponude.",
+      "The notice does not say how many firms sent offers."
+     ],
+     [
+      "Ugovor je trebao trajati 12 mjeseci, a pobijedila bi najniža cijena.",
+      "The contract was supposed to last 12 months, and the lowest price would have won."
+     ]
+    ],
+    [
+     [
+      "Prema izvještajima revizora, troškovi putovanja Predsjedništva stalno rastu.",
+      "According to the auditors' reports, the Presidency's travel costs are constantly rising."
+     ],
+     [
+      "Bili su 652.932 KM u 2022. godini, a 1.266.484 KM u 2024. godini.",
+      "They were 652,932 KM in 2022 and 1,266,484 KM in 2024."
+     ],
+     [
+      "Za međunarodni prevoz, zajedno s avionskim kartama, 2024. godine potrošeno je 533.972 KM.",
+      "In 2024, 533,972 KM was spent on international transport, including plane tickets."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "poništiti",
+     "to cancel, annul"
+    ],
+    [
+     "tender",
+     "public tender"
+    ],
+    [
+     "ponuda",
+     "offer, bid"
+    ],
+    [
+     "putovanje",
+     "trip, travel"
+    ],
+    [
+     "ugovor",
+     "contract"
+    ],
+    [
+     "trošak",
+     "cost"
+    ],
+    [
+     "revizor",
+     "auditor"
+    ]
+   ]
+  },
+  {
+   "id": "261207122",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/zdravko-colic-se-vraca-u-zenicu-nakon-sedam-godina-odrzat-ce-koncert-12-marta/261207122",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207122.jpg",
+   "published": "2026-12-07T12:03:00+01:00",
+   "title": [
+    "Zdravko Čolić nakon sedam godina ponovo pjeva u Zenici",
+    "Zdravko Čolić sings in Zenica again after seven years"
+   ],
+   "body": [
+    [
+     [
+      "Pjevač Zdravko Čolić vraća se u Zenicu nakon sedam godina.",
+      "Singer Zdravko Čolić is returning to Zenica after seven years."
+     ],
+     [
+      "Koncert će održati 12. marta u Areni Zenica.",
+      "He will hold the concert on March 12 in Arena Zenica."
+     ],
+     [
+      "Čolić je jedan od najpopularnijih pjevača u regiji, a karijera mu traje više od 50 godina.",
+      "Čolić is one of the most popular singers in the region, and his career has lasted more than 50 years."
+     ]
+    ],
+    [
+     [
+      "Organizatori najavljuju veliki šou sa starim hitovima i novim pjesmama.",
+      "The organisers announce a big show with old hits and new songs."
+     ],
+     [
+      "Pjevač će promovisati album Maštam i praštam, koji je izašao nakon pauze od devet godina.",
+      "The singer will promote the album Maštam i praštam, which came out after a nine-year break."
+     ],
+     [
+      "Na albumu je 12 novih pjesama.",
+      "There are 12 new songs on the album."
+     ],
+     [
+      "Na pjesmama su s njim radili Dino Merlin, Tonči Huljić, Neno Belan i drugi autori.",
+      "Dino Merlin, Tonči Huljić, Neno Belan and other authors worked with him on the songs."
+     ]
+    ],
+    [
+     [
+      "Ove godine u martu i aprilu Čolić je održao pet koncerata u Zetri u Sarajevu.",
+      "This year in March and April Čolić held five concerts in Zetra in Sarajevo."
+     ],
+     [
+      "Ulaznice za koncert u Zenici već se prodaju preko interneta.",
+      "Tickets for the concert in Zenica are already being sold online."
+     ],
+     [
+      "Koncert organizuje agencija Travel4Fun.",
+      "The concert is organised by the agency Travel4Fun."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vraćati se",
+     "to return"
+    ],
+    [
+     "održati",
+     "to hold (an event)"
+    ],
+    [
+     "karijera",
+     "career"
+    ],
+    [
+     "najavljivati",
+     "to announce"
+    ],
+    [
+     "pauza",
+     "break"
+    ],
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "ulaznica",
+     "ticket"
+    ]
+   ]
+  },
+  {
+   "id": "261207101",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/sta-se-iscitava-nakon-kongresa-sdp-a-trojka-vise-ne-postoji-a-sdp-i-sda-sve-vise-se-primicu-jedni-drugima/261207101",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207101.jpg",
+   "published": "2026-12-07T11:49:00+01:00",
+   "title": [
+    "Nakon kongresa SDP-a: Trojka više ne postoji",
+    "After the SDP congress: the Troika no longer exists"
+   ],
+   "body": [
+    [
+     [
+      "SDP je u nedjelju održao kongres na kojem je donio malo formalnih odluka.",
+      "On Sunday the SDP held a congress at which it made few formal decisions."
+     ],
+     [
+      "Delegati su ipak velikom većinom dali vodstvu stranke dozvolu za razgovore o ulasku u vlast.",
+      "Delegates still gave the party leadership, by a large majority, permission for talks about entering government."
+     ],
+     [
+      "Analiza Klixa kaže da to znači kraj Trojke, saveza SDP-a, NiP-a i Naše stranke.",
+      "Klix's analysis says this means the end of the Troika, the alliance of SDP, NiP and Naša stranka."
+     ]
+    ],
+    [
+     [
+      "NiP i Naša stranka odmah nakon izbora rekli su da idu u opoziciju.",
+      "Right after the elections NiP and Naša stranka said they were going into opposition."
+     ],
+     [
+      "SDP je, s druge strane, ostavio sve opcije otvorene.",
+      "The SDP, on the other hand, left all options open."
+     ],
+     [
+      "Stranka zna da njeni birači možda ne bi voljeli koaliciju sa SDA, koju je godinama oštro kritikovala.",
+      "The party knows that its voters might not like a coalition with the SDA, which it sharply criticised for years."
+     ],
+     [
+      "Naša stranka je rekla da će pažljivo pratiti novu vlast.",
+      "Naša stranka said it would carefully watch the new government."
+     ]
+    ],
+    [
+     [
+      "Prema analizi, SDP i SDA se sve više približavaju jedni drugima.",
+      "According to the analysis, the SDP and SDA are getting closer and closer to each other."
+     ],
+     [
+      "SDP nije mnogo kritikovao Harisa Zahiragića nakon svađe u državnom parlamentu.",
+      "The SDP did not criticise Haris Zahiragić much after the quarrel in the state parliament."
+     ],
+     [
+      "Također nije predložio svog kandidata za bošnjačkog člana rukovodstva parlamenta, iako je to mogao.",
+      "It also did not propose its own candidate for the Bosniak member of the parliament's leadership, although it could have."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kongres",
+     "congress"
+    ],
+    [
+     "stranka",
+     "party"
+    ],
+    [
+     "vlast",
+     "government, power"
+    ],
+    [
+     "savez",
+     "alliance"
+    ],
+    [
+     "opozicija",
+     "opposition"
+    ],
+    [
+     "birač",
+     "voter"
+    ],
+    [
+     "koalicija",
+     "coalition"
+    ]
+   ]
+  },
+  {
+   "id": "261207088",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/velika-zapljena-u-sarajevu-u-akciji-fup-a-kodnog-naziva-rez-uhapsene-dvije-osobe-oduzeto-50-kilograma-kanabisa/261207088",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207088.jpg",
+   "published": "2026-12-07T11:00:00+01:00",
+   "title": [
+    "Policija u Sarajevu oduzela 50 kilograma kanabisa",
+    "Police in Sarajevo seized 50 kilograms of cannabis"
+   ],
+   "body": [
+    [
+     [
+      "Federalna uprava policije u subotu je u Sarajevu provela akciju pod nazivom Rez.",
+      "On Saturday the Federal Police Administration carried out an operation called Rez in Sarajevo."
+     ],
+     [
+      "Uhapšene su dvije osobe iz Sarajeva, rođene 1985. i 1988. godine.",
+      "Two people from Sarajevo, born in 1985 and 1988, were arrested."
+     ],
+     [
+      "Sumnja se da su proizvodili i prodavali drogu.",
+      "They are suspected of producing and selling drugs."
+     ]
+    ],
+    [
+     [
+      "Policija je oduzela oko 50 kilograma materije koja podsjeća na kanabis.",
+      "The police seized about 50 kilograms of a substance that resembles cannabis."
+     ],
+     [
+      "Pretres stana i drugih prostorija odobrio je Općinski sud u Sarajevu.",
+      "The search of the apartment and other premises was approved by the Municipal Court in Sarajevo."
+     ],
+     [
+      "Policajci su pronašli i nekoliko mobitela, digitalne vage i opremu za pakovanje.",
+      "The officers also found several mobile phones, digital scales and packing equipment."
+     ],
+     [
+      "Akciju je nadzirao Kantonalno tužilaštvo Kantona Sarajevo.",
+      "The operation was supervised by the Cantonal Prosecutor's Office of Sarajevo Canton."
+     ]
+    ],
+    [
+     [
+      "Nakon obrade, osumnjičeni su predani tužilaštvu zajedno s izvještajem o krivičnom djelu.",
+      "After processing, the suspects were handed over to the prosecutor's office together with a report on the crime."
+     ],
+     [
+      "FUP je rekao da je u posljednje vrijeme u više akcija oduzeo više od 400 kilograma droge.",
+      "FUP said that recently it had seized more than 400 kilograms of drugs in several operations."
+     ],
+     [
+      "Policija kaže da će nastaviti borbu protiv prodaje droge.",
+      "The police say they will continue the fight against drug dealing."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zapljena",
+     "seizure"
+    ],
+    [
+     "uhapsiti",
+     "to arrest"
+    ],
+    [
+     "oduzeti",
+     "to seize, take away"
+    ],
+    [
+     "droga",
+     "drug"
+    ],
+    [
+     "pretres",
+     "search"
+    ],
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "osumnjičeni",
+     "suspect"
+    ]
+   ]
+  },
+  {
+   "id": "261207052",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/tardigradi-bi-na-marsu-mogli-prezivjeti-vise-od-1000-godina/261207052",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207052.jpg",
+   "published": "2026-12-07T09:00:00+01:00",
+   "title": [
+    "Tardigradi bi na Marsu mogli preživjeti više od 1.000 godina",
+    "Tardigrades could survive on Mars for more than 1,000 years"
+   ],
+   "body": [
+    [
+     [
+      "Naučnici s univerziteta Penn State tvrde da bi tardigradi mogli preživjeti na Marsu više od 1.000 godina.",
+      "Scientists from Penn State University claim that tardigrades could survive on Mars for more than 1,000 years."
+     ],
+     [
+      "Tardigradi su sitne životinje koje mogu izdržati hladnoću, vrućinu i sušu.",
+      "Tardigrades are tiny animals that can withstand cold, heat and drought."
+     ],
+     [
+      "Kada nemaju vode, skupe se u loptu i skoro potpuno uspore život.",
+      "When they have no water, they curl up into a ball and almost completely slow down their life."
+     ]
+    ],
+    [
+     [
+      "U eksperimentu je skoro 6.000 suhih tardigrada 28 dana bilo u uslovima sličnim Marsu.",
+      "In the experiment almost 6,000 dry tardigrades spent 28 days in conditions similar to Mars."
+     ],
+     [
+      "Atmosfera Marsa im nije škodila, jer ima malo kisika.",
+      "The atmosphere of Mars did not harm them, because it has little oxygen."
+     ],
+     [
+      "Jako zračenje i tlo slično Marsovom smanjili su broj živih životinja.",
+      "Strong radiation and soil similar to that of Mars reduced the number of living animals."
+     ],
+     [
+      "Najgore je bilo kada su zračenje i tlo djelovali zajedno.",
+      "It was worst when radiation and soil acted together."
+     ]
+    ],
+    [
+     [
+      "Prema modelu naučnika, tardigradi zaštićeni od UV zraka mogli bi preživjeti više od hiljadu godina.",
+      "According to the scientists' model, tardigrades protected from UV rays could survive more than a thousand years."
+     ],
+     [
+      "Ipak, ako bi dobili vodu, teško bi preživjeli u tlu Marsa.",
+      "However, if they got water, they would hardly survive in Martian soil."
+     ],
+     [
+      "Profesorica Corien Bakermans rekla je da takva istraživanja pomažu da shvatimo da li bi i ljudi mogli preživjeti tamo.",
+      "Professor Corien Bakermans said such research helps us understand whether humans could survive there too."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "preživjeti",
+     "to survive"
+    ],
+    [
+     "naučnik",
+     "scientist"
+    ],
+    [
+     "sitan",
+     "tiny"
+    ],
+    [
+     "suša",
+     "drought"
+    ],
+    [
+     "zračenje",
+     "radiation"
+    ],
+    [
+     "tlo",
+     "soil"
+    ],
+    [
+     "kisik",
+     "oxygen"
+    ],
+    [
+     "zaštićen",
+     "protected"
+    ]
+   ]
+  },
   {
    "id": "261207024",
    "source": "Klix.ba",
@@ -4804,892 +5634,6 @@
     [
      "poslanik",
      "member of parliament"
-    ]
-   ]
-  },
-  {
-   "id": "261205070",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/nekad-sanu-danas-zahiragicevi-oponenti-kad-kritika-za-sda-postane-hibridni-rat/261205070",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205070.jpg",
-   "published": "2026-12-05T12:12:00+01:00",
-   "title": [
-    "Zahiragić i SDA kritiku nazivaju hibridnim ratom",
-    "Zahiragić and SDA call criticism a hybrid war"
-   ],
-   "body": [
-    [
-     [
-      "Haris Zahiragić, šef kluba SDA u Predstavničkom domu BiH, ovih dana je pod jakom kritikom.",
-      "Haris Zahiragić, head of the SDA club in the BiH House of Representatives, has been under strong criticism these days."
-     ],
-     [
-      "Tokom prenosa uživo na Facebooku rekao je da Bošnjaci ne trebaju biti samo žrtve.",
-      "During a live broadcast on Facebook, he said that Bosniaks should not be only victims."
-     ],
-     [
-      "Neki su ga optužili da je bio blizu negiranja genocida.",
-      "Some accused him of coming close to denying the genocide."
-     ],
-     [
-      "Zahiragić i njegov stranački kolega Kerim Balić kažu da je to hibridni rat protiv SDA.",
-      "Zahiragić and his party colleague Kerim Balić say that this is a hybrid war against SDA."
-     ]
-    ],
-    [
-     [
-      "Hibridni rat je kombinacija vojnih i nevojnih sredstava, kao što su propaganda i cyber napadi.",
-      "A hybrid war is a combination of military and non-military means, such as propaganda and cyberattacks."
-     ],
-     [
-      "SDA ovaj izraz koristi godinama, najčešće za prijetnje izvana.",
-      "SDA has used this term for years, mostly for threats from outside."
-     ],
-     [
-      "Zahiragić je 2021. godine rekao da Srpska akademija nauka i umjetnosti (SANU) vodi hibridni rat protiv BiH.",
-      "In 2021, Zahiragić said that the Serbian Academy of Sciences and Arts (SANU) was leading a hybrid war against BiH."
-     ],
-     [
-      "Ovaj put kritika nije došla iz Beograda, nego od političara u BiH.",
-      "This time the criticism did not come from Belgrade, but from politicians in BiH."
-     ],
-     [
-      "Bivši načelnik Srebrenice Ćamil Duraković tražio je izvinjenje, a Elmedin Konaković iz NiP-a ismijao je priču o hibridnom ratu.",
-      "Former Srebrenica mayor Ćamil Duraković asked for an apology, and Elmedin Konaković of NiP mocked the hybrid war story."
-     ]
-    ],
-    [
-     [
-      "Zahiragić se kasnije izvinio građanima koje je izjava uznemirila.",
-      "Zahiragić later apologized to the citizens who were upset by the statement."
-     ],
-     [
-      "Rekao je da je iz duge rasprave uzeto samo 7 sekundi.",
-      "He said that only 7 seconds were taken from a long discussion."
-     ],
-     [
-      "Objasnio je da je mislio da Bošnjaci nisu samo žrtve, nego i heroji.",
-      "He explained that he meant that Bosniaks are not only victims, but also heroes."
-     ],
-     [
-      "Klix u analizi piše da izraz gubi smisao ako se svaka kritika zove hibridnim ratom.",
-      "In an analysis, Klix writes that the term loses its meaning if every criticism is called a hybrid war."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kritika",
-     "criticism"
-    ],
-    [
-     "izjava",
-     "statement"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ],
-    [
-     "izvinjenje",
-     "apology"
-    ],
-    [
-     "izraz",
-     "term, expression"
-    ],
-    [
-     "optužiti",
-     "to accuse"
-    ],
-    [
-     "uznemiriti",
-     "to upset"
-    ]
-   ]
-  },
-  {
-   "id": "261205065",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/who-pusenje-marihuane-je-vjerovatno-kancerogeno-za-ljude/261205065",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205065.jpg",
-   "published": "2026-12-05T11:33:00+01:00",
-   "title": [
-    "WHO: Pušenje marihuane vjerovatno izaziva rak",
-    "WHO: Smoking marijuana probably causes cancer"
-   ],
-   "body": [
-    [
-     [
-      "Međunarodna agencija za istraživanje raka (IARC), koja je dio Svjetske zdravstvene organizacije, donijela je važnu procjenu.",
-      "The International Agency for Research on Cancer (IARC), which is part of the World Health Organization, has made an important assessment."
-     ],
-     [
-      "Pušenje marihuane svrstala je u grupu 2A, odnosno u stvari koje vjerovatno izazivaju rak kod ljudi.",
-      "It placed smoking marijuana in group 2A, meaning things that probably cause cancer in humans."
-     ],
-     [
-      "Odluku je donijelo 20 stručnjaka iz 10 zemalja, koji su se sastali u francuskom Lyonu od 3. do 10. novembra.",
-      "The decision was made by 20 experts from 10 countries, who met in Lyon, France, from 3 to 10 November."
-     ]
-    ],
-    [
-     [
-      "Postoje ograničeni dokazi da pušenje kanabisa kod ljudi može izazvati tumore testisa.",
-      "There is limited evidence that smoking cannabis can cause testicular tumours in humans."
-     ],
-     [
-      "Postoje i jaki dokazi da dim kanabisa ima osobine tvari koje izazivaju rak.",
-      "There is also strong evidence that cannabis smoke has the characteristics of substances that cause cancer."
-     ],
-     [
-      "Taj dim sadrži hiljade hemijskih spojeva, a neki od njih već su poznati kao kancerogeni.",
-      "That smoke contains thousands of chemical compounds, and some of them are already known as carcinogenic."
-     ],
-     [
-      "Procjena se odnosi na pušenje u cigaretama, lulama i vodenim lulama.",
-      "The assessment applies to smoking in cigarettes, pipes and water pipes."
-     ],
-     [
-      "Ne odnosi se na ulja, vaping ni hranu s kanabisom.",
-      "It does not apply to oils, vaping or food with cannabis."
-     ]
-    ],
-    [
-     [
-      "Prema IARC-u, kanabis pomiješan s duhanom treba smatrati kancerogenim, odnosno svrstava se u grupu 1.",
-      "According to IARC, cannabis mixed with tobacco should be considered carcinogenic, meaning it is placed in group 1."
-     ],
-     [
-      "Pušenje duhana nalazi se u toj grupi od 2009. godine.",
-      "Tobacco smoking has been in that group since 2009."
-     ],
-     [
-      "Agencija objašnjava da grupa govori koliko su jaki dokazi, a ne koliki je rizik.",
-      "The agency explains that the group shows how strong the evidence is, not how big the risk is."
-     ],
-     [
-      "Detaljna analiza trebala bi biti objavljena za 12 do 16 mjeseci.",
-      "A detailed analysis should be published in 12 to 16 months."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "rak",
-     "cancer"
-    ],
-    [
-     "pušenje",
-     "smoking"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "dim",
-     "smoke"
-    ],
-    [
-     "duhan",
-     "tobacco"
-    ],
-    [
-     "stručnjak",
-     "expert"
-    ],
-    [
-     "kancerogen",
-     "carcinogenic"
-    ]
-   ]
-  },
-  {
-   "id": "261205059",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/kultura/knjiga-cuda-stara-gotovo-500-godina-ide-na-aukciju-ilustracije-apokalipse-mogle-bi-vrijediti-milion-funti/261205059",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205059.jpg",
-   "published": "2026-12-05T11:07:00+01:00",
-   "title": [
-    "Knjiga čuda stara skoro 500 godina ide na aukciju",
-    "Almost 500-year-old Book of Wonders goes to auction"
-   ],
-   "body": [
-    [
-     [
-      "Rijetka ilustrirana knjiga iz 16. stoljeća bit će prodana na aukciji u Londonu 10. decembra.",
-      "A rare illustrated book from the 16th century will be sold at auction in London on 10 December."
-     ],
-     [
-      "Riječ je o Knjizi čuda, rukopisu iz njemačkog grada Augsburga.",
-      "It is the Book of Wonders, a manuscript from the German city of Augsburg."
-     ],
-     [
-      "Rukopis je knjiga koja je pisana i crtana rukom, a ne štampana.",
-      "A manuscript is a book that was written and drawn by hand, not printed."
-     ],
-     [
-      "Aukcijska kuća Christie's procjenjuje da bi mogla vrijediti od 700.000 do milion funti.",
-      "The auction house Christie's estimates that it could be worth from 700,000 to one million pounds."
-     ]
-    ],
-    [
-     [
-      "Prema Christie's, 167 ilustracija napravili su Hans Burgkmair Mlađi i Heinrich Vogtherr Mlađi.",
-      "According to Christie's, the 167 illustrations were made by Hans Burgkmair the Younger and Heinrich Vogtherr the Younger."
-     ],
-     [
-      "Slike počinju stvaranjem svijeta i biblijskim pričama, a završavaju scenama apokalipse.",
-      "The pictures begin with the creation of the world and biblical stories, and end with scenes of the apocalypse."
-     ],
-     [
-      "U knjizi su i zemljotresi, poplave, skakavci i pomračenja, a komete se pojavljuju na najmanje 26 stranica.",
-      "The book also shows earthquakes, floods, locusts and eclipses, and comets appear on at least 26 pages."
-     ],
-     [
-      "Na jednoj stranici je pet sunaca iznad Leipziga 1551. godine, što je vjerovatno bila optička pojava.",
-      "One page shows five suns over Leipzig in 1551, which was probably an optical phenomenon."
-     ]
-    ],
-    [
-     [
-      "Knjiga je stoljećima bila u biblioteci jednog dvorca na jugu Njemačke.",
-      "For centuries the book was in the library of a castle in southern Germany."
-     ],
-     [
-      "Prodana je na aukciji u Münchenu 2008. godine, a danas je vlasnik Mickey Cartin.",
-      "It was sold at auction in Munich in 2008, and today its owner is Mickey Cartin."
-     ],
-     [
-      "Stručnjak Christie's Eugenio Donadoni rekao je za Reuters da je knjiga neobično slična današnjem svijetu.",
-      "Christie's expert Eugenio Donadoni told Reuters that the book is unusually similar to today's world."
-     ],
-     [
-      "Kao primjere naveo je vjerske sukobe, nemire i klimatske promjene.",
-      "As examples he mentioned religious conflicts, unrest and climate change."
-     ],
-     [
-      "Do dana aukcije knjigu u Londonu mogu vidjeti posjetioci.",
-      "Until the day of the auction, visitors in London can see the book."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "aukcija",
-     "auction"
-    ],
-    [
-     "rukopis",
-     "manuscript"
-    ],
-    [
-     "ilustracija",
-     "illustration"
-    ],
-    [
-     "stoljeće",
-     "century"
-    ],
-    [
-     "vlasnik",
-     "owner"
-    ],
-    [
-     "poplava",
-     "flood"
-    ],
-    [
-     "stranica",
-     "page"
-    ]
-   ]
-  },
-  {
-   "id": "261205014",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/severinina-pjesma-gdje-ste-heroji-za-dva-dana-prikupila-vise-od-dva-miliona-pregleda-na-drustvenim-mrezama/261205014",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205014.jpg",
-   "published": "2026-12-05T07:37:00+01:00",
-   "title": [
-    "Severinina nova pjesma za dva dana imala dva miliona pregleda",
-    "Severina's new song gets two million views in two days"
-   ],
-   "body": [
-    [
-     [
-      "Nova pjesma hrvatske pjevačice Severine \"Gdje ste, heroji?\" za samo dva dana imala je više od dva miliona pregleda.",
-      "Croatian singer Severina's new song \"Gdje ste, heroji?\" (Where are you, heroes?) had more than two million views in just two days."
-     ],
-     [
-      "Severina je pjesmu objavila u četvrtak, 3. decembra.",
-      "Severina released the song on Thursday, 3 December."
-     ],
-     [
-      "Spot je došao na prvo mjesto YouTube trendova u Hrvatskoj i Austriji.",
-      "The video reached first place in the YouTube trends in Croatia and Austria."
-     ]
-    ],
-    [
-     [
-      "Na Instagramu ima oko 1,5 miliona pregleda i više od 40.000 lajkova.",
-      "On Instagram it has about 1.5 million views and more than 40,000 likes."
-     ],
-     [
-      "Službeni spot na YouTubeu pogledan je skoro 500.000 puta.",
-      "The official video on YouTube has been watched almost 500,000 times."
-     ],
-     [
-      "U Bosni i Hercegovini i Srbiji pjesma je na osmom mjestu YouTube trendova.",
-      "In Bosnia and Herzegovina and in Serbia the song is in eighth place in the YouTube trends."
-     ],
-     [
-      "U petak je bila 98. među muzičkim spotovima na cijelom svijetu.",
-      "On Friday it was 98th among music videos in the whole world."
-     ]
-    ],
-    [
-     [
-      "Muziku i tekst napisao je Miroslav Rus, a pjesma spaja blues, gospel i country.",
-      "The music and lyrics were written by Miroslav Rus, and the song combines blues, gospel and country."
-     ],
-     [
-      "Severina je rekla da je plakala kada ju je prvi put čula.",
-      "Severina said that she cried when she heard it for the first time."
-     ],
-     [
-      "U spotu glume Rade Šerbedžija, Tihana Lazović i Milan Marić.",
-      "Rade Šerbedžija, Tihana Lazović and Milan Marić act in the video."
-     ],
-     [
-      "Pjesmu će uživo prvi put izvesti 15. decembra u Areni Zagreb.",
-      "She will perform the song live for the first time on 15 December at Arena Zagreb."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjesma",
-     "song"
-    ],
-    [
-     "pjevačica",
-     "singer (female)"
-    ],
-    [
-     "pregled",
-     "view"
-    ],
-    [
-     "spot",
-     "music video"
-    ],
-    [
-     "objaviti",
-     "to release, to publish"
-    ],
-    [
-     "tekst",
-     "lyrics, text"
-    ],
-    [
-     "uživo",
-     "live"
-    ],
-    [
-     "izvesti",
-     "to perform"
-    ]
-   ]
-  },
-  {
-   "id": "261205002",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/americki-avion-f-16-pao-kod-hormuskog-moreuza-pilot-spasen-uz-pomoc-pomorskog-drona/261205002",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205002.jpg",
-   "published": "2026-12-05T07:18:00+01:00",
-   "title": [
-    "Američki avion F-16 pao kod Hormuškog moreuza, pilot spašen",
-    "US F-16 jet crashes near the Strait of Hormuz, pilot rescued"
-   ],
-   "body": [
-    [
-     [
-      "Američki borbeni avion F-16 pao je u petak blizu Hormuškog moreuza.",
-      "A US F-16 fighter jet crashed on Friday near the Strait of Hormuz."
-     ],
-     [
-      "Pilot se katapultirao, a spašen je iz mora kod obale Omana.",
-      "The pilot ejected and was rescued from the sea off the coast of Oman."
-     ],
-     [
-      "Prvi je do njega stigao Corsair, pomorski dron kompanije Saronic, odnosno brod bez posade.",
-      "The first to reach him was Corsair, a naval drone made by the company Saronic, that is, a boat without a crew."
-     ]
-    ],
-    [
-     [
-      "Nakon toga je akciju preuzela spasilačka jedinica američkog ratnog zrakoplovstva.",
-      "After that, a rescue unit of the US Air Force took over the operation."
-     ],
-     [
-      "Američki zvaničnici sumnjaju da je avion oborila iranska raketa, ali to još nije potvrđeno.",
-      "US officials suspect that an Iranian missile shot the plane down, but this has not yet been confirmed."
-     ],
-     [
-      "Predsjednik Donald Trump rekao je da niko još ne zna tačno šta se dogodilo.",
-      "President Donald Trump said that nobody knows yet exactly what happened."
-     ],
-     [
-      "Dodao je da je pilot u odličnom stanju.",
-      "He added that the pilot is in excellent condition."
-     ]
-    ],
-    [
-     [
-      "Američki avioni redovno prate brodove kroz Hormuški moreuz i napadaju ciljeve u Iranu.",
-      "US planes regularly escort ships through the Strait of Hormuz and strike targets in Iran."
-     ],
-     [
-      "Isti dron je u junu spasio dvojicu pilota helikoptera Apache kod Omana.",
-      "In June the same drone rescued two Apache helicopter pilots off Oman."
-     ],
-     [
-      "U aprilu je Iran iznad svoje teritorije oborio američki avion F-15E, a oba člana posade su spašena.",
-      "In April Iran shot down a US F-15E plane over its territory, and both crew members were rescued."
-     ],
-     [
-      "Zvaničnici kažu da je prerano reći hoće li SAD vojno odgovoriti.",
-      "Officials say it is too early to say whether the US will respond militarily."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "avion",
-     "plane"
-    ],
-    [
-     "pasti",
-     "to fall, to crash"
-    ],
-    [
-     "spasiti",
-     "to rescue"
-    ],
-    [
-     "moreuz",
-     "strait"
-    ],
-    [
-     "oboriti",
-     "to shoot down"
-    ],
-    [
-     "raketa",
-     "missile"
-    ],
-    [
-     "posada",
-     "crew"
-    ],
-    [
-     "zvaničnik",
-     "official"
-    ]
-   ]
-  },
-  {
-   "id": "261205005",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/trump-prelomio-dosadasnji-ambasador-u-un-u-mike-waltz-postaje-novi-glasnogovornik-bijele-kuce/261205005",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205005.jpg",
-   "published": "2026-12-05T07:18:00+01:00",
-   "title": [
-    "Mike Waltz postaje novi glasnogovornik Bijele kuće",
-    "Mike Waltz becomes the new White House press secretary"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump objavio je u petak kasno navečer da će Mike Waltz biti novi glasnogovornik Bijele kuće.",
-      "US President Donald Trump announced late on Friday evening that Mike Waltz will be the new White House press secretary."
-     ],
-     [
-      "Waltz je sada ambasador SAD-a u Ujedinjenim nacijama, a novi posao počinje 1. januara 2027. godine.",
-      "Waltz is now the US ambassador to the United Nations, and he starts the new job on 1 January 2027."
-     ],
-     [
-      "Trump je odluku objavio na svojoj mreži Truth Social.",
-      "Trump announced the decision on his Truth Social network."
-     ]
-    ],
-    [
-     [
-      "Napisao je da je to jedna od najprestižnijih pozicija na svijetu.",
-      "He wrote that it is one of the most prestigious positions in the world."
-     ],
-     [
-      "Mjesto glasnogovornika prazno je od sredine oktobra, kada je Trump otpustio Katie Zacharia.",
-      "The press secretary post has been empty since mid-October, when Trump fired Katie Zacharia."
-     ],
-     [
-      "Prema pisanju CNN-a, ona je na tom poslu bila samo oko sedmicu dana.",
-      "According to CNN, she was in that job for only about a week."
-     ],
-     [
-      "Prije nje, ovu funkciju je imala Karoline Leavitt, koja je u augustu otišla da bi više vremena provodila s djecom.",
-      "Before her, the post was held by Karoline Leavitt, who left in August to spend more time with her children."
-     ]
-    ],
-    [
-     [
-      "Waltz je na početku Trumpovog drugog mandata bio savjetnik za nacionalnu sigurnost.",
-      "At the start of Trump's second term, Waltz was the national security adviser."
-     ],
-     [
-      "Tu funkciju je izgubio nakon što je slučajno dodao novinara u grupni razgovor o vojnim napadima.",
-      "He lost that post after he accidentally added a journalist to a group chat about military strikes."
-     ],
-     [
-      "Ranije je šest godina bio kongresmen s Floride i služio je u specijalnim snagama, poznatim kao Zelene beretke.",
-      "Before that he was a congressman from Florida for six years and served in the special forces known as the Green Berets."
-     ],
-     [
-      "Direktor za komunikacije Steven Cheung rekao je da Waltz donosi autoritet i veliko iskustvo.",
-      "Communications director Steven Cheung said that Waltz brings authority and great experience."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glasnogovornik",
-     "spokesperson, press secretary"
-    ],
-    [
-     "ambasador",
-     "ambassador"
-    ],
-    [
-     "objaviti",
-     "to announce"
-    ],
-    [
-     "otpustiti",
-     "to fire, to dismiss"
-    ],
-    [
-     "funkcija",
-     "post, office"
-    ],
-    [
-     "savjetnik",
-     "adviser"
-    ],
-    [
-     "mandat",
-     "term of office"
-    ],
-    [
-     "iskustvo",
-     "experience"
-    ]
-   ]
-  },
-  {
-   "id": "261205003",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/nuklearne-sile-bojkotovale-skup-un-a-s-kojeg-je-upuceno-upozorenje-ljudska-kontrola-je-kljucna-ai-povecava-rizike/261205003",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205003.jpg",
-   "published": "2026-12-05T07:14:00+01:00",
-   "title": [
-    "Nuklearne sile nisu došle na skup UN-a o zabrani oružja",
-    "Nuclear powers skip UN meeting on weapons ban"
-   ],
-   "body": [
-    [
-     [
-      "Zemlje koje su potpisale Ugovor o zabrani nuklearnog oružja upozorile su u petak da umjetna inteligencija povećava nuklearne rizike.",
-      "Countries that signed the Treaty on the Prohibition of Nuclear Weapons warned on Friday that artificial intelligence increases nuclear risks."
-     ],
-     [
-      "Upozorenje je došlo s prve konferencije o ovom ugovoru, koja je u UN-u trajala sedam dana.",
-      "The warning came from the first conference on this treaty, which lasted seven days at the UN."
-     ],
-     [
-      "Te zemlje traže da ljudi, a ne mašine, uvijek imaju kontrolu nad nuklearnim oružjem.",
-      "These countries demand that people, not machines, always have control over nuclear weapons."
-     ]
-    ],
-    [
-     [
-      "Devet država koje imaju ili vjerovatno imaju nuklearno oružje bojkotovale su skup.",
-      "Nine states that have or probably have nuclear weapons boycotted the meeting."
-     ],
-     [
-      "To su SAD, Rusija, Kina, Velika Britanija, Francuska, Indija, Pakistan, Izrael i Sjeverna Koreja.",
-      "They are the US, Russia, China, the United Kingdom, France, India, Pakistan, Israel and North Korea."
-     ],
-     [
-      "Ugovor je stupio na snagu u januaru 2021. godine, a do sada ga je ratificiralo 75 država.",
-      "The treaty entered into force in January 2021, and so far 75 states have ratified it."
-     ],
-     [
-      "Na konferenciji je bilo 26 članica ugovora i 46 država kao posmatrači.",
-      "26 members of the treaty and 46 states as observers attended the conference."
-     ]
-    ],
-    [
-     [
-      "Učesnici su se dogovorili o programu UN-a za pomoć ljudima koje su pogodile nuklearne probe.",
-      "The participants agreed on a UN programme to help people affected by nuclear tests."
-     ],
-     [
-      "Od napada na Hirošimu i Nagasaki 1945. godine bilo je više od 2.000 nuklearnih eksplozija.",
-      "Since the attacks on Hiroshima and Nagasaki in 1945 there have been more than 2,000 nuclear explosions."
-     ],
-     [
-      "Melissa Parke iz kampanje ICAN rekla je da konferencija ipak utiče na nuklearne sile.",
-      "Melissa Parke of the ICAN campaign said that the conference still has an effect on the nuclear powers."
-     ],
-     [
-      "Fond za pomoć žrtvama još nije osnovan, ali zemlje su obećale da će raditi na njemu.",
-      "A fund to help the victims has not been set up yet, but the countries promised to work on it."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "nuklearni",
-     "nuclear"
-    ],
-    [
-     "oružje",
-     "weapon(s)"
-    ],
-    [
-     "ugovor",
-     "treaty, agreement"
-    ],
-    [
-     "umjetna inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "bojkotovati",
-     "to boycott"
-    ],
-    [
-     "posmatrač",
-     "observer"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ]
-   ]
-  },
-  {
-   "id": "261205001",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/atlanta-i-san-antonio-prvi-polufinalisti-nba-kupa-wembanyama-briljirao-sa-40-poena/261205001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205001.jpg",
-   "published": "2026-12-05T07:09:00+01:00",
-   "title": [
-    "Atlanta i San Antonio prvi polufinalisti NBA kupa",
-    "Atlanta and San Antonio are the first NBA Cup semi-finalists"
-   ],
-   "body": [
-    [
-     [
-      "Košarkaši Atlante i San Antonija prvi su se plasirali u polufinale NBA kupa.",
-      "Atlanta and San Antonio were the first teams to reach the NBA Cup semi-finals."
-     ],
-     [
-      "Atlanta je u petak navečer kod kuće pobijedila Philadelphiju 107:98.",
-      "On Friday evening Atlanta beat Philadelphia 107-98 at home."
-     ],
-     [
-      "San Antonio je u Dallasu bio bolji od Mavericksa 129:122.",
-      "San Antonio beat the Mavericks 129-122 in Dallas."
-     ]
-    ],
-    [
-     [
-      "Philadelphia je na poluvremenu vodila 59:51, a u trećoj četvrtini imala je i 13 poena prednosti.",
-      "Philadelphia led 59-51 at half-time and even had a 13-point lead in the third quarter."
-     ],
-     [
-      "Atlanta je zadnjih 12 minuta dobila 30:16 i tako slavila.",
-      "Atlanta won the last 12 minutes 30-16 and so took the victory."
-     ],
-     [
-      "Aaron Wiggins je svih 18 poena postigao u posljednjoj četvrtini.",
-      "Aaron Wiggins scored all 18 of his points in the last quarter."
-     ],
-     [
-      "Za Philadelphiju je LeBron James ubacio 28 poena, što mu je najbolji rezultat ove sezone.",
-      "For Philadelphia, LeBron James scored 28 points, his best result this season."
-     ]
-    ],
-    [
-     [
-      "U Dallasu je Victor Wembanyama briljirao sa 40 poena i šest skokova.",
-      "In Dallas, Victor Wembanyama shone with 40 points and six rebounds."
-     ],
-     [
-      "Dylan Harper dodao je još 31 poen za San Antonio.",
-      "Dylan Harper added another 31 points for San Antonio."
-     ],
-     [
-      "Atlanta će igrati protiv pobjednika utakmice Detroit – Boston, a San Antonio protiv boljeg iz duela Memphis – Portland.",
-      "Atlanta will play the winner of the Detroit – Boston game, and San Antonio the better team from the Memphis – Portland duel."
-     ],
-     [
-      "Finale NBA kupa igra se 11. decembra u Indianapolisu.",
-      "The NBA Cup final will be played on 11 December in Indianapolis."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "košarkaš",
-     "basketball player"
-    ],
-    [
-     "polufinale",
-     "semi-final"
-    ],
-    [
-     "pobijediti",
-     "to beat, to win"
-    ],
-    [
-     "poluvrijeme",
-     "half-time"
-    ],
-    [
-     "četvrtina",
-     "quarter"
-    ],
-    [
-     "poen",
-     "point"
-    ],
-    [
-     "prednost",
-     "lead, advantage"
-    ],
-    [
-     "finale",
-     "final"
-    ]
-   ]
-  },
-  {
-   "id": "261204235",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/nasa-in-astronaut-ce-istrcati-maraton-na-traci-na-medunarodnoj-svemirskoj-stanici/261204235",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261204235.jpg",
-   "published": "2026-12-04T23:44:00+01:00",
-   "title": [
-    "NASA-in astronaut će trčati maraton u svemiru",
-    "NASA astronaut will run a marathon in space"
-   ],
-   "body": [
-    [
-     [
-      "Američki astronaut Anil Menon ovog vikenda će istrčati maraton na Međunarodnoj svemirskoj stanici.",
-      "American astronaut Anil Menon will run a marathon on the International Space Station this weekend."
-     ],
-     [
-      "Trčat će u subotu na traci, u isto vrijeme kada hiljade ljudi trči maraton St. Jude u Memphisu.",
-      "He will run on a treadmill on Saturday, at the same time as thousands of people run the St. Jude marathon in Memphis."
-     ],
-     [
-      "Menon je na stanici u misiji koja traje osam mjeseci.",
-      "Menon is on the station on a mission that lasts eight months."
-     ]
-    ],
-    [
-     [
-      "Maraton je dug 42 kilometra.",
-      "The marathon is 42 kilometres long."
-     ],
-     [
-      "Stanica kruži oko Zemlje brzinom od oko 28.000 kilometara na sat.",
-      "The station orbits the Earth at a speed of about 28,000 kilometres per hour."
-     ],
-     [
-      "Zbog mikrogravitacije, odnosno skoro bez težine, Menon će nositi ranac s kaišima koji ga povlače prema traci.",
-      "Because of microgravity, that is, being almost weightless, Menon will wear a backpack with straps that pull him toward the treadmill."
-     ],
-     [
-      "Dodatne elastične trake spriječit će da odlebdi.",
-      "Extra elastic cords will stop him from floating away."
-     ]
-    ],
-    [
-     [
-      "Menon je ranije rekao da voli ovakve izazove jer uvijek nešto nauči kada je teško.",
-      "Menon said earlier that he likes such challenges because he always learns something when things are hard."
-     ],
-     [
-      "Njegova supruga Anne Menon također je astronautkinja, a 2024. je iz svemira čitala knjigu djeci u bolnici St. Jude.",
-      "His wife Anne Menon is also an astronaut, and in 2024 she read a book from space to children at St. Jude hospital."
-     ],
-     [
-      "Na stanici su već održana dva maratona, 2007. i 2016. godine.",
-      "Two marathons have already been held on the station, in 2007 and 2016."
-     ],
-     [
-      "Tada su trčali Suni Williams iz NASA-e i britanski astronaut Timothy Peake.",
-      "The runners then were Suni Williams of NASA and British astronaut Timothy Peake."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "astronaut",
-     "astronaut"
-    ],
-    [
-     "maraton",
-     "marathon"
-    ],
-    [
-     "svemirski",
-     "space (adj.)"
-    ],
-    [
-     "stanica",
-     "station"
-    ],
-    [
-     "traka",
-     "treadmill; strap, band"
-    ],
-    [
-     "izazov",
-     "challenge"
-    ],
-    [
-     "svemir",
-     "space, universe"
-    ],
-    [
-     "bolnica",
-     "hospital"
     ]
    ]
   }
