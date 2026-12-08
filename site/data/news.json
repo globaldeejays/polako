@@ -1,18 +1,860 @@
 {
- "updated": "2026-12-08T13:50:00+01:00",
+ "updated": "2026-12-08T18:50:00+01:00",
  "front": [
-  "261208136",
-  "261208139",
-  "261208104",
-  "261208109",
-  "261208111",
-  "261208102",
+  "261208234",
+  "261208232",
+  "261208133",
+  "261208237",
+  "261208248",
+  "261208241",
   "261208003",
-  "261208152",
-  "261208016",
-  "261208116"
+  "261208233",
+  "261208209",
+  "261208204"
  ],
  "articles": [
+  {
+   "id": "261208133",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/kineski-krijumcari-preko-evrope-i-hong-konga-prebacuju-nvidijine-ai-cipove-u-kinu/261208133",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208133.jpg",
+   "published": "2026-12-08T18:28:00+01:00",
+   "title": [
+    "Krijumčari preko Evrope šalju Nvidijine čipove u Kinu",
+    "Smugglers send Nvidia chips to China via Europe"
+   ],
+   "body": [
+    [
+     [
+      "Kineski krijumčari sve češće kupuju Nvidijine čipove za umjetnu inteligenciju u Evropi.",
+      "Chinese smugglers are increasingly buying Nvidia chips for artificial intelligence in Europe."
+     ],
+     [
+      "To je u utorak objavio britanski list Financial Times.",
+      "The British newspaper Financial Times reported this on Tuesday."
+     ],
+     [
+      "Čipovi se kupuju u Velikoj Britaniji, Francuskoj, Njemačkoj i Danskoj, a onda idu preko Hong Konga u Kinu.",
+      "The chips are bought in the United Kingdom, France, Germany and Denmark, and then go via Hong Kong to China."
+     ]
+    ],
+    [
+     [
+      "SAD zabranjuju izvoz najjačih čipova u Kinu, a ranije su ih krijumčari slali preko Malezije i Singapura.",
+      "The US bans the export of the most powerful chips to China, and earlier smugglers sent them via Malaysia and Singapore."
+     ],
+     [
+      "Kada je Amerika pojačala kontrolu u Aziji, krijumčari su se okrenuli Evropi, jer su tamo provjere blaže.",
+      "When America tightened control in Asia, the smugglers turned to Europe, because the checks there are milder."
+     ],
+     [
+      "Sada se šalju pojedinačni čipovi, a u Kini se ponovo sklapaju u servere.",
+      "Now single chips are sent, and in China they are assembled into servers again."
+     ],
+     [
+      "Zbog nestašice je cijena nekih čipova u Kini za šest mjeseci porasla dva puta.",
+      "Because of the shortage, the price of some chips in China doubled in six months."
+     ]
+    ],
+    [
+     [
+      "Grafička kartica RTX 5090 poskupjela je za 150 posto, na 50.000 juana.",
+      "The RTX 5090 graphics card went up in price by 150 percent, to 50,000 yuan."
+     ],
+     [
+      "Jedan učesnik u tom poslu rekao je da će ljudi uraditi gotovo sve dok ima novca.",
+      "One participant in that business said that people will do almost anything as long as there is money."
+     ],
+     [
+      "Velika Britanija i EU ne primjenjuju automatski američka pravila.",
+      "The United Kingdom and the EU do not automatically apply the American rules."
+     ],
+     [
+      "Ipak, stručnjaci kažu da krijumčari mogu kršiti lokalne carinske zakone.",
+      "However, experts say that the smugglers may be breaking local customs laws."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "krijumčar",
+     "smuggler"
+    ],
+    [
+     "čip",
+     "chip"
+    ],
+    [
+     "umjetna inteligencija",
+     "artificial intelligence"
+    ],
+    [
+     "izvoz",
+     "export"
+    ],
+    [
+     "nestašica",
+     "shortage"
+    ],
+    [
+     "provjera",
+     "check"
+    ],
+    [
+     "carinski",
+     "customs (adj.)"
+    ]
+   ]
+  },
+  {
+   "id": "261208248",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/tenis/vise-od-tenisera-atp-odao-veliko-priznanje-dzumhuru-otkrivsi-sta-je-sve-stajalo-na-putu-uspjeha/261208248",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208248.jpg",
+   "published": "2026-12-08T17:57:00+01:00",
+   "title": [
+    "ATP objavio priču o teškom putu Damira Džumhura",
+    "ATP publishes a story about Damir Džumhur's difficult path"
+   ],
+   "body": [
+    [
+     [
+      "ATP Challenger Tour objavio je na Instagramu priču o bh. teniseru Damiru Džumhuru.",
+      "The ATP Challenger Tour published a story on Instagram about the Bosnian tennis player Damir Džumhur."
+     ],
+     [
+      "Priča se zove \"Više od tenisera\" i govori o svemu što mu je stajalo na putu.",
+      "The story is called \"More than a tennis player\" and talks about everything that stood in his way."
+     ],
+     [
+      "Džumhur je odrastao u Bosni i Hercegovini nakon rata, kada skoro nije bilo uslova za tenis.",
+      "Džumhur grew up in Bosnia and Herzegovina after the war, when there were almost no conditions for tennis."
+     ]
+    ],
+    [
+     [
+      "Prve korake napravio je na improvizovanom terenu u školskoj sali.",
+      "He took his first steps on an improvised court in a school gym."
+     ],
+     [
+      "Kao dječak je skupljao loptice na turnirima, a kao junior je brzo postao poznat.",
+      "As a boy he collected balls at tournaments, and as a junior he quickly became known."
+     ],
+     [
+      "Osvojio je tri ATP titule, a 2018. godine bio je 23. teniser svijeta.",
+      "He won three ATP titles, and in 2018 he was the world's 23rd tennis player."
+     ],
+     [
+      "Godine 2022. dobio je tešku upalu gušterače i proveo nekoliko dana na intenzivnoj njezi.",
+      "In 2022 he got a serious inflammation of the pancreas and spent several days in intensive care."
+     ],
+     [
+      "Izgubio je 11 kilograma i trebala su mu četiri mjeseca da se vrati na teren.",
+      "He lost 11 kilograms and needed four months to return to the court."
+     ]
+    ],
+    [
+     [
+      "U 2024. godini osvojio je šest Challenger turnira.",
+      "In 2024 he won six Challenger tournaments."
+     ],
+     [
+      "U oktobru je sa 34 godine u Olbiji osvojio svoju 15. Challenger titulu.",
+      "In October, at the age of 34, he won his 15th Challenger title in Olbia."
+     ],
+     [
+      "Nakon pobjede družio se sa djecom koja su skupljala loptice i rekao je da je i on nekada radio isto.",
+      "After the win he spent time with the children who collected balls and said that he had once done the same."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "teniser",
+     "tennis player"
+    ],
+    [
+     "odrasti",
+     "to grow up"
+    ],
+    [
+     "teren",
+     "court"
+    ],
+    [
+     "loptica",
+     "ball (small)"
+    ],
+    [
+     "titula",
+     "title"
+    ],
+    [
+     "upala",
+     "inflammation"
+    ],
+    [
+     "oporavak",
+     "recovery"
+    ]
+   ]
+  },
+  {
+   "id": "261208241",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/prvak-rijecke-drame-jasmin-mekic-o-djetinjstvu-u-ratnoj-tuzli-detonacija-nas-je-odbacila-deset-metara/261208241",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208241.jpg",
+   "published": "2026-12-08T17:47:00+01:00",
+   "title": [
+    "Glumac Jasmin Mekić govorio o djetinjstvu u ratnoj Tuzli",
+    "Actor Jasmin Mekić talked about his childhood in wartime Tuzla"
+   ],
+   "body": [
+    [
+     [
+      "Glumac Jasmin Mekić govorio je za hrvatski portal Net.hr o svom djetinjstvu u Tuzli.",
+      "Actor Jasmin Mekić spoke to the Croatian portal Net.hr about his childhood in Tuzla."
+     ],
+     [
+      "Gledaoci ga znaju kao šefa policije Zdravka Šušnjaru iz serije \"Divlje pčele\".",
+      "Viewers know him as police chief Zdravko Šušnjara from the series \"Divlje pčele\"."
+     ],
+     [
+      "Rođen je 1980. godine, a rat je počeo kada je bio dječak.",
+      "He was born in 1980, and the war started when he was a boy."
+     ]
+    ],
+    [
+     [
+      "Mekić je rekao da ga je jedna detonacija odbacila desetak metara.",
+      "Mekić said that one explosion threw him about ten metres."
+     ],
+     [
+      "Nakon toga je samo ustao, a oko njega je bila prašina.",
+      "After that he simply stood up, and there was dust around him."
+     ],
+     [
+      "Sa 12 godina je s roditeljima nosio vodu u kanisterima, jer je voda bila samo ujutro i navečer.",
+      "At 12 he carried water in canisters with his parents, because water was only available in the morning and in the evening."
+     ],
+     [
+      "Sa 17 godina otišao je sa stipendijom u Ameriku, a zatim je godinu studirao medicinu.",
+      "At 17 he went to America on a scholarship, and then studied medicine for a year."
+     ]
+    ],
+    [
+     [
+      "Ipak, upisao je Akademiju dramskih umjetnosti u Tuzli, a 2007. godine učio je filmsku glumu u Kaliforniji.",
+      "However, he enrolled in the Academy of Dramatic Arts in Tuzla, and in 2007 he studied film acting in California."
+     ],
+     [
+      "Od 2008. godine radi u Hrvatskom narodnom kazalištu u Rijeci, gdje je danas prvak drame.",
+      "Since 2008 he has worked at the Croatian National Theatre in Rijeka, where he is now the leading drama actor."
+     ],
+     [
+      "Rekao je da se sada osjeća i kao Riječanin.",
+      "He said that he now also feels like a person from Rijeka."
+     ],
+     [
+      "Sa partnericom Annom živi deset godina, a imaju sina Noela.",
+      "He has lived with his partner Anna for ten years, and they have a son, Noel."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "djetinjstvo",
+     "childhood"
+    ],
+    [
+     "rat",
+     "war"
+    ],
+    [
+     "detonacija",
+     "explosion"
+    ],
+    [
+     "stipendija",
+     "scholarship"
+    ],
+    [
+     "pozorište",
+     "theatre"
+    ],
+    [
+     "gluma",
+     "acting"
+    ]
+   ]
+  },
+  {
+   "id": "261208233",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/netflix-donosi-pricu-o-slucaju-koji-vec-30-godina-proganja-ameriku-melissa-mccarthy-i-clive-owen-u-novoj-seriji/261208233",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208233.jpg",
+   "published": "2026-12-08T17:05:00+01:00",
+   "title": [
+    "Netflix snimio seriju o ubistvu JonBenét Ramsey",
+    "Netflix made a series about the murder of JonBenét Ramsey"
+   ],
+   "body": [
+    [
+     [
+      "Netflix 10. decembra objavljuje mini-seriju \"The Murder of JonBenét Ramsey\".",
+      "On 10 December Netflix releases the mini-series \"The Murder of JonBenét Ramsey\"."
+     ],
+     [
+      "Serija govori o ubistvu šestogodišnje djevojčice iz grada Boulder u Coloradu.",
+      "The series is about the murder of a six-year-old girl from the town of Boulder in Colorado."
+     ],
+     [
+      "Slučaj ni nakon skoro 30 godina nije riješen.",
+      "The case has not been solved even after almost 30 years."
+     ]
+    ],
+    [
+     [
+      "Glavne uloge igraju Melissa McCarthy i Clive Owen, kao djevojčičini roditelji Patsy i John.",
+      "The lead roles are played by Melissa McCarthy and Clive Owen, as the girl's parents Patsy and John."
+     ],
+     [
+      "Priča počinje u jutro nakon Božića 1996. godine, kada Patsy u kući pronalazi poruku.",
+      "The story begins on the morning after Christmas 1996, when Patsy finds a note in the house."
+     ],
+     [
+      "U poruci se traži novac za dijete, a ona odmah zove policiju.",
+      "The note demands money for the child, and she immediately calls the police."
+     ],
+     [
+      "Djevojčica je ubijena u porodičnoj kući, a slučaj je postao jedan od najpoznatijih neriješenih zločina u SAD-u.",
+      "The girl was killed in the family home, and the case became one of the best-known unsolved crimes in the US."
+     ]
+    ],
+    [
+     [
+      "Prema Netflixu, serija pokazuje kako je ubistvo podijelilo Ameriku i kako je promijenilo život porodice.",
+      "According to Netflix, the series shows how the murder divided America and how it changed the family's life."
+     ],
+     [
+      "U seriji glume i Garrett Hedlund, Alison Pill i Margo Martindale.",
+      "Garrett Hedlund, Alison Pill and Margo Martindale also act in the series."
+     ],
+     [
+      "Premijera je dvije sedmice prije 30. godišnjice ubistva, a serija će biti dostupna u cijelom svijetu.",
+      "The premiere is two weeks before the 30th anniversary of the murder, and the series will be available all over the world."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ubistvo",
+     "murder"
+    ],
+    [
+     "slučaj",
+     "case"
+    ],
+    [
+     "riješiti",
+     "to solve"
+    ],
+    [
+     "uloga",
+     "role"
+    ],
+    [
+     "poruka",
+     "note, message"
+    ],
+    [
+     "zločin",
+     "crime"
+    ],
+    [
+     "godišnjica",
+     "anniversary"
+    ]
+   ]
+  },
+  {
+   "id": "261208234",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/rifat-fetahovic-iz-sarajeva-uhapsen-u-akciji-sipa-e-zbog-213-kilograma-kokaina/261208234",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208234.jpg",
+   "published": "2026-12-08T16:58:00+01:00",
+   "title": [
+    "Sarajlija uhapšen zbog 213 kilograma kokaina u kafi",
+    "Sarajevo man arrested over 213 kilograms of cocaine in coffee"
+   ],
+   "body": [
+    [
+     [
+      "Rifat Fetahović iz Sarajeva uhapšen je u utorak u akciji SIPA-e pod nazivom \"Caliente\".",
+      "Rifat Fetahović from Sarajevo was arrested on Tuesday in a SIPA operation called \"Caliente\"."
+     ],
+     [
+      "On se dovodi u vezu sa krijumčarenjem više od 200 kilograma kokaina u Bosnu i Hercegovinu.",
+      "He is linked to the smuggling of more than 200 kilograms of cocaine into Bosnia and Herzegovina."
+     ],
+     [
+      "Droga je pronađena u Cargo centru Međunarodnog aerodroma Sarajevo.",
+      "The drugs were found at the Cargo Centre of Sarajevo International Airport."
+     ]
+    ],
+    [
+     [
+      "Kokain je bio sakriven u pošiljci kafe koja je stigla iz Kolumbije.",
+      "The cocaine was hidden in a coffee shipment that came from Colombia."
+     ],
+     [
+      "Kao uvoznik te pošiljke navedena je firma RIFEN, čiji je vlasnik Fetahović.",
+      "The company RIFEN, which Fetahović owns, is listed as the importer of that shipment."
+     ],
+     [
+      "On ima i firmu Riff International, koja je osnovana 2012. godine u Sarajevu.",
+      "He also has the company Riff International, which was founded in 2012 in Sarajevo."
+     ],
+     [
+      "Prema Tužilaštvu BiH, droga je iz Kolumbije išla preko Njemačke, a krajnji cilj je bila BiH.",
+      "According to the BiH Prosecutor's Office, the drugs went from Colombia via Germany, and the final destination was BiH."
+     ]
+    ],
+    [
+     [
+      "Tužilaštvo je potvrdilo da istragu vodi zajedno sa institucijama iz Njemačke.",
+      "The Prosecutor's Office confirmed that it is leading the investigation together with institutions from Germany."
+     ],
+     [
+      "Fetahovićevo ime mediji su spominjali i 2008. godine, kada je zadržan u Zagrebu.",
+      "The media also mentioned Fetahović's name in 2008, when he was detained in Zagreb."
+     ],
+     [
+      "Tada je policija u njegovom autu pronašla 518 grama heroina.",
+      "At that time police found 518 grams of heroin in his car."
+     ],
+     [
+      "Prema pisanju medija, ta droga je vrijedila oko 100.000 KM.",
+      "According to media reports, those drugs were worth about 100,000 KM."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "uhapsiti",
+     "to arrest"
+    ],
+    [
+     "krijumčarenje",
+     "smuggling"
+    ],
+    [
+     "pošiljka",
+     "shipment"
+    ],
+    [
+     "uvoznik",
+     "importer"
+    ],
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ],
+    [
+     "droga",
+     "drugs"
+    ]
+   ]
+  },
+  {
+   "id": "261208237",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/prodaja-nove-zeljezare-zenica-pocetna-cijena-3755-miliona-km/261208237",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208237.jpg",
+   "published": "2026-12-08T16:55:00+01:00",
+   "title": [
+    "Nova Željezara Zenica ide na prodaju za 375 miliona KM",
+    "New Zenica Ironworks goes on sale for 375 million KM"
+   ],
+   "body": [
+    [
+     [
+      "Povjerioci Nove Željezare Zenica odlučili su u utorak da se firma proda kao cjelina.",
+      "The creditors of New Zenica Ironworks decided on Tuesday that the company will be sold as a whole."
+     ],
+     [
+      "Početna cijena je 375,5 miliona KM.",
+      "The starting price is 375.5 million KM."
+     ],
+     [
+      "Sjednica je održana pred Općinskim sudom u Zenici, jer je firma u stečaju od 12. augusta.",
+      "The session was held before the Municipal Court in Zenica, because the company has been in bankruptcy since 12 August."
+     ]
+    ],
+    [
+     [
+      "Stečajni upravnik Jasmin Hadžirašidović rekao je da je stvarna vrijednost firme mnogo veća.",
+      "Bankruptcy administrator Jasmin Hadžirašidović said that the company's real value is much higher."
+     ],
+     [
+      "Kao razlog je naveo znanje radnika i druge stvari koje se ne vide u cijeni.",
+      "As a reason he gave the knowledge of the workers and other things that are not seen in the price."
+     ],
+     [
+      "Povjerioci su prijavili oko 401 milion KM potraživanja, a upravnik je priznao oko 322 miliona.",
+      "Creditors filed claims of about 401 million KM, and the administrator recognised about 322 million."
+     ],
+     [
+      "Najveći povjerilac je Ferrum Zvornik, sa oko 167 miliona KM.",
+      "The biggest creditor is Ferrum Zvornik, with about 167 million KM."
+     ]
+    ],
+    [
+     [
+      "Visoka peć zasad neće biti trajno ugašena, a firma će i dalje raditi u manjem obimu.",
+      "The blast furnace will not be permanently shut down for now, and the company will keep working on a smaller scale."
+     ],
+     [
+      "Upravnik je rekao da bi za ponovno pokretanje peći trebalo mnogo više od 119 miliona KM.",
+      "The administrator said that restarting the furnace would take much more than 119 million KM."
+     ],
+     [
+      "Neki povjerioci tražili su da se dijelu drugih povjerilaca oduzme pravo glasa.",
+      "Some creditors asked that part of the other creditors lose the right to vote."
+     ],
+     [
+      "Sutkinja je rekla da to nije moguće na ovaj način i uputila ih je na parnicu.",
+      "The judge said that this was not possible in this way and directed them to a civil lawsuit."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "povjerilac",
+     "creditor"
+    ],
+    [
+     "stečaj",
+     "bankruptcy"
+    ],
+    [
+     "početna cijena",
+     "starting price"
+    ],
+    [
+     "potraživanje",
+     "claim"
+    ],
+    [
+     "visoka peć",
+     "blast furnace"
+    ],
+    [
+     "sud",
+     "court"
+    ],
+    [
+     "parnica",
+     "civil lawsuit"
+    ]
+   ]
+  },
+  {
+   "id": "261208232",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/firma-iz-visokog-nabavljat-ce-nove-uniforme-za-oruzane-snage-bih-posao-vrijedan-58-miliona-km/261208232",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208232.jpg",
+   "published": "2026-12-08T16:41:00+01:00",
+   "title": [
+    "Firma iz Visokog dobila posao za nove uniforme vojske",
+    "A company from Visoko won the deal for new army uniforms"
+   ],
+   "body": [
+    [
+     [
+      "Ministarstvo odbrane BiH odlučilo je da firma KM Trade iz Visokog isporuči nove uniforme za Oružane snage BiH.",
+      "The Ministry of Defence of BiH decided that the company KM Trade from Visoko will deliver new uniforms for the Armed Forces of BiH."
+     ],
+     [
+      "Odluka je donesena 30. novembra, nakon prijedloga komisije za javne nabavke.",
+      "The decision was made on 30 November, after a proposal by the public procurement commission."
+     ],
+     [
+      "Posao vrijedi oko 5,8 miliona KM sa PDV-om.",
+      "The deal is worth about 5.8 million KM with VAT."
+     ]
+    ],
+    [
+     [
+      "KM Trade je bio jedini ponuđač na tenderu.",
+      "KM Trade was the only bidder in the tender."
+     ],
+     [
+      "Njegova ponuda bila je samo 12,44 KM niža od cijene koju je ministarstvo procijenilo.",
+      "Its offer was only 12.44 KM lower than the price the ministry had estimated."
+     ],
+     [
+      "Ministarstvo će s firmom potpisati okvirni sporazum na tri godine, vrijedan oko 17,5 miliona KM.",
+      "The ministry will sign a three-year framework agreement with the company, worth about 17.5 million KM."
+     ],
+     [
+      "Firma mora u roku od pet radnih dana nakon potpisa dati bankovnu garanciju od 10 posto.",
+      "Within five working days after signing, the company must provide a bank guarantee of 10 percent."
+     ]
+    ],
+    [
+     [
+      "Nabavka je počela još u augustu 2024. godine.",
+      "The procurement started back in August 2024."
+     ],
+     [
+      "U njoj su bile i nove čizme, ali o njima u odluci nema podataka.",
+      "It also included new boots, but there is no information about them in the decision."
+     ],
+     [
+      "KM Trade je osnovan 1999. godine i bavi se trgovinom odjećom i tekstilom.",
+      "KM Trade was founded in 1999 and deals in clothing and textiles."
+     ],
+     [
+      "Od januara je firma učestvovala na 181 tenderu, a pobijedila je na 122.",
+      "Since January the company has taken part in 181 tenders and won 122."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "uniforma",
+     "uniform"
+    ],
+    [
+     "vojska",
+     "army"
+    ],
+    [
+     "ponuđač",
+     "bidder"
+    ],
+    [
+     "ponuda",
+     "offer"
+    ],
+    [
+     "nabavka",
+     "procurement"
+    ],
+    [
+     "sporazum",
+     "agreement"
+    ],
+    [
+     "čizme",
+     "boots"
+    ]
+   ]
+  },
+  {
+   "id": "261208209",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/omega-3-masne-kiseline-mogle-bi-ublaziti-migrene-ove-namirnice-vrijedi-cesce-konzumirati/261208209",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208209.jpg",
+   "published": "2026-12-08T15:45:00+01:00",
+   "title": [
+    "Omega-3 masne kiseline mogle bi pomoći kod migrene",
+    "Omega-3 fatty acids could help with migraine"
+   ],
+   "body": [
+    [
+     [
+      "Ljudi koji pate od migrene mogli bi imati koristi od hrane bogate omega-3 masnim kiselinama.",
+      "People who suffer from migraine could benefit from food rich in omega-3 fatty acids."
+     ],
+     [
+      "Te masti se nalaze u masnoj ribi, orasima i nekim sjemenkama.",
+      "These fats are found in oily fish, walnuts and some seeds."
+     ],
+     [
+      "Naučnici sve više istražuju kako one utiču na hronični bol.",
+      "Scientists are increasingly researching how they affect chronic pain."
+     ]
+    ],
+    [
+     [
+      "Jedno istraživanje iz 2021. godine, objavljeno u časopisu The BMJ, pratilo je 182 osobe s migrenom.",
+      "One study from 2021, published in the journal The BMJ, followed 182 people with migraine."
+     ],
+     [
+      "Učesnici su 16 sedmica bili podijeljeni u tri grupe.",
+      "For 16 weeks the participants were divided into three groups."
+     ],
+     [
+      "Prva grupa je jela više omega-3, druga je uz to jela manje omega-6, a treća je jela kao i inače.",
+      "The first group ate more omega-3, the second also ate less omega-6, and the third ate as usual."
+     ],
+     [
+      "Kontrolna grupa je imala glavobolju prosječno 4,9 sati dnevno, a prve dvije grupe 3,6 i 3,2 sata.",
+      "The control group had a headache for 4.9 hours a day on average, and the first two groups 3.6 and 3.2 hours."
+     ]
+    ],
+    [
+     [
+      "Za više omega-3 preporučuju se losos, sardine, skuša i haringa.",
+      "For more omega-3, salmon, sardines, mackerel and herring are recommended."
+     ],
+     [
+      "Dobri su i orasi, chia sjemenke, lanene sjemenke i laneno ulje.",
+      "Walnuts, chia seeds, flaxseeds and flaxseed oil are also good."
+     ],
+     [
+      "Ipak, u tekstu se naglašava da ova hrana nije zamjena za terapiju migrene.",
+      "However, the text stresses that this food is not a replacement for migraine therapy."
+     ],
+     [
+      "Istraživanje ne dokazuje da će ona pomoći svakome.",
+      "The study does not prove that it will help everyone."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "migrena",
+     "migraine"
+    ],
+    [
+     "masna kiselina",
+     "fatty acid"
+    ],
+    [
+     "glavobolja",
+     "headache"
+    ],
+    [
+     "riba",
+     "fish"
+    ],
+    [
+     "orah",
+     "walnut"
+    ],
+    [
+     "sjemenka",
+     "seed"
+    ],
+    [
+     "zamjena",
+     "replacement"
+    ]
+   ]
+  },
+  {
+   "id": "261208204",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/putovanja/ceski-portal-poziva-turiste-u-sarajevo-od-cevapa-i-vijecnice-do-preporuke-za-posjetu-lukomiru/261208204",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208204.jpg",
+   "published": "2026-12-08T15:29:00+01:00",
+   "title": [
+    "Češki portal preporučuje Sarajevo, ćevape i Lukomir",
+    "Czech portal recommends Sarajevo, ćevapi and Lukomir"
+   ],
+   "body": [
+    [
+     [
+      "Češki portal Expats.cz objavio je vodič za turiste koji žele posjetiti Sarajevo.",
+      "The Czech portal Expats.cz published a guide for tourists who want to visit Sarajevo."
+     ],
+     [
+      "Povod je nova direktna linija kompanije Wizz Air između Praga i Sarajeva.",
+      "The reason is a new direct route by the company Wizz Air between Prague and Sarajevo."
+     ],
+     [
+      "Letovi počinju 18. decembra, a zimi će avion letjeti ponedjeljkom i petkom.",
+      "The flights start on 18 December, and in winter the plane will fly on Mondays and Fridays."
+     ]
+    ],
+    [
+     [
+      "Vodič preporučuje da turisti počnu od Baščaršije, gdje su zanatske radnje i restorani.",
+      "The guide recommends that tourists start at Baščaršija, where there are craft shops and restaurants."
+     ],
+     [
+      "Prvo treba popiti bosansku kafu, a zatim probati ćevape sa somunom i burek.",
+      "First you should drink Bosnian coffee, and then try ćevapi with somun and burek."
+     ],
+     [
+      "Autor objašnjava da je burek u Bosni pita s mesom, a pita sa sirom se zove sirnica.",
+      "The author explains that in Bosnia burek is a meat pie, and the cheese pie is called sirnica."
+     ],
+     [
+      "Spominju se i Vijećnica, Latinska ćuprija i Muzej ratnog djetinjstva.",
+      "The City Hall, the Latin Bridge and the War Childhood Museum are also mentioned."
+     ]
+    ],
+    [
+     [
+      "Češkim čitaocima posebno su preporučene zgrade arhitekte Karela Paržika, kao Zemaljski muzej.",
+      "Czech readers are especially recommended the buildings of architect Karel Paržik, such as the National Museum."
+     ],
+     [
+      "Vodič predlaže i vožnju žičarom na Trebević i skijanje na Bjelašnici.",
+      "The guide also suggests a cable car ride to Trebević and skiing on Bjelašnica."
+     ],
+     [
+      "Na kraju preporučuje Lukomir, selo na oko 1.500 metara, gdje ljudi žive samo u toplim mjesecima.",
+      "Finally it recommends Lukomir, a village at about 1,500 metres, where people live only in the warm months."
+     ],
+     [
+      "Građani Češke mogu u BiH ostati do 90 dana bez vize.",
+      "Czech citizens can stay in BiH for up to 90 days without a visa."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vodič",
+     "guide"
+    ],
+    [
+     "let",
+     "flight"
+    ],
+    [
+     "preporučiti",
+     "to recommend"
+    ],
+    [
+     "zgrada",
+     "building"
+    ],
+    [
+     "žičara",
+     "cable car"
+    ],
+    [
+     "selo",
+     "village"
+    ],
+    [
+     "viza",
+     "visa"
+    ]
+   ]
+  },
   {
    "id": "261208152",
    "source": "Klix.ba",
@@ -4776,812 +5618,6 @@
     [
      "zakon",
      "law"
-    ]
-   ]
-  },
-  {
-   "id": "261206090",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/austrijska-nacionalna-biblioteka-ustupila-klix-vremeplovu-skoro-1000-brojeva-novina-koje-su-izgorjele-u-vijecnici/261206090",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206090.jpg",
-   "published": "2026-12-06T15:03:00+01:00",
-   "title": [
-    "Vremeplov dobio stare novine koje su izgorjele u Vijećnici",
-    "Vremeplov receives old newspapers that burned in the Vijećnica"
-   ],
-   "body": [
-    [
-     [
-      "Austrijska nacionalna biblioteka ustupila je Klix Vremeplovu skoro 1.000 brojeva sarajevskih novina Bosnische Post.",
-      "The Austrian National Library has given Klix Vremeplov almost 1,000 issues of the Sarajevo newspaper Bosnische Post."
-     ],
-     [
-      "Vremeplov je besplatna internetska arhiva starih novina, bez reklama.",
-      "Vremeplov is a free online archive of old newspapers, without ads."
-     ],
-     [
-      "Novine su izlazile na njemačkom jeziku od 1884. do 1900. godine.",
-      "The newspaper was published in German from 1884 to 1900."
-     ]
-    ],
-    [
-     [
-      "Originali su se čuvali u Nacionalnoj i univerzitetskoj biblioteci BiH u Vijećnici.",
-      "The originals were kept in the National and University Library of BiH in the Vijećnica."
-     ],
-     [
-      "Uništeni su 25. augusta 1992. godine, kada je Vijećnica granatirana i zapaljena.",
-      "They were destroyed on 25 August 1992, when the Vijećnica was shelled and set on fire."
-     ],
-     [
-      "U tom požaru izgorjelo je oko dva miliona knjiga, časopisa i rukopisa.",
-      "About two million books, journals and manuscripts burned in that fire."
-     ],
-     [
-      "Sada je dostupno oko 37.000 vijesti, prevedenih i povezanih s originalnim stranicama.",
-      "Now about 37,000 news items are available, translated and linked to the original pages."
-     ]
-    ],
-    [
-     [
-      "Stare novine pišu o gradnji katedrale, Vijećnice i Zemaljskog muzeja.",
-      "The old newspapers write about the building of the cathedral, the Vijećnica and the National Museum."
-     ],
-     [
-      "Pisale su i o prvom električnom tramvaju, koji je u Sarajevu počeo voziti 1895. godine.",
-      "They also wrote about the first electric tram, which started running in Sarajevo in 1895."
-     ],
-     [
-      "U ramazanu 1898. godine munara Begove džamije prvi put je osvijetljena sa 160 sijalica.",
-      "In Ramadan 1898 the minaret of the Gazi Husrev-beg Mosque was lit for the first time, with 160 bulbs."
-     ],
-     [
-      "Prije ovoga Vremeplov je imao samo materijal od 1910. godine.",
-      "Before this, Vremeplov only had material from 1910 onwards."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "biblioteka",
-     "library"
-    ],
-    [
-     "novine",
-     "newspaper"
-    ],
-    [
-     "broj",
-     "issue, number"
-    ],
-    [
-     "požar",
-     "fire"
-    ],
-    [
-     "uništen",
-     "destroyed"
-    ],
-    [
-     "arhiva",
-     "archive"
-    ],
-    [
-     "munara",
-     "minaret"
-    ],
-    [
-     "sijalica",
-     "light bulb"
-    ]
-   ]
-  },
-  {
-   "id": "261206099",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/kineski-voz-koji-je-dostigao-brzinu-od-453-kmh-prosao-posljednji-ispit-prije-serijske-proizvodnje/261206099",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206099.jpg",
-   "published": "2026-12-06T14:30:00+01:00",
-   "title": [
-    "Kineski voz od 453 km/h uskoro ide u proizvodnju",
-    "Chinese 453 km/h train will soon go into production"
-   ],
-   "body": [
-    [
-     [
-      "Kineski brzi voz CR450 prošao je posljednji ispit prije serijske proizvodnje.",
-      "The Chinese high-speed train CR450 has passed its last test before series production."
-     ],
-     [
-      "Tokom testiranja jedan voz je postigao brzinu od 453 kilometra na sat.",
-      "During testing, one train reached a speed of 453 kilometres per hour."
-     ],
-     [
-      "Kineske državne željeznice objavile su rezultat u petak.",
-      "The Chinese state railways announced the result on Friday."
-     ]
-    ],
-    [
-     [
-      "Dva prototipa su u 2025. i 2026. godini imala 70 testova i prešla 600.000 kilometara.",
-      "In 2025 and 2026, two prototypes had 70 tests and covered 600,000 kilometres."
-     ],
-     [
-      "Voz je planiran za brzinu od 400 kilometara na sat u redovnom saobraćaju.",
-      "The train is planned for a speed of 400 kilometres per hour in regular service."
-     ],
-     [
-      "Najbrži kineski vozovi danas voze 350 kilometara na sat.",
-      "The fastest Chinese trains today run at 350 kilometres per hour."
-     ],
-     [
-      "CR450 je 10 posto lakši od starijeg modela i troši jednako energije, iako vozi brže.",
-      "The CR450 is 10 percent lighter than the older model and uses the same amount of energy, even though it runs faster."
-     ]
-    ],
-    [
-     [
-      "Rad na ovom vozu počeo je 2018. godine.",
-      "Work on this train began in 2018."
-     ],
-     [
-      "Prije nego što počne prevoziti putnike, voz mora dobiti certifikat i dozvolu za proizvodnju.",
-      "Before it starts carrying passengers, the train must get a certificate and a production permit."
-     ],
-     [
-      "Datum početka rada još nije poznat, ali željeznice kažu da žele početi što prije.",
-      "The start date is not yet known, but the railways say they want to start as soon as possible."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "voz",
-     "train"
-    ],
-    [
-     "brzina",
-     "speed"
-    ],
-    [
-     "ispit",
-     "test, exam"
-    ],
-    [
-     "proizvodnja",
-     "production"
-    ],
-    [
-     "željeznica",
-     "railway"
-    ],
-    [
-     "putnik",
-     "passenger"
-    ],
-    [
-     "dozvola",
-     "permit"
-    ]
-   ]
-  },
-  {
-   "id": "261206091",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/vojin-mijatovic-napustio-kongres-sdp-a-kada-se-za-govornicu-popeo-denis-becirovic/261206091",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206091.jpg",
-   "published": "2026-12-06T13:38:00+01:00",
-   "title": [
-    "Mijatović napustio kongres SDP-a kada je govorio Bećirović",
-    "Mijatović left the SDP congress when Bećirović spoke"
-   ],
-   "body": [
-    [
-     [
-      "Potpredsjednik SDP-a Vojin Mijatović u nedjelju je napustio vanredni kongres svoje stranke.",
-      "SDP vice president Vojin Mijatović left his party's extraordinary congress on Sunday."
-     ],
-     [
-      "On je izašao iz sale na Ilidži kada je za govornicu stao Denis Bećirović.",
-      "He walked out of the hall in Ilidža when Denis Bećirović stepped up to the podium."
-     ],
-     [
-      "Bećirović je član Predsjedništva BiH iz SDP-a.",
-      "Bećirović is the SDP member of the BiH Presidency."
-     ]
-    ],
-    [
-     [
-      "S Mijatovićem su salu napustili i članovi Gradskog odbora SDP-a iz Banje Luke.",
-      "Members of the SDP City Board from Banja Luka also left the hall with Mijatović."
-     ],
-     [
-      "Mijatović je to potvrdio za Klix.ba nakon što je izašao.",
-      "Mijatović confirmed this to Klix.ba after he went out."
-     ],
-     [
-      "Kongres je počeo u podne, a na njemu je 870 delegata.",
-      "The congress started at noon, and 870 delegates are there."
-     ],
-     [
-      "Oni odlučuju da li će stranka ući u vlast ako dobije priliku.",
-      "They are deciding whether the party will enter the government if it gets the chance."
-     ]
-    ],
-    [
-     [
-      "Mijatović i Bećirović već duže vrijeme imaju neslaganja.",
-      "Mijatović and Bećirović have had disagreements for some time."
-     ],
-     [
-      "Prije kongresa Mijatović je rekao da Bećiroviću želi postaviti više pitanja.",
-      "Before the congress, Mijatović said that he wanted to ask Bećirović several questions."
-     ],
-     [
-      "Pitanja su bila o vanjskoj politici, ambasadorima i odnosu prema SDP-u.",
-      "The questions were about foreign policy, ambassadors and his relationship with SDP."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napustiti",
-     "to leave"
-    ],
-    [
-     "potpredsjednik",
-     "vice president"
-    ],
-    [
-     "govornica",
-     "podium"
-    ],
-    [
-     "delegat",
-     "delegate"
-    ],
-    [
-     "sala",
-     "hall"
-    ],
-    [
-     "neslaganje",
-     "disagreement"
-    ],
-    [
-     "vanjska politika",
-     "foreign policy"
-    ]
-   ]
-  },
-  {
-   "id": "261206092",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/jovo-lukic-drugi-mjesec-zaredom-izabran-za-igraca-mjeseca-u-cluju/261206092",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206092.jpg",
-   "published": "2026-12-06T13:34:00+01:00",
-   "title": [
-    "Jovo Lukić ponovo najbolji igrač mjeseca u Cluju",
-    "Jovo Lukić again the best player of the month at Cluj"
-   ],
-   "body": [
-    [
-     [
-      "Napadač reprezentacije BiH Jovo Lukić izabran je za najboljeg igrača novembra u klubu Universitatea Cluj.",
-      "BiH national team striker Jovo Lukić has been chosen as the best player of November at the club Universitatea Cluj."
-     ],
-     [
-      "To je već drugi mjesec zaredom da dobija ovu nagradu u rumunskom klubu.",
-      "It is already the second month in a row that he has received this award at the Romanian club."
-     ],
-     [
-      "Klub je vijest objavio u nedjelju na mreži X.",
-      "The club published the news on Sunday on the X network."
-     ]
-    ],
-    [
-     [
-      "U novembru je Lukić dao pobjednički gol u derbiju protiv FCSB-a.",
-      "In November, Lukić scored the winning goal in the derby against FCSB."
-     ],
-     [
-      "Nagradu za oktobar dobio je nakon što je za deset dana postigao šest golova.",
-      "He received the award for October after he scored six goals in ten days."
-     ],
-     [
-      "Tada je protiv Corvinula postigao i tri gola na jednoj utakmici.",
-      "At that time he also scored three goals in one match against Corvinul."
-     ]
-    ],
-    [
-     [
-      "Lukić je u Cluj došao u ljeto 2025. kao slobodan igrač.",
-      "Lukić came to Cluj in summer 2025 as a free agent."
-     ],
-     [
-      "Prije toga igrao je sezonu za Universitateu Craiovu, a ranije za Borac iz Banje Luke.",
-      "Before that he played a season for Universitatea Craiova, and earlier for Borac from Banja Luka."
-     ],
-     [
-      "Krajem novembra proslavio je 28. rođendan.",
-      "At the end of November he celebrated his 28th birthday."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napadač",
-     "striker"
-    ],
-    [
-     "igrač",
-     "player"
-    ],
-    [
-     "zaredom",
-     "in a row"
-    ],
-    [
-     "nagrada",
-     "award"
-    ],
-    [
-     "gol",
-     "goal"
-    ],
-    [
-     "rođendan",
-     "birthday"
-    ]
-   ]
-  },
-  {
-   "id": "261206049",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/posljednji-pokusaj-obnovljena-potraga-za-letom-mh370-nagrada-od-70-miliona-dolara-samo-ako-nadu-olupinu/261206049",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206049.jpg",
-   "published": "2026-12-06T13:27:00+01:00",
-   "title": [
-    "Ponovo počinje potraga za nestalim avionom MH370",
-    "The search for the missing plane MH370 starts again"
-   ],
-   "body": [
-    [
-     [
-      "Britanska kompanija Ocean Infinity ponovo traži avion leta MH370 kompanije Malaysia Airlines.",
-      "The British company Ocean Infinity is again searching for the plane of Malaysia Airlines flight MH370."
-     ],
-     [
-      "Boeing 777 nestao je s radara 8. marta 2014. godine.",
-      "The Boeing 777 disappeared from radar on 8 March 2014."
-     ],
-     [
-      "U avionu je bilo 227 putnika i 12 članova posade, a letio je iz Kuala Lumpura prema Pekingu.",
-      "There were 227 passengers and 12 crew members on the plane, and it was flying from Kuala Lumpur to Beijing."
-     ]
-    ],
-    [
-     [
-      "Potraga se vodi na dnu južnog dijela Indijskog okeana.",
-      "The search is being carried out on the floor of the southern Indian Ocean."
-     ],
-     [
-      "Kompanija će dobiti 70 miliona dolara samo ako pronađe olupinu.",
-      "The company will get 70 million dollars only if it finds the wreckage."
-     ],
-     [
-      "Ako ne pronađe ništa, Malezija neće platiti ništa.",
-      "If it finds nothing, Malaysia will pay nothing."
-     ],
-     [
-      "Ovaj put brodovi trebaju pregledati još 7.428 kvadratnih kilometara dna.",
-      "This time the ships need to examine another 7,428 square kilometres of the seabed."
-     ]
-    ],
-    [
-     [
-      "Ministar saobraćaja Anthony Loke rekao je da brodovi mogu raditi samo od novembra do aprila, kada je more mirnije.",
-      "Transport Minister Anthony Loke said that the ships can only work from November to April, when the sea is calmer."
-     ],
-     [
-      "Ocean Infinity je već tražio avion 28 dana, ali bez uspjeha.",
-      "Ocean Infinity has already searched for the plane for 28 days, but without success."
-     ],
-     [
-      "Do sada su pronađeni samo dijelovi aviona na obalama istočne Afrike.",
-      "So far only parts of the plane have been found on the coasts of East Africa."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "potraga",
-     "search"
-    ],
-    [
-     "nestati",
-     "to disappear"
-    ],
-    [
-     "putnik",
-     "passenger"
-    ],
-    [
-     "posada",
-     "crew"
-    ],
-    [
-     "olupina",
-     "wreckage"
-    ],
-    [
-     "dno",
-     "bottom, floor"
-    ],
-    [
-     "obala",
-     "coast"
-    ]
-   ]
-  },
-  {
-   "id": "261206073",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/kanada-odabrala-prvog-predstavnika-na-eurosongu-talk-prikupio-simpatije-glasaca/261206073",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206073.jpg",
-   "published": "2026-12-06T13:00:00+01:00",
-   "title": [
-    "Kanada izabrala prvog pjevača za Eurosong",
-    "Canada has chosen its first singer for Eurovision"
-   ],
-   "body": [
-    [
-     [
-      "Kanadski pjevač TALK bit će prvi predstavnik Kanade na Eurosongu.",
-      "The Canadian singer TALK will be Canada's first representative at Eurovision."
-     ],
-     [
-      "Njegovo pravo ime je Nicholas Durocher, a dolazi iz Ottawe.",
-      "His real name is Nicholas Durocher, and he comes from Ottawa."
-     ],
-     [
-      "Pobijedio je na glasanju koje je organizovala kanadska televizija CBC/Radio-Canada.",
-      "He won the vote that was organised by Canadian television CBC/Radio-Canada."
-     ]
-    ],
-    [
-     [
-      "Na glasanju je bilo skoro 600.000 glasova.",
-      "There were almost 600,000 votes in the vote."
-     ],
-     [
-      "Stručni žiri prije toga je od 325 prijava izabrao pet finalista.",
-      "Before that, an expert jury chose five finalists out of 325 applications."
-     ],
-     [
-      "TALK je pobjedu objavio na rasprodanom koncertu u Ottawi, a zatim je s publikom pjevao himnu.",
-      "TALK announced the victory at a sold-out concert in Ottawa, and then he sang the anthem with the audience."
-     ],
-     [
-      "Pjesma još nije poznata, a on će na njoj raditi narednih mjeseci.",
-      "The song is not known yet, and he will work on it in the coming months."
-     ]
-    ],
-    [
-     [
-      "Eurosong će se održati u bugarskom gradu Burgasu, a finale je 15. maja 2027.",
-      "Eurovision will be held in the Bulgarian city of Burgas, and the final is on 15 May 2027."
-     ],
-     [
-      "Kanada je prva nova zemlja na takmičenju od Australije 2015. godine.",
-      "Canada is the first new country in the contest since Australia in 2015."
-     ],
-     [
-      "Kanadski pjevači su i ranije nastupali, ali za druge zemlje, kao Celine Dion za Švicarsku 1988.",
-      "Canadian singers have performed before, but for other countries, like Celine Dion for Switzerland in 1988."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "predstavnik",
-     "representative"
-    ],
-    [
-     "glasanje",
-     "voting"
-    ],
-    [
-     "žiri",
-     "jury"
-    ],
-    [
-     "prijava",
-     "application"
-    ],
-    [
-     "himna",
-     "anthem"
-    ],
-    [
-     "takmičenje",
-     "competition"
-    ]
-   ]
-  },
-  {
-   "id": "261206084",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/grcka-arheologinja-tvrdi-da-je-pronasla-grob-aleksandra-makedonskog/261206084",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206084.jpg",
-   "published": "2026-12-06T12:54:00+01:00",
-   "title": [
-    "Grčka arheologinja tvrdi da je našla grob Aleksandra Makedonskog",
-    "Greek archaeologist claims to have found the tomb of Alexander the Great"
-   ],
-   "body": [
-    [
-     [
-      "Grčka arheologinja Kalliopi Limnaiou-Papakosta tvrdi da je pronašla grob Aleksandra Makedonskog.",
-      "Greek archaeologist Kalliopi Limnaiou-Papakosta claims that she has found the tomb of Alexander the Great."
-     ],
-     [
-      "Ona skoro 20 godina kopa ispod vrtova Shallalat u centru Aleksandrije u Egiptu.",
-      "For almost 20 years she has been digging under the Shallalat gardens in the centre of Alexandria in Egypt."
-     ],
-     [
-      "Za grčku televiziju rekla je da vjeruje da su tu sahranjeni Aleksandar i Ptolomejevići.",
-      "She told Greek television that she believes Alexander and the Ptolemies were buried there."
-     ]
-    ],
-    [
-     [
-      "Građevina je velika oko 41 puta 37 metara i nalazi se 10 metara ispod zemlje.",
-      "The building measures about 41 by 37 metres and lies 10 metres underground."
-     ],
-     [
-      "U sredini je prostor s dvostrukim zidovima, koji je, prema njenom mišljenju, bio grobnica.",
-      "In the middle is a space with double walls, which in her opinion was the burial chamber."
-     ],
-     [
-      "Njeno istraživanje još nisu provjerili drugi naučnici.",
-      "Her research has not yet been checked by other scientists."
-     ],
-     [
-      "Ona ne očekuje da će pronaći Aleksandrove ostatke, jer je cunami 365. godine uništio građevinu.",
-      "She does not expect to find Alexander's remains, because a tsunami in the year 365 destroyed the building."
-     ]
-    ],
-    [
-     [
-      "Aleksandar je umro u Babilonu 323. godine prije nove ere, a kasnije je sahranjen u Aleksandriji.",
-      "Alexander died in Babylon in 323 BC, and he was later buried in Alexandria."
-     ],
-     [
-      "Egipatsko ministarstvo je opreznije i u svojoj izjavi ne spominje Aleksandra.",
-      "The Egyptian ministry is more cautious and does not mention Alexander in its statement."
-     ],
-     [
-      "Njihova komisija misli da bi to mogao biti grob kralja Ptolomeja IV.",
-      "Their commission thinks that it could be the tomb of King Ptolemy IV."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "arheologinja",
-     "archaeologist (female)"
-    ],
-    [
-     "grob",
-     "tomb, grave"
-    ],
-    [
-     "kopati",
-     "to dig"
-    ],
-    [
-     "sahraniti",
-     "to bury"
-    ],
-    [
-     "građevina",
-     "building, structure"
-    ],
-    [
-     "ostaci",
-     "remains"
-    ],
-    [
-     "oprezan",
-     "cautious"
-    ]
-   ]
-  },
-  {
-   "id": "261206079",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/ledena-kisa-u-banjoj-luci-vise-padova-lomova-i-uganuca-kod-gradana/261206079",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206079.jpg",
-   "published": "2026-12-06T12:40:00+01:00",
-   "title": [
-    "Ledena kiša u Banjoj Luci, više ljudi povrijeđeno nakon pada",
-    "Freezing rain in Banja Luka, several people injured after falling"
-   ],
-   "body": [
-    [
-     [
-      "U Banjoj Luci je tokom noći i jutra padala ledena kiša.",
-      "Freezing rain fell in Banja Luka during the night and the morning."
-     ],
-     [
-      "Ulice i trotoari postali su klizavi, a više građana je palo.",
-      "Streets and pavements became slippery, and several citizens fell."
-     ],
-     [
-      "Neki od njih imaju lomove i uganuća.",
-      "Some of them have fractures and sprains."
-     ]
-    ],
-    [
-     [
-      "U Poliklinici u Banjoj Luci rekli su da je od početka jutarnje smjene došlo četiri do pet pacijenata.",
-      "At the Polyclinic in Banja Luka they said that four to five patients had come since the start of the morning shift."
-     ],
-     [
-      "Oni su pali ispred kuće, u dvorištu ili na ulici.",
-      "They fell in front of their house, in the yard or on the street."
-     ],
-     [
-      "U Banjoj Luci je bilo 0 stepeni, a u Sarajevu -1 stepen i oblačno.",
-      "It was 0 degrees in Banja Luka, and -1 degree and cloudy in Sarajevo."
-     ]
-    ],
-    [
-     [
-      "Auto-moto savez Republike Srpske upozorio je da su putevi zbog niskih temperatura klizavi.",
-      "The Auto-Moto Association of Republika Srpska warned that the roads are slippery because of the low temperatures."
-     ],
-     [
-      "Vozači i pješaci trebaju biti posebno oprezni na mostovima i trotoarima.",
-      "Drivers and pedestrians need to be especially careful on bridges and pavements."
-     ],
-     [
-      "Najopasniji su dijelovi puta koji su u hladu.",
-      "The most dangerous are the parts of the road that are in the shade."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ledena kiša",
-     "freezing rain"
-    ],
-    [
-     "klizav",
-     "slippery"
-    ],
-    [
-     "pasti",
-     "to fall"
-    ],
-    [
-     "lom",
-     "fracture"
-    ],
-    [
-     "uganuće",
-     "sprain"
-    ],
-    [
-     "pješak",
-     "pedestrian"
-    ],
-    [
-     "oprezan",
-     "careful"
-    ]
-   ]
-  },
-  {
-   "id": "261206072",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/niksic-uoci-kongresa-sdp-a-opozicija-nije-smak-svijeta-ali-ne-zelimo-bjezati-od-odgovornosti/261206072",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206072.jpg",
-   "published": "2026-12-06T12:22:00+01:00",
-   "title": [
-    "Nikšić: SDP ne bježi od vlasti, ali ni opozicija nije problem",
-    "Nikšić: SDP is not running from power, but opposition is not a problem either"
-   ],
-   "body": [
-    [
-     [
-      "Predsjednik SDP-a Nermin Nikšić govorio je u nedjelju prije vanrednog kongresa svoje stranke.",
-      "SDP president Nermin Nikšić spoke on Sunday before his party's extraordinary congress."
-     ],
-     [
-      "Rekao je da stranka želi analizirati rezultate izbora i odrediti politiku za naredni period.",
-      "He said that the party wants to analyse the election results and set its policy for the coming period."
-     ],
-     [
-      "Taj period bit će, kako je rekao, vrlo težak za državu.",
-      "That period will be, as he said, very difficult for the country."
-     ]
-    ],
-    [
-     [
-      "Prema Nikšićevim riječima, za SDP bi bilo lakše otići u opoziciju.",
-      "According to Nikšić, it would be easier for SDP to go into opposition."
-     ],
-     [
-      "Ipak, to bi moglo dovesti dijelove BiH u nesigurnu situaciju, jer je SDP druga stranka u Federaciji.",
-      "However, that could put parts of BiH in an uncertain situation, because SDP is the second party in the Federation."
-     ],
-     [
-      "Rekao je da opozicija nije smak svijeta, ali da stranka ne isključuje nijednu opciju.",
-      "He said that opposition is not the end of the world, but that the party does not rule out any option."
-     ],
-     [
-      "Za penzije bi u budžetu Federacije trebalo oko 1,8 milijardi KM, a sada je to 1,1 do 1,2 milijarde.",
-      "Pensions would need about 1.8 billion KM in the Federation budget, while now it is 1.1 to 1.2 billion."
-     ]
-    ],
-    [
-     [
-      "Nikšić je naglasio da je Ustavni sud BiH crvena linija za njegovu stranku.",
-      "Nikšić stressed that the Constitutional Court of BiH is a red line for his party."
-     ],
-     [
-      "Dodao je da kompromis nije izdaja, ali da ne treba praviti kompromis po svaku cijenu.",
-      "He added that a compromise is not betrayal, but that one should not compromise at any price."
-     ],
-     [
-      "Također se nada da će domaći političari ići putem prema EU i NATO-u.",
-      "He also hopes that domestic politicians will follow the path towards the EU and NATO."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kongres",
-     "congress"
-    ],
-    [
-     "opozicija",
-     "opposition"
-    ],
-    [
-     "vlast",
-     "government, power"
-    ],
-    [
-     "penzija",
-     "pension"
-    ],
-    [
-     "budžet",
-     "budget"
-    ],
-    [
-     "kompromis",
-     "compromise"
-    ],
-    [
-     "izdaja",
-     "betrayal"
     ]
    ]
   }
