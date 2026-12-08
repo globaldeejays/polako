@@ -1,18 +1,794 @@
 {
- "updated": "2026-12-08T07:55:00+01:00",
+ "updated": "2026-12-08T13:50:00+01:00",
  "front": [
-  "261208001",
-  "261208005",
-  "261208018",
-  "261208002",
-  "261208009",
-  "261208014",
+  "261208136",
+  "261208139",
+  "261208104",
+  "261208109",
+  "261208111",
+  "261208102",
   "261208003",
-  "261207348",
+  "261208152",
   "261208016",
-  "261207308"
+  "261208116"
  ],
  "articles": [
+  {
+   "id": "261208152",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/muzicki-centar-pavarotti-u-mostaru-organizira-besplatnu-radionicu-dokumentarnog-filma/261208152",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208152.jpg",
+   "published": "2026-12-08T13:26:00+01:00",
+   "title": [
+    "Besplatna radionica dokumentarnog filma u Mostaru",
+    "A free documentary film workshop in Mostar"
+   ],
+   "body": [
+    [
+     [
+      "Muzički centar Pavarotti u Mostaru organizira besplatnu radionicu dokumentarnog filma.",
+      "The Pavarotti Music Centre in Mostar is organising a free documentary film workshop."
+     ],
+     [
+      "Radionica će biti od 14. do 17. decembra u multimedijalnoj sali centra.",
+      "The workshop will be from 14 to 17 December in the centre's multimedia hall."
+     ],
+     [
+      "Dio je festivala Mix Art, a prijave se šalju putem e-maila.",
+      "It is part of the Mix Art festival, and applications are sent by e-mail."
+     ]
+    ],
+    [
+     [
+      "Radionicu vodi Ronald Panza, koji je pisac, istraživač i zvučni umjetnik.",
+      "The workshop is led by Ronald Panza, who is a writer, researcher and sound artist."
+     ],
+     [
+      "Polaznici će slušati predavanje o tome kako dokumentarni film prikazuje stvarnost.",
+      "Participants will listen to a lecture about how documentary film shows reality."
+     ],
+     [
+      "Učit će i o historiji žanra, kadrovima, scenariju i montaži.",
+      "They will also learn about the history of the genre, shots, the script and editing."
+     ],
+     [
+      "Kadar je jedan neprekinuti snimak kamere, a montaža je spajanje snimaka u film.",
+      "A shot is one uninterrupted camera recording, and editing is joining recordings into a film."
+     ]
+    ],
+    [
+     [
+      "Organizatori kažu da je to klasična filmska radionica, a ne video radionica.",
+      "The organisers say that it is a classic film workshop, and not a video workshop."
+     ],
+     [
+      "Prema njihovim riječima, izbor teme je jednako važan kao i tehničko znanje.",
+      "According to them, choosing the topic is as important as technical knowledge."
+     ],
+     [
+      "Ova radionica bit će osnova za stalnu radionicu koju centar planira iduće godine.",
+      "This workshop will be the basis for a permanent workshop that the centre is planning next year."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "radionica",
+     "workshop"
+    ],
+    [
+     "besplatan",
+     "free (of charge)"
+    ],
+    [
+     "prijava",
+     "application"
+    ],
+    [
+     "predavanje",
+     "lecture"
+    ],
+    [
+     "stvarnost",
+     "reality"
+    ],
+    [
+     "scenarij",
+     "script"
+    ],
+    [
+     "montaža",
+     "editing"
+    ],
+    [
+     "polaznik",
+     "participant"
+    ]
+   ]
+  },
+  {
+   "id": "261208116",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/velika-britanija-od-26-maja-zabranjuje-drustvene-mreze-mladima-od-16-godina/261208116",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208116.jpg",
+   "published": "2026-12-08T12:54:00+01:00",
+   "title": [
+    "Velika Britanija zabranjuje društvene mreže djeci do 16 godina",
+    "Britain bans social media for children under 16"
+   ],
+   "body": [
+    [
+     [
+      "Britanska vlada je objavila da djeca mlađa od 16 godina neće smjeti imati profile na društvenim mrežama.",
+      "The British government announced that children younger than 16 will not be allowed to have accounts on social media."
+     ],
+     [
+      "Nova pravila počinju važiti 26. maja 2027. godine.",
+      "The new rules come into force on 26 May 2027."
+     ],
+     [
+      "Prije toga o njima moraju raspravljati i glasati poslanici u parlamentu.",
+      "Before that, members of parliament must debate and vote on them."
+     ]
+    ],
+    [
+     [
+      "Zabrana se odnosi na Instagram, TikTok, YouTube, Facebook, X, Snapchat i druge mreže.",
+      "The ban applies to Instagram, TikTok, YouTube, Facebook, X, Snapchat and other networks."
+     ],
+     [
+      "Vlada procjenjuje da bi mogla obuhvatiti oko 200 platformi.",
+      "The government estimates that it could cover about 200 platforms."
+     ],
+     [
+      "Kompanije će morati provjeravati godine korisnika i zatvoriti profile djece do kraja maja.",
+      "Companies will have to check users' ages and close children's accounts by the end of May."
+     ],
+     [
+      "Kazna može biti 18 miliona funti ili 10 posto globalnih prihoda kompanije.",
+      "The fine can be 18 million pounds or 10 percent of the company's global revenue."
+     ],
+     [
+      "Djeca će i dalje moći koristiti obrazovne platforme, Spotify i aplikacije za poruke.",
+      "Children will still be able to use educational platforms, Spotify and messaging apps."
+     ]
+    ],
+    [
+     [
+      "Premijer Andy Burnham rekao je da svako dijete zaslužuje slobodu da uživa u djetinjstvu.",
+      "Prime Minister Andy Burnham said that every child deserves the freedom to enjoy childhood."
+     ],
+     [
+      "Slične zakone uvele su ili najavile Australija, Kanada, Brazil i Indonezija.",
+      "Australia, Canada, Brazil and Indonesia have introduced or announced similar laws."
+     ],
+     [
+      "YouTube i Meta upozoravaju da bi zabrana mogla djecu odvesti u nekontrolisane dijelove interneta.",
+      "YouTube and Meta warn that the ban could lead children to uncontrolled parts of the internet."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zabraniti",
+     "to ban"
+    ],
+    [
+     "društvena mreža",
+     "social network"
+    ],
+    [
+     "profil",
+     "account, profile"
+    ],
+    [
+     "korisnik",
+     "user"
+    ],
+    [
+     "kazna",
+     "fine"
+    ],
+    [
+     "prihod",
+     "revenue, income"
+    ],
+    [
+     "djetinjstvo",
+     "childhood"
+    ],
+    [
+     "upozoriti",
+     "to warn"
+    ]
+   ]
+  },
+  {
+   "id": "261208139",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/ulrich-siegmund-iz-afd-a-izabran-za-premijera-saksonije-anhalt/261208139",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208139.jpg",
+   "published": "2026-12-08T12:40:00+01:00",
+   "title": [
+    "Političar AfD-a prvi put na čelu njemačke pokrajine",
+    "An AfD politician leads a German state for the first time"
+   ],
+   "body": [
+    [
+     [
+      "Ulrich Siegmund iz krajnje desne stranke AfD izabran je u utorak za premijera Saksonije-Anhalt.",
+      "Ulrich Siegmund from the far-right AfD party was elected premier of Saxony-Anhalt on Tuesday."
+     ],
+     [
+      "Glasanje je bilo u pokrajinskom parlamentu u Magdeburgu.",
+      "The vote was in the state parliament in Magdeburg."
+     ],
+     [
+      "To je prvi put da političar AfD-a vodi vladu jedne njemačke pokrajine.",
+      "It is the first time that an AfD politician leads the government of a German state."
+     ]
+    ],
+    [
+     [
+      "Siegmund ima 36 godina i jedan je od šefova poslaničkog kluba AfD-a.",
+      "Siegmund is 36 years old and is one of the leaders of the AfD parliamentary group."
+     ],
+     [
+      "Parlament ima 83 mjesta, a AfD ima 39 poslanika.",
+      "The parliament has 83 seats, and AfD has 39 members."
+     ],
+     [
+      "U prvom krugu Siegmund je dobio 41 glas, a trebalo mu je 42.",
+      "In the first round Siegmund got 41 votes, and he needed 42."
+     ],
+     [
+      "U drugom krugu dobio je 44 glasa, pa su za njega glasali i neki poslanici drugih stranaka.",
+      "In the second round he got 44 votes, so some members of other parties also voted for him."
+     ],
+     [
+      "Glasanje je bilo tajno, a protiv njega su bile kandidatkinje Ljevice i CDU-a.",
+      "The vote was secret, and candidates from the Left and the CDU ran against him."
+     ]
+    ],
+    [
+     [
+      "AfD je pobijedio na izborima u septembru, ali nema većinu u parlamentu.",
+      "AfD won the election in September, but it does not have a majority in parliament."
+     ],
+     [
+      "Policija je rekla da je u utorak ujutro u Magdeburgu protestovalo više od 1.000 ljudi.",
+      "The police said that more than 1,000 people protested in Magdeburg on Tuesday morning."
+     ],
+     [
+      "Mnogi demonstranti traže da se AfD zabrani.",
+      "Many demonstrators are demanding that AfD be banned."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "izabrati",
+     "to elect"
+    ],
+    [
+     "pokrajina",
+     "state, province"
+    ],
+    [
+     "glasanje",
+     "vote, voting"
+    ],
+    [
+     "krug",
+     "round"
+    ],
+    [
+     "poslanik",
+     "member of parliament"
+    ],
+    [
+     "većina",
+     "majority"
+    ],
+    [
+     "tajan",
+     "secret"
+    ],
+    [
+     "zabraniti",
+     "to ban"
+    ]
+   ]
+  },
+  {
+   "id": "261208136",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/spaljivanje-radomira-saicica-kako-su-se-susjedi-razocarali-i-prije-pocetka-nove-vlasti-u-srbiji/261208136",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208136.jpg",
+   "published": "2026-12-08T12:28:00+01:00",
+   "title": [
+    "Saičić još nije predsjednik, a susjedi su već razočarani",
+    "Saičić is not president yet, but the neighbours are already disappointed"
+   ],
+   "body": [
+    [
+     [
+      "Radomir Saičić je kandidat Studentske liste na predsjedničkim izborima u Srbiji.",
+      "Radomir Saičić is the Student List's candidate in the presidential election in Serbia."
+     ],
+     [
+      "Ta lista je pobijedila na prošlim parlamentarnim izborima, a Saičić će vjerovatno postati predsjednik.",
+      "That list won the last parliamentary election, and Saičić will probably become president."
+     ],
+     [
+      "Stranka SNS, koja je do sada bila na vlasti, ne učestvuje na ovim izborima.",
+      "The SNS party, which has been in power until now, is not taking part in this election."
+     ]
+    ],
+    [
+     [
+      "Saičić je rekao da će biti predsjednik svih građana, ali je jedna njegova izjava izazvala kritike.",
+      "Saičić said that he would be the president of all citizens, but one of his statements caused criticism."
+     ],
+     [
+      "Bošnjake iz Novog Pazara nazvao je \"braćom inovjernom\", što znači ljudi druge vjere.",
+      "He called the Bosniaks from Novi Pazar \"brothers of another faith\", which means people of a different religion."
+     ],
+     [
+      "Mnogi u BiH smatraju da taj izraz ponižava Bošnjake u Sandžaku.",
+      "Many in BiH think that this expression humiliates the Bosniaks in Sandžak."
+     ],
+     [
+      "Saičić kaže da je Kosovo dio Srbije i da želi dobre odnose s Rusijom.",
+      "Saičić says that Kosovo is part of Serbia and that he wants good relations with Russia."
+     ],
+     [
+      "Također je rekao da je budućnost Republike Srpske vezana za budućnost srpskog naroda.",
+      "He also said that the future of Republika Srpska is tied to the future of the Serbian people."
+     ]
+    ],
+    [
+     [
+      "Autor analize na Klixu piše da se ti stavovi malo razlikuju od stavova Aleksandra Vučića.",
+      "The author of the analysis on Klix writes that these views differ little from the views of Aleksandar Vučić."
+     ],
+     [
+      "Prema njegovom mišljenju, velike promjene prema susjedima nisu realne.",
+      "In his opinion, big changes towards the neighbours are not realistic."
+     ],
+     [
+      "On smatra da će se pravi smjer vidjeti po odnosu prema BiH i prema negiranju genocida.",
+      "He believes that the real direction will be seen in the attitude towards BiH and towards genocide denial."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kandidat",
+     "candidate"
+    ],
+    [
+     "izbori",
+     "election"
+    ],
+    [
+     "predsjednik",
+     "president"
+    ],
+    [
+     "izjava",
+     "statement"
+    ],
+    [
+     "kritika",
+     "criticism"
+    ],
+    [
+     "vjera",
+     "religion, faith"
+    ],
+    [
+     "stav",
+     "view, position"
+    ],
+    [
+     "susjed",
+     "neighbour"
+    ]
+   ]
+  },
+  {
+   "id": "261208109",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/zasto-je-sporna-granica-hrvatske-i-crne-gore-podgorica-pozvala-zagreb-na-sastanak-u-petak/261208109",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208109.jpg",
+   "published": "2026-12-08T12:19:00+01:00",
+   "title": [
+    "Crna Gora poziva Hrvatsku na razgovor o granici",
+    "Montenegro invites Croatia to talks about the border"
+   ],
+   "body": [
+    [
+     [
+      "Crna Gora je predložila da se pregovarači dvije države sastanu u petak, 11. decembra, u Podgorici.",
+      "Montenegro has proposed that the negotiators of the two countries meet on Friday, 11 December, in Podgorica."
+     ],
+     [
+      "Tema je granica na poluostrvu Prevlaka, na ulazu u Bokokotorski zaljev.",
+      "The topic is the border on the Prevlaka peninsula, at the entrance to the Bay of Kotor."
+     ],
+     [
+      "Spor traje od raspada Jugoslavije devedesetih godina.",
+      "The dispute has lasted since the breakup of Yugoslavia in the nineties."
+     ]
+    ],
+    [
+     [
+      "Od 2002. godine Hrvatska kontroliše kopneni dio Prevlake, a Crna Gora ulaz u zaljev.",
+      "Since 2002 Croatia has controlled the land part of Prevlaka, and Montenegro the entrance to the bay."
+     ],
+     [
+      "To rješenje je trebalo biti privremeno, ali traje već 24 godine.",
+      "That solution was supposed to be temporary, but it has already lasted 24 years."
+     ],
+     [
+      "Hrvatski ministar Gordan Grlić Radman rekao je da prijedlog Crne Gore nije prihvatljiv.",
+      "Croatian minister Gordan Grlić Radman said that Montenegro's proposal is not acceptable."
+     ],
+     [
+      "Hrvatska želi prvo potvrditi kopnenu granicu, a tek onda razgovarati o moru.",
+      "Croatia wants to confirm the land border first, and only then talk about the sea."
+     ],
+     [
+      "Granica na moru je važna za brodove, ali i zbog mogućih rezervi nafte i plina.",
+      "The sea border is important for ships, but also because of possible oil and gas reserves."
+     ]
+    ],
+    [
+     [
+      "Rješenje granice jedan je od osam uslova koje Hrvatska traži za ulazak Crne Gore u EU.",
+      "Solving the border is one of eight conditions that Croatia demands for Montenegro's entry into the EU."
+     ],
+     [
+      "Crna Gora je privremeno zatvorila 25 od 33 poglavlja i želi ući u EU 2028. godine.",
+      "Montenegro has provisionally closed 25 of 33 chapters and wants to join the EU in 2028."
+     ],
+     [
+      "Ako pregovori ne uspiju, Podgorica je spremna ići na Međunarodni sud pravde u Hagu.",
+      "If the negotiations fail, Podgorica is ready to go to the International Court of Justice in The Hague."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "granica",
+     "border"
+    ],
+    [
+     "pregovori",
+     "negotiations"
+    ],
+    [
+     "poluostrvo",
+     "peninsula"
+    ],
+    [
+     "zaljev",
+     "bay"
+    ],
+    [
+     "spor",
+     "dispute"
+    ],
+    [
+     "privremen",
+     "temporary"
+    ],
+    [
+     "prijedlog",
+     "proposal"
+    ],
+    [
+     "uslov",
+     "condition"
+    ]
+   ]
+  },
+  {
+   "id": "261208111",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/juventus-o-golu-alajbegovica-kerime-ovo-je-jednostavno-suludo/261208111",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208111.jpg",
+   "published": "2026-12-08T11:57:00+01:00",
+   "title": [
+    "Juventus oduševljen golom Kerima Alajbegovića",
+    "Juventus thrilled with Kerim Alajbegović's goal"
+   ],
+   "body": [
+    [
+     [
+      "Bosanskohercegovački reprezentativac Kerim Alajbegović postigao je gol za Juventus protiv Udinesea.",
+      "Bosnian-Herzegovinian international Kerim Alajbegović scored a goal for Juventus against Udinese."
+     ],
+     [
+      "Juventus je na Allianz stadionu u Torinu pobijedio 4:0.",
+      "Juventus won 4:0 at the Allianz Stadium in Turin."
+     ],
+     [
+      "Klub je poslije objavio video gola i napisao: \"Kerime, ovo je jednostavno suludo.\"",
+      "The club later posted a video of the goal and wrote: \"Kerim, this is simply crazy.\""
+     ]
+    ],
+    [
+     [
+      "Alajbegović je zabio u 77. minuti, kada je sam prošao do golmana i povećao na 3:0.",
+      "Alajbegović scored in the 77th minute, when he got through alone to the goalkeeper and made it 3:0."
+     ],
+     [
+      "Igrao je do 83. minute, a onda ga je zamijenio Ekhator.",
+      "He played until the 83rd minute, and then Ekhator replaced him."
+     ],
+     [
+      "Ostale golove dali su Woltemade i Boga, a Kabasele je zabio autogol.",
+      "The other goals were scored by Woltemade and Boga, and Kabasele scored an own goal."
+     ],
+     [
+      "Juventus sada ima 24 boda i šesti je na tabeli Serije A.",
+      "Juventus now has 24 points and is sixth in the Serie A table."
+     ]
+    ],
+    [
+     [
+      "Za vrijeme utakmice u Belfastu je bio žrijeb za kvalifikacije za Euro 2028.",
+      "During the match the draw for the Euro 2028 qualifiers took place in Belfast."
+     ],
+     [
+      "BiH je u grupi s Italijom, Albanijom, Finskom i Andorom.",
+      "BiH is in a group with Italy, Albania, Finland and Andorra."
+     ],
+     [
+      "Alajbegović je rekao da je žrijeb vidio na mobitelu i da se raduje novom susretu s Italijom.",
+      "Alajbegović said that he saw the draw on his phone and that he is looking forward to a new meeting with Italy."
+     ],
+     [
+      "Dodao je da je sretan i zbog pobjede i zbog gola.",
+      "He added that he is happy both because of the win and because of the goal."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "gol",
+     "goal"
+    ],
+    [
+     "pobijediti",
+     "to win"
+    ],
+    [
+     "golman",
+     "goalkeeper"
+    ],
+    [
+     "zamijeniti",
+     "to replace"
+    ],
+    [
+     "bod",
+     "point"
+    ],
+    [
+     "tabela",
+     "league table"
+    ],
+    [
+     "žrijeb",
+     "draw"
+    ],
+    [
+     "kvalifikacije",
+     "qualifiers"
+    ]
+   ]
+  },
+  {
+   "id": "261208104",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/predsjednik-madarske-u-sarajevu-moramo-vratiti-povjerenje-izgubljeno-u-posljednjih-10-godina/261208104",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208104.jpg",
+   "published": "2026-12-08T11:36:00+01:00",
+   "title": [
+    "Predsjednik Mađarske u Sarajevu govori o novom povjerenju",
+    "The President of Hungary talks about new trust in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Predsjednik Mađarske András Baka sastao se u utorak u Sarajevu s članovima Predsjedništva BiH.",
+      "Hungarian President András Baka met members of the Presidency of BiH in Sarajevo on Tuesday."
+     ],
+     [
+      "Baka je rekao da podržava jedinstvenu BiH.",
+      "Baka said that he supports a united BiH."
+     ],
+     [
+      "Također je rekao da se mora vratiti povjerenje koje je izgubljeno u posljednjih 10 godina.",
+      "He also said that the trust that was lost in the last 10 years must be restored."
+     ]
+    ],
+    [
+     [
+      "Član Predsjedništva Denis Bećirović rekao je da dvije zemlje otvaraju novo poglavlje u odnosima.",
+      "Presidency member Denis Bećirović said that the two countries are opening a new chapter in relations."
+     ],
+     [
+      "Razmjena robe između BiH i Mađarske u prvih šest mjeseci 2026. bila je veća od 546 miliona KM.",
+      "Trade in goods between BiH and Hungary in the first six months of 2026 was more than 546 million KM."
+     ],
+     [
+      "Bećirović želi više domaćih proizvoda na mađarskom tržištu i više mađarskih investicija.",
+      "Bećirović wants more domestic products on the Hungarian market and more Hungarian investment."
+     ],
+     [
+      "Spomenuo je energiju, industriju, informacijske tehnologije, hranu i turizam.",
+      "He mentioned energy, industry, information technology, food and tourism."
+     ],
+     [
+      "Podržao je i plan da se ponovo uvede direktan let i voz između Sarajeva i Budimpešte.",
+      "He also supported the plan to bring back a direct flight and train between Sarajevo and Budapest."
+     ]
+    ],
+    [
+     [
+      "Bećirović je zahvalio Mađarskoj jer podržava put BiH prema EU i NATO-u.",
+      "Bećirović thanked Hungary because it supports BiH's path towards the EU and NATO."
+     ],
+     [
+      "Zahvalio je i mađarskim vojnicima koji su u BiH u misiji EUFOR Althea.",
+      "He also thanked the Hungarian soldiers who are in BiH in the EUFOR Althea mission."
+     ],
+     [
+      "Podsjetio je da se s Bakom i premijerom Péterom Magyarom sastao u Budimpešti u oktobru.",
+      "He recalled that he met Baka and Prime Minister Péter Magyar in Budapest in October."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "povjerenje",
+     "trust"
+    ],
+    [
+     "sastati se",
+     "to meet"
+    ],
+    [
+     "podržati",
+     "to support"
+    ],
+    [
+     "odnos",
+     "relation"
+    ],
+    [
+     "razmjena",
+     "exchange, trade"
+    ],
+    [
+     "tržište",
+     "market"
+    ],
+    [
+     "ulaganje",
+     "investment"
+    ],
+    [
+     "vojnik",
+     "soldier"
+    ]
+   ]
+  },
+  {
+   "id": "261208102",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/ns-bih-trazio-od-sarajeva-ocitovanje-o-zekicevim-izjavama-i-saopcenju-nakon-borca/261208102",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208102.jpg",
+   "published": "2026-12-08T11:33:00+01:00",
+   "title": [
+    "Savez traži objašnjenje od Sarajeva nakon utakmice s Borcem",
+    "The association asks Sarajevo for an explanation after the match with Borac"
+   ],
+   "body": [
+    [
+     [
+      "Disciplinska komisija Nogometnog saveza BiH tražila je objašnjenje od FK Sarajevo.",
+      "The Disciplinary Committee of the Football Association of BiH asked FK Sarajevo for an explanation."
+     ],
+     [
+      "Radi se o izjavama trenera Zorana Zekića i saopćenju kluba nakon utakmice s Borcem.",
+      "It concerns the statements of coach Zoran Zekić and the club's statement after the match with Borac."
+     ],
+     [
+      "Sarajevo je odgovorilo da je objasnilo svoje stavove i stavove trenera.",
+      "Sarajevo answered that it had explained its views and the views of the coach."
+     ]
+    ],
+    [
+     [
+      "Sarajevo je u 15. kolu izgubilo od Borca u Banjoj Luci rezultatom 3:2.",
+      "Sarajevo lost to Borac in Banja Luka 3:2 in the 15th round."
+     ],
+     [
+      "Borac je izjednačio u 100. minuti, a Sarajevo tvrdi da je prije gola bio prekršaj.",
+      "Borac equalised in the 100th minute, and Sarajevo claims there was a foul before the goal."
+     ],
+     [
+      "Pobjedu je Borcu donio Luka Juričić iz penala, koji je sudija dosudio nakon VAR provjere.",
+      "Luka Juričić brought Borac the win from a penalty, which the referee gave after a VAR check."
+     ],
+     [
+      "Utakmica je bila prekinuta zbog navijačkih pjesama podrške ratnom zločincu Ratku Mladiću.",
+      "The match was stopped because of fans' songs in support of war criminal Ratko Mladić."
+     ]
+    ],
+    [
+     [
+      "Zekić je poslije utakmice rekao da će govoriti samo o sportskom dijelu.",
+      "After the match Zekić said that he would speak only about the sporting part."
+     ],
+     [
+      "Klub je najavio da će javnost obavijestiti o kaznama čim dobije odluku komisije.",
+      "The club announced that it would inform the public about the penalties as soon as it receives the committee's decision."
+     ],
+     [
+      "Još nije jasno hoće li trener biti kažnjen.",
+      "It is not yet clear whether the coach will be punished."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "savez",
+     "association"
+    ],
+    [
+     "objašnjenje",
+     "explanation"
+    ],
+    [
+     "trener",
+     "coach"
+    ],
+    [
+     "saopćenje",
+     "statement, press release"
+    ],
+    [
+     "izjednačiti",
+     "to equalise"
+    ],
+    [
+     "prekršaj",
+     "foul"
+    ],
+    [
+     "sudija",
+     "referee"
+    ],
+    [
+     "kazna",
+     "penalty, punishment"
+    ]
+   ]
+  },
   {
    "id": "261208018",
    "source": "Klix.ba",
@@ -4806,758 +5582,6 @@
     [
      "izdaja",
      "betrayal"
-    ]
-   ]
-  },
-  {
-   "id": "261206074",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/helez-za-drzavu-je-najbolje-da-sdp-ude-u-vlast-a-za-sdp-da-ide-u-opoziciju/261206074",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206074.jpg",
-   "published": "2026-12-06T12:19:00+01:00",
-   "title": [
-    "Helez: Država treba SDP u vlasti, a stranci je bolje u opoziciji",
-    "Helez: The state needs SDP in government, but the party is better off in opposition"
-   ],
-   "body": [
-    [
-     [
-      "Ministar odbrane BiH Zukan Helez govorio je prije kongresa SDP-a na Ilidži.",
-      "BiH Defence Minister Zukan Helez spoke before the SDP congress in Ilidža."
-     ],
-     [
-      "Helez je i potpredsjednik SDP-a.",
-      "Helez is also an SDP vice president."
-     ],
-     [
-      "Rekao je da bi za državu bilo najbolje da SDP uđe u vlast, a za stranku da ide u opoziciju.",
-      "He said that it would be best for the state if SDP entered government, but best for the party to go into opposition."
-     ]
-    ],
-    [
-     [
-      "Delegati će analizirati izbore koji su održani prije oko dva mjeseca.",
-      "The delegates will analyse the elections that were held about two months ago."
-     ],
-     [
-      "Prema Helezu, SDA je dobila 16,7 posto glasova, a SDP 8,9 posto.",
-      "According to Helez, SDA won 16.7 percent of the votes and SDP 8.9 percent."
-     ],
-     [
-      "Zato misli da nijedna od te dvije stranke nije pobjednik izbora.",
-      "That is why he thinks that neither of those two parties is the winner of the elections."
-     ],
-     [
-      "Dodao je da se vlast na nivou države ne može formirati bez SNSD-a ili SDS-a.",
-      "He added that a government at state level cannot be formed without SNSD or SDS."
-     ]
-    ],
-    [
-     [
-      "Helez smatra da BiH neće napredovati prema EU i NATO-u dok je Milorad Dodik na vlasti.",
-      "Helez believes that BiH will not progress towards the EU and NATO while Milorad Dodik is in power."
-     ],
-     [
-      "On se nada da će nova vlast u Srbiji izabrati evropski put.",
-      "He hopes that the new government in Serbia will choose the European path."
-     ],
-     [
-      "Rekao je da je to važno za stabilnost na Balkanu.",
-      "He said that this is important for stability in the Balkans."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ministar odbrane",
-     "defence minister"
-    ],
-    [
-     "država",
-     "state"
-    ],
-    [
-     "glas",
-     "vote"
-    ],
-    [
-     "pobjednik",
-     "winner"
-    ],
-    [
-     "formirati",
-     "to form"
-    ],
-    [
-     "stabilnost",
-     "stability"
-    ]
-   ]
-  },
-  {
-   "id": "261206064",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/dva-scenarija-za-zmajeve-veceras-ili-evropska-velesila-ili-samo-dvije-opcije-iz-prvog-sesira/261206064",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206064.jpg",
-   "published": "2026-12-06T11:48:00+01:00",
-   "title": [
-    "Žrijeb za Euro 2028: Dva moguća scenarija za Zmajeve",
-    "Euro 2028 draw: two possible scenarios for the Dragons"
-   ],
-   "body": [
-    [
-     [
-      "Reprezentacija BiH večeras će saznati protivnike u kvalifikacijama za Euro 2028.",
-      "The BiH national team will find out its opponents in the qualifiers for Euro 2028 tonight."
-     ],
-     [
-      "Žrijeb počinje u 18:00 sati u Belfastu.",
-      "The draw begins at 18:00 in Belfast."
-     ],
-     [
-      "Zmajevi imaju samo jedan cilj, a to je plasman na Euro.",
-      "The Dragons have only one goal, and that is qualifying for the Euro."
-     ]
-    ],
-    [
-     [
-      "Ukupno 54 reprezentacije bit će podijeljene u 12 grupa, od kojih šest ima četiri, a šest pet timova.",
-      "A total of 54 national teams will be divided into 12 groups, six of which have four and six five teams."
-     ],
-     [
-      "BiH je u drugom šeširu i ne može igrati sa Srbijom, Turskom ili Švedskom.",
-      "BiH is in the second pot and cannot play against Serbia, Turkey or Sweden."
-     ],
-     [
-      "Ako bude u grupi od pet timova, iz prvog šešira mogu doći samo Italija ili Grčka.",
-      "If it is in a group of five teams, only Italy or Greece can come from the first pot."
-     ],
-     [
-      "Razlog je to što BiH u martu 2028. igra dodatne utakmice protiv Danske.",
-      "The reason is that BiH plays extra matches against Denmark in March 2028."
-     ],
-     [
-      "Vjerovatnije je da će BiH biti u grupi od četiri tima, gdje bi mogla dobiti jaku evropsku reprezentaciju.",
-      "It is more likely that BiH will be in a group of four teams, where it could get a strong European team."
-     ]
-    ],
-    [
-     [
-      "Pobjednici svih 12 grupa i osam najboljih drugoplasiranih idu direktno na Euro.",
-      "The winners of all 12 groups and the eight best runners-up go directly to the Euro."
-     ],
-     [
-      "Euro 2028 igrat će se od 9. juna do 9. jula u Engleskoj, Irskoj, Škotskoj i Walesu.",
-      "Euro 2028 will be played from 9 June to 9 July in England, Ireland, Scotland and Wales."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "žrijeb",
-     "draw"
-    ],
-    [
-     "protivnik",
-     "opponent"
-    ],
-    [
-     "kvalifikacije",
-     "qualifiers"
-    ],
-    [
-     "šešir",
-     "pot (literally: hat)"
-    ],
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "plasman",
-     "qualification, placing"
-    ]
-   ]
-  },
-  {
-   "id": "261206015",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/povjerenje-amerikanaca-u-vojsku-palo-na-rekordnih-41-posto-trump-srozao-sve-rezultate-anketa/261206015",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206015.jpg",
-   "published": "2026-12-06T07:37:00+01:00",
-   "title": [
-    "Povjerenje Amerikanaca u vojsku palo na 41 posto",
-    "Americans' trust in the military has fallen to 41 percent"
-   ],
-   "body": [
-    [
-     [
-      "Samo 41 posto Amerikanaca ima veliko povjerenje u američku vojsku.",
-      "Only 41 percent of Americans have great trust in the US military."
-     ],
-     [
-      "To pokazuje nova anketa Instituta Ronald Reagan, koja je urađena od 4. do 12. novembra.",
-      "This is shown by a new survey of the Ronald Reagan Institute, which was carried out from 4 to 12 November."
-     ],
-     [
-      "Ovo je najslabiji rezultat otkako institut radi ovo istraživanje, od 2018. godine.",
-      "This is the weakest result since the institute began doing this research, in 2018."
-     ]
-    ],
-    [
-     [
-      "Prije godinu dana povjerenje je bilo 49 posto, a 2018. čak 70 posto.",
-      "A year ago trust was 49 percent, and in 2018 as much as 70 percent."
-     ],
-     [
-      "Čak 54 posto ljudi reklo je da im je Donald Trump kao vrhovni komandant smanjio povjerenje.",
-      "As many as 54 percent of people said that Donald Trump as commander-in-chief had reduced their trust."
-     ],
-     [
-      "Samo 39 posto čvrsto vjeruje da bi vojska pobijedila u ratu u inostranstvu.",
-      "Only 39 percent firmly believe that the military would win a war abroad."
-     ],
-     [
-      "Također, 51 posto ljudi savjetovalo bi prijatelju ili članu porodice da ide u vojsku.",
-      "Also, 51 percent of people would advise a friend or family member to join the military."
-     ]
-    ],
-    [
-     [
-      "Za 74 posto Amerikanaca Kina je neprijatelj i najveća prijetnja.",
-      "For 74 percent of Americans, China is an enemy and the greatest threat."
-     ],
-     [
-      "Ipak, samo 49 posto misli da je američka vojska jača od kineske.",
-      "However, only 49 percent think the US military is stronger than China's."
-     ],
-     [
-      "U anketi je učestvovalo 2.508 ljudi, a rezultati su objavljeni prije foruma o odbrani.",
-      "2,508 people took part in the survey, and the results were published before a defence forum."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "povjerenje",
-     "trust, confidence"
-    ],
-    [
-     "vojska",
-     "military, army"
-    ],
-    [
-     "anketa",
-     "survey, poll"
-    ],
-    [
-     "vrhovni komandant",
-     "commander-in-chief"
-    ],
-    [
-     "neprijatelj",
-     "enemy"
-    ],
-    [
-     "prijetnja",
-     "threat"
-    ],
-    [
-     "inostranstvo",
-     "abroad, foreign countries"
-    ],
-    [
-     "odbrana",
-     "defence"
-    ]
-   ]
-  },
-  {
-   "id": "261206017",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/sta-boja-i-gustoca-sluzi-iz-nosa-otkrivaju-o-vasem-zdravlju/261206017",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206017.jpg",
-   "published": "2026-12-06T07:35:00+01:00",
-   "title": [
-    "Šta nam boja sluzi iz nosa govori o zdravlju",
-    "What the colour of nasal mucus tells us about health"
-   ],
-   "body": [
-    [
-     [
-      "Dvije britanske ljekarke objasnile su za portal Metro šta znače različite boje sluzi iz nosa.",
-      "Two British doctors explained to the Metro portal what the different colours of nasal mucus mean."
-     ],
-     [
-      "Sluz zadržava prašinu, polen, bakterije i viruse, a nos drži vlažnim.",
-      "Mucus traps dust, pollen, bacteria and viruses, and keeps the nose moist."
-     ],
-     [
-      "Zato je normalno da je tijelo stvara svaki dan, i kada smo zdravi.",
-      "That is why it is normal for the body to produce it every day, even when we are healthy."
-     ]
-    ],
-    [
-     [
-      "Bistra sluz je normalna, ali ako je ima mnogo, to može biti alergija ili hladan zrak.",
-      "Clear mucus is normal, but if there is a lot of it, it can be an allergy or cold air."
-     ],
-     [
-      "Bijela sluz često se javlja na početku prehlade, kada je nos začepljen.",
-      "White mucus often appears at the beginning of a cold, when the nose is blocked."
-     ],
-     [
-      "Žutu ili zelenu boju daju bijela krvna zrnca, a većina prehlada prođe sama.",
-      "The yellow or green colour comes from white blood cells, and most colds pass on their own."
-     ],
-     [
-      "Malo krvi u sluzi obično dolazi od čestog brisanja nosa ili suhog zraka.",
-      "A little blood in the mucus usually comes from frequent nose-blowing or dry air."
-     ]
-    ],
-    [
-     [
-      "Ljekarke kažu da je sluz koristan znak, ali da nije dijagnoza.",
-      "The doctors say that mucus is a useful sign, but that it is not a diagnosis."
-     ],
-     [
-      "Ljekaru treba otići ako simptomi dugo traju, ako je temperatura visoka ili ako sluz izlazi samo iz jedne nosnice.",
-      "You should go to a doctor if symptoms last a long time, if the fever is high or if mucus comes out of only one nostril."
-     ],
-     [
-      "Protiv guste sluzi pomažu voda i sprej sa slanom vodom.",
-      "Water and a saltwater spray help against thick mucus."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sluz",
-     "mucus"
-    ],
-    [
-     "nos",
-     "nose"
-    ],
-    [
-     "boja",
-     "colour"
-    ],
-    [
-     "prehlada",
-     "cold (illness)"
-    ],
-    [
-     "ljekarka",
-     "doctor (female)"
-    ],
-    [
-     "nosnica",
-     "nostril"
-    ],
-    [
-     "gust",
-     "thick"
-    ]
-   ]
-  },
-  {
-   "id": "261206011",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/zaradivali-i-do-300000-eura-po-jednom-camcu-razbijena-mreza-krijumcara-migranata-voda-upravljao-iz-zatvora/261206011",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206011.jpg",
-   "published": "2026-12-06T07:27:00+01:00",
-   "title": [
-    "Policija u četiri države razbila mrežu krijumčara migranata",
-    "Police in four countries broke up a network of migrant smugglers"
-   ],
-   "body": [
-    [
-     [
-      "Policija iz Francuske, Njemačke, Holandije i Velike Britanije razbila je veliku kriminalnu mrežu.",
-      "Police from France, Germany, the Netherlands and Great Britain broke up a large criminal network."
-     ],
-     [
-      "Mreža je čamcima i kamionima prebacivala migrante preko kanala La Manche u Britaniju.",
-      "The network moved migrants across the English Channel to Britain by boats and trucks."
-     ],
-     [
-      "Akciju su 1. decembra pomogli Europol i Eurojust, agencije Evropske unije.",
-      "The operation on 1 December was helped by Europol and Eurojust, agencies of the European Union."
-     ]
-    ],
-    [
-     [
-      "Policija je pretresla 12 lokacija i uhapsila 12 osoba, od toga sedam u Francuskoj.",
-      "The police searched 12 locations and arrested 12 people, seven of them in France."
-     ],
-     [
-      "Vođa mreže upravljao je poslom iz zatvora, a glavni organizatori bili su u Francuskoj.",
-      "The leader of the network ran the business from prison, and the main organisers were in France."
-     ],
-     [
-      "Migranti su za mjesto u prepunom gumenom čamcu plaćali od 700 do 5.000 eura.",
-      "Migrants paid from 700 to 5,000 euros for a place in an overcrowded rubber boat."
-     ],
-     [
-      "Prema Europolu, krijumčari su na jednom čamcu zarađivali od 100.000 do 300.000 eura.",
-      "According to Europol, the smugglers earned from 100,000 to 300,000 euros on one boat."
-     ],
-     [
-      "Policija je oduzela motore za čamce, luksuzni automobil, drogu i više od 37.000 eura.",
-      "The police seized boat engines, a luxury car, drugs and more than 37,000 euros."
-     ]
-    ],
-    [
-     [
-      "Istraga je počela u maju 2024, nakon napada na tri migranta u kampu na sjeveru Francuske.",
-      "The investigation began in May 2024, after an attack on three migrants in a camp in northern France."
-     ],
-     [
-      "Sebastiano Bartolotta iz Europola rekao je da je cilj uzeti krijumčarima zaradu.",
-      "Sebastiano Bartolotta from Europol said that the goal is to take the profit away from the smugglers."
-     ],
-     [
-      "Europol upozorava da krijumčari sada najčešće koriste duge čamce od 16 do 18 metara.",
-      "Europol warns that smugglers now most often use long boats of 16 to 18 metres."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "krijumčar",
-     "smuggler"
-    ],
-    [
-     "mreža",
-     "network"
-    ],
-    [
-     "čamac",
-     "boat"
-    ],
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "vođa",
-     "leader"
-    ],
-    [
-     "zatvor",
-     "prison"
-    ],
-    [
-     "zarađivati",
-     "to earn"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ]
-   ]
-  },
-  {
-   "id": "261206014",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/mercedes-zadrzava-sve-fabrike-u-njemackoj-radnici-ce-raditi-25-sata-duze-sedmicno/261206014",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206014.jpg",
-   "published": "2026-12-06T07:25:00+01:00",
-   "title": [
-    "Mercedes zadržava fabrike u Njemačkoj, ali radnici rade duže",
-    "Mercedes keeps its factories in Germany, but workers will work longer"
-   ],
-   "body": [
-    [
-     [
-      "Kompanija Mercedes-Benz i njeni radnici u subotu su objavili novi dogovor.",
-      "The company Mercedes-Benz and its workers announced a new agreement on Saturday."
-     ],
-     [
-      "Sve fabrike kompanije u Njemačkoj ostat će otvorene.",
-      "All of the company's factories in Germany will stay open."
-     ],
-     [
-      "Zauzvrat će radnici raditi 2,5 sata duže sedmično, ali bez veće plate.",
-      "In return, the workers will work 2.5 hours longer per week, but without higher pay."
-     ]
-    ],
-    [
-     [
-      "Radna sedmica tako će trajati 37,5 sati umjesto 35 sati.",
-      "The working week will thus last 37.5 hours instead of 35 hours."
-     ],
-     [
-      "Mercedes će u njemačke fabrike uložiti više od 7 milijardi eura.",
-      "Mercedes will invest more than 7 billion euros in its German factories."
-     ],
-     [
-      "Dogovor su potpisali kompanija, radničko vijeće i sindikat IG Metall.",
-      "The agreement was signed by the company, the works council and the IG Metall union."
-     ],
-     [
-      "Oni kažu da je cilj sačuvati radna mjesta i proizvodnju u Njemačkoj.",
-      "They say the goal is to save jobs and production in Germany."
-     ]
-    ],
-    [
-     [
-      "Prije dogovora uprava i radnici su sedmicama imali težak spor.",
-      "Before the agreement, the management and the workers had a difficult dispute for weeks."
-     ],
-     [
-      "Sredinom novembra šef proizvodnje upozorio je da bi dvije fabrike mogle biti zatvorene.",
-      "In mid-November the head of production warned that two factories could be closed."
-     ],
-     [
-      "Uprava tvrdi da je rad u Njemačkoj do pet puta skuplji nego u istočnoj Evropi, na primjer u Mađarskoj.",
-      "The management claims that labour in Germany is up to five times more expensive than in Eastern Europe, for example in Hungary."
-     ],
-     [
-      "Mercedes već dvije godine ima finansijske probleme, jer je prodaja u Kini pala za skoro trećinu.",
-      "Mercedes has had financial problems for two years, because sales in China fell by almost a third."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "fabrika",
-     "factory"
-    ],
-    [
-     "radnik",
-     "worker"
-    ],
-    [
-     "dogovor",
-     "agreement"
-    ],
-    [
-     "sedmično",
-     "per week, weekly"
-    ],
-    [
-     "plata",
-     "salary, pay"
-    ],
-    [
-     "uložiti",
-     "to invest"
-    ],
-    [
-     "sindikat",
-     "trade union"
-    ],
-    [
-     "proizvodnja",
-     "production"
-    ]
-   ]
-  },
-  {
-   "id": "261206008",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/massimova-supruga-strahovito-zivim-bez-njega-bili-smo-kao-jedno-bice/261206008",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206008.jpg",
-   "published": "2026-12-06T07:14:00+01:00",
-   "title": [
-    "Massimova supruga: Bez njega živim strahovito teško",
-    "Massimo's wife: Life without him is terribly hard"
-   ],
-   "body": [
-    [
-     [
-      "Eni Kondić, supruga pjevača Massima Savića, govorila je o životu bez svog muža.",
-      "Eni Kondić, the wife of the singer Massimo Savić, spoke about life without her husband."
-     ],
-     [
-      "Razgovarala je s portalom Telegraf.rs u Zagrebu, prije koncerta Željka Joksimovića u Areni Zagreb.",
-      "She talked to the portal Telegraf.rs in Zagreb, before Željko Joksimović's concert at Arena Zagreb."
-     ],
-     [
-      "Massimo Savić umro je 23. decembra 2022. godine u Zagrebu.",
-      "Massimo Savić died on 23 December 2022 in Zagreb."
-     ]
-    ],
-    [
-     [
-      "Kada su je pitali kako živi bez njega, rekla je da živi strahovito.",
-      "When they asked her how she lives without him, she said she lives terribly."
-     ],
-     [
-      "Dodala je da su ona i Massimo bili kao jedno biće.",
-      "She added that she and Massimo were like one being."
-     ],
-     [
-      "Rekla je da su joj ovi mjeseci pred kraj godine posebno teški.",
-      "She said that these months before the end of the year are especially hard for her."
-     ],
-     [
-      "Par se vjenčao 1992. godine i ima kćerku Mirnu.",
-      "The couple married in 1992 and have a daughter, Mirna."
-     ],
-     [
-      "Eni Kondić kaže da život pored velikog umjetnika nije bio teret, jer mu je posvetila život.",
-      "Eni Kondić says that life beside a great artist was not a burden, because she devoted her life to him."
-     ]
-    ],
-    [
-     [
-      "O Željku Joksimoviću govorila je kao o bliskom prijatelju porodice.",
-      "She spoke about Željko Joksimović as a close friend of the family."
-     ],
-     [
-      "Rekla je da su Joksimović i Massimo zajedno bili puni muzike, humora i radosti.",
-      "She said that Joksimović and Massimo together were full of music, humour and joy."
-     ],
-     [
-      "Joksimović je na koncertu u Zagrebu otpjevao i pjesmu \"Stranac u noći\".",
-      "At the concert in Zagreb, Joksimović also sang the song \"Stranac u noći\"."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "supruga",
-     "wife"
-    ],
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "strahovito",
-     "terribly"
-    ],
-    [
-     "biće",
-     "being, creature"
-    ],
-    [
-     "vjenčati se",
-     "to get married"
-    ],
-    [
-     "teret",
-     "burden"
-    ],
-    [
-     "posvetiti",
-     "to devote"
-    ],
-    [
-     "radost",
-     "joy"
-    ]
-   ]
-  },
-  {
-   "id": "261206004",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/sukobi-u-francuskoj-zbog-kontroverznog-banketa-policija-upotrijebila-vodene-topove-pronadene-sjekire/261206004",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261206004.jpg",
-   "published": "2026-12-06T07:07:00+01:00",
-   "title": [
-    "Sukobi u Francuskoj zbog banketa koji kritičari vežu za desnicu",
-    "Clashes in France over a banquet that critics link to the far right"
-   ],
-   "body": [
-    [
-     [
-      "U francuskom gradu Vannesu u subotu je došlo do sukoba policije i demonstranata.",
-      "In the French town of Vannes, there were clashes between police and demonstrators on Saturday."
-     ],
-     [
-      "Ljudi su protestovali protiv velikog banketa koji je organizovala firma Le Canon français.",
-      "People protested against a large banquet organised by the company Le Canon français."
-     ],
-     [
-      "Kritičari kažu da su takvi banketi samo maska za krajnju desnicu.",
-      "Critics say that such banquets are only a mask for the far right."
-     ]
-    ],
-    [
-     [
-      "Na banketu u izložbenom centru bilo je oko 3.000 gostiju.",
-      "About 3,000 guests were at the banquet in the exhibition centre."
-     ],
-     [
-      "Prefekt je procijenio da je ispred policijskog kordona bilo oko 1.000 demonstranata.",
-      "The prefect estimated that there were about 1,000 demonstrators in front of the police cordon."
-     ],
-     [
-      "Kada su neki bacali predmete na policiju, policija je upotrijebila vodeni top i suzavac.",
-      "When some threw objects at the police, the police used a water cannon and tear gas."
-     ],
-     [
-      "Policija je od ranog jutra kontrolisala ceste i stanice i oduzela sjekire, noževe i biber sprejeve.",
-      "From early morning the police checked roads and stations and seized axes, knives and pepper sprays."
-     ],
-     [
-      "Sličan banket bio je 28. novembra u Biarritzu, gdje je povrijeđeno sedam policajaca i pet gostiju.",
-      "A similar banquet was held on 28 November in Biarritz, where seven police officers and five guests were injured."
-     ]
-    ],
-    [
-     [
-      "Na banketima se jede pečena svinjetina i pjevaju se pjesme, a ulaznica košta oko 80 eura.",
-      "At the banquets people eat roast pork and sing songs, and a ticket costs about 80 euros."
-     ],
-     [
-      "Jedan od vlasnika firme je ultrakonzervativni milijarder Pierre-Édouard Stérin.",
-      "One of the company's owners is the ultra-conservative billionaire Pierre-Édouard Stérin."
-     ],
-     [
-      "Organizatori kažu da banketi nisu politički, ali oko 50 sindikata i udruženja tvrdi suprotno.",
-      "The organisers say the banquets are not political, but about 50 unions and associations claim the opposite."
-     ],
-     [
-      "Neki ljevičarski političari tražili su da se banket u Vannesu zabrani.",
-      "Some left-wing politicians demanded that the banquet in Vannes be banned."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sukob",
-     "clash, conflict"
-    ],
-    [
-     "banket",
-     "banquet"
-    ],
-    [
-     "demonstrant",
-     "demonstrator"
-    ],
-    [
-     "desnica",
-     "the (political) right"
-    ],
-    [
-     "suzavac",
-     "tear gas"
-    ],
-    [
-     "sjekira",
-     "axe"
-    ],
-    [
-     "vlasnik",
-     "owner"
-    ],
-    [
-     "sindikat",
-     "trade union"
     ]
    ]
   }
