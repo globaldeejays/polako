@@ -1,18 +1,930 @@
 {
- "updated": "2026-12-07T18:45:00+01:00",
+ "updated": "2026-12-08T07:55:00+01:00",
  "front": [
-  "261207239",
-  "261207269",
-  "261207207",
-  "261207263",
-  "261207261",
-  "261207268",
-  "261207012",
-  "261207262",
-  "261207148",
-  "261207246"
+  "261208001",
+  "261208005",
+  "261208018",
+  "261208002",
+  "261208009",
+  "261208014",
+  "261208003",
+  "261207348",
+  "261208016",
+  "261207308"
  ],
  "articles": [
+  {
+   "id": "261208018",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/skijanje/sve-je-spremno-za-prvi-spust-sutra-krece-skijanje-na-bjelasnici-prvog-dana-karte-u-pola-cijene/261208018",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208018.jpg",
+   "published": "2026-12-08T07:37:00+01:00",
+   "title": [
+    "Skijanje na Bjelašnici počinje u srijedu, prvog dana pola cijene",
+    "Skiing on Bjelašnica starts on Wednesday, half price on the first day"
+   ],
+   "body": [
+    [
+     [
+      "Skijalište na Bjelašnici otvara novu sezonu u srijedu, 9. decembra.",
+      "The ski resort on Bjelašnica opens the new season on Wednesday, 9 December."
+     ],
+     [
+      "Prvog dana dnevna karta bit će 50 posto jeftinija.",
+      "On the first day the daily ticket will be 50 percent cheaper."
+     ],
+     [
+      "Organizator je Olimpijski centar Bjelašnica i Igman, koji je na Facebooku poručio da je skijanje ponovo na Bjelašnici.",
+      "The organiser is the Olympic Centre Bjelašnica and Igman, which said on Facebook that skiing is back on Bjelašnica."
+     ]
+    ],
+    [
+     [
+      "Radit će šestosjed i lift K1, a skijati se može danju i noću.",
+      "The six-seat chairlift and the K1 lift will run, and people can ski by day and by night."
+     ],
+     [
+      "Noćno skijanje bit će od 18:30 do 21:00 svaki dan osim nedjelje.",
+      "Night skiing will be from 18:30 to 21:00 every day except Sunday."
+     ],
+     [
+      "Dnevna karta preko interneta košta 65 KM za odrasle, 50 KM za tinejdžere i 41 KM za djecu i starije od 65 godina.",
+      "A daily ticket online costs 65 KM for adults, 50 KM for teenagers and 41 KM for children and people over 65."
+     ],
+     [
+      "Na blagajni su karte za odrasle skuplje 3 do 4 KM, a plaća se samo karticom.",
+      "At the ticket desk adult tickets are 3 to 4 KM more expensive, and payment is by card only."
+     ]
+    ],
+    [
+     [
+      "Do Bjelašnice će voziti i autobusi iz Sarajeva.",
+      "Buses from Sarajevo will also run to Bjelašnica."
+     ],
+     [
+      "Centrotrans kreće u 8:30 sa stanice Dom Armije, a povratna karta za odrasle košta 12 KM.",
+      "Centrotrans leaves at 8:30 from the Dom Armije stop, and a return ticket for adults costs 12 KM."
+     ],
+     [
+      "GRAS vozi vikendom i praznicima, a u januaru svaki dan tokom zimskog raspusta.",
+      "GRAS runs at weekends and on holidays, and in January every day during the winter school break."
+     ],
+     [
+      "Sezonske karte važe do 15. aprila 2027. godine.",
+      "Season passes are valid until 15 April 2027."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "skijalište",
+     "ski resort"
+    ],
+    [
+     "sezona",
+     "season"
+    ],
+    [
+     "karta",
+     "ticket"
+    ],
+    [
+     "odrasli",
+     "adults"
+    ],
+    [
+     "blagajna",
+     "ticket desk"
+    ],
+    [
+     "povratna karta",
+     "return ticket"
+    ],
+    [
+     "raspust",
+     "school break"
+    ]
+   ]
+  },
+  {
+   "id": "261208016",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/tvari-iz-prerade-i-ambalaze-hrane-povezane-s-visokim-pritiskom-i-dijabetesom/261208016",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208016.jpg",
+   "published": "2026-12-08T07:22:00+01:00",
+   "title": [
+    "Tvari iz hrane i ambalaže povezane s pritiskom i dijabetesom",
+    "Substances from food and packaging linked to blood pressure and diabetes"
+   ],
+   "body": [
+    [
+     [
+      "Nova francuska studija povezala je neke tvari iz hrane s visokim pritiskom i dijabetesom.",
+      "A new French study has linked some substances from food with high blood pressure and diabetes."
+     ],
+     [
+      "Rezultati su objavljeni 7. decembra u časopisu PLOS Medicine.",
+      "The results were published on 7 December in the journal PLOS Medicine."
+     ],
+     [
+      "U studiji je učestvovalo 108.758 odraslih osoba, koje su od 2009. do 2024. bilježile šta jedu.",
+      "108,758 adults took part in the study, recording what they ate from 2009 to 2024."
+     ]
+    ],
+    [
+     [
+      "Istraživači su ih pratili u prosjeku osam godina.",
+      "The researchers followed them for eight years on average."
+     ],
+     [
+      "Akrilamid nastaje kada se hrana sa skrobom prži ili peče na visokoj temperaturi.",
+      "Acrylamide forms when food with starch is fried or baked at a high temperature."
+     ],
+     [
+      "Kod ljudi koji ga unose najviše, visok pritisak bio je 12 posto češći.",
+      "Among people who take in the most of it, high blood pressure was 12 percent more common."
+     ],
+     [
+      "Tvari koje usporavaju gorenje, a mogu doći iz ambalaže, povezane su s pritiskom i bolestima srca.",
+      "Substances that slow down burning, which can come from packaging, are linked with blood pressure and heart disease."
+     ],
+     [
+      "Jedna grupa tih tvari povezana je i s dijabetesom tipa 2, koji je bio 20 posto češći.",
+      "One group of these substances is also linked with type 2 diabetes, which was 20 percent more common."
+     ]
+    ],
+    [
+     [
+      "Ipak, studija pokazuje samo vezu, a ne dokaz da te tvari izazivaju bolesti.",
+      "However, the study only shows a link, not proof that these substances cause diseases."
+     ],
+     [
+      "Povećanje rizika opisano je kao umjereno.",
+      "The increase in risk is described as moderate."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "tvar",
+     "substance"
+    ],
+    [
+     "ambalaža",
+     "packaging"
+    ],
+    [
+     "pritisak",
+     "blood pressure"
+    ],
+    [
+     "studija",
+     "study"
+    ],
+    [
+     "istraživač",
+     "researcher"
+    ],
+    [
+     "rizik",
+     "risk"
+    ],
+    [
+     "dokaz",
+     "proof"
+    ]
+   ]
+  },
+  {
+   "id": "261208014",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/sud-odobrio-robinhu-blazi-rezim-moci-ce-povremeno-izlaziti-iz-zatvora/261208014",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208014.jpg",
+   "published": "2026-12-08T07:18:00+01:00",
+   "title": [
+    "Robinho dobio blaži režim, danju će moći izlaziti iz zatvora",
+    "Robinho gets a milder regime, he will be able to leave prison by day"
+   ],
+   "body": [
+    [
+     [
+      "Sud u brazilskom gradu São Paulu odobrio je bivšem nogometašu Robinhu blaži režim u zatvoru.",
+      "A court in the Brazilian city of São Paulo has approved a milder prison regime for former footballer Robinho."
+     ],
+     [
+      "Robinho služi kaznu od devet godina zbog silovanja u Milanu 2013. godine.",
+      "Robinho is serving a nine-year sentence for a rape in Milan in 2013."
+     ],
+     [
+      "Odluku je sudija potpisao u nedjelju, 6. decembra, prema pisanju brazilskih medija.",
+      "The judge signed the decision on Sunday, 6 December, according to Brazilian media."
+     ]
+    ],
+    [
+     [
+      "U poluotvorenom režimu on danju može izlaziti na posao ili školovanje.",
+      "In the semi-open regime he can leave by day for work or education."
+     ],
+     [
+      "Ipak, svake noći mora se vratiti u zatvor.",
+      "However, he must return to prison every night."
+     ],
+     [
+      "Odluka ne počinje odmah, jer uprava zatvora prvo mora potvrditi da se dobro ponaša.",
+      "The decision does not start immediately, because the prison administration must first confirm that he behaves well."
+     ],
+     [
+      "Zbog rada, učenja i čitanja kazna mu je smanjena ukupno za 301 dan.",
+      "Because of work, study and reading, his sentence has been reduced by a total of 301 days."
+     ]
+    ],
+    [
+     [
+      "Robinho je u zatvoru od marta 2024. godine.",
+      "Robinho has been in prison since March 2024."
+     ],
+     [
+      "Tada su brazilski sudovi potvrdili italijansku presudu i odlučili da kaznu služi u Brazilu.",
+      "At that time Brazilian courts confirmed the Italian verdict and decided that he would serve the sentence in Brazil."
+     ],
+     [
+      "Bivši reprezentativac Brazila jedan je od najvećih idola kluba Santos.",
+      "The former Brazil international is one of the biggest idols of the club Santos."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sud",
+     "court"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "kazna",
+     "sentence, punishment"
+    ],
+    [
+     "blaži",
+     "milder"
+    ],
+    [
+     "presuda",
+     "verdict"
+    ],
+    [
+     "sudija",
+     "judge"
+    ],
+    [
+     "ponašati se",
+     "to behave"
+    ]
+   ]
+  },
+  {
+   "id": "261208009",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/rutte-iznio-sokantne-podatke-u-ukrajini-poginulo-oko-700000-ruskih-vojnika-svake-cetiri-minute-gine-jedan/261208009",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208009.jpg",
+   "published": "2026-12-08T06:53:00+01:00",
+   "title": [
+    "Rutte: U ratu u Ukrajini poginulo oko 700.000 ruskih vojnika",
+    "Rutte: About 700,000 Russian soldiers killed in the war in Ukraine"
+   ],
+   "body": [
+    [
+     [
+      "Generalni sekretar NATO-a Mark Rutte rekao je u ponedjeljak u Briselu da je Rusija izgubila oko 700.000 vojnika.",
+      "NATO Secretary General Mark Rutte said on Monday in Brussels that Russia has lost about 700,000 soldiers."
+     ],
+     [
+      "Prema procjeni NATO-a, svake četiri minute pogine jedan ruski vojnik.",
+      "According to NATO's estimate, one Russian soldier is killed every four minutes."
+     ],
+     [
+      "Rusija ratuje protiv Ukrajine od februara 2022. godine i ne objavljuje svoje gubitke.",
+      "Russia has been at war with Ukraine since February 2022 and does not publish its losses."
+     ]
+    ],
+    [
+     [
+      "S teško ranjenima, broj ruskih gubitaka je oko 1,5 miliona.",
+      "Including the badly wounded, the number of Russian losses is about 1.5 million."
+     ],
+     [
+      "Svakog mjeseca broj poginulih i teško ranjenih raste za više od 50.000.",
+      "Every month the number of killed and badly wounded rises by more than 50,000."
+     ],
+     [
+      "NATO procjenjuje da Rusija gubi osam puta više vojnika nego Ukrajina.",
+      "NATO estimates that Russia loses eight times more soldiers than Ukraine."
+     ],
+     [
+      "Nezavisni ruski mediji Meduza i Mediazona krajem novembra došli su do sličnog broja.",
+      "The independent Russian media outlets Meduza and Mediazona reached a similar number at the end of November."
+     ]
+    ],
+    [
+     [
+      "Rutte je rekao da ukrajinske snage mogu držati liniju fronta, iako Rusija stalno napada.",
+      "Rutte said that Ukrainian forces can hold the front line, although Russia attacks constantly."
+     ],
+     [
+      "Ne vjeruje da će mirovni pregovori uskoro početi.",
+      "He does not believe that peace talks will start soon."
+     ],
+     [
+      "Dodao je da Rusija trenutno nije spremna da zaista učestvuje u pregovorima.",
+      "He added that Russia is currently not ready to really take part in negotiations."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "generalni sekretar",
+     "secretary general"
+    ],
+    [
+     "poginuti",
+     "to be killed"
+    ],
+    [
+     "gubitak",
+     "loss"
+    ],
+    [
+     "procjena",
+     "estimate"
+    ],
+    [
+     "ranjen",
+     "wounded"
+    ],
+    [
+     "linija fronta",
+     "front line"
+    ],
+    [
+     "mirovni pregovori",
+     "peace talks"
+    ]
+   ]
+  },
+  {
+   "id": "261208003",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/hladno-jutro-u-bih-od-cetvrtka-stizu-ledena-kisa-i-snijeg-u-visim-podrucjima/261208003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208003.jpg",
+   "published": "2026-12-08T06:35:00+01:00",
+   "title": [
+    "Hladno jutro u BiH, od srijede kiša i snijeg na planinama",
+    "Cold morning in BiH, rain from Wednesday and snow in the mountains"
+   ],
+   "body": [
+    [
+     [
+      "Utorak je u Bosni i Hercegovini počeo vedrim i hladnim jutrom.",
+      "Tuesday began with a clear and cold morning in Bosnia and Herzegovina."
+     ],
+     [
+      "Jutarnje temperature bile su uglavnom od -8 do -3 stepena, a na jugu od -2 do 2.",
+      "Morning temperatures were mostly from -8 to -3 degrees, and in the south from -2 to 2."
+     ],
+     [
+      "U Sarajevu je ujutro bilo oko -6, a danas će biti najviše oko 1 stepen.",
+      "In Sarajevo it was about -6 in the morning, and today it will be at most about 1 degree."
+     ]
+    ],
+    [
+     [
+      "Tokom dana oblaci dolaze sa sjevera, dok će u Hercegovini prije podne biti sunčano.",
+      "During the day clouds come from the north, while in Herzegovina it will be sunny before noon."
+     ],
+     [
+      "U srijedu će biti uglavnom oblačno, a u noći prema četvrtku počinju padavine.",
+      "On Wednesday it will be mostly cloudy, and in the night towards Thursday precipitation begins."
+     ],
+     [
+      "U nižim krajevima očekuje se slaba kiša, koja se može lediti na hladnim površinama.",
+      "In lower areas light rain is expected, which can freeze on cold surfaces."
+     ],
+     [
+      "U višim krajevima padat će snijeg.",
+      "In higher areas snow will fall."
+     ]
+    ],
+    [
+     [
+      "U četvrtak poslijepodne oblaci će se razilaziti, a temperature će biti od 2 do 7 stepeni.",
+      "On Thursday afternoon the clouds will break up, and temperatures will be from 2 to 7 degrees."
+     ],
+     [
+      "U petak navečer ponovo dolazi kiša.",
+      "On Friday evening rain comes again."
+     ],
+     [
+      "Prema Federalnom hidrometeorološkom zavodu, u subotu rano ujutro kiša bi u Bosni mogla preći u snijeg.",
+      "According to the Federal Hydrometeorological Institute, early on Saturday morning the rain in Bosnia could turn into snow."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vedar",
+     "clear (sky)"
+    ],
+    [
+     "temperatura",
+     "temperature"
+    ],
+    [
+     "oblačno",
+     "cloudy"
+    ],
+    [
+     "padavine",
+     "precipitation"
+    ],
+    [
+     "lediti se",
+     "to freeze"
+    ],
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "kiša",
+     "rain"
+    ]
+   ]
+  },
+  {
+   "id": "261208005",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/ocaj-i-strah-pred-smjenu-vlasti-u-izraelu-radikalni-smotrich-moli-novu-vladu-da-ga-ne-salje-u-hag/261208005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208005.jpg",
+   "published": "2026-12-08T06:31:00+01:00",
+   "title": [
+    "Smotrich se boji da ga nova izraelska vlada pošalje u Hag",
+    "Smotrich fears the new Israeli government will send him to The Hague"
+   ],
+   "body": [
+    [
+     [
+      "Izraelski ministar finansija Bezalel Smotrich rekao je da se nada da ga nova vlada neće izručiti sudu u Hagu.",
+      "Israeli Finance Minister Bezalel Smotrich said he hopes the new government will not hand him over to the court in The Hague."
+     ],
+     [
+      "To je izjavio na konferenciji za novinare u izraelskom parlamentu, Knesetu.",
+      "He said this at a press conference in the Israeli parliament, the Knesset."
+     ],
+     [
+      "Novu vladu formira Gadi Eisenkot, a Smotrich je rekao da ova situacija nije smiješna.",
+      "Gadi Eisenkot is forming the new government, and Smotrich said this situation is not funny."
+     ]
+    ],
+    [
+     [
+      "Tužioci Međunarodnog krivičnog suda tražili su tajni nalog za hapšenje Smotricha.",
+      "Prosecutors of the International Criminal Court asked for a secret arrest warrant for Smotrich."
+     ],
+     [
+      "On je to sam otkrio u maju 2025. godine i nazvao je to objavom rata.",
+      "He revealed this himself in May 2025 and called it a declaration of war."
+     ],
+     [
+      "Ako sud odobri nalog, on bi bio treći izraelski političar s nalogom, nakon Benjamina Netanyahua i Yoava Gallanta.",
+      "If the court approves the warrant, he would be the third Israeli politician with a warrant, after Benjamin Netanyahu and Yoav Gallant."
+     ],
+     [
+      "Smotrich je upozorio i da je Izrael na ivici nacionalne katastrofe.",
+      "Smotrich also warned that Israel is on the brink of a national catastrophe."
+     ]
+    ],
+    [
+     [
+      "Na izborima 27. oktobra Netanyahuov Likud osvojio je najviše mjesta, ali njegov blok nema većinu.",
+      "In the elections on 27 October, Netanyahu's Likud won the most seats, but his bloc has no majority."
+     ],
+     [
+      "Blok ima 53 od 120 mjesta, pa je predsjednik Isaac Herzog dao mandat Eisenkotu.",
+      "The bloc has 53 of 120 seats, so President Isaac Herzog gave the mandate to Eisenkot."
+     ],
+     [
+      "Netanyahu je rekao da je ovo tačka bez povratka i da će historija suditi novoj vladi.",
+      "Netanyahu said this is a point of no return and that history will judge the new government."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vlada",
+     "government"
+    ],
+    [
+     "izručiti",
+     "to extradite, hand over"
+    ],
+    [
+     "nalog za hapšenje",
+     "arrest warrant"
+    ],
+    [
+     "tužilac",
+     "prosecutor"
+    ],
+    [
+     "izbori",
+     "elections"
+    ],
+    [
+     "većina",
+     "majority"
+    ],
+    [
+     "upozoriti",
+     "to warn"
+    ]
+   ]
+  },
+  {
+   "id": "261208002",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/hegseth-spremio-direktivu-ako-dode-do-blokade-vlade-povlaci-vojsku-iz-evrope-i-obustavlja-pomoc-ukrajini/261208002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208002.jpg",
+   "published": "2026-12-08T06:24:00+01:00",
+   "title": [
+    "Hegseth: Ako vlada stane, SAD povlači vojnike iz Evrope",
+    "Hegseth: If the government shuts down, the US pulls soldiers from Europe"
+   ],
+   "body": [
+    [
+     [
+      "Američki ministar odbrane Pete Hegseth pripremio je nacrt direktive za slučaj blokade vlade.",
+      "US Defence Secretary Pete Hegseth has prepared a draft directive in case of a government shutdown."
+     ],
+     [
+      "Prema nacrtu, SAD bi tada prekinuo svu pomoć Ukrajini i povukao dio vojnika iz Evrope.",
+      "According to the draft, the US would then stop all aid to Ukraine and withdraw some soldiers from Europe."
+     ],
+     [
+      "Kao razlog se navodi da tokom blokade ne bi bilo dovoljno novca.",
+      "The reason given is that there would not be enough money during a shutdown."
+     ]
+    ],
+    [
+     [
+      "Savezna vlada ima novac samo do petka, 11. decembra.",
+      "The federal government has money only until Friday, 11 December."
+     ],
+     [
+      "Ako republikanci i demokrati ne usvoje zakon o finansiranju, mnoge agencije bi prestale raditi.",
+      "If Republicans and Democrats do not pass a funding law, many agencies would stop working."
+     ],
+     [
+      "Prema BBC-ju, SAD u Evropi ima između 80.000 i 100.000 vojnika.",
+      "According to the BBC, the US has between 80,000 and 100,000 soldiers in Europe."
+     ],
+     [
+      "Nacrt ne kaže koliko vojnika bi otišlo niti iz kojih zemalja.",
+      "The draft does not say how many soldiers would leave or from which countries."
+     ]
+    ],
+    [
+     [
+      "Predsjednik Donald Trump u ponedjeljak je napisao da bi za blokadu bili krivi demokrati.",
+      "On Monday President Donald Trump wrote that the Democrats would be to blame for a shutdown."
+     ],
+     [
+      "Mjera bi trebala natjerati obje stranke da se dogovore na vrijeme.",
+      "The measure is meant to push both parties to reach an agreement in time."
+     ],
+     [
+      "Blokada bi pogodila i aerodrome, a državni službenici ne bi dobili plate pred praznike.",
+      "A shutdown would also hit airports, and state employees would not get their salaries before the holidays."
+     ],
+     [
+      "Posljednja blokada, prošle godine, trajala je 43 dana.",
+      "The last shutdown, last year, lasted 43 days."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ministar odbrane",
+     "defence minister"
+    ],
+    [
+     "blokada",
+     "shutdown, blockade"
+    ],
+    [
+     "nacrt",
+     "draft"
+    ],
+    [
+     "povući",
+     "to withdraw"
+    ],
+    [
+     "pomoć",
+     "aid, help"
+    ],
+    [
+     "finansiranje",
+     "funding"
+    ],
+    [
+     "plata",
+     "salary"
+    ]
+   ]
+  },
+  {
+   "id": "261208001",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/americki-senat-potvrdio-ronalda-johnsona-za-ambasadora-sad-a-u-bih/261208001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261208001.jpg",
+   "published": "2026-12-08T06:08:00+01:00",
+   "title": [
+    "Senat potvrdio Ronalda Johnsona za novog ambasadora SAD-a u BiH",
+    "Senate confirms Ronald Johnson as new US ambassador to BiH"
+   ],
+   "body": [
+    [
+     [
+      "Američki Senat u ponedjeljak navečer potvrdio je Ronalda Johnsona za novog ambasadora SAD-a u Bosni i Hercegovini.",
+      "On Monday evening the US Senate confirmed Ronald Johnson as the new US ambassador to Bosnia and Herzegovina."
+     ],
+     [
+      "Predsjednik Donald Trump predložio ga je prije šest mjeseci.",
+      "President Donald Trump nominated him six months ago."
+     ],
+     [
+      "Johnson je penzionisani general marinaca iz američke savezne države Massachusetts.",
+      "Johnson is a retired Marine general from the US state of Massachusetts."
+     ]
+    ],
+    [
+     [
+      "Senatori su glasali o paketu od 103 imenovanja, a za je bilo 51, dok je protiv bilo 43.",
+      "The senators voted on a package of 103 appointments, with 51 in favour and 43 against."
+     ],
+     [
+      "U istom glasanju potvrđeni su i novi ambasadori za Srbiju, Crnu Goru i Bugarsku.",
+      "New ambassadors for Serbia, Montenegro and Bulgaria were confirmed in the same vote."
+     ],
+     [
+      "Odbor Senata za vanjske poslove podržao je Johnsona 18. novembra, a Predsjedništvo BiH dalo je saglasnost još u augustu.",
+      "The Senate Foreign Relations Committee backed Johnson on 18 November, and the BiH Presidency gave its consent back in August."
+     ],
+     [
+      "Svi raniji američki ambasadori u BiH bili su diplomate, pa je on prvi koji dolazi izvan diplomatske službe.",
+      "All earlier US ambassadors to BiH were diplomats, so he is the first to come from outside the diplomatic service."
+     ]
+    ],
+    [
+     [
+      "Na saslušanju u Senatu Johnson je rekao da BiH ima složene i dugoročne izazove.",
+      "At the Senate hearing Johnson said that BiH has complex and long-term challenges."
+     ],
+     [
+      "Dodao je da SAD želi stabilnu, sigurnu i prosperitetnu Bosnu i Hercegovinu.",
+      "He added that the US wants a stable, secure and prosperous Bosnia and Herzegovina."
+     ],
+     [
+      "Prije nego što počne raditi, mora doći u Sarajevo i predati akreditivna pisma Predsjedništvu BiH.",
+      "Before he starts working, he must come to Sarajevo and present his letters of credence to the BiH Presidency."
+     ],
+     [
+      "Datum njegovog dolaska još nije poznat, a SAD nema ambasadora u BiH od početka 2025. godine.",
+      "The date of his arrival is not yet known, and the US has had no ambassador in BiH since the beginning of 2025."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ambasador",
+     "ambassador"
+    ],
+    [
+     "potvrditi",
+     "to confirm"
+    ],
+    [
+     "imenovanje",
+     "appointment"
+    ],
+    [
+     "saglasnost",
+     "consent"
+    ],
+    [
+     "saslušanje",
+     "hearing"
+    ],
+    [
+     "izazov",
+     "challenge"
+    ],
+    [
+     "penzionisan",
+     "retired"
+    ]
+   ]
+  },
+  {
+   "id": "261207348",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/kriticari-o-seriji-ponos-i-predrasude-colman-briljira-glavni-par-bez-hemije/261207348",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207348.jpg",
+   "published": "2026-12-07T22:50:00+01:00",
+   "title": [
+    "Kritičari hvale Colman u novoj seriji „Ponos i predrasude“",
+    "Critics praise Colman in the new series \"Pride and Prejudice\""
+   ],
+   "body": [
+    [
+     [
+      "Netflix je 3. decembra objavio novu seriju „Ponos i predrasude“ prema romanu Jane Austen.",
+      "On 3 December Netflix released the new series \"Pride and Prejudice\" based on the novel by Jane Austen."
+     ],
+     [
+      "Serija ima šest epizoda, a sve su odmah dostupne.",
+      "The series has six episodes, and all of them are available right away."
+     ],
+     [
+      "Kritičari su podijeljeni, ali gotovo svi hvale Oliviju Colman.",
+      "Critics are divided, but almost all of them praise Olivia Colman."
+     ]
+    ],
+    [
+     [
+      "Elizabeth Bennet igra Emma Corrin, a gospodina Darcyja Jack Lowden.",
+      "Emma Corrin plays Elizabeth Bennet, and Jack Lowden plays Mr Darcy."
+     ],
+     [
+      "Colman i Rufus Sewell igraju roditelje porodice Bennet.",
+      "Colman and Rufus Sewell play the parents of the Bennet family."
+     ],
+     [
+      "Mnogi kritičari pišu da između Corrin i Lowdena nema hemije, pa nije jasno zašto se zaljube.",
+      "Many critics write that there is no chemistry between Corrin and Lowden, so it is not clear why they fall in love."
+     ],
+     [
+      "Jedna kritičarka dala je seriji ocjenu 6,8 od 10, a druga četiri od pet zvjezdica.",
+      "One critic gave the series a score of 6.8 out of 10, and another four out of five stars."
+     ]
+    ],
+    [
+     [
+      "Roman je objavljen 1813. godine i već ima poznate verzije iz 1995. i 2005. godine.",
+      "The novel was published in 1813 and already has famous versions from 1995 and 2005."
+     ],
+     [
+      "Zato kritičari stalno porede novu seriju s tim filmom i serijom.",
+      "That is why critics constantly compare the new series with that film and series."
+     ],
+     [
+      "I gledaoci na društvenim mrežama su podijeljeni, ali neki kažu da su Colman i Sewell najbolji roditelji do sada.",
+      "Viewers on social media are also divided, but some say Colman and Sewell are the best parents so far."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kritičar",
+     "critic"
+    ],
+    [
+     "serija",
+     "series"
+    ],
+    [
+     "roman",
+     "novel"
+    ],
+    [
+     "hvaliti",
+     "to praise"
+    ],
+    [
+     "podijeljen",
+     "divided"
+    ],
+    [
+     "ocjena",
+     "rating, grade"
+    ],
+    [
+     "gledalac",
+     "viewer"
+    ]
+   ]
+  },
+  {
+   "id": "261207308",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/mladi-roboticari-iz-travnika-koji-su-donacijama-otisli-na-takmicenje-viceprvaci-svijeta-u-kini/261207308",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261207308.jpg",
+   "published": "2026-12-07T20:25:00+01:00",
+   "title": [
+    "Mladi robotičari iz Travnika osvojili srebro na svjetskom takmičenju",
+    "Young roboticists from Travnik win silver at a world competition"
+   ],
+   "body": [
+    [
+     [
+      "Emel Kesten i Kenan Varupa iz Travnika postali su viceprvaci svijeta u robotici.",
+      "Emel Kesten and Kenan Varupa from Travnik have become world runners-up in robotics."
+     ],
+     [
+      "Svjetsko prvenstvo ENJOY AI 2026 održano je od 4. do 6. decembra u gradu Hengdianu u Kini.",
+      "The ENJOY AI 2026 world championship was held from 4 to 6 December in the city of Hengdian in China."
+     ],
+     [
+      "Oni su učenici škole programiranja i robotike „Mali programer“, a na takmičenje su otišli zahvaljujući donacijama.",
+      "They are students of the programming and robotics school \"Mali programer\", and they went to the competition thanks to donations."
+     ]
+    ],
+    [
+     [
+      "Drugo mjesto osvojili su u srednjoškolskoj kategoriji „Inventions Trail“.",
+      "They won second place in the high-school category \"Inventions Trail\"."
+     ],
+     [
+      "Na prvenstvu je bilo desetine hiljada mladih iz 81 zemlje, u više od 20 kategorija.",
+      "Tens of thousands of young people from 81 countries took part in the championship, in more than 20 categories."
+     ],
+     [
+      "Ova kategorija traži dobro programiranje, preciznost, kreativnost i dobar timski rad.",
+      "This category requires good programming, precision, creativity and good teamwork."
+     ],
+     [
+      "Na evropskom takmičenju u Travniku 10. oktobra kvalifikovalo se sedam timova ove škole.",
+      "At the European competition in Travnik on 10 October, seven teams from this school qualified."
+     ]
+    ],
+    [
+     [
+      "Iz škole kažu da je ovo njihov najveći uspjeh do sada na ovom takmičenju.",
+      "The school says this is its greatest success so far at this competition."
+     ],
+     [
+      "Uspjeh vide kao rezultat godina rada, učenja i posvećenih mentora.",
+      "They see the success as the result of years of work, learning and dedicated mentors."
+     ],
+     [
+      "Dodali su da mladi iz male sredine mogu postići rezultate svjetske klase.",
+      "They added that young people from a small community can achieve world-class results."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "takmičenje",
+     "competition"
+    ],
+    [
+     "viceprvak",
+     "runner-up"
+    ],
+    [
+     "prvenstvo",
+     "championship"
+    ],
+    [
+     "učenik",
+     "student, pupil"
+    ],
+    [
+     "donacija",
+     "donation"
+    ],
+    [
+     "kategorija",
+     "category"
+    ],
+    [
+     "uspjeh",
+     "success"
+    ]
+   ]
+  },
   {
    "id": "261207268",
    "source": "Klix.ba",
@@ -4646,962 +5558,6 @@
     [
      "sindikat",
      "trade union"
-    ]
-   ]
-  },
-  {
-   "id": "261205124",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/zmajevi-veceras-u-belfastu-saznaju-rivale-u-kvalifikacijama-za-euro-2028/261205124",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205124.jpg",
-   "published": "2026-12-06T07:02:00+01:00",
-   "title": [
-    "Zmajevi večeras saznaju protivnike u kvalifikacijama za Euro 2028",
-    "The Dragons find out their opponents in the Euro 2028 qualifiers tonight"
-   ],
-   "body": [
-    [
-     [
-      "Reprezentacija Bosne i Hercegovine večeras će saznati protivnike u kvalifikacijama za Evropsko prvenstvo 2028.",
-      "The national team of Bosnia and Herzegovina will find out its opponents in the qualifiers for the 2028 European Championship tonight."
-     ],
-     [
-      "Žrijeb počinje u 18 sati u Belfastu, glavnom gradu Sjeverne Irske.",
-      "The draw starts at 6 pm in Belfast, the capital of Northern Ireland."
-     ],
-     [
-      "Prijenos uživo bit će na BHRT-u, a Klix.ba će pratiti žrijeb u tekstu.",
-      "There will be a live broadcast on BHRT, and Klix.ba will follow the draw in text."
-     ]
-    ],
-    [
-     [
-      "U kvalifikacijama igra 54 reprezentacije, koje će biti podijeljene u 12 grupa.",
-      "54 national teams play in the qualifiers, and they will be divided into 12 groups."
-     ],
-     [
-      "Šest grupa imat će po četiri ekipe, a šest grupa po pet ekipa.",
-      "Six groups will have four teams each, and six groups five teams each."
-     ],
-     [
-      "BiH je u drugom šeširu, zato ne može igrati protiv Srbije, Švedske, Austrije ili Turske.",
-      "BiH is in the second pot, so it cannot play against Serbia, Sweden, Austria or Turkey."
-     ],
-     [
-      "Iz prvog šešira mogla bi dobiti, na primjer, Englesku, Francusku, Njemačku ili Hrvatsku.",
-      "From the first pot it could get, for example, England, France, Germany or Croatia."
-     ],
-     [
-      "Prema pravilima UEFA-e, Kosovo ne može biti u istoj grupi s BiH.",
-      "According to UEFA rules, Kosovo cannot be in the same group as BiH."
-     ]
-    ],
-    [
-     [
-      "Grupe s pet ekipa počinju igrati 26. marta 2027, a ostale u septembru.",
-      "The five-team groups start playing on 26 March 2027, and the others in September."
-     ],
-     [
-      "Pobjednici svih 12 grupa i osam najboljih drugoplasiranih ekipa idu direktno na turnir.",
-      "The winners of all 12 groups and the eight best second-placed teams go directly to the tournament."
-     ],
-     [
-      "Ostala mjesta odlučit će baraž u martu 2028. godine.",
-      "The remaining places will be decided by a play-off in March 2028."
-     ],
-     [
-      "Prvenstvo se igra od 9. juna do 9. jula 2028. u Engleskoj, Irskoj, Škotskoj i Velsu.",
-      "The championship is played from 9 June to 9 July 2028 in England, Ireland, Scotland and Wales."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "žrijeb",
-     "draw (in sport)"
-    ],
-    [
-     "protivnik",
-     "opponent"
-    ],
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "kvalifikacije",
-     "qualifiers"
-    ],
-    [
-     "šešir",
-     "pot (in a draw); hat"
-    ],
-    [
-     "grupa",
-     "group"
-    ],
-    [
-     "prvenstvo",
-     "championship"
-    ],
-    [
-     "baraž",
-     "play-off"
-    ]
-   ]
-  },
-  {
-   "id": "261205161",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/trosatna-svirka-za-pamcenje-u-sarajevu-zabranjeno-pusenje-kao-neustekani-ponovo-odusevili-bkc/261205161",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205161.jpg",
-   "published": "2026-12-05T23:39:00+01:00",
-   "title": [
-    "Zabranjeno pušenje kao Neuštekani tri sata sviralo u Sarajevu",
-    "Zabranjeno pušenje as Neuštekani played for three hours in Sarajevo"
-   ],
-   "body": [
-    [
-     [
-      "Grupa Zabranjeno pušenje održala je u Bosanskom kulturnom centru u Sarajevu još jedan akustični koncert.",
-      "The band Zabranjeno pušenje held another acoustic concert at the Bosnian Cultural Centre in Sarajevo."
-     ],
-     [
-      "Bend je nastupio kao \"Neuštekani\", što znači da svira bez električnih instrumenata.",
-      "The band performed as \"Neuštekani\", which means it plays without electric instruments."
-     ],
-     [
-      "Bio je to drugi koncert u BKC-u, a sve karte su bile prodane.",
-      "It was the second concert at BKC, and all the tickets were sold."
-     ]
-    ],
-    [
-     [
-      "Koncert je trajao oko tri sata, a publika je pjevala gotovo svaku pjesmu.",
-      "The concert lasted about three hours, and the audience sang almost every song."
-     ],
-     [
-      "Između pjesama Sejo Sexon pričao je šale i nasmijao ljude.",
-      "Between the songs Sejo Sexon told jokes and made people laugh."
-     ],
-     [
-      "Bend je svirao poznate pjesme kao što su \"Lijepa Alma\", \"Fikreta\" i \"Zenica Blues\".",
-      "The band played well-known songs such as \"Lijepa Alma\", \"Fikreta\" and \"Zenica Blues\"."
-     ],
-     [
-      "Neke pjesme svirao je i gudački kvartet, a pjevačica Angie otpjevala je \"Pismo Elvisu\".",
-      "Some songs were also played by a string quartet, and the singer Angie sang \"Pismo Elvisu\"."
-     ]
-    ],
-    [
-     [
-      "Neuštekani su prvi put nastupili pred publikom upravo u BKC-u krajem 2024. godine.",
-      "Neuštekani first performed in front of an audience at BKC itself at the end of 2024."
-     ],
-     [
-      "Projekt je trebao imati šest do osam koncerata, ali je bend za dvije godine održao desetine.",
-      "The project was supposed to have six to eight concerts, but in two years the band has held dozens."
-     ],
-     [
-      "Rasprodani koncerti bili su u Beogradu, Zagrebu, Ljubljani, Splitu i Tuzli.",
-      "There were sold-out concerts in Belgrade, Zagreb, Ljubljana, Split and Tuzla."
-     ],
-     [
-      "Sljedeći koncerti planirani su u Sloveniji, Hrvatskoj, Austriji i Švedskoj.",
-      "The next concerts are planned in Slovenia, Croatia, Austria and Sweden."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "koncert",
-     "concert"
-    ],
-    [
-     "svirati",
-     "to play (an instrument)"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "pjesma",
-     "song"
-    ],
-    [
-     "šala",
-     "joke"
-    ],
-    [
-     "karta",
-     "ticket"
-    ],
-    [
-     "nastupiti",
-     "to perform"
-    ],
-    [
-     "rasprodan",
-     "sold out"
-    ]
-   ]
-  },
-  {
-   "id": "261205166",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/budi-vas-ostar-bol-u-listu-strucnjaci-otkrivaju-uzroke-nocnih-grceva-i-trikove-za-brzo-olaksanje/261205166",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205166.jpg",
-   "published": "2026-12-05T21:32:00+01:00",
-   "title": [
-    "Zašto noću dobijamo grčeve u nogama i kako pomoći",
-    "Why we get leg cramps at night and how to help"
-   ],
-   "body": [
-    [
-     [
-      "Mnoge ljude noću probudi oštar bol u listu, a to su obično noćni grčevi.",
-      "Many people are woken at night by a sharp pain in the calf, and these are usually night cramps."
-     ],
-     [
-      "Grč je kada se mišić naglo i sam stegne, najčešće u listu, ali i u stopalu ili butini.",
-      "A cramp is when a muscle suddenly tightens by itself, most often in the calf, but also in the foot or thigh."
-     ],
-     [
-      "Može trajati od nekoliko sekundi do nekoliko minuta.",
-      "It can last from a few seconds to a few minutes."
-     ]
-    ],
-    [
-     [
-      "Prema američkoj klinici Mayo, kod većine ljudi tačan uzrok nije poznat.",
-      "According to the American Mayo Clinic, the exact cause is not known in most people."
-     ],
-     [
-      "Rizik raste s godinama, a grčevi su češći i u trudnoći.",
-      "The risk grows with age, and cramps are also more common in pregnancy."
-     ],
-     [
-      "Mogu ih izazvati premalo tečnosti, malo kretanja, umorni mišići i neki lijekovi.",
-      "They can be caused by too little fluid, little movement, tired muscles and some medicines."
-     ],
-     [
-      "Grčevi su povezani i s bolestima kao što su dijabetes, anemija i bolesti bubrega.",
-      "Cramps are also linked with diseases such as diabetes, anaemia and kidney disease."
-     ]
-    ],
-    [
-     [
-      "Kada grč počne, najbolje je ispraviti nogu i povući stopalo prema licu.",
-      "When a cramp starts, it is best to straighten the leg and pull the foot towards the face."
-     ],
-     [
-      "Pomažu i masaža, hodanje te topao tuš ili kupka.",
-      "Massage, walking and a warm shower or bath also help."
-     ],
-     [
-      "Stručnjaci savjetuju da pijemo dovoljno vode i da prije spavanja istegnemo mišiće nogu.",
-      "Experts advise that we drink enough water and stretch our leg muscles before sleeping."
-     ],
-     [
-      "Ako se grčevi često ponavljaju, treba otići ljekaru, jer mogu biti znak opasnog ugruška u nozi.",
-      "If the cramps are often repeated, you should go to a doctor, because they can be a sign of a dangerous clot in the leg."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "grč",
-     "cramp"
-    ],
-    [
-     "list",
-     "calf (of the leg); leaf"
-    ],
-    [
-     "mišić",
-     "muscle"
-    ],
-    [
-     "bol",
-     "pain"
-    ],
-    [
-     "uzrok",
-     "cause"
-    ],
-    [
-     "stopalo",
-     "foot"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "ugrušak",
-     "(blood) clot"
-    ]
-   ]
-  },
-  {
-   "id": "261205115",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/njemacka-vratila-grckoj-vise-od-8000-artefakata-iz-kamenog-doba-koje-je-1941-iskopao-nacisticki-arheolog/261205115",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205115.jpg",
-   "published": "2026-12-05T19:28:00+01:00",
-   "title": [
-    "Njemačka vratila Grčkoj više od 8.000 predmeta iz kamenog doba",
-    "Germany returned more than 8,000 Stone Age objects to Greece"
-   ],
-   "body": [
-    [
-     [
-      "Njemačka pokrajina Saska-Anhalt vratila je Grčkoj više od 8.000 predmeta iz kamenog doba.",
-      "The German state of Saxony-Anhalt has returned more than 8,000 Stone Age objects to Greece."
-     ],
-     [
-      "Predmete je 1941. godine iskopao nacistički arheolog, a decenijama su se smatrali izgubljenim.",
-      "The objects were dug up in 1941 by a Nazi archaeologist, and for decades they were considered lost."
-     ],
-     [
-      "Predati su grčkom ambasadoru u Berlinu.",
-      "They were handed over to the Greek ambassador in Berlin."
-     ]
-    ],
-    [
-     [
-      "Među njima je 8.086 kamenih predmeta, 29 komada keramike i 677 komada kostiju.",
-      "Among them are 8,086 stone objects, 29 pieces of pottery and 677 pieces of bone."
-     ],
-     [
-      "Pronađeni su nedavno, kada je muzej u gradu Halleu pregledao svoju zbirku.",
-      "They were found recently, when the museum in the town of Halle went through its collection."
-     ],
-     [
-      "Potiču iz pećine Seidi u blizini grada Tebe, gdje su ih iskopali za vrijeme njemačke okupacije Grčke.",
-      "They come from Seidi Cave near the town of Thebes, where they were dug up during the German occupation of Greece."
-     ],
-     [
-      "Ljudi su tu pećinu koristili prije otprilike 24.000 do 42.000 godina.",
-      "People used that cave roughly 24,000 to 42,000 years ago."
-     ]
-    ],
-    [
-     [
-      "Predmeti će biti u Arheološkom muzeju u Tebi, zajedno s drugim nalazima iz iste pećine.",
-      "The objects will be in the Archaeological Museum in Thebes, together with other finds from the same cave."
-     ],
-     [
-      "Grčka ministrica kulture Lina Mendoni rekla je da je to izuzetno važan trenutak za grčko naslijeđe.",
-      "The Greek culture minister Lina Mendoni said that this is an extremely important moment for Greek heritage."
-     ],
-     [
-      "Njemački ministar Jan Riedel rekao je da je povratak znak poštovanja prema Grčkoj.",
-      "The German minister Jan Riedel said that the return is a sign of respect towards Greece."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vratiti",
-     "to return, give back"
-    ],
-    [
-     "predmet",
-     "object"
-    ],
-    [
-     "kameno doba",
-     "Stone Age"
-    ],
-    [
-     "iskopati",
-     "to dig up, excavate"
-    ],
-    [
-     "arheolog",
-     "archaeologist"
-    ],
-    [
-     "pećina",
-     "cave"
-    ],
-    [
-     "zbirka",
-     "collection"
-    ],
-    [
-     "naslijeđe",
-     "heritage"
-    ]
-   ]
-  },
-  {
-   "id": "261205145",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/sanja-fric-rodena-u-mostaru-jedna-je-od-cetvero-kandidata-za-premijera-srbije/261205145",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205145.jpg",
-   "published": "2026-12-05T18:34:00+01:00",
-   "title": [
-    "Profesorica rođena u Mostaru među kandidatima za premijera Srbije",
-    "Professor born in Mostar among candidates for Serbian prime minister"
-   ],
-   "body": [
-    [
-     [
-      "Sanja Fric, koja je rođena u Mostaru, jedna je od četiri kandidata za mandatara nove vlade Srbije.",
-      "Sanja Fric, who was born in Mostar, is one of four candidates for prime minister-designate of the new Serbian government."
-     ],
-     [
-      "Mandatar je osoba koja dobija zadatak da sastavi vladu.",
-      "A prime minister-designate is the person who gets the task of forming the government."
-     ],
-     [
-      "Kandidata će birati studenti, a Fric je zastupnica Studentske liste u parlamentu.",
-      "The candidate will be chosen by students, and Fric is a member of parliament for the Student List."
-     ]
-    ],
-    [
-     [
-      "Fric je rođena 1983. godine i u Mostaru je išla u osnovnu školu, a zatim se preselila u Beograd.",
-      "Fric was born in 1983 and went to primary school in Mostar, and then she moved to Belgrade."
-     ],
-     [
-      "Radi kao docentica na Građevinskom fakultetu u Beogradu i bavi se projektovanjem cesta i aerodroma.",
-      "She works as an assistant professor at the Faculty of Civil Engineering in Belgrade and works on designing roads and airports."
-     ],
-     [
-      "Objavila je više od 50 naučnih radova.",
-      "She has published more than 50 scientific papers."
-     ],
-     [
-      "Na izborima 25. oktobra bila je 40. na listi, a za mandatara je dobila 11 glasova.",
-      "In the elections on 25 October she was 40th on the list, and she received 11 votes for prime minister-designate."
-     ]
-    ],
-    [
-     [
-      "Postala je poznata nakon pada nadstrešnice na željezničkoj stanici u Novom Sadu, kada je poginulo 16 ljudi.",
-      "She became known after the canopy collapse at the railway station in Novi Sad, when 16 people died."
-     ],
-     [
-      "Rekla je da nadstrešnica nije pala zbog sabotaže, nego zbog korozije.",
-      "She said that the canopy did not fall because of sabotage, but because of corrosion."
-     ],
-     [
-      "Najviše glasova, njih 15, dobila je Milica Vasiljević Blagojević.",
-      "Milica Vasiljević Blagojević received the most votes, 15 of them."
-     ],
-     [
-      "Fric govori engleski i italijanski, udata je i ima dvoje djece.",
-      "Fric speaks English and Italian, is married and has two children."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kandidat",
-     "candidate"
-    ],
-    [
-     "mandatar",
-     "prime minister-designate"
-    ],
-    [
-     "sastaviti",
-     "to form, to put together"
-    ],
-    [
-     "fakultet",
-     "faculty, university"
-    ],
-    [
-     "cesta",
-     "road"
-    ],
-    [
-     "izbori",
-     "elections"
-    ],
-    [
-     "nadstrešnica",
-     "canopy"
-    ]
-   ]
-  },
-  {
-   "id": "261205140",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/vraca-se-dusa-banjalucke-carsije-cuvena-sahat-kula-je-srusena-1993-godine-a-sada-se-ponovo-gradi/261205140",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205140.jpg",
-   "published": "2026-12-05T18:20:00+01:00",
-   "title": [
-    "U Banjoj Luci ponovo se gradi stara Sahat-kula",
-    "The old clock tower is being rebuilt in Banja Luka"
-   ],
-   "body": [
-    [
-     [
-      "U centru Banje Luke ponovo se gradi Sahat-kula, koja je srušena 1993. godine.",
-      "The clock tower, which was demolished in 1993, is being rebuilt in the centre of Banja Luka."
-     ],
-     [
-      "Kula se nalazila pored Ferhat-pašine džamije, poznate kao Ferhadija.",
-      "The tower stood next to the Ferhat Pasha Mosque, known as Ferhadija."
-     ],
-     [
-      "Bila je simbol stare banjalučke čaršije, odnosno starog trgovačkog dijela grada.",
-      "It was a symbol of the old Banja Luka čaršija, that is, the old trading part of the city."
-     ]
-    ],
-    [
-     [
-      "Prema historičarima, kula je najvjerovatnije izgrađena 1587. godine.",
-      "According to historians, the tower was most likely built in 1587."
-     ],
-     [
-      "Njeno zvono pokazivalo je vrijeme trgovcima i zanatlijama kada je malo ljudi imalo sat.",
-      "Its bell showed the time to merchants and craftsmen when few people had a clock."
-     ],
-     [
-      "Natpis na zvonu kaže da je izliveno u Veneciji 1501. godine.",
-      "The inscription on the bell says that it was cast in Venice in 1501."
-     ],
-     [
-      "Kula je oštećena u zemljotresu 1969. godine, a srušena je zajedno s Ferhadijom.",
-      "The tower was damaged in the earthquake of 1969, and it was demolished together with Ferhadija."
-     ]
-    ],
-    [
-     [
-      "Izgradnja košta oko 1,5 miliona KM, a novac daje turska Generalna direkcija vakufa.",
-      "The construction costs about 1.5 million KM, and the money comes from the Turkish General Directorate of Waqfs."
-     ],
-     [
-      "Kamen temeljac postavljen je 30. aprila, a sada se na gradilištu vide temelji.",
-      "The foundation stone was laid on 30 April, and now the foundations can be seen on the building site."
-     ],
-     [
-      "Kula će biti na istom mjestu na kojem je stajala ranije.",
-      "The tower will be in the same place where it stood before."
-     ],
-     [
-      "Prema planu, radovi bi trebali trajati 18 mjeseci.",
-      "According to the plan, the works should last 18 months."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "graditi",
-     "to build"
-    ],
-    [
-     "srušiti",
-     "to demolish"
-    ],
-    [
-     "zvono",
-     "bell"
-    ],
-    [
-     "zemljotres",
-     "earthquake"
-    ],
-    [
-     "temelj",
-     "foundation"
-    ],
-    [
-     "gradilište",
-     "building site"
-    ],
-    [
-     "trgovac",
-     "merchant"
-    ]
-   ]
-  },
-  {
-   "id": "261205141",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/putovanja/kopenhagen-otvorio-kupaliste-usred-luke-10-bazena-saune-i-kupanje-u-moru-cijele-godine/261205141",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205141.jpg",
-   "published": "2026-12-05T18:08:00+01:00",
-   "title": [
-    "Kopenhagen otvorio veliko kupalište u luci",
-    "Copenhagen opens a large bathhouse in the harbour"
-   ],
-   "body": [
-    [
-     [
-      "U luci danskog glavnog grada Kopenhagena otvoreno je novo kupalište KAI.",
-      "The new bathhouse KAI has opened in the harbour of the Danish capital, Copenhagen."
-     ],
-     [
-      "Ime na japanskom znači more, a zgradu je projektovala japanska firma Kengo Kuma.",
-      "The name means sea in Japanese, and the building was designed by the Japanese firm Kengo Kuma."
-     ],
-     [
-      "Kupalište se nalazi na Papirnom ostrvu i otvoreno je svaki dan od 6 do 21 sat.",
-      "The bathhouse is on Paper Island and is open every day from 6 to 21 hours."
-     ]
-    ],
-    [
-     [
-      "Zgrada ima 5.800 kvadratnih metara, 10 bazena, tri saune i parno kupatilo.",
-      "The building has 5,800 square metres, 10 pools, three saunas and a steam bath."
-     ],
-     [
-      "Voda u bazenima ima od 15 do 42 stepena, a u isto vrijeme može se kupati 380 ljudi.",
-      "The water in the pools is from 15 to 42 degrees, and 380 people can bathe at the same time."
-     ],
-     [
-      "Pored zgrade postoje i dvije zone za kupanje u moru, koje su otvorene cijele godine.",
-      "Next to the building there are also two zones for swimming in the sea, which are open all year."
-     ],
-     [
-      "Projekat je koštao oko 132 miliona eura, a veliki dio platila je jedna fondacija.",
-      "The project cost about 132 million euros, and a foundation paid a large part."
-     ]
-    ],
-    [
-     [
-      "Vanjski bazeni grijat će se geotermalnom energijom, odnosno toplinom iz zemlje.",
-      "The outdoor pools will be heated by geothermal energy, that is, heat from the ground."
-     ],
-     [
-      "Oni bi trebali biti potpuno spremni početkom 2027. godine.",
-      "They should be completely ready at the start of 2027."
-     ],
-     [
-      "Gradonačelnica Sisse Marie Welling rekla je da grad raste, a da nema dovoljno bazena.",
-      "Mayor Sisse Marie Welling said that the city is growing and does not have enough pools."
-     ],
-     [
-      "Dodala je da su građani željeli mjesto za kupanje cijele godine.",
-      "She added that citizens wanted a place to swim all year round."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kupalište",
-     "bathhouse, bathing place"
-    ],
-    [
-     "luka",
-     "harbour"
-    ],
-    [
-     "bazen",
-     "swimming pool"
-    ],
-    [
-     "kupati se",
-     "to bathe, to swim"
-    ],
-    [
-     "stepen",
-     "degree"
-    ],
-    [
-     "grijati",
-     "to heat"
-    ],
-    [
-     "gradonačelnica",
-     "mayor (female)"
-    ]
-   ]
-  },
-  {
-   "id": "261205129",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/celik-slavio-protiv-zeljeznicara-plavi-bez-pobjede-skoro-tri-mjeseca/261205129",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205129.jpg",
-   "published": "2026-12-05T18:00:00+01:00",
-   "title": [
-    "Čelik pobijedio Željezničar, Plavi opet bez pobjede",
-    "Čelik beat Željezničar, the Blues again without a win"
-   ],
-   "body": [
-    [
-     [
-      "Nogometaši Čelika pobijedili su u subotu Željezničar rezultatom 2:1.",
-      "Čelik footballers beat Željezničar 2:1 on Saturday."
-     ],
-     [
-      "Utakmica 17. kola Wwin lige BiH igrana je na stadionu Bilino polje u Zenici.",
-      "The match of the 17th round of the Wwin League BiH was played at the Bilino polje stadium in Zenica."
-     ],
-     [
-      "Za Željezničar je ovo novi težak poraz u lošoj sezoni.",
-      "For Željezničar this is another hard defeat in a bad season."
-     ]
-    ],
-    [
-     [
-      "Čelik je bio bolji u prvom poluvremenu i poveo je već u 11. minuti.",
-      "Čelik was better in the first half and took the lead already in the 11th minute."
-     ],
-     [
-      "Gol je postigao Horić nakon gužve u kaznenom prostoru gostiju.",
-      "Horić scored the goal after a scramble in the visitors' penalty area."
-     ],
-     [
-      "Mašetić je u 38. minuti povećao vodstvo na 2:0.",
-      "Mašetić increased the lead to 2:0 in the 38th minute."
-     ],
-     [
-      "Željezničar je u drugom poluvremenu igrao bolje, a Piloto je glavom pogodio prečku.",
-      "Željezničar played better in the second half, and Piloto hit the crossbar with a header."
-     ],
-     [
-      "Husković je smanjio rezultat tek u 95. minuti.",
-      "Husković only reduced the score in the 95th minute."
-     ]
-    ],
-    [
-     [
-      "Čelik sada ima 20 bodova i nalazi se na petom mjestu.",
-      "Čelik now has 20 points and is in fifth place."
-     ],
-     [
-      "Željezničar je izgubio sedmi put zaredom i pretposljednji je s 13 bodova.",
-      "Željezničar lost for the seventh time in a row and is second to last with 13 points."
-     ],
-     [
-      "Plavi nisu pobijedili u posljednjih 10 utakmica, a zadnju pobjedu imali su 9. septembra protiv Sarajeva.",
-      "The Blues have not won in their last 10 matches, and their last win came on 9 September against Sarajevo."
-     ],
-     [
-      "Trener Željezničara Derviši rekao je da mu drugo poluvrijeme daje nadu.",
-      "Željezničar coach Derviši said that the second half gives him hope."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pobijediti",
-     "to win, to beat"
-    ],
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "poluvrijeme",
-     "half (of a match)"
-    ],
-    [
-     "vodstvo",
-     "lead"
-    ],
-    [
-     "prečka",
-     "crossbar"
-    ],
-    [
-     "bod",
-     "point"
-    ],
-    [
-     "zaredom",
-     "in a row"
-    ]
-   ]
-  },
-  {
-   "id": "261205134",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/jakirovicev-hull-nastavio-pobjednicki-niz-novi-trijumf-leedsa-i-muharemovica-golijada-palace-i-ville/261205134",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205134.jpg",
-   "published": "2026-12-05T17:56:00+01:00",
-   "title": [
-    "Hull i Leeds slavili, Villa i Palace igrali 3:3",
-    "Hull and Leeds win, Villa and Palace draw 3:3"
-   ],
-   "body": [
-    [
-     [
-      "Hull City, koji vodi bh. trener Sergej Jakirović, pobijedio je u subotu Bournemouth sa 2:0.",
-      "Hull City, coached by Bosnian coach Sergej Jakirović, beat Bournemouth 2:0 on Saturday."
-     ],
-     [
-      "To je četvrta pobjeda Hulla zaredom u Premier ligi.",
-      "It is Hull's fourth win in a row in the Premier League."
-     ],
-     [
-      "Golove u gostima postigli su Gourna-Douath i Belloumi.",
-      "Gourna-Douath and Belloumi scored the goals away from home."
-     ]
-    ],
-    [
-     [
-      "Leeds je na svom stadionu Elland Road pobijedio Ipswich rezultatom 2:1.",
-      "Leeds beat Ipswich 2:1 at their Elland Road stadium."
-     ],
-     [
-      "Calvert-Lewin je postigao oba gola, a drugi je dao u sudijskoj nadoknadi.",
-      "Calvert-Lewin scored both goals, and he scored the second in stoppage time."
-     ],
-     [
-      "Bh. reprezentativac Tarik Muharemović igrao je za Leeds svih 90 minuta.",
-      "Bosnian international Tarik Muharemović played all 90 minutes for Leeds."
-     ]
-    ],
-    [
-     [
-      "Najviše golova bilo je u Birminghamu, gdje su Aston Villa i Crystal Palace igrali 3:3.",
-      "The most goals were in Birmingham, where Aston Villa and Crystal Palace drew 3:3."
-     ],
-     [
-      "Palace je na poluvremenu vodio 3:0, a Mateta je postigao dva gola.",
-      "Palace led 3:0 at half-time, and Mateta scored two goals."
-     ],
-     [
-      "Villa je u posljednjih 11 minuta dala tri gola.",
-      "Villa scored three goals in the last 11 minutes."
-     ],
-     [
-      "Mbaye je izjednačio u sudijskoj nadoknadi, tako da Villa nije izgubila.",
-      "Mbaye equalised in stoppage time, so Villa did not lose."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pobjeda",
-     "win, victory"
-    ],
-    [
-     "gol",
-     "goal"
-    ],
-    [
-     "u gostima",
-     "away (from home)"
-    ],
-    [
-     "sudijska nadoknada",
-     "stoppage time"
-    ],
-    [
-     "izjednačiti",
-     "to equalise"
-    ],
-    [
-     "voditi",
-     "to lead, to coach"
-    ],
-    [
-     "reprezentativac",
-     "national team player"
-    ]
-   ]
-  },
-  {
-   "id": "261205125",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/dron-pogodio-ljude-dok-su-se-fotografisali-ispred-jelke-u-ukrajini-medu-povrijedenima-i-djeca/261205125",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261205125.jpg",
-   "published": "2026-12-05T17:20:00+01:00",
-   "title": [
-    "Ruski dron pogodio ljude kod jelke u Zaporožju",
-    "Russian drone hits people by the Christmas tree in Zaporizhzhia"
-   ],
-   "body": [
-    [
-     [
-      "Ruski dron pogodio je grupu ljudi koji su se fotografisali ispred novogodišnje jelke u Zaporožju.",
-      "A Russian drone hit a group of people who were taking photos in front of the New Year tree in Zaporizhzhia."
-     ],
-     [
-      "Povrijeđeno je pet osoba, a među njima su i dvoje male djece.",
-      "Five people were injured, and among them are two small children."
-     ],
-     [
-      "Ukrajinski grad nalazi se 20 kilometara od linije fronta i često je meta napada.",
-      "The Ukrainian city is 20 kilometres from the front line and is often a target of attacks."
-     ]
-    ],
-    [
-     [
-      "Prema policiji, ljudi su se okupili na Trgu umjetnika kada je dron pao među njih.",
-      "According to the police, people had gathered at the Artists' Square when the drone fell among them."
-     ],
-     [
-      "Povrijeđena je djevojčica od dvije godine i njen brat, koji još nema godinu dana.",
-      "A two-year-old girl and her brother, who is not yet one year old, were injured."
-     ],
-     [
-      "Jelka je visoka 20 metara i postavljena je samo dva dana ranije.",
-      "The tree is 20 metres tall and was put up only two days earlier."
-     ],
-     [
-      "To je prva jelka u gradu od početka velike invazije 2022. godine.",
-      "It is the first tree in the city since the start of the full-scale invasion in 2022."
-     ]
-    ],
-    [
-     [
-      "Predsjednik Volodimir Zelenski rekao je da je napad bio ciljan i potpuno ciničan.",
-      "President Volodymyr Zelensky said that the attack was targeted and completely cynical."
-     ],
-     [
-      "Pozvao je svijet da ne šuti.",
-      "He called on the world not to stay silent."
-     ],
-     [
-      "Ranije u subotu ruski dronovi i rakete ubili su najmanje 12 ljudi širom Ukrajine.",
-      "Earlier on Saturday Russian drones and missiles killed at least 12 people across Ukraine."
-     ],
-     [
-      "Još 59 osoba je povrijeđeno, a četiri žrtve su iz Kijeva.",
-      "Another 59 people were injured, and four of the victims are from Kyiv."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "dron",
-     "drone"
-    ],
-    [
-     "jelka",
-     "Christmas tree, fir"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "meta",
-     "target"
-    ],
-    [
-     "okupiti se",
-     "to gather"
-    ],
-    [
-     "raketa",
-     "missile"
     ]
    ]
   }
