@@ -1,18 +1,806 @@
 {
- "updated": "2026-12-09T07:55:00+01:00",
+ "updated": "2026-12-09T13:45:00+01:00",
  "front": [
-  "261209001",
-  "261209002",
-  "261208305",
-  "261209022",
-  "261209015",
-  "261209016",
+  "261209162",
+  "261209128",
+  "261209164",
+  "261209129",
+  "261209135",
+  "261209149",
   "261209020",
-  "261208314",
+  "261209125",
   "261209011",
-  "261208243"
+  "261209103"
  ],
  "articles": [
+  {
+   "id": "261209164",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/madarska-istrazuje-exim-banku-sporan-kredit-sjevernoj-makedoniji-od-milijardu-eura-a-ista-banka-kreditirala-i-rs/261209164",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261209164.jpg",
+   "published": "2026-12-09T13:30:00+01:00",
+   "title": [
+    "Mađarska istražuje poslove banke koja je kreditirala i RS",
+    "Hungary investigates deals of a bank that also lent money to RS"
+   ],
+   "body": [
+    [
+     [
+      "Mađarska je podnijela krivične prijave zbog 6 poslova državne banke EXIM.",
+      "Hungary has filed criminal complaints over 6 deals of the state-owned EXIM bank."
+     ],
+     [
+      "Ti poslovi zajedno vrijede oko 3,6 milijardi eura, a u 4 slučaja već je počela istraga.",
+      "Together these deals are worth about 3.6 billion euros, and an investigation has already started in 4 cases."
+     ],
+     [
+      "Najveći pojedinačni posao je kredit od oko milijardu eura Sjevernoj Makedoniji.",
+      "The largest single deal is a loan of about a billion euros to North Macedonia."
+     ]
+    ],
+    [
+     [
+      "Na listi je i posao s vagonima u Egiptu, vrijedan oko 1,8 milijardi eura.",
+      "The list also includes a deal for railway wagons in Egypt, worth about 1.8 billion euros."
+     ],
+     [
+      "Prve 4 prijave podnesene su 23. jula, a još 2 u oktobru.",
+      "The first 4 complaints were filed on 23 July, and 2 more in October."
+     ],
+     [
+      "Od iste banke Republika Srpska je 2022. i 2023. godine dobila kredite od oko 140 miliona eura.",
+      "Republika Srpska received loans of about 140 million euros from the same bank in 2022 and 2023."
+     ],
+     [
+      "Tim novcem je finansirala budžetski deficit i vraćala stare dugove.",
+      "It used that money to finance its budget deficit and repay old debts."
+     ],
+     [
+      "Krajem 2024. godine dug prema toj banci bio je 6 posto vanjskog duga RS-a.",
+      "At the end of 2024, the debt to that bank made up 6 percent of RS's foreign debt."
+     ]
+    ],
+    [
+     [
+      "Krediti za RS nisu dio prijava i nema javnih podataka da se istražuju.",
+      "The loans to RS are not part of the complaints, and there is no public data that they are being investigated."
+     ],
+     [
+      "Novi direktor banke Zalán Kiss rekao je da je banka morala izdvojiti oko 39 miliona eura za moguće gubitke.",
+      "The bank's new director, Zalán Kiss, said that the bank had to set aside about 39 million euros for possible losses."
+     ],
+     [
+      "Važno je znati da prijave i istrage ne znače da je neko kriv.",
+      "It is important to know that complaints and investigations do not mean that anyone is guilty."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "banka",
+     "bank"
+    ],
+    [
+     "kredit",
+     "loan"
+    ],
+    [
+     "prijava",
+     "report, complaint"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ],
+    [
+     "posao",
+     "deal, job"
+    ],
+    [
+     "dug",
+     "debt"
+    ],
+    [
+     "milijarda",
+     "billion"
+    ],
+    [
+     "gubitak",
+     "loss"
+    ]
+   ]
+  },
+  {
+   "id": "261209162",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/odbijene-zalbe-naseru-oricu-i-ostalima-ostaju-u-pritvoru-u-kpz-banja-luka/261209162",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261209162.jpg",
+   "published": "2026-12-09T13:15:00+01:00",
+   "title": [
+    "Naser Orić i ostali osumnjičeni ostaju u pritvoru",
+    "Naser Orić and the other suspects remain in custody"
+   ],
+   "body": [
+    [
+     [
+      "Okružni sud u Banjoj Luci odbio je žalbe odbrane Nasera Orića i drugih osumnjičenih u akciji „Emisar“.",
+      "The District Court in Banja Luka rejected the defence appeals of Naser Orić and other suspects in Operation \"Emisar\"."
+     ],
+     [
+      "Zbog toga svi ostaju u pritvoru u KPZ Banja Luka najmanje do 24. decembra.",
+      "Because of that, all of them remain in custody in the Banja Luka prison at least until 24 December."
+     ],
+     [
+      "O odluci suda izvijestila je televizija ATV.",
+      "Television station ATV reported on the court's decision."
+     ]
+    ],
+    [
+     [
+      "Odbijene su i žalbe bivše zastupnice Nikoline Šljivić, advokata Siniše Derganca te oca i sina Mesuda i Mustafe Mustafića.",
+      "The appeals of former MP Nikolina Šljivić, lawyer Siniša Derganac, and father and son Mesud and Mustafa Mustafić were also rejected."
+     ],
+     [
+      "Tužilaštvo Republike Srpske tvrdi da su oni bili kriminalna grupa sa podijeljenim ulogama.",
+      "The Republika Srpska prosecutor's office claims that they were a criminal group with divided roles."
+     ],
+     [
+      "Prema tužilaštvu, Orić je organizovao grupu nakon pokušaja ubistva Koste Pandurevića.",
+      "According to the prosecution, Orić organised the group after the attempted murder of Kosta Pandurević."
+     ],
+     [
+      "Grupa je navodno pomagala osumnjičenima da pobjegnu i pokušala je spriječiti prikupljanje dokaza.",
+      "The group allegedly helped the suspects escape and tried to prevent the gathering of evidence."
+     ],
+     [
+      "Tužilaštvo kaže i da su htjeli natjerati žrtvu da da lažan iskaz.",
+      "The prosecution also says that they wanted to make the victim give a false statement."
+     ]
+    ],
+    [
+     [
+      "Za pokušaj ubistva sumnjiči se Đorđe Ždrale, koji je još u bijegu.",
+      "Đorđe Ždrale, who is still on the run, is suspected of the attempted murder."
+     ],
+     [
+      "Na sudu je istog dana održano otvaranje dokaza.",
+      "A hearing to open the evidence was held at the court the same day."
+     ],
+     [
+      "Advokati su mogli vidjeti predmete koji su oduzeti tokom pretresa.",
+      "The lawyers were able to see the items that were seized during searches."
+     ],
+     [
+      "Ipak, kako navodi ATV, još nisu dobili detalje o dokazima iz istrage.",
+      "However, as ATV reports, they have not yet received details about the evidence from the investigation."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "žalba",
+     "appeal"
+    ],
+    [
+     "pritvor",
+     "custody, detention"
+    ],
+    [
+     "sud",
+     "court"
+    ],
+    [
+     "osumnjičeni",
+     "suspect"
+    ],
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "dokaz",
+     "evidence, proof"
+    ],
+    [
+     "ubistvo",
+     "murder"
+    ],
+    [
+     "bijeg",
+     "escape, flight"
+    ]
+   ]
+  },
+  {
+   "id": "261209135",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/kina-pokazala-vojnika-21-stoljeca-robota-koji-puze-salutira-i-vrsi-sve-vojnicke-duznosti/261209135",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261209135.jpg",
+   "published": "2026-12-09T12:50:00+01:00",
+   "title": [
+    "Kina na sajmu u Zhuhaiju pokazala vojnog robota",
+    "China showed a military robot at the fair in Zhuhai"
+   ],
+   "body": [
+    [
+     [
+      "Kineska državna firma Norinco pokazala je na sajmu Airshow China u Zhuhaiju humanoidnog vojnog robota.",
+      "The Chinese state company Norinco showed a humanoid military robot at the Airshow China fair in Zhuhai."
+     ],
+     [
+      "Humanoidni robot izgleda i kreće se slično kao čovjek.",
+      "A humanoid robot looks and moves similarly to a human."
+     ],
+     [
+      "Ovaj robot nosi kacigu i zaštitnu opremu, a posjetioce je oduševio jer puže po zemlji i salutira.",
+      "This robot wears a helmet and protective gear, and it impressed visitors because it crawls on the ground and salutes."
+     ]
+    ],
+    [
+     [
+      "Prema državnoj televiziji CCTV, robot može raditi zajedno s robotima na četiri noge i razmjenjivati informacije s njima.",
+      "According to state television CCTV, the robot can work together with four-legged robots and exchange information with them."
+     ],
+     [
+      "Jedan takav robot imao je pušku na leđima, a ona se okretala prema posjetiocima.",
+      "One such robot had a rifle on its back, and it turned towards the visitors."
+     ],
+     [
+      "Na sajmu su pokazani i mali naoružani dronovi, neki široki samo 20 centimetara.",
+      "Small armed drones were also shown at the fair, some only 20 centimetres wide."
+     ],
+     [
+      "Za brze dronove CS-200 i CS-500 planirana je proizvodnja od 10.000 komada godišnje.",
+      "Production of 10,000 units a year is planned for the fast CS-200 and CS-500 drones."
+     ]
+    ],
+    [
+     [
+      "Posjetilac Lin Zezhao rekao je da bi takva oprema mogla smanjiti ljudske gubitke u ratu.",
+      "Visitor Lin Zezhao said that such equipment could reduce human losses in war."
+     ],
+     [
+      "Neki sistemi su još samo prototipovi, odnosno prvi modeli.",
+      "Some systems are still only prototypes, that is, first models."
+     ],
+     [
+      "Ipak, jedan direktor iz strane vojne industrije rekao je za Reuters da rivali moraju pretpostaviti da je kineska tehnologija stvarna i opasna.",
+      "Still, a director from a foreign defence company told Reuters that rivals must assume that Chinese technology is real and dangerous."
+     ],
+     [
+      "Sajam se održava svake dvije godine i traje do 13. decembra.",
+      "The fair is held every two years and lasts until 13 December."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "robot",
+     "robot"
+    ],
+    [
+     "sajam",
+     "fair, trade show"
+    ],
+    [
+     "vojni",
+     "military"
+    ],
+    [
+     "posjetilac",
+     "visitor"
+    ],
+    [
+     "puška",
+     "rifle"
+    ],
+    [
+     "dron",
+     "drone"
+    ],
+    [
+     "proizvodnja",
+     "production"
+    ],
+    [
+     "oprema",
+     "equipment"
+    ]
+   ]
+  },
+  {
+   "id": "261209149",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/dodik-cestitao-siegmundu-iz-afd-a-razumijemo-se-bez-prevoda/261209149",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261209149.jpg",
+   "published": "2026-12-09T12:45:00+01:00",
+   "title": [
+    "Dodik čestitao novom premijeru iz AfD-a u Njemačkoj",
+    "Dodik congratulated the new AfD premier in Germany"
+   ],
+   "body": [
+    [
+     [
+      "Predsjednik SNSD-a Milorad Dodik čestitao je Ulrichu Siegmundu iz njemačke stranke AfD.",
+      "SNSD president Milorad Dodik congratulated Ulrich Siegmund of the German party AfD."
+     ],
+     [
+      "Siegmund je u utorak izabran za premijera njemačke pokrajine Saska-Anhalt.",
+      "On Tuesday, Siegmund was elected premier of the German state of Saxony-Anhalt."
+     ],
+     [
+      "Dodik je čestitku objavio na mreži X.",
+      "Dodik published his congratulations on the X network."
+     ]
+    ],
+    [
+     [
+      "Siegmund je u drugom krugu glasanja u parlamentu u Magdeburgu dobio 44 od 83 glasa.",
+      "In the second round of voting in the parliament in Magdeburg, Siegmund won 44 of 83 votes."
+     ],
+     [
+      "U prvom krugu imao je 41 glas, samo jedan manje od potrebne većine.",
+      "In the first round he had 41 votes, just one short of the necessary majority."
+     ],
+     [
+      "Ovo je prvi put da član AfD-a postaje premijer jedne njemačke pokrajine.",
+      "This is the first time that a member of AfD has become premier of a German state."
+     ],
+     [
+      "AfD je krajnje desna stranka.",
+      "AfD is a far-right party."
+     ]
+    ],
+    [
+     [
+      "Dodik je napisao da SNSD i AfD imaju dobre odnose i zajedničke vrijednosti, kao što su porodica, tradicija i vjera.",
+      "Dodik wrote that SNSD and AfD have good relations and shared values, such as family, tradition and faith."
+     ],
+     [
+      "Rekao je i da se dvije stranke razumiju bez prevoda.",
+      "He also said that the two parties understand each other without translation."
+     ],
+     [
+      "Prema Dodiku, građani Njemačke sve više vide štetu od politike koja je donijela skuplju energiju.",
+      "According to Dodik, German citizens increasingly see the harm of the policy that brought more expensive energy."
+     ],
+     [
+      "Njemački kancelar Friedrich Merz rezultat je nazvao dubokom cezurom, odnosno velikim prekidom, ali je Siegmundu ipak poslao čestitku.",
+      "German Chancellor Friedrich Merz called the result a deep caesura, that is, a big break, but he still sent Siegmund his congratulations."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "čestitati",
+     "to congratulate"
+    ],
+    [
+     "stranka",
+     "political party"
+    ],
+    [
+     "premijer",
+     "premier, prime minister"
+    ],
+    [
+     "pokrajina",
+     "state, province"
+    ],
+    [
+     "glas",
+     "vote, voice"
+    ],
+    [
+     "većina",
+     "majority"
+    ],
+    [
+     "vrijednost",
+     "value"
+    ],
+    [
+     "prevod",
+     "translation"
+    ]
+   ]
+  },
+  {
+   "id": "261209129",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/samo-se-ti-raskomoti-djevojcica-ukrala-show-melaniji-trump-usred-citanja-price-tokom-posjete-bolnici/261209129",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261209129.jpg",
+   "published": "2026-12-09T12:35:00+01:00",
+   "title": [
+    "Djevojčica oduševila Melaniju Trump tokom čitanja priče u bolnici",
+    "A little girl charmed Melania Trump during a story reading at a hospital"
+   ],
+   "body": [
+    [
+     [
+      "Melania Trump, supruga američkog predsjednika, posjetila je u utorak dječiju bolnicu Children's National u Washingtonu.",
+      "Melania Trump, the wife of the US president, visited the Children's National children's hospital in Washington on Tuesday."
+     ],
+     [
+      "Tamo je malim pacijentima čitala božićnu priču „Santa Mouse“ autora Michaela Browna.",
+      "There she read the Christmas story \"Santa Mouse\" by Michael Brown to young patients."
+     ],
+     [
+      "Prije toga je obišla djecu koja se liječe na odjelu intenzivne njege za srce.",
+      "Before that, she visited children who are being treated in the cardiac intensive care unit."
+     ]
+    ],
+    [
+     [
+      "Nakon nekoliko minuta čitanja, jedna djevojčica u ružičastoj odjeći prišla joj je i sjela do njenih nogu.",
+      "After a few minutes of reading, a girl in pink clothes came up to her and sat down by her feet."
+     ],
+     [
+      "Melania je nastavila čitati i rekla joj je da se samo raskomoti.",
+      "Melania kept reading and told her to just make herself comfortable."
+     ],
+     [
+      "Kasnije je pohvalila njene male cipele i rekla da se lijepo sjaje.",
+      "Later she praised her little shoes and said that they shone nicely."
+     ],
+     [
+      "Kada je završila priču, poklonila je knjigu djevojčici, koja je otišla s njom.",
+      "When she finished the story, she gave the book to the girl, who left with it."
+     ]
+    ],
+    [
+     [
+      "Snimak tog trenutka objavila je agencija Reuters.",
+      "The video of that moment was published by the Reuters agency."
+     ],
+     [
+      "Melania se zatim obratila djeci i njihovim porodicama u holu bolnice.",
+      "Melania then addressed the children and their families in the hospital lobby."
+     ],
+     [
+      "Rekla je da su svi oni inspiracija i da ova godina nije bila laka.",
+      "She said that they are all an inspiration and that this year had not been easy."
+     ],
+     [
+      "Posjete prvih dama ovoj bolnici tokom praznika duga su američka tradicija.",
+      "Visits by first ladies to this hospital during the holidays are a long American tradition."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "bolnica",
+     "hospital"
+    ],
+    [
+     "pacijent",
+     "patient"
+    ],
+    [
+     "priča",
+     "story"
+    ],
+    [
+     "djevojčica",
+     "little girl"
+    ],
+    [
+     "knjiga",
+     "book"
+    ],
+    [
+     "cipela",
+     "shoe"
+    ],
+    [
+     "pokloniti",
+     "to give (as a gift)"
+    ],
+    [
+     "tradicija",
+     "tradition"
+    ]
+   ]
+  },
+  {
+   "id": "261209128",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/kako-je-sarajevo-ostalo-bez-kineme-854-km-po-kvadratu-za-objekat-i-brisanje-kulture-gradit-ce-se-trgovina-i-apartmani/261209128",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261209128.jpg",
+   "published": "2026-12-09T12:10:00+01:00",
+   "title": [
+    "Na mjestu Kineme u Sarajevu gradit će se aparthotel i market",
+    "An aparthotel and a market will be built where Kinema stood in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Zgrada nekadašnjeg kulturnog centra Kinema, blizu Baščaršije u Sarajevu, prodana je privatnoj firmi.",
+      "The building of the former Kinema cultural centre, near Baščaršija in Sarajevo, has been sold to a private company."
+     ],
+     [
+      "Na javnoj prodaji najbolju ponudu dala je sarajevska firma Deny-Prom.",
+      "At the public auction, the Sarajevo company Deny-Prom made the best offer."
+     ],
+     [
+      "Novi vlasnik na tom mjestu planira graditi aparthotel i market.",
+      "The new owner plans to build an aparthotel and a market on that site."
+     ]
+    ],
+    [
+     [
+      "Objekat sa zemljištem ima 826 kvadratnih metara, a prodan je za 705.777 KM.",
+      "The building with its land has 826 square metres, and it was sold for 705,777 KM."
+     ],
+     [
+      "To je oko 854 KM po kvadratu i samo 1,44 posto više od početne cijene.",
+      "That is about 854 KM per square metre and only 1.44 percent more than the starting price."
+     ],
+     [
+      "Kinema je osnovana 1946. godine i godinama je bila distributer filmova za cijelu BiH.",
+      "Kinema was founded in 1946 and for years it was the film distributor for all of BiH."
+     ],
+     [
+      "Vlada Kantona Sarajevo odlučila je 2021. godine da firmu likvidira, odnosno zatvori.",
+      "In 2021, the Sarajevo Canton government decided to liquidate, that is, close the company."
+     ]
+    ],
+    [
+     [
+      "Načelnik Starog Grada Irfan Čengić rekao je da općina 30 godina sluša nerealna obećanja o obnovi.",
+      "Stari Grad mayor Irfan Čengić said that the municipality has been hearing unrealistic promises about renovation for 30 years."
+     ],
+     [
+      "Kritičari kažu da je država trebala zaštititi zgradu kao javno dobro.",
+      "Critics say that the state should have protected the building as a public good."
+     ],
+     [
+      "Direktorica Kinoteke BiH Devleta Filipović upozorava i na sudbinu filmova iz Kineme.",
+      "The director of the BiH Film Archive, Devleta Filipović, also warns about the fate of the films from Kinema."
+     ],
+     [
+      "Prema procjeni likvidatora, oko 90 posto filmskog materijala u zgradi već je bilo uništeno.",
+      "According to the liquidator's estimate, about 90 percent of the film material in the building had already been destroyed."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zgrada",
+     "building"
+    ],
+    [
+     "prodati",
+     "to sell"
+    ],
+    [
+     "ponuda",
+     "offer, bid"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "cijena",
+     "price"
+    ],
+    [
+     "obnova",
+     "renovation"
+    ],
+    [
+     "uništiti",
+     "to destroy"
+    ],
+    [
+     "kultura",
+     "culture"
+    ]
+   ]
+  },
+  {
+   "id": "261209125",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/tuzlaci-se-oprastaju-od-princa-sevdaha-nedzad-salkovic-ce-u-rodnom-gradu-dobiti-spomen-sobu/261209125",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261209125.jpg",
+   "published": "2026-12-09T12:05:00+01:00",
+   "title": [
+    "Tuzla se oprostila od pjevača sevdalinki Nedžada Salkovića",
+    "Tuzla said goodbye to sevdalinka singer Nedžad Salković"
+   ],
+   "body": [
+    [
+     [
+      "Građani Tuzle održali su komemoraciju za Nedžada Salkovića, jednog od najvažnijih pjevača sevdalinki.",
+      "The citizens of Tuzla held a commemoration for Nedžad Salković, one of the most important singers of sevdalinka."
+     ],
+     [
+      "Sevdalinka je tradicionalna bosanska ljubavna pjesma.",
+      "Sevdalinka is a traditional Bosnian love song."
+     ],
+     [
+      "Salković je preminuo prekjučer, a danas će biti sahranjen u rodnoj Tuzli.",
+      "Salković died the day before yesterday, and today he will be buried in his native Tuzla."
+     ],
+     [
+      "Na komemoraciji su bili porodica, prijatelji, kolege i brojni poštovaoci.",
+      "Family, friends, colleagues and many admirers were at the commemoration."
+     ]
+    ],
+    [
+     [
+      "Njegova karijera trajala je više od šest decenija.",
+      "His career lasted more than six decades."
+     ],
+     [
+      "U Domu kulture u Tuzli uskoro će biti otvorena spomen soba posvećena njegovom životu i radu.",
+      "A memorial room dedicated to his life and work will soon be opened in the House of Culture in Tuzla."
+     ],
+     [
+      "Tamo će biti nagrade, medalje i snimci koje je Salković za života poklonio gradu.",
+      "It will hold the awards, medals and recordings that Salković gave to the city during his lifetime."
+     ],
+     [
+      "Direktor Centra za kulturu Edin Jahić rekao je da su i drugi gradovi htjeli to naslijeđe, ali je Salković izabrao Tuzlu.",
+      "The director of the Culture Centre, Edin Jahić, said that other cities also wanted that legacy, but Salković chose Tuzla."
+     ]
+    ],
+    [
+     [
+      "Gradonačelnik Zijad Lugavić nazvao ga je princem sevdaha i ambasadorom Tuzle i BiH.",
+      "Mayor Zijad Lugavić called him the prince of sevdah and an ambassador of Tuzla and BiH."
+     ],
+     [
+      "Njegov školski prijatelj Selim Bešlagić rekao je da je Salković uvijek promovisao sevdah, ljubav i prijateljstvo.",
+      "His school friend Selim Bešlagić said that Salković always promoted sevdah, love and friendship."
+     ],
+     [
+      "Posljednji koncert održao je 14. februara 2025. godine u Tuzli.",
+      "He held his last concert on 14 February 2025 in Tuzla."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "komemoracija",
+     "commemoration"
+    ],
+    [
+     "pjevač",
+     "singer"
+    ],
+    [
+     "sevdalinka",
+     "traditional Bosnian love song"
+    ],
+    [
+     "karijera",
+     "career"
+    ],
+    [
+     "nagrada",
+     "award, prize"
+    ],
+    [
+     "naslijeđe",
+     "legacy"
+    ],
+    [
+     "gradonačelnik",
+     "mayor"
+    ],
+    [
+     "koncert",
+     "concert"
+    ]
+   ]
+  },
+  {
+   "id": "261209103",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/putovanja/otvorena-ski-sezona-na-bjelasnici-nocno-skijanje-svaki-dan-osim-nedjelje/261209103",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261209103.jpg",
+   "published": "2026-12-09T11:10:00+01:00",
+   "title": [
+    "Na Bjelašnici počela ski sezona, ima i noćnog skijanja",
+    "Ski season begins on Bjelašnica, with night skiing too"
+   ],
+   "body": [
+    [
+     [
+      "Na Bjelašnici je danas u 9 sati zvanično počela nova ski sezona.",
+      "The new ski season officially began on Bjelašnica today at 9 o'clock."
+     ],
+     [
+      "Rade šestosjed, odnosno žičara sa 6 sjedišta, i ski lift K1 na stazi Kolijevka.",
+      "The six-seater, that is, a chairlift with 6 seats, and the K1 ski lift on the Kolijevka slope are running."
+     ],
+     [
+      "Zbog otvaranja su danas sve dnevne ski karte 50 posto jeftinije.",
+      "Because of the opening, all daily ski passes are 50 percent cheaper today."
+     ]
+    ],
+    [
+     [
+      "Šestosjed radi svaki dan od 9:00 do 15:40, a noćno skijanje je od 18:30 do 21:00, osim nedjeljom.",
+      "The six-seater runs every day from 9:00 to 15:40, and night skiing is from 18:30 to 21:00, except on Sundays."
+     ],
+     [
+      "Redovna dnevna karta za odrasle košta 65 KM, a noćna 46 KM.",
+      "A regular daily pass for adults costs 65 KM, and a night pass 46 KM."
+     ],
+     [
+      "Na skijalištu se može plaćati samo karticom, a karte se kupuju i online.",
+      "At the ski resort you can only pay by card, and passes can also be bought online."
+     ],
+     [
+      "Vikendom u decembru do Bjelašnice voze autobusi Centrotransa i GRAS-a.",
+      "On weekends in December, Centrotrans and GRAS buses run to Bjelašnica."
+     ]
+    ],
+    [
+     [
+      "U Olimpijskom centru kažu da vještački snijeg osigurava najmanje 30 dana skijanja.",
+      "At the Olympic Centre they say that artificial snow ensures at least 30 days of skiing."
+     ],
+     [
+      "Portparolka Lea Kalender rekla je da će tih 30 dana biti i bez novog snijega, ali da se svi nadaju snijegu.",
+      "Spokesperson Lea Kalender said that those 30 days are certain even without new snow, but that everyone is hoping for snow."
+     ],
+     [
+      "Direktor Admir Bukva podsjetio je da je prošla sezona imala 160 dana skijanja.",
+      "Director Admir Bukva recalled that last season had 160 days of skiing."
+     ],
+     [
+      "On se nada da će i ova zima biti uspješna.",
+      "He hopes that this winter will be successful too."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sezona",
+     "season"
+    ],
+    [
+     "skijanje",
+     "skiing"
+    ],
+    [
+     "žičara",
+     "chairlift, cable car"
+    ],
+    [
+     "karta",
+     "ticket, pass"
+    ],
+    [
+     "staza",
+     "slope, trail"
+    ],
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "odrasli",
+     "adults"
+    ],
+    [
+     "jeftin",
+     "cheap"
+    ]
+   ]
+  },
   {
    "id": "261209022",
    "source": "Klix.ba",
@@ -4858,734 +5646,6 @@
     [
      "koalicija",
      "coalition"
-    ]
-   ]
-  },
-  {
-   "id": "261207088",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/velika-zapljena-u-sarajevu-u-akciji-fup-a-kodnog-naziva-rez-uhapsene-dvije-osobe-oduzeto-50-kilograma-kanabisa/261207088",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261207088.jpg",
-   "published": "2026-12-07T11:00:00+01:00",
-   "title": [
-    "Policija u Sarajevu oduzela 50 kilograma kanabisa",
-    "Police in Sarajevo seized 50 kilograms of cannabis"
-   ],
-   "body": [
-    [
-     [
-      "Federalna uprava policije u subotu je u Sarajevu provela akciju pod nazivom Rez.",
-      "On Saturday the Federal Police Administration carried out an operation called Rez in Sarajevo."
-     ],
-     [
-      "Uhapšene su dvije osobe iz Sarajeva, rođene 1985. i 1988. godine.",
-      "Two people from Sarajevo, born in 1985 and 1988, were arrested."
-     ],
-     [
-      "Sumnja se da su proizvodili i prodavali drogu.",
-      "They are suspected of producing and selling drugs."
-     ]
-    ],
-    [
-     [
-      "Policija je oduzela oko 50 kilograma materije koja podsjeća na kanabis.",
-      "The police seized about 50 kilograms of a substance that resembles cannabis."
-     ],
-     [
-      "Pretres stana i drugih prostorija odobrio je Općinski sud u Sarajevu.",
-      "The search of the apartment and other premises was approved by the Municipal Court in Sarajevo."
-     ],
-     [
-      "Policajci su pronašli i nekoliko mobitela, digitalne vage i opremu za pakovanje.",
-      "The officers also found several mobile phones, digital scales and packing equipment."
-     ],
-     [
-      "Akciju je nadzirao Kantonalno tužilaštvo Kantona Sarajevo.",
-      "The operation was supervised by the Cantonal Prosecutor's Office of Sarajevo Canton."
-     ]
-    ],
-    [
-     [
-      "Nakon obrade, osumnjičeni su predani tužilaštvu zajedno s izvještajem o krivičnom djelu.",
-      "After processing, the suspects were handed over to the prosecutor's office together with a report on the crime."
-     ],
-     [
-      "FUP je rekao da je u posljednje vrijeme u više akcija oduzeo više od 400 kilograma droge.",
-      "FUP said that recently it had seized more than 400 kilograms of drugs in several operations."
-     ],
-     [
-      "Policija kaže da će nastaviti borbu protiv prodaje droge.",
-      "The police say they will continue the fight against drug dealing."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zapljena",
-     "seizure"
-    ],
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "oduzeti",
-     "to seize, take away"
-    ],
-    [
-     "droga",
-     "drug"
-    ],
-    [
-     "pretres",
-     "search"
-    ],
-    [
-     "tužilaštvo",
-     "prosecutor's office"
-    ],
-    [
-     "osumnjičeni",
-     "suspect"
-    ]
-   ]
-  },
-  {
-   "id": "261207052",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/tardigradi-bi-na-marsu-mogli-prezivjeti-vise-od-1000-godina/261207052",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261207052.jpg",
-   "published": "2026-12-07T09:00:00+01:00",
-   "title": [
-    "Tardigradi bi na Marsu mogli preživjeti više od 1.000 godina",
-    "Tardigrades could survive on Mars for more than 1,000 years"
-   ],
-   "body": [
-    [
-     [
-      "Naučnici s univerziteta Penn State tvrde da bi tardigradi mogli preživjeti na Marsu više od 1.000 godina.",
-      "Scientists from Penn State University claim that tardigrades could survive on Mars for more than 1,000 years."
-     ],
-     [
-      "Tardigradi su sitne životinje koje mogu izdržati hladnoću, vrućinu i sušu.",
-      "Tardigrades are tiny animals that can withstand cold, heat and drought."
-     ],
-     [
-      "Kada nemaju vode, skupe se u loptu i skoro potpuno uspore život.",
-      "When they have no water, they curl up into a ball and almost completely slow down their life."
-     ]
-    ],
-    [
-     [
-      "U eksperimentu je skoro 6.000 suhih tardigrada 28 dana bilo u uslovima sličnim Marsu.",
-      "In the experiment almost 6,000 dry tardigrades spent 28 days in conditions similar to Mars."
-     ],
-     [
-      "Atmosfera Marsa im nije škodila, jer ima malo kisika.",
-      "The atmosphere of Mars did not harm them, because it has little oxygen."
-     ],
-     [
-      "Jako zračenje i tlo slično Marsovom smanjili su broj živih životinja.",
-      "Strong radiation and soil similar to that of Mars reduced the number of living animals."
-     ],
-     [
-      "Najgore je bilo kada su zračenje i tlo djelovali zajedno.",
-      "It was worst when radiation and soil acted together."
-     ]
-    ],
-    [
-     [
-      "Prema modelu naučnika, tardigradi zaštićeni od UV zraka mogli bi preživjeti više od hiljadu godina.",
-      "According to the scientists' model, tardigrades protected from UV rays could survive more than a thousand years."
-     ],
-     [
-      "Ipak, ako bi dobili vodu, teško bi preživjeli u tlu Marsa.",
-      "However, if they got water, they would hardly survive in Martian soil."
-     ],
-     [
-      "Profesorica Corien Bakermans rekla je da takva istraživanja pomažu da shvatimo da li bi i ljudi mogli preživjeti tamo.",
-      "Professor Corien Bakermans said such research helps us understand whether humans could survive there too."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "preživjeti",
-     "to survive"
-    ],
-    [
-     "naučnik",
-     "scientist"
-    ],
-    [
-     "sitan",
-     "tiny"
-    ],
-    [
-     "suša",
-     "drought"
-    ],
-    [
-     "zračenje",
-     "radiation"
-    ],
-    [
-     "tlo",
-     "soil"
-    ],
-    [
-     "kisik",
-     "oxygen"
-    ],
-    [
-     "zaštićen",
-     "protected"
-    ]
-   ]
-  },
-  {
-   "id": "261207024",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/zasto-neki-ljudi-mogu-spavati-cetiri-sata-i-ne-osjecati-se-umorno/261207024",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261207024.jpg",
-   "published": "2026-12-07T07:41:00+01:00",
-   "title": [
-    "Zašto neki ljudi spavaju samo četiri sata i nisu umorni",
-    "Why some people sleep only four hours and are not tired"
-   ],
-   "body": [
-    [
-     [
-      "Ljekari preporučuju odraslima da spavaju od 7 do 9 sati.",
-      "Doctors recommend that adults sleep from 7 to 9 hours."
-     ],
-     [
-      "Ipak, mali broj ljudi spava samo 4 do 6 sati i budi se odmoran.",
-      "However, a small number of people sleep only 4 to 6 hours and wake up rested."
-     ],
-     [
-      "Naučnici kažu da je razlog rijetka promjena u genima, odnosno genetska mutacija.",
-      "Scientists say the reason is a rare change in the genes, that is a genetic mutation."
-     ]
-    ],
-    [
-     [
-      "Tim neurologa s Kalifornijskog univerziteta u San Franciscu otkrio je sve 3 poznate mutacije.",
-      "A team of neurologists from the University of California, San Francisco discovered all 3 known mutations."
-     ],
-     [
-      "Ljudi s jednom od njih spavali su u prosjeku 6,25 sati, a drugi 8 sati.",
-      "People with one of them slept on average 6.25 hours, and others 8 hours."
-     ],
-     [
-      "Jedna mutacija je veoma rijetka i ima je manje od 1 od 4 miliona ljudi.",
-      "One mutation is very rare, and fewer than 1 in 4 million people have it."
-     ],
-     [
-      "U jednom istraživanju brat blizanac s mutacijom spavao je oko 5 sati, više od sat manje od brata.",
-      "In one study, a twin brother with the mutation slept about 5 hours, more than an hour less than his brother."
-     ]
-    ],
-    [
-     [
-      "Neurolog Louis Ptaček rekao je da potreba za spavanjem zavisi od gena.",
-      "Neurologist Louis Ptaček said that the need for sleep depends on genes."
-     ],
-     [
-      "Stručnjaci ipak upozoravaju da većina ljudi ne može sama izabrati koliko će spavati.",
-      "Experts still warn that most people cannot choose for themselves how much they will sleep."
-     ],
-     [
-      "Istraživanja pokazuju da kratak san kod drugih ljudi može biti povezan s depresijom i lošijom pažnjom.",
-      "Research shows that short sleep in other people can be linked to depression and poorer attention."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "spavati",
-     "to sleep"
-    ],
-    [
-     "san",
-     "sleep"
-    ],
-    [
-     "umoran",
-     "tired"
-    ],
-    [
-     "odmoran",
-     "rested"
-    ],
-    [
-     "gen",
-     "gene"
-    ],
-    [
-     "mutacija",
-     "mutation"
-    ],
-    [
-     "istraživanje",
-     "research, study"
-    ],
-    [
-     "potreba",
-     "need"
-    ]
-   ]
-  },
-  {
-   "id": "261207016",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/finski-predsjednik-zasjenio-proslavu-podatak-o-njegovoj-fizickoj-formi-odusevio-javnost-ovo-je-zaista-impresivno/261207016",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261207016.jpg",
-   "published": "2026-12-07T07:39:00+01:00",
-   "title": [
-    "Finski predsjednik Stubb oduševio javnost svojom kondicijom",
-    "Finnish President Stubb impresses the public with his fitness"
-   ],
-   "body": [
-    [
-     [
-      "Finska je u nedjelju obilježila Dan nezavisnosti svečanim programom.",
-      "On Sunday Finland marked Independence Day with a ceremonial programme."
-     ],
-     [
-      "Najviše pažnje privukao je predsjednik Alexander Stubb, koji ima 58 godina.",
-      "The most attention was drawn by President Alexander Stubb, who is 58 years old."
-     ],
-     [
-      "Dok je razgovarao s gostima, rekao je atletičarki Alisi Vainio da je na Cooperovom testu pretrčao 3.130 metara.",
-      "While talking with guests, he told athlete Alisa Vainio that he had run 3,130 metres in the Cooper test."
-     ]
-    ],
-    [
-     [
-      "Vainio je rekla da je obećala čuvati tajnu, ali da je rezultat zaista impresivan.",
-      "Vainio said she had promised to keep the secret, but that the result is really impressive."
-     ],
-     [
-      "Cooperov test mjeri izdržljivost, a cilj je pretrčati što više metara za 12 minuta.",
-      "The Cooper test measures endurance, and the goal is to run as many metres as possible in 12 minutes."
-     ],
-     [
-      "Test je 1968. godine napravio američki vojni ljekar Kenneth Cooper.",
-      "The test was created in 1968 by American army doctor Kenneth Cooper."
-     ],
-     [
-      "Za muškarca od 58 godina 3.130 metara je odličan rezultat.",
-      "For a 58-year-old man, 3,130 metres is an excellent result."
-     ]
-    ],
-    [
-     [
-      "Stubb je kasnije rekao da je rezultat sličan onome kada se takmičio u sportu.",
-      "Stubb later said that the result is similar to when he competed in sport."
-     ],
-     [
-      "Njegov cilj je da i nakon 60. godine trči više od 3.000 metara.",
-      "His goal is to run more than 3,000 metres even after the age of 60."
-     ],
-     [
-      "Na proslavi je plesao i sa suprugom Suzanne Innes-Stubb.",
-      "At the celebration he also danced with his wife Suzanne Innes-Stubb."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "proslava",
-     "celebration"
-    ],
-    [
-     "nezavisnost",
-     "independence"
-    ],
-    [
-     "kondicija",
-     "fitness"
-    ],
-    [
-     "izdržljivost",
-     "endurance"
-    ],
-    [
-     "pretrčati",
-     "to run (a distance)"
-    ],
-    [
-     "rezultat",
-     "result"
-    ],
-    [
-     "tajna",
-     "secret"
-    ]
-   ]
-  },
-  {
-   "id": "261207025",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/jaissle-otkrio-sta-je-dedic-uradio-u-svlacionici-nakon-crvenog-kartona-u-derbiju/261207025",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261207025.jpg",
-   "published": "2026-12-07T07:32:00+01:00",
-   "title": [
-    "Dedić se izvinio saigračima nakon crvenog kartona u derbiju",
-    "Dedić apologised to his teammates after the red card in the derby"
-   ],
-   "body": [
-    [
-     [
-      "Bosanskohercegovački fudbaler Amar Dedić izvinio se saigračima u Newcastleu nakon derbija protiv Sunderlanda.",
-      "Bosnian footballer Amar Dedić apologised to his Newcastle teammates after the derby against Sunderland."
-     ],
-     [
-      "To je otkrio trener Newcastlea Matthias Jaissle, a vijest je prenio BBC Sport.",
-      "This was revealed by Newcastle coach Matthias Jaissle, and the news was reported by BBC Sport."
-     ],
-     [
-      "Newcastle je utakmicu izgubio sa 0:1.",
-      "Newcastle lost the match 0:1."
-     ]
-    ],
-    [
-     [
-      "Dedić je ušao u igru u 22. minuti, umjesto povrijeđenog Tina Livramenta.",
-      "Dedić came into the game in the 22nd minute, instead of the injured Tino Livramento."
-     ],
-     [
-      "Na kraju prvog poluvremena napravio je prekršaj u šesnaestercu i dobio žuti karton.",
-      "At the end of the first half he committed a foul in the penalty area and got a yellow card."
-     ],
-     [
-      "Trai Hume je iz penala postigao jedini gol na utakmici.",
-      "Trai Hume scored the only goal of the match from the penalty."
-     ],
-     [
-      "Nekoliko minuta kasnije Dedić je dobio drugi žuti, a zatim i crveni karton.",
-      "A few minutes later Dedić got a second yellow, and then a red card."
-     ]
-    ],
-    [
-     [
-      "Jaissle je rekao da penal nije trebao biti dosuđen.",
-      "Jaissle said the penalty should not have been awarded."
-     ],
-     [
-      "Ipak, smatra da Dedić nije bio dovoljno pametan dok je imao žuti karton.",
-      "Still, he thinks Dedić was not smart enough while he had a yellow card."
-     ],
-     [
-      "Zbog crvenog kartona Dedić neće igrati na sljedećoj utakmici Premier lige.",
-      "Because of the red card, Dedić will not play in the next Premier League match."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "izviniti se",
-     "to apologise"
-    ],
-    [
-     "saigrač",
-     "teammate"
-    ],
-    [
-     "karton",
-     "card"
-    ],
-    [
-     "prekršaj",
-     "foul"
-    ],
-    [
-     "penal",
-     "penalty"
-    ],
-    [
-     "poluvrijeme",
-     "half (of a match)"
-    ],
-    [
-     "dosuditi",
-     "to award (a penalty)"
-    ]
-   ]
-  },
-  {
-   "id": "261207020",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/voyage-o-ocinstvu-to-je-najveci-dar-koji-sam-dobio-osjecaj-je-prelijep/261207020",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261207020.jpg",
-   "published": "2026-12-07T07:22:00+01:00",
-   "title": [
-    "Reper Voyage: Očinstvo je najveći dar u mom životu",
-    "Rapper Voyage: Fatherhood is the greatest gift in my life"
-   ],
-   "body": [
-    [
-     [
-      "Srbijanski reper Mihailo Veruović, poznat kao Voyage, prvi put je javno govorio o tome kako je postao otac.",
-      "Serbian rapper Mihailo Veruović, known as Voyage, spoke publicly for the first time about becoming a father."
-     ],
-     [
-      "Novinari su ga sreli na beogradskom aerodromu, gdje je razgovarao za portal Pink.rs.",
-      "Journalists met him at Belgrade airport, where he spoke to the Pink.rs portal."
-     ],
-     [
-      "Rekao je da je očinstvo najveći dar koji je dobio i da je osjećaj prelijep.",
-      "He said fatherhood is the greatest gift he has received and that the feeling is wonderful."
-     ]
-    ],
-    [
-     [
-      "Voyage kaže da se povukao iz javnosti.",
-      "Voyage says he has withdrawn from public life."
-     ],
-     [
-      "Od kuće ide samo kada mora raditi, a ostatak vremena provodi sa suprugom i djetetom.",
-      "He leaves home only when he has to work, and he spends the rest of the time with his partner and child."
-     ],
-     [
-      "On i partnerica Kristina Stankov su trudnoću krili od javnosti.",
-      "He and his partner Kristina Stankov hid the pregnancy from the public."
-     ],
-     [
-      "Kada su ga pitali kako su to uspjeli, rekao je da se može sakriti sve što čovjek želi.",
-      "When they asked him how they managed it, he said one can hide anything one wants."
-     ]
-    ],
-    [
-     [
-      "Javnost je za rođenje djeteta saznala tek sedmicu kasnije.",
-      "The public learned about the child's birth only a week later."
-     ],
-     [
-      "Voyage je tada zamolio za privatnost, a ubrzo je objavio prvu fotografiju bebe.",
-      "Voyage then asked for privacy, and soon he posted the first photo of the baby."
-     ],
-     [
-      "Pratiocima je rekao da želi biti mlad otac i imati funkcionalnu porodicu.",
-      "He told his followers that he wants to be a young father and have a functional family."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "otac",
-     "father"
-    ],
-    [
-     "očinstvo",
-     "fatherhood"
-    ],
-    [
-     "dar",
-     "gift"
-    ],
-    [
-     "trudnoća",
-     "pregnancy"
-    ],
-    [
-     "sakriti",
-     "to hide"
-    ],
-    [
-     "privatnost",
-     "privacy"
-    ],
-    [
-     "porodica",
-     "family"
-    ]
-   ]
-  },
-  {
-   "id": "261207009",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/eisenkot-objavio-snimak-evo-kako-je-predsjedniku-izraela-saopcio-da-je-formirao-vladu/261207009",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261207009.jpg",
-   "published": "2026-12-07T07:11:00+01:00",
-   "title": [
-    "Eisenkot objavio snimak razgovora s predsjednikom Izraela",
-    "Eisenkot publishes a recording of his call with Israel's president"
-   ],
-   "body": [
-    [
-     [
-      "Gadi Eisenkot, koji ima mandat za formiranje vlade u Izraelu, objavio je snimak telefonskog razgovora s predsjednikom Isaacom Herzogom.",
-      "Gadi Eisenkot, who has the mandate to form a government in Israel, published a recording of a phone call with President Isaac Herzog."
-     ],
-     [
-      "Razgovor traje 2 minute.",
-      "The conversation lasts 2 minutes."
-     ],
-     [
-      "U njemu Eisenkot kaže da je okupio 4 stranke kao osnovu za 38. vladu Izraela.",
-      "In it, Eisenkot says he has gathered 4 parties as the basis for Israel's 38th government."
-     ]
-    ],
-    [
-     [
-      "Eisenkot je rekao da Izrael u ovom vanrednom stanju mora imati novo vodstvo.",
-      "Eisenkot said that Israel must have new leadership in this state of emergency."
-     ],
-     [
-      "On želi u narednim danima proširiti koaliciju, pa će razgovarati sa svim strankama.",
-      "He wants to expand the coalition in the coming days, so he will talk to all parties."
-     ],
-     [
-      "Herzog mu je zahvalio i podsjetio ga na obećanje da će vlada raditi za cijeli narod.",
-      "Herzog thanked him and reminded him of the promise that the government will work for the whole nation."
-     ],
-     [
-      "Predsjednik je rekao da mu želi uspjeh.",
-      "The president said he wishes him success."
-     ]
-    ],
-    [
-     [
-      "Sa ovim brojem mjesta u parlamentu Eisenkot bi mogao formirati vladu manjine.",
-      "With this number of seats in parliament, Eisenkot could form a minority government."
-     ],
-     [
-      "Takvu vladu bi podržale dvije arapske liste, ali one ne bi bile dio koalicije.",
-      "Two Arab lists would support such a government, but they would not be part of the coalition."
-     ],
-     [
-      "Eisenkot će razgovarati i s ultraortodoksnim strankama, a njihov ulazak bi mu dao stabilniju većinu.",
-      "Eisenkot will also talk to the ultra-Orthodox parties, and their entry would give him a more stable majority."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "snimak",
-     "recording"
-    ],
-    [
-     "razgovor",
-     "conversation"
-    ],
-    [
-     "mandat",
-     "mandate"
-    ],
-    [
-     "stranka",
-     "party"
-    ],
-    [
-     "vodstvo",
-     "leadership"
-    ],
-    [
-     "proširiti",
-     "to expand"
-    ],
-    [
-     "većina",
-     "majority"
-    ]
-   ]
-  },
-  {
-   "id": "261207015",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/selektor-finske-o-grupi-sa-zmajevima-s-italijom-cemo-se-boriti-za-prvo-mjesto/261207015",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261207015.jpg",
-   "published": "2026-12-07T07:01:00+01:00",
-   "title": [
-    "Selektor Finske: S Italijom ćemo se boriti za prvo mjesto",
-    "Finland's coach: We will fight Italy for first place"
-   ],
-   "body": [
-    [
-     [
-      "Novi selektor Finske Mika Lehkosuo vjeruje da njegova ekipa može biti prva u kvalifikacijskoj grupi za Euro 2028.",
-      "Finland's new head coach Mika Lehkosuo believes his team can finish first in its qualifying group for Euro 2028."
-     ],
-     [
-      "Žrijeb je održan u nedjelju u Belfastu.",
-      "The draw was held on Sunday in Belfast."
-     ],
-     [
-      "Finska je u grupi K s Italijom, Bosnom i Hercegovinom, Albanijom i Andorom.",
-      "Finland is in Group K with Italy, Bosnia and Herzegovina, Albania and Andorra."
-     ]
-    ],
-    [
-     [
-      "Lehkosuo je za finsku televiziju Yle rekao da su protivnici zaista zanimljivi i da Finska ima sve šanse.",
-      "Lehkosuo told Finnish television Yle that the opponents are really interesting and that Finland has every chance."
-     ],
-     [
-      "On očekuje da će se Finska i Italija boriti za prvo mjesto.",
-      "He expects Finland and Italy to fight for first place."
-     ],
-     [
-      "Bosnu i Hercegovinu, čiji su igrači poznati kao Zmajevi, nije posebno spomenuo.",
-      "He did not specifically mention Bosnia and Herzegovina, whose players are known as the Dragons."
-     ],
-     [
-      "Lehkosuo je ranije vodio mladu reprezentaciju Finske, a seniore preuzima 1. januara.",
-      "Lehkosuo previously led Finland's under-21 team, and he takes over the senior team on 1 January."
-     ]
-    ],
-    [
-     [
-      "Kvalifikacije počinju u martu 2027. godine.",
-      "The qualifiers begin in March 2027."
-     ],
-     [
-      "Na Euro direktno idu 12 pobjednika grupa i 8 najboljih drugoplasiranih ekipa.",
-      "12 group winners and the 8 best second-placed teams go directly to the Euro."
-     ],
-     [
-      "Prvenstvo će se igrati u ljeto 2028. godine u Engleskoj, Irskoj, Škotskoj i Velsu.",
-      "The championship will be played in summer 2028 in England, Ireland, Scotland and Wales."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "selektor",
-     "national team coach"
-    ],
-    [
-     "grupa",
-     "group"
-    ],
-    [
-     "žrijeb",
-     "draw"
-    ],
-    [
-     "protivnik",
-     "opponent"
-    ],
-    [
-     "kvalifikacije",
-     "qualifiers"
-    ],
-    [
-     "prvenstvo",
-     "championship"
-    ],
-    [
-     "reprezentacija",
-     "national team"
     ]
    ]
   }
