@@ -1,18 +1,860 @@
 {
- "updated": "2026-12-10T18:44:00+01:00",
+ "updated": "2026-12-11T07:55:00+01:00",
  "front": [
-  "261210237",
-  "261210231",
-  "261210244",
-  "261210238",
-  "261210246",
-  "261210245",
+  "261211001",
+  "261211003",
+  "261211002",
+  "261211005",
+  "261211004",
+  "261211013",
   "261210008",
-  "261210209",
-  "261210192",
-  "261210203"
+  "261210292",
+  "261210307",
+  "261211007"
  ],
  "articles": [
+  {
+   "id": "261211013",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/utah-u-posljednjim-sekundama-preokrenuo-i-slavio-protiv-lakersa-nurkic-imao-dobar-all-around-ucinak/261211013",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211013.jpg",
+   "published": "2026-12-11T07:12:00+01:00",
+   "title": [
+    "Utah u posljednjim sekundama pobijedio Lakerse, Nurkić dobar",
+    "Utah beats the Lakers in the final seconds, Nurkić plays well"
+   ],
+   "body": [
+    [
+     [
+      "Košarkaši Utaha pobijedili su Los Angeles Lakerse rezultatom 120:119 u NBA ligi.",
+      "Utah's basketball players beat the Los Angeles Lakers 120-119 in the NBA."
+     ],
+     [
+      "Utah je 30 sekundi prije kraja gubio sa 6 poena razlike, ali je ipak slavio.",
+      "Utah was losing by 6 points 30 seconds before the end, but still won."
+     ],
+     [
+      "Pobjedu je donijela trojka Keyontea Georgea u posljednjim sekundama.",
+      "The win came from a three-pointer by Keyonte George in the final seconds."
+     ]
+    ],
+    [
+     [
+      "George je postigao 26 poena i imao 13 asistencija.",
+      "George scored 26 points and had 13 assists."
+     ],
+     [
+      "Bosanskohercegovački centar Jusuf Nurkić igrao je 22 minute.",
+      "Bosnian-Herzegovinian centre Jusuf Nurkić played 22 minutes."
+     ],
+     [
+      "Za to vrijeme imao je 8 poena, 11 skokova i 6 asistencija.",
+      "In that time he had 8 points, 11 rebounds and 6 assists."
+     ],
+     [
+      "Lakersi su nakon treće četvrtine vodili 101:87, ali je Utah posljednju četvrtinu dobio sa 33:18.",
+      "The Lakers led 101-87 after the third quarter, but Utah won the last quarter 33-18."
+     ],
+     [
+      "Za Lakerse je Austin Reaves postigao 34 poena, a Luka Dončić nije igrao zbog povrede.",
+      "For the Lakers, Austin Reaves scored 34 points, and Luka Dončić did not play because of an injury."
+     ]
+    ],
+    [
+     [
+      "Nurkić se nedavno vratio nakon povrede stopala i igra sve bolje.",
+      "Nurkić recently returned after a foot injury and is playing better and better."
+     ],
+     [
+      "Utah sada ima 7 pobjeda i 18 poraza, a Lakersi 18 pobjeda i 6 poraza.",
+      "Utah now has 7 wins and 18 losses, and the Lakers 18 wins and 6 losses."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarkaš",
+     "basketball player"
+    ],
+    [
+     "pobijediti",
+     "to beat, to win"
+    ],
+    [
+     "poen",
+     "point"
+    ],
+    [
+     "trojka",
+     "three-pointer"
+    ],
+    [
+     "skok",
+     "rebound"
+    ],
+    [
+     "četvrtina",
+     "quarter"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "poraz",
+     "defeat, loss"
+    ]
+   ]
+  },
+  {
+   "id": "261211007",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/rak-starlink-jos-nije-ispunio-sigurnosne-uslove-za-pocetak-rada-u-bih/261211007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211007.jpg",
+   "published": "2026-12-11T06:43:00+01:00",
+   "title": [
+    "Starlink još ne može početi s radom u BiH",
+    "Starlink still cannot start operating in BiH"
+   ],
+   "body": [
+    [
+     [
+      "Satelitski internet Starlink još nije ispunio sigurnosne uslove za rad u Bosni i Hercegovini.",
+      "Starlink satellite internet has not yet met the security conditions for operating in Bosnia and Herzegovina."
+     ],
+     [
+      "To je saopćila Regulatorna agencija za komunikacije (RAK), prenijela je agencija Srna.",
+      "This was announced by the Communications Regulatory Agency (RAK), the Srna agency reported."
+     ]
+    ],
+    [
+     [
+      "Problem je zakonito presretanje komunikacija, jer postupak s drugim institucijama nije završen.",
+      "The problem is the lawful interception of communications, because the procedure with other institutions has not been completed."
+     ],
+     [
+      "Presretanje znači da ovlaštene službe, uz odobrenje, mogu pratiti komunikaciju korisnika.",
+      "Interception means that authorised agencies, with approval, can monitor users' communication."
+     ],
+     [
+      "Prema zakonu, svaki operater mora o svom trošku omogućiti tu funkciju i čuvati podatke.",
+      "According to the law, every operator must provide this function at its own expense and keep data."
+     ],
+     [
+      "RAK je Starlinku dao dozvolu za satelitski internet 25. septembra.",
+      "RAK gave Starlink a licence for satellite internet on 25 September."
+     ],
+     [
+      "Kompanija zasad nema nijednog službeno prijavljenog korisnika u BiH.",
+      "The company so far has no officially registered users in BiH."
+     ]
+    ],
+    [
+     [
+      "Starlink je prekinuo rad u BiH samo nekoliko sedmica nakon što je usluga postala dostupna.",
+      "Starlink stopped operating in BiH only a few weeks after the service became available."
+     ],
+     [
+      "Kompanija nije objasnila zašto, a neki mediji su to povezali s domaćim propisima.",
+      "The company did not explain why, and some media linked it to local regulations."
+     ],
+     [
+      "RAK očekuje promjene kada se svi potrebni postupci završe.",
+      "RAK expects changes when all the necessary procedures are completed."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "uslov",
+     "condition"
+    ],
+    [
+     "sigurnosni",
+     "security (adj.)"
+    ],
+    [
+     "presretanje",
+     "interception"
+    ],
+    [
+     "postupak",
+     "procedure"
+    ],
+    [
+     "dozvola",
+     "licence, permit"
+    ],
+    [
+     "korisnik",
+     "user"
+    ],
+    [
+     "usluga",
+     "service"
+    ],
+    [
+     "propis",
+     "regulation"
+    ]
+   ]
+  },
+  {
+   "id": "261211005",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/kako-je-svijet-reagirao-na-izbor-eisenkota-trump-odmah-zvao-iran-i-hamas-poslali-ostre-poruke/261211005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211005.jpg",
+   "published": "2026-12-11T06:39:00+01:00",
+   "title": [
+    "Svijet reagovao na novu vladu Izraela: Trump zvao, Iran kritikovao",
+    "The world reacts to Israel's new government: Trump calls, Iran criticises"
+   ],
+   "body": [
+    [
+     [
+      "Izraelski parlament potvrdio je u četvrtak navečer novu vladu premijera Gadija Eisenkota.",
+      "The Israeli parliament confirmed the new government of Prime Minister Gadi Eisenkot on Thursday evening."
+     ],
+     [
+      "Američki predsjednik Donald Trump odmah ga je nazvao telefonom, a čestitali su mu i mnogi evropski lideri.",
+      "US President Donald Trump immediately called him by phone, and many European leaders also congratulated him."
+     ],
+     [
+      "Hamas i Iran poslali su, s druge strane, oštre poruke.",
+      "Hamas and Iran, on the other hand, sent harsh messages."
+     ]
+    ],
+    [
+     [
+      "Eisenkot je zahvalio Trumpu i rekao da su SAD ključni partner Izraela.",
+      "Eisenkot thanked Trump and said that the US is Israel's key partner."
+     ],
+     [
+      "Britanski premijer Andy Burnham nada se da bi ovo mogla biti prilika za rješenje s dvije države.",
+      "British Prime Minister Andy Burnham hopes that this could be a chance for a two-state solution."
+     ],
+     [
+      "Šefica evropske diplomatije Kaja Kallas rekla je da nova vlada donosi priliku za promjene.",
+      "The EU's foreign policy chief Kaja Kallas said that the new government brings a chance for change."
+     ],
+     [
+      "Francuski predsjednik Emmanuel Macron nada se novom poglavlju u odnosima Francuske i Izraela.",
+      "French President Emmanuel Macron hopes for a new chapter in relations between France and Israel."
+     ]
+    ],
+    [
+     [
+      "Hamas je poručio da nova vlada mora poštovati primirje i pustiti pomoć u Gazu.",
+      "Hamas said that the new government must respect the ceasefire and let aid into Gaza."
+     ],
+     [
+      "Mohsen Rezaei iz Irana nazvao je bivšeg premijera Netanyahua „kasapinom Gaze“.",
+      "Mohsen Rezaei from Iran called the former prime minister Netanyahu \"the butcher of Gaza\"."
+     ],
+     [
+      "Eisenkot je ipak ponovio da je protiv palestinske države, kako bi smirio desne partnere u koaliciji.",
+      "Eisenkot nevertheless repeated that he is against a Palestinian state, in order to calm the right-wing partners in the coalition."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "čestitati",
+     "to congratulate"
+    ],
+    [
+     "lider",
+     "leader"
+    ],
+    [
+     "poruka",
+     "message"
+    ],
+    [
+     "oštar",
+     "harsh, sharp"
+    ],
+    [
+     "prilika",
+     "chance, opportunity"
+    ],
+    [
+     "poglavlje",
+     "chapter"
+    ],
+    [
+     "primirje",
+     "ceasefire"
+    ],
+    [
+     "pomoć",
+     "aid, help"
+    ]
+   ]
+  },
+  {
+   "id": "261211003",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/zrak-u-sarajevu-jutros-je-veoma-zagaden-najgore-je-bilo-oko-ponoci/261211003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211003.jpg",
+   "published": "2026-12-11T06:37:00+01:00",
+   "title": [
+    "Zrak u Sarajevu jutros veoma zagađen",
+    "Air in Sarajevo very polluted this morning"
+   ],
+   "body": [
+    [
+     [
+      "Zrak u Sarajevu bio je jutros veoma zagađen, a najgore stanje bilo je oko ponoći.",
+      "The air in Sarajevo was very polluted this morning, and the worst situation was around midnight."
+     ],
+     [
+      "Podatke je objavio Federalni hidrometeorološki zavod, koji mjeri kvalitet zraka na više mjesta u gradu.",
+      "The data were published by the Federal Hydrometeorological Institute, which measures air quality at several places in the city."
+     ]
+    ],
+    [
+     [
+      "U 22 sata prosječna vrijednost sitnih čestica PM2.5 bila je 159 mikrograma po kubnom metru.",
+      "At 22:00 the average value of fine PM2.5 particles was 159 micrograms per cubic metre."
+     ],
+     [
+      "Najviša vrijednost, 173, izmjerena je u 1 sat, a do 5 sati pala je na 97.",
+      "The highest value, 173, was measured at 01:00, and by 05:00 it had fallen to 97."
+     ],
+     [
+      "Svjetska zdravstvena organizacija preporučuje da dnevni prosjek ne bude veći od 15.",
+      "The World Health Organization recommends that the daily average be no higher than 15."
+     ],
+     [
+      "U 5 sati najgori zrak imali su Otoka i Saraj Polje, gdje su vrijednosti bile iznad 115.",
+      "At 05:00 the worst air was in Otoka and Saraj Polje, where the values were above 115."
+     ],
+     [
+      "Na Ivan-sedlu zrak je bio najčišći, s vrijednošću od samo 3.",
+      "On Ivan-sedlo the air was the cleanest, with a value of only 3."
+     ]
+    ],
+    [
+     [
+      "Stanovnicima se savjetuje da ne borave dugo napolju i da prozore otvaraju kada je zagađenje manje.",
+      "Residents are advised not to spend long outside and to open windows when pollution is lower."
+     ],
+     [
+      "Ako moraju izaći, trebali bi biti kratko vani i nositi masku s dobrim filterom.",
+      "If they must go out, they should be outside briefly and wear a mask with a good filter."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zrak",
+     "air"
+    ],
+    [
+     "zagađen",
+     "polluted"
+    ],
+    [
+     "zagađenje",
+     "pollution"
+    ],
+    [
+     "čestica",
+     "particle"
+    ],
+    [
+     "vrijednost",
+     "value"
+    ],
+    [
+     "prosjek",
+     "average"
+    ],
+    [
+     "stanovnik",
+     "resident"
+    ],
+    [
+     "maska",
+     "mask"
+    ]
+   ]
+  },
+  {
+   "id": "261211002",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/finansije/wall-street-potonuo-zbog-inflacije-i-straha-od-ai-pad-zabiljezen-i-u-aziji/261211002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211002.jpg",
+   "published": "2026-12-11T06:25:00+01:00",
+   "title": [
+    "Berze u SAD-u i Aziji pale zbog inflacije i straha od AI",
+    "Stock markets in the US and Asia fall over inflation and fear of AI"
+   ],
+   "body": [
+    [
+     [
+      "Američke berze imale su u četvrtak najveći pad u posljednje gotovo 3 sedmice.",
+      "US stock markets had their biggest fall in almost 3 weeks on Thursday."
+     ],
+     [
+      "Ulagači su se uplašili zbog inflacije, ali i zbog sumnji oko vještačke inteligencije.",
+      "Investors became frightened because of inflation, but also because of doubts about artificial intelligence."
+     ],
+     [
+      "U petak ujutro pad se nastavio i na berzama u Aziji.",
+      "On Friday morning the fall continued on stock markets in Asia as well."
+     ]
+    ],
+    [
+     [
+      "Indeks S&P 500 pao je 2,9 posto, a Dow Jones je izgubio 3,1 posto.",
+      "The S&P 500 index fell 2.9 percent, and the Dow Jones lost 3.1 percent."
+     ],
+     [
+      "Cijene u SAD-u u novembru bile su 3,7 posto veće nego prije godinu dana.",
+      "Prices in the US in November were 3.7 percent higher than a year earlier."
+     ],
+     [
+      "Zato mnogi očekuju da će centralna banka Fed ponovo povećati kamate.",
+      "That is why many expect that the central bank, the Fed, will raise interest rates again."
+     ],
+     [
+      "Dionice kompanije Nvidia pale su 5,5 posto, dok je japanski indeks Nikkei izgubio 3 posto.",
+      "Shares of the company Nvidia fell 5.5 percent, while the Japanese Nikkei index lost 3 percent."
+     ],
+     [
+      "U Južnoj Koreji i na Tajvanu pad je bio veći od 4 posto.",
+      "In South Korea and Taiwan the fall was bigger than 4 percent."
+     ]
+    ],
+    [
+     [
+      "Banka Mizuho navela je da ulagači više ne pitaju da li ljudi žele AI.",
+      "Mizuho Bank stated that investors no longer ask whether people want AI."
+     ],
+     [
+      "Oni sada pitaju da li se ogromna ulaganja u AI mogu isplatiti.",
+      "They now ask whether huge investments in AI can pay off."
+     ],
+     [
+      "Pale su i cijene nafte, a bitcoin je pao ispod 47.000 dolara.",
+      "Oil prices fell as well, and bitcoin dropped below 47,000 dollars."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "berza",
+     "stock exchange"
+    ],
+    [
+     "pad",
+     "fall, drop"
+    ],
+    [
+     "ulagač",
+     "investor"
+    ],
+    [
+     "inflacija",
+     "inflation"
+    ],
+    [
+     "kamata",
+     "interest (rate)"
+    ],
+    [
+     "dionica",
+     "share, stock"
+    ],
+    [
+     "ulaganje",
+     "investment"
+    ],
+    [
+     "nafta",
+     "oil"
+    ]
+   ]
+  },
+  {
+   "id": "261211001",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/sta-donosi-nova-vlada-izraela-eisenkot-odustaje-od-aneksije-zapadne-obale-ali-palestinske-drzave-nema-na-vidiku/261211001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211001.jpg",
+   "published": "2026-12-11T06:20:00+01:00",
+   "title": [
+    "Nova vlada Izraela odustaje od aneksije Zapadne obale",
+    "Israel's new government drops the annexation of the West Bank"
+   ],
+   "body": [
+    [
+     [
+      "Novi izraelski premijer Gadi Eisenkot preuzeo je vlast u četvrtak, nakon što je Kneset podržao njegovu vladu.",
+      "New Israeli Prime Minister Gadi Eisenkot took power on Thursday, after the Knesset backed his government."
+     ],
+     [
+      "Njegova koalicija više ne traži aneksiju Zapadne obale, iako palestinsku državu ne spominje.",
+      "His coalition no longer seeks the annexation of the West Bank, although it does not mention a Palestinian state."
+     ],
+     [
+      "Aneksija znači da država uzme tuđu teritoriju i proglasi je svojom.",
+      "Annexation means that a state takes someone else's territory and declares it its own."
+     ]
+    ],
+    [
+     [
+      "Vlada obećava strože mjere protiv nasilja doseljenika i protiv naselja koja država nije odobrila.",
+      "The government promises tougher measures against settler violence and against settlements that the state has not approved."
+     ],
+     [
+      "Koalicija je manjinska, pa zavisi od glasova zastupnika iz arapskih stranaka.",
+      "The coalition is a minority one, so it depends on votes from lawmakers from Arab parties."
+     ],
+     [
+      "Eisenkot želi bolje odnose s arapskim susjedima i jači savez sa SAD-om.",
+      "Eisenkot wants better relations with Arab neighbours and a stronger alliance with the US."
+     ],
+     [
+      "Vlada planira i državnu komisiju koja bi istražila napade od 7. oktobra 2023. godine.",
+      "The government also plans a state commission that would investigate the attacks of 7 October 2023."
+     ]
+    ],
+    [
+     [
+      "Novinar Anshel Pfeffer rekao je da Eisenkot nije mirotvorac, ali da bi više koristio diplomatiju.",
+      "Journalist Anshel Pfeffer said that Eisenkot is not a peacemaker, but that he would use diplomacy more."
+     ],
+     [
+      "Stručnjaci upozoravaju da u koaliciji postoje velike podjele, posebno oko vojne službe ultraortodoksnih Jevreja.",
+      "Experts warn that there are big divisions in the coalition, especially over military service for ultra-Orthodox Jews."
+     ],
+     [
+      "Ako Kneset početkom iduće godine ne usvoji budžet, vlada automatski pada.",
+      "If the Knesset does not pass a budget early next year, the government automatically falls."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vlada",
+     "government"
+    ],
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "aneksija",
+     "annexation"
+    ],
+    [
+     "koalicija",
+     "coalition"
+    ],
+    [
+     "doseljenik",
+     "settler"
+    ],
+    [
+     "zastupnik",
+     "lawmaker, member of parliament"
+    ],
+    [
+     "podjela",
+     "division"
+    ],
+    [
+     "budžet",
+     "budget"
+    ]
+   ]
+  },
+  {
+   "id": "261211004",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/gaming/gta-vi-proglasen-igrom-godine-osvojio-cak-osam-nagrada-na-game-awardsu/261211004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211004.jpg",
+   "published": "2026-12-11T06:19:00+01:00",
+   "title": [
+    "GTA VI proglašen igrom godine i osvojio 8 nagrada",
+    "GTA VI named game of the year and wins 8 awards"
+   ],
+   "body": [
+    [
+     [
+      "Video igra Grand Theft Auto VI proglašena je igrom godine na dodjeli nagrada The Game Awards.",
+      "The video game Grand Theft Auto VI was named game of the year at The Game Awards ceremony."
+     ],
+     [
+      "Svečanost je održana u četvrtak navečer u Los Angelesu, i to 13. put.",
+      "The ceremony was held on Thursday evening in Los Angeles, for the 13th time."
+     ],
+     [
+      "Igra je ukupno osvojila 8 nagrada, a izgubila je samo u kategoriji vizualnog stila.",
+      "The game won a total of 8 awards, and lost only in the visual style category."
+     ]
+    ],
+    [
+     [
+      "GTA VI je dobio nagrade za režiju, priču, muziku i zvuk, ali i nagradu publike.",
+      "GTA VI received awards for direction, story, music and sound, and also the audience award."
+     ],
+     [
+      "Glumica Manni L. Perez nagrađena je za ulogu Lucie Caminos.",
+      "Actress Manni L. Perez was awarded for the role of Lucia Caminos."
+     ],
+     [
+      "Rekord ipak nije oboren, jer je prošle godine jedna igra osvojila 9 nagrada.",
+      "The record was not broken, however, because last year one game won 9 awards."
+     ],
+     [
+      "Pobjednike bira žiri od više od 100 medija, a publika odlučuje o 10 posto rezultata.",
+      "The winners are chosen by a jury of more than 100 media outlets, and the public decides 10 percent of the result."
+     ]
+    ],
+    [
+     [
+      "Igra je izašla 19. novembra, 13 godina nakon GTA V.",
+      "The game came out on 19 November, 13 years after GTA V."
+     ],
+     [
+      "Prema agenciji AFP, u prvih 24 sata zaradila je gotovo 3,8 milijardi dolara.",
+      "According to the AFP agency, it earned almost 3.8 billion dollars in its first 24 hours."
+     ],
+     [
+      "Rob Nelson iz kompanije Rockstar zahvalio je fanovima, koji su na igru čekali uglavnom strpljivo.",
+      "Rob Nelson from the company Rockstar thanked the fans, who had waited for the game mostly patiently."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "igra",
+     "game"
+    ],
+    [
+     "nagrada",
+     "award"
+    ],
+    [
+     "svečanost",
+     "ceremony"
+    ],
+    [
+     "kategorija",
+     "category"
+    ],
+    [
+     "žiri",
+     "jury"
+    ],
+    [
+     "publika",
+     "audience, public"
+    ],
+    [
+     "rekord",
+     "record"
+    ],
+    [
+     "strpljivo",
+     "patiently"
+    ]
+   ]
+  },
+  {
+   "id": "261210292",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/uzarena-atmosfera-na-koncertu-zostera-u-sarajevu-legendarna-grupa-uvijek-nastupa-pred-punom-salom/261210292",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261210292.jpg",
+   "published": "2026-12-10T23:41:00+01:00",
+   "title": [
+    "Grupa Zoster održala koncert pred punim klubom u Sarajevu",
+    "The band Zoster plays a concert to a full club in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Mostarska grupa Zoster održala je u srijedu navečer koncert u sarajevskom klubu Sloga.",
+      "The Mostar band Zoster held a concert on Wednesday evening at the Sarajevo club Sloga."
+     ],
+     [
+      "Klub je bio pun, a atmosfera je bila odlična od prve do posljednje pjesme.",
+      "The club was full, and the atmosphere was excellent from the first to the last song."
+     ]
+    ],
+    [
+     [
+      "Koncert je počeo pjesmom „Mozak na pašnjak“, a zatim su došle „Sve u svoje vrijeme“ i „Sin Tadijin“.",
+      "The concert began with the song \"Mozak na pašnjak\", and then came \"Sve u svoje vrijeme\" and \"Sin Tadijin\"."
+     ],
+     [
+      "Kako je večer odmicala, energija u klubu bila je sve jača.",
+      "As the evening went on, the energy in the club grew stronger and stronger."
+     ],
+     [
+      "Grupa je svirala i poznate hitove kao što su „Najgori“, „Policija“ i „Čovjek zvani činjenica“.",
+      "The band also played well-known hits such as \"Najgori\", \"Policija\" and \"Čovjek zvani činjenica\"."
+     ],
+     [
+      "Publika je zajedno s grupom pjevala stare pjesme, ali je uživala i u novim.",
+      "The audience sang the old songs together with the band, but also enjoyed the new ones."
+     ]
+    ],
+    [
+     [
+      "Autor teksta piše da je potražnja za kartama za koncerte grupe Zoster sve veća.",
+      "The author of the text writes that demand for tickets for Zoster's concerts is growing."
+     ],
+     [
+      "Njihovi koncerti su uvijek rasprodani, a nastupi uživo ostavljaju jak utisak.",
+      "Their concerts are always sold out, and their live shows leave a strong impression."
+     ],
+     [
+      "Mnogi posjetioci nakon takve večeri žele doći i na svaki sljedeći koncert.",
+      "After an evening like that, many visitors want to come to every next concert too."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "grupa",
+     "band, group"
+    ],
+    [
+     "koncert",
+     "concert"
+    ],
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "atmosfera",
+     "atmosphere"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "karta",
+     "ticket"
+    ],
+    [
+     "rasprodan",
+     "sold out"
+    ],
+    [
+     "nastup",
+     "performance, show"
+    ]
+   ]
+  },
+  {
+   "id": "261210307",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/kako-prepoznati-nedostatak-zeljeza-ove-promjene-na-licu-mogu-biti-jedan-od-znakova/261210307",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261210307.jpg",
+   "published": "2026-12-10T22:49:00+01:00",
+   "title": [
+    "Kako prepoznati nedostatak željeza u organizmu",
+    "How to recognise a lack of iron in the body"
+   ],
+   "body": [
+    [
+     [
+      "Promjene na koži, kosi i noktima mogu biti znak da tijelu nedostaje željeza.",
+      "Changes to the skin, hair and nails can be a sign that the body lacks iron."
+     ],
+     [
+      "Stručnjaci ipak upozoravaju da se to ne može potvrditi samo po izgledu.",
+      "Experts warn, however, that this cannot be confirmed just by appearance."
+     ],
+     [
+      "Na društvenim mrežama popularan je izraz „feritinsko lice“, ali to nije medicinska dijagnoza.",
+      "On social media the term \"ferritin face\" is popular, but it is not a medical diagnosis."
+     ]
+    ],
+    [
+     [
+      "Tim izrazom ljudi opisuju blijedo lice, tamne podočnjake, suhu kožu i ispucale usne.",
+      "With that term people describe a pale face, dark circles under the eyes, dry skin and chapped lips."
+     ],
+     [
+      "Česti simptomi su i umor, glavobolja, slaba koncentracija i ubrzan rad srca.",
+      "Common symptoms are also tiredness, headache, poor concentration and a fast heartbeat."
+     ],
+     [
+      "Tijelo treba željezo za hemoglobin, koji u krvi prenosi kisik.",
+      "The body needs iron for haemoglobin, which carries oxygen in the blood."
+     ],
+     [
+      "Neki ljudi gube više kose, a nokti im mogu postati krhki.",
+      "Some people lose more hair, and their nails can become brittle."
+     ]
+    ],
+    [
+     [
+      "Slični simptomi mogu imati i druge uzroke, na primjer probleme sa štitnom žlijezdom ili bubrezima.",
+      "Similar symptoms can also have other causes, for example problems with the thyroid gland or kidneys."
+     ],
+     [
+      "Zato su potrebni pregled kod ljekara i analiza krvi, posebno nivoa feritina.",
+      "That is why an examination by a doctor and a blood test are needed, especially of the ferritin level."
+     ],
+     [
+      "Ljekari savjetuju da se željezo ne uzima bez savjeta, jer previše može izazvati mučninu i bolove u stomaku.",
+      "Doctors advise not to take iron without advice, because too much can cause nausea and stomach pains."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "željezo",
+     "iron"
+    ],
+    [
+     "nedostatak",
+     "lack, deficiency"
+    ],
+    [
+     "koža",
+     "skin"
+    ],
+    [
+     "nokat",
+     "nail"
+    ],
+    [
+     "umor",
+     "tiredness"
+    ],
+    [
+     "krv",
+     "blood"
+    ],
+    [
+     "ljekar",
+     "doctor"
+    ],
+    [
+     "pregled",
+     "examination, check-up"
+    ]
+   ]
+  },
   {
    "id": "261210246",
    "source": "Klix.ba",
@@ -4884,848 +5726,6 @@
     [
      "pregovori",
      "negotiations"
-    ]
-   ]
-  },
-  {
-   "id": "261208305",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/studenti-u-blokadi-komesarku-eu-nazvali-cacikos-brnabic-porucila-ovo-je-ta-ljepsa-i-bolja-srbija-propast/261208305",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261208305.jpg",
-   "published": "2026-12-09T06:18:00+01:00",
-   "title": [
-    "Studenti u Srbiji ismijali komesarku EU, Brnabić ih kritikuje",
-    "Students in Serbia mock an EU commissioner, Brnabić criticises them"
-   ],
-   "body": [
-    [
-     [
-      "Studenti u blokadi na fakultetu u Novom Sadu nazvali su komesarku EU Martu Kos „Ćacikos“.",
-      "Students in the blockade at a faculty in Novi Sad called EU commissioner Marta Kos \"Ćacikos\"."
-     ],
-     [
-      "Spojili su njeno prezime s riječju „ćaci“, kojom se u Srbiji ismijavaju pristalice vlasti.",
-      "They combined her surname with the word \"ćaci\", which is used in Serbia to mock supporters of the government."
-     ],
-     [
-      "Svoju poruku objavili su na mreži X.",
-      "They published their message on the X network."
-     ]
-    ],
-    [
-     [
-      "Povod je bila izjava koju je Kos dala u ponedjeljak u Prištini, uz kosovskog premijera Albina Kurtija.",
-      "The reason was a statement Kos made on Monday in Priština, alongside Kosovo's prime minister Albin Kurti."
-     ],
-     [
-      "Ona je rekla da Srbija mora ispuniti obaveze iz dijaloga s Kosovom.",
-      "She said that Serbia must fulfil its obligations from the dialogue with Kosovo."
-     ],
-     [
-      "To znači da treba priznati kosovske simbole i dokumente i prestati blokirati Kosovo u međunarodnim organizacijama.",
-      "That means it should recognise Kosovo's symbols and documents and stop blocking Kosovo in international organisations."
-     ]
-    ],
-    [
-     [
-      "Ana Brnabić iz vladajuće Srpske napredne stranke odgovorila je na mreži X.",
-      "Ana Brnabić from the ruling Serbian Progressive Party replied on the X network."
-     ],
-     [
-      "Rekla je da se često ne slaže s Kos, ali da je nikada ne bi ovako uvrijedila.",
-      "She said that she often disagrees with Kos, but that she would never insult her like this."
-     ],
-     [
-      "Dodala je da razlike između njene stranke i Studentske liste postaju sve jasnije.",
-      "She added that the differences between her party and the Student List are becoming ever clearer."
-     ],
-     [
-      "Takvu Srbiju je, kako je rekla, vidjela kao propast.",
-      "She said she saw such a Serbia as a downfall."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "komesarka",
-     "commissioner (female)"
-    ],
-    [
-     "prezime",
-     "surname"
-    ],
-    [
-     "ismijavati",
-     "to mock"
-    ],
-    [
-     "pristalica",
-     "supporter"
-    ],
-    [
-     "obaveza",
-     "obligation"
-    ],
-    [
-     "priznati",
-     "to recognise"
-    ],
-    [
-     "uvrijediti",
-     "to insult"
-    ],
-    [
-     "propast",
-     "downfall, ruin"
-    ]
-   ]
-  },
-  {
-   "id": "261209001",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/huti-raketom-pogodili-kingdom-tower-u-rijadu-povrijedeno-najmanje-13-osoba/261209001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209001.jpg",
-   "published": "2026-12-09T06:13:00+01:00",
-   "title": [
-    "Huti pogodili poznati neboder u Rijadu, 13 povrijeđenih",
-    "Houthis hit a famous skyscraper in Riyadh, 13 injured"
-   ],
-   "body": [
-    [
-     [
-      "Projektil koji su ispalili jemenski Huti u srijedu oko 01:20 pogodio je Kingdom Tower u Rijadu.",
-      "A projectile fired by Yemen's Houthis hit Kingdom Tower in Riyadh on Wednesday at around 01:20."
-     ],
-     [
-      "Saudijska civilna zaštita saopćila je da je povrijeđeno 13 osoba i da ima materijalne štete.",
-      "The Saudi civil defence said that 13 people were injured and that there was material damage."
-     ],
-     [
-      "Prije udara u gradu su se čule najmanje dvije eksplozije.",
-      "Before the strike, at least two explosions were heard in the city."
-     ]
-    ],
-    [
-     [
-      "Među povrijeđenima je 7 građana Saudijske Arabije i 6 stranaca.",
-      "Among the injured are 7 citizens of Saudi Arabia and 6 foreigners."
-     ],
-     [
-      "Svjedoci kažu da su izlozi trgovina oko tornja razbijeni, a policija je zatvorila okolne ulice.",
-      "Witnesses say that shop windows around the tower were smashed, and the police closed the surrounding streets."
-     ],
-     [
-      "Neboder ima 99 spratova i nalazi se u poslovnom centru grada.",
-      "The skyscraper has 99 floors and is located in the city's business centre."
-     ],
-     [
-      "Glasnogovornik koalicije rekao je da je protivzračna odbrana uništila dvije krstareće rakete.",
-      "The coalition's spokesman said that air defence destroyed two cruise missiles."
-     ]
-    ],
-    [
-     [
-      "Ovo je treći napad na veliku zgradu u Rijadu za manje od 7 dana.",
-      "This is the third attack on a large building in Riyadh in less than 7 days."
-     ],
-     [
-      "Huti su ranije poručili ljudima da napuste toranj jer je on za njih legitimna meta.",
-      "The Houthis had earlier told people to leave the tower because for them it is a legitimate target."
-     ],
-     [
-      "Hute podržava Iran, a koalicija koju vodi Saudijska Arabija podržava vladu Jemena.",
-      "The Houthis are backed by Iran, and the coalition led by Saudi Arabia backs the government of Yemen."
-     ],
-     [
-      "Dvije strane se napadaju gotovo svaki dan otkako je u julu propalo primirje.",
-      "The two sides have attacked each other almost every day since a truce collapsed in July."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "projektil",
-     "projectile"
-    ],
-    [
-     "neboder",
-     "skyscraper"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "toranj",
-     "tower"
-    ],
-    [
-     "svjedok",
-     "witness"
-    ],
-    [
-     "meta",
-     "target"
-    ],
-    [
-     "primirje",
-     "truce"
-    ]
-   ]
-  },
-  {
-   "id": "261208314",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/kultura/mjuzikl-sarajevo-moje-drago-15-put-izveden-pred-punom-salom-narodnog-pozorista-sarajevo/261208314",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261208314.jpg",
-   "published": "2026-12-08T22:53:00+01:00",
-   "title": [
-    "Mjuzikl „Sarajevo moje drago“ 15. put pred punom salom",
-    "Musical \"Sarajevo moje drago\" for the 15th time before a full house"
-   ],
-   "body": [
-    [
-     [
-      "Mjuzikl „Sarajevo moje drago“ izveden je 15. put u Narodnom pozorištu Sarajevo.",
-      "The musical \"Sarajevo moje drago\" was performed for the 15th time at the National Theatre Sarajevo."
-     ],
-     [
-      "Sala je ponovo bila puna, a predstavu je do sada vidjelo više od 6.000 ljudi.",
-      "The hall was full again, and more than 6,000 people have seen the show so far."
-     ],
-     [
-      "Sljedeće izvođenje je u srijedu, 9. decembra, u 19:30, a karata je ostalo malo.",
-      "The next performance is on Wednesday, 9 December, at 19:30, and few tickets are left."
-     ]
-    ],
-    [
-     [
-      "Autor mjuzikla je Zlatan Fazlić Fazla, koji je napisao tekst i 20 originalnih pjesama.",
-      "The author of the musical is Zlatan Fazlić Fazla, who wrote the text and 20 original songs."
-     ],
-     [
-      "Režiju potpisuje Dino Mustafić, a aranžmane je uradio Ranko Rihtman.",
-      "Dino Mustafić is the director, and Ranko Rihtman did the arrangements."
-     ],
-     [
-      "Muziku izvodi Sarajevska filharmonija, kojom dirigira Fuad Šetić.",
-      "The music is performed by the Sarajevo Philharmonic, conducted by Fuad Šetić."
-     ],
-     [
-      "Na sceni je 23 glumca, među njima Ermin Bravo i Aldin Omerović.",
-      "There are 23 actors on stage, among them Ermin Bravo and Aldin Omerović."
-     ]
-    ],
-    [
-     [
-      "Uz njih nastupaju balet, hor Opere, poseban bend i hip-hop plesači.",
-      "Alongside them, the ballet, the Opera choir, a special band and hip-hop dancers perform."
-     ],
-     [
-      "Iz pozorišta kažu da je ovo jedna od njihovih najgledanijih predstava.",
-      "The theatre says that this is one of its most-watched shows."
-     ],
-     [
-      "Smatraju ga i jednim od najvećih uspjeha sarajevskog pozorišta u posljednjih nekoliko decenija.",
-      "They also consider it one of the biggest successes of Sarajevo theatre in the last few decades."
-     ],
-     [
-      "Karte se mogu kupiti na blagajni pozorišta i na internetu.",
-      "Tickets can be bought at the theatre box office and online."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "mjuzikl",
-     "musical"
-    ],
-    [
-     "izvesti",
-     "to perform"
-    ],
-    [
-     "pozorište",
-     "theatre"
-    ],
-    [
-     "predstava",
-     "show, play"
-    ],
-    [
-     "karta",
-     "ticket"
-    ],
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "uspjeh",
-     "success"
-    ]
-   ]
-  },
-  {
-   "id": "261208243",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/buducnost-dostave-vec-je-na-ulicama-teksasa-amazonovi-roboti-izlaze-iz-kombija-i-nose-pakete/261208243",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261208243.jpg",
-   "published": "2026-12-08T22:49:00+01:00",
-   "title": [
-    "Amazon u Teksasu testira robote koji nose pakete do vrata",
-    "Amazon is testing robots in Texas that carry packages to the door"
-   ],
-   "body": [
-    [
-     [
-      "Amazon je potvrdio da na ulicama Austina u Teksasu testira robote za dostavu.",
-      "Amazon confirmed that it is testing delivery robots on the streets of Austin in Texas."
-     ],
-     [
-      "Roboti izlaze iz kombija i nose pakete do vrata kupaca.",
-      "The robots get out of vans and carry packages to customers' doors."
-     ],
-     [
-      "Imaju četiri noge s točkovima, pa se mogu penjati na ivičnjake i stepenice.",
-      "They have four legs with wheels, so they can climb kerbs and stairs."
-     ]
-    ],
-    [
-     [
-      "Kompanija kaže da robot ne bi trebao zamijeniti dostavljača, nego mu pomoći.",
-      "The company says that the robot should not replace the courier, but help him."
-     ],
-     [
-      "Dok robot nosi paket do vrata, dostavljač može u kombiju spremati pakete za sljedeću adresu.",
-      "While the robot carries a package to the door, the courier can prepare packages for the next address in the van."
-     ],
-     [
-      "Roboti još nisu potpuno samostalni i stalno ih prate ljudi iz Amazona.",
-      "The robots are not yet fully independent, and Amazon staff constantly watch them."
-     ],
-     [
-      "Kupci mogu odbiti dostavu robotom ako se jave korisničkoj podršci.",
-      "Customers can refuse delivery by robot if they contact customer support."
-     ]
-    ],
-    [
-     [
-      "Robote je razvila švicarska kompanija Rivr, koju je Amazon kupio u martu.",
-      "The robots were developed by the Swiss company Rivr, which Amazon bought in March."
-     ],
-     [
-      "Amazon je od 2019. testirao i robota Scout, ali je taj projekat ugasio 2022. godine.",
-      "Amazon also tested the Scout robot from 2019, but it shut that project down in 2022."
-     ],
-     [
-      "Iz kompanije kažu da je projekat tek na početku.",
-      "The company says that the project is only at the beginning."
-     ],
-     [
-      "Dodaju da će razvoj robota za trotoare, stepenice i loše vrijeme trajati godinama.",
-      "They add that developing robots for pavements, stairs and bad weather will take years."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "dostava",
-     "delivery"
-    ],
-    [
-     "kombi",
-     "van"
-    ],
-    [
-     "paket",
-     "package"
-    ],
-    [
-     "stepenice",
-     "stairs"
-    ],
-    [
-     "dostavljač",
-     "courier, delivery person"
-    ],
-    [
-     "samostalan",
-     "independent, autonomous"
-    ],
-    [
-     "trotoar",
-     "pavement, sidewalk"
-    ]
-   ]
-  },
-  {
-   "id": "261208133",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/kineski-krijumcari-preko-evrope-i-hong-konga-prebacuju-nvidijine-ai-cipove-u-kinu/261208133",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261208133.jpg",
-   "published": "2026-12-08T18:28:00+01:00",
-   "title": [
-    "Krijumčari preko Evrope šalju Nvidijine čipove u Kinu",
-    "Smugglers send Nvidia chips to China via Europe"
-   ],
-   "body": [
-    [
-     [
-      "Kineski krijumčari sve češće kupuju Nvidijine čipove za umjetnu inteligenciju u Evropi.",
-      "Chinese smugglers are increasingly buying Nvidia chips for artificial intelligence in Europe."
-     ],
-     [
-      "To je u utorak objavio britanski list Financial Times.",
-      "The British newspaper Financial Times reported this on Tuesday."
-     ],
-     [
-      "Čipovi se kupuju u Velikoj Britaniji, Francuskoj, Njemačkoj i Danskoj, a onda idu preko Hong Konga u Kinu.",
-      "The chips are bought in the United Kingdom, France, Germany and Denmark, and then go via Hong Kong to China."
-     ]
-    ],
-    [
-     [
-      "SAD zabranjuju izvoz najjačih čipova u Kinu, a ranije su ih krijumčari slali preko Malezije i Singapura.",
-      "The US bans the export of the most powerful chips to China, and earlier smugglers sent them via Malaysia and Singapore."
-     ],
-     [
-      "Kada je Amerika pojačala kontrolu u Aziji, krijumčari su se okrenuli Evropi, jer su tamo provjere blaže.",
-      "When America tightened control in Asia, the smugglers turned to Europe, because the checks there are milder."
-     ],
-     [
-      "Sada se šalju pojedinačni čipovi, a u Kini se ponovo sklapaju u servere.",
-      "Now single chips are sent, and in China they are assembled into servers again."
-     ],
-     [
-      "Zbog nestašice je cijena nekih čipova u Kini za šest mjeseci porasla dva puta.",
-      "Because of the shortage, the price of some chips in China doubled in six months."
-     ]
-    ],
-    [
-     [
-      "Grafička kartica RTX 5090 poskupjela je za 150 posto, na 50.000 juana.",
-      "The RTX 5090 graphics card went up in price by 150 percent, to 50,000 yuan."
-     ],
-     [
-      "Jedan učesnik u tom poslu rekao je da će ljudi uraditi gotovo sve dok ima novca.",
-      "One participant in that business said that people will do almost anything as long as there is money."
-     ],
-     [
-      "Velika Britanija i EU ne primjenjuju automatski američka pravila.",
-      "The United Kingdom and the EU do not automatically apply the American rules."
-     ],
-     [
-      "Ipak, stručnjaci kažu da krijumčari mogu kršiti lokalne carinske zakone.",
-      "However, experts say that the smugglers may be breaking local customs laws."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "krijumčar",
-     "smuggler"
-    ],
-    [
-     "čip",
-     "chip"
-    ],
-    [
-     "umjetna inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "izvoz",
-     "export"
-    ],
-    [
-     "nestašica",
-     "shortage"
-    ],
-    [
-     "provjera",
-     "check"
-    ],
-    [
-     "carinski",
-     "customs (adj.)"
-    ]
-   ]
-  },
-  {
-   "id": "261208248",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/tenis/vise-od-tenisera-atp-odao-veliko-priznanje-dzumhuru-otkrivsi-sta-je-sve-stajalo-na-putu-uspjeha/261208248",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261208248.jpg",
-   "published": "2026-12-08T17:57:00+01:00",
-   "title": [
-    "ATP objavio priču o teškom putu Damira Džumhura",
-    "ATP publishes a story about Damir Džumhur's difficult path"
-   ],
-   "body": [
-    [
-     [
-      "ATP Challenger Tour objavio je na Instagramu priču o bh. teniseru Damiru Džumhuru.",
-      "The ATP Challenger Tour published a story on Instagram about the Bosnian tennis player Damir Džumhur."
-     ],
-     [
-      "Priča se zove \"Više od tenisera\" i govori o svemu što mu je stajalo na putu.",
-      "The story is called \"More than a tennis player\" and talks about everything that stood in his way."
-     ],
-     [
-      "Džumhur je odrastao u Bosni i Hercegovini nakon rata, kada skoro nije bilo uslova za tenis.",
-      "Džumhur grew up in Bosnia and Herzegovina after the war, when there were almost no conditions for tennis."
-     ]
-    ],
-    [
-     [
-      "Prve korake napravio je na improvizovanom terenu u školskoj sali.",
-      "He took his first steps on an improvised court in a school gym."
-     ],
-     [
-      "Kao dječak je skupljao loptice na turnirima, a kao junior je brzo postao poznat.",
-      "As a boy he collected balls at tournaments, and as a junior he quickly became known."
-     ],
-     [
-      "Osvojio je tri ATP titule, a 2018. godine bio je 23. teniser svijeta.",
-      "He won three ATP titles, and in 2018 he was the world's 23rd tennis player."
-     ],
-     [
-      "Godine 2022. dobio je tešku upalu gušterače i proveo nekoliko dana na intenzivnoj njezi.",
-      "In 2022 he got a serious inflammation of the pancreas and spent several days in intensive care."
-     ],
-     [
-      "Izgubio je 11 kilograma i trebala su mu četiri mjeseca da se vrati na teren.",
-      "He lost 11 kilograms and needed four months to return to the court."
-     ]
-    ],
-    [
-     [
-      "U 2024. godini osvojio je šest Challenger turnira.",
-      "In 2024 he won six Challenger tournaments."
-     ],
-     [
-      "U oktobru je sa 34 godine u Olbiji osvojio svoju 15. Challenger titulu.",
-      "In October, at the age of 34, he won his 15th Challenger title in Olbia."
-     ],
-     [
-      "Nakon pobjede družio se sa djecom koja su skupljala loptice i rekao je da je i on nekada radio isto.",
-      "After the win he spent time with the children who collected balls and said that he had once done the same."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "teniser",
-     "tennis player"
-    ],
-    [
-     "odrasti",
-     "to grow up"
-    ],
-    [
-     "teren",
-     "court"
-    ],
-    [
-     "loptica",
-     "ball (small)"
-    ],
-    [
-     "titula",
-     "title"
-    ],
-    [
-     "upala",
-     "inflammation"
-    ],
-    [
-     "oporavak",
-     "recovery"
-    ]
-   ]
-  },
-  {
-   "id": "261208241",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/prvak-rijecke-drame-jasmin-mekic-o-djetinjstvu-u-ratnoj-tuzli-detonacija-nas-je-odbacila-deset-metara/261208241",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261208241.jpg",
-   "published": "2026-12-08T17:47:00+01:00",
-   "title": [
-    "Glumac Jasmin Mekić govorio o djetinjstvu u ratnoj Tuzli",
-    "Actor Jasmin Mekić talked about his childhood in wartime Tuzla"
-   ],
-   "body": [
-    [
-     [
-      "Glumac Jasmin Mekić govorio je za hrvatski portal Net.hr o svom djetinjstvu u Tuzli.",
-      "Actor Jasmin Mekić spoke to the Croatian portal Net.hr about his childhood in Tuzla."
-     ],
-     [
-      "Gledaoci ga znaju kao šefa policije Zdravka Šušnjaru iz serije \"Divlje pčele\".",
-      "Viewers know him as police chief Zdravko Šušnjara from the series \"Divlje pčele\"."
-     ],
-     [
-      "Rođen je 1980. godine, a rat je počeo kada je bio dječak.",
-      "He was born in 1980, and the war started when he was a boy."
-     ]
-    ],
-    [
-     [
-      "Mekić je rekao da ga je jedna detonacija odbacila desetak metara.",
-      "Mekić said that one explosion threw him about ten metres."
-     ],
-     [
-      "Nakon toga je samo ustao, a oko njega je bila prašina.",
-      "After that he simply stood up, and there was dust around him."
-     ],
-     [
-      "Sa 12 godina je s roditeljima nosio vodu u kanisterima, jer je voda bila samo ujutro i navečer.",
-      "At 12 he carried water in canisters with his parents, because water was only available in the morning and in the evening."
-     ],
-     [
-      "Sa 17 godina otišao je sa stipendijom u Ameriku, a zatim je godinu studirao medicinu.",
-      "At 17 he went to America on a scholarship, and then studied medicine for a year."
-     ]
-    ],
-    [
-     [
-      "Ipak, upisao je Akademiju dramskih umjetnosti u Tuzli, a 2007. godine učio je filmsku glumu u Kaliforniji.",
-      "However, he enrolled in the Academy of Dramatic Arts in Tuzla, and in 2007 he studied film acting in California."
-     ],
-     [
-      "Od 2008. godine radi u Hrvatskom narodnom kazalištu u Rijeci, gdje je danas prvak drame.",
-      "Since 2008 he has worked at the Croatian National Theatre in Rijeka, where he is now the leading drama actor."
-     ],
-     [
-      "Rekao je da se sada osjeća i kao Riječanin.",
-      "He said that he now also feels like a person from Rijeka."
-     ],
-     [
-      "Sa partnericom Annom živi deset godina, a imaju sina Noela.",
-      "He has lived with his partner Anna for ten years, and they have a son, Noel."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "djetinjstvo",
-     "childhood"
-    ],
-    [
-     "rat",
-     "war"
-    ],
-    [
-     "detonacija",
-     "explosion"
-    ],
-    [
-     "stipendija",
-     "scholarship"
-    ],
-    [
-     "pozorište",
-     "theatre"
-    ],
-    [
-     "gluma",
-     "acting"
-    ]
-   ]
-  },
-  {
-   "id": "261208233",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/netflix-donosi-pricu-o-slucaju-koji-vec-30-godina-proganja-ameriku-melissa-mccarthy-i-clive-owen-u-novoj-seriji/261208233",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261208233.jpg",
-   "published": "2026-12-08T17:05:00+01:00",
-   "title": [
-    "Netflix snimio seriju o ubistvu JonBenét Ramsey",
-    "Netflix made a series about the murder of JonBenét Ramsey"
-   ],
-   "body": [
-    [
-     [
-      "Netflix 10. decembra objavljuje mini-seriju \"The Murder of JonBenét Ramsey\".",
-      "On 10 December Netflix releases the mini-series \"The Murder of JonBenét Ramsey\"."
-     ],
-     [
-      "Serija govori o ubistvu šestogodišnje djevojčice iz grada Boulder u Coloradu.",
-      "The series is about the murder of a six-year-old girl from the town of Boulder in Colorado."
-     ],
-     [
-      "Slučaj ni nakon skoro 30 godina nije riješen.",
-      "The case has not been solved even after almost 30 years."
-     ]
-    ],
-    [
-     [
-      "Glavne uloge igraju Melissa McCarthy i Clive Owen, kao djevojčičini roditelji Patsy i John.",
-      "The lead roles are played by Melissa McCarthy and Clive Owen, as the girl's parents Patsy and John."
-     ],
-     [
-      "Priča počinje u jutro nakon Božića 1996. godine, kada Patsy u kući pronalazi poruku.",
-      "The story begins on the morning after Christmas 1996, when Patsy finds a note in the house."
-     ],
-     [
-      "U poruci se traži novac za dijete, a ona odmah zove policiju.",
-      "The note demands money for the child, and she immediately calls the police."
-     ],
-     [
-      "Djevojčica je ubijena u porodičnoj kući, a slučaj je postao jedan od najpoznatijih neriješenih zločina u SAD-u.",
-      "The girl was killed in the family home, and the case became one of the best-known unsolved crimes in the US."
-     ]
-    ],
-    [
-     [
-      "Prema Netflixu, serija pokazuje kako je ubistvo podijelilo Ameriku i kako je promijenilo život porodice.",
-      "According to Netflix, the series shows how the murder divided America and how it changed the family's life."
-     ],
-     [
-      "U seriji glume i Garrett Hedlund, Alison Pill i Margo Martindale.",
-      "Garrett Hedlund, Alison Pill and Margo Martindale also act in the series."
-     ],
-     [
-      "Premijera je dvije sedmice prije 30. godišnjice ubistva, a serija će biti dostupna u cijelom svijetu.",
-      "The premiere is two weeks before the 30th anniversary of the murder, and the series will be available all over the world."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ubistvo",
-     "murder"
-    ],
-    [
-     "slučaj",
-     "case"
-    ],
-    [
-     "riješiti",
-     "to solve"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "poruka",
-     "note, message"
-    ],
-    [
-     "zločin",
-     "crime"
-    ],
-    [
-     "godišnjica",
-     "anniversary"
-    ]
-   ]
-  },
-  {
-   "id": "261208234",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/rifat-fetahovic-iz-sarajeva-uhapsen-u-akciji-sipa-e-zbog-213-kilograma-kokaina/261208234",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261208234.jpg",
-   "published": "2026-12-08T16:58:00+01:00",
-   "title": [
-    "Sarajlija uhapšen zbog 213 kilograma kokaina u kafi",
-    "Sarajevo man arrested over 213 kilograms of cocaine in coffee"
-   ],
-   "body": [
-    [
-     [
-      "Rifat Fetahović iz Sarajeva uhapšen je u utorak u akciji SIPA-e pod nazivom \"Caliente\".",
-      "Rifat Fetahović from Sarajevo was arrested on Tuesday in a SIPA operation called \"Caliente\"."
-     ],
-     [
-      "On se dovodi u vezu sa krijumčarenjem više od 200 kilograma kokaina u Bosnu i Hercegovinu.",
-      "He is linked to the smuggling of more than 200 kilograms of cocaine into Bosnia and Herzegovina."
-     ],
-     [
-      "Droga je pronađena u Cargo centru Međunarodnog aerodroma Sarajevo.",
-      "The drugs were found at the Cargo Centre of Sarajevo International Airport."
-     ]
-    ],
-    [
-     [
-      "Kokain je bio sakriven u pošiljci kafe koja je stigla iz Kolumbije.",
-      "The cocaine was hidden in a coffee shipment that came from Colombia."
-     ],
-     [
-      "Kao uvoznik te pošiljke navedena je firma RIFEN, čiji je vlasnik Fetahović.",
-      "The company RIFEN, which Fetahović owns, is listed as the importer of that shipment."
-     ],
-     [
-      "On ima i firmu Riff International, koja je osnovana 2012. godine u Sarajevu.",
-      "He also has the company Riff International, which was founded in 2012 in Sarajevo."
-     ],
-     [
-      "Prema Tužilaštvu BiH, droga je iz Kolumbije išla preko Njemačke, a krajnji cilj je bila BiH.",
-      "According to the BiH Prosecutor's Office, the drugs went from Colombia via Germany, and the final destination was BiH."
-     ]
-    ],
-    [
-     [
-      "Tužilaštvo je potvrdilo da istragu vodi zajedno sa institucijama iz Njemačke.",
-      "The Prosecutor's Office confirmed that it is leading the investigation together with institutions from Germany."
-     ],
-     [
-      "Fetahovićevo ime mediji su spominjali i 2008. godine, kada je zadržan u Zagrebu.",
-      "The media also mentioned Fetahović's name in 2008, when he was detained in Zagreb."
-     ],
-     [
-      "Tada je policija u njegovom autu pronašla 518 grama heroina.",
-      "At that time police found 518 grams of heroin in his car."
-     ],
-     [
-      "Prema pisanju medija, ta droga je vrijedila oko 100.000 KM.",
-      "According to media reports, those drugs were worth about 100,000 KM."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "krijumčarenje",
-     "smuggling"
-    ],
-    [
-     "pošiljka",
-     "shipment"
-    ],
-    [
-     "uvoznik",
-     "importer"
-    ],
-    [
-     "tužilaštvo",
-     "prosecutor's office"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "droga",
-     "drugs"
     ]
    ]
   }
