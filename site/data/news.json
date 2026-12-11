@@ -1,18 +1,934 @@
 {
- "updated": "2026-12-11T13:45:00+01:00",
+ "updated": "2026-12-11T18:50:00+01:00",
  "front": [
-  "261211080",
-  "261211129",
-  "261211098",
-  "261211119",
-  "261211063",
-  "261211107",
-  "261210008",
-  "261211130",
-  "261211073",
-  "261211103"
+  "261211094",
+  "261210297",
+  "261211032",
+  "261211221",
+  "261211222",
+  "261211224",
+  "261211227",
+  "261211201",
+  "261211207",
+  "261211210"
  ],
  "articles": [
+  {
+   "id": "261211227",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/zabranjen-saobracaj-za-teretna-vozila-preko-romanije-zbog-snjeznih-padavina/261211227",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211227.jpg",
+   "published": "2026-12-11T18:25:00+01:00",
+   "title": [
+    "Zbog snijega zabranjen saobraćaj kamionima preko Romanije",
+    "Trucks banned from crossing Romanija because of snow"
+   ],
+   "body": [
+    [
+     [
+      "Zbog jakog snijega zabranjen je saobraćaj za teretna vozila preko planine Romanije.",
+      "Because of heavy snow, traffic for freight vehicles over Romanija mountain has been banned."
+     ],
+     [
+      "Zabrana važi na magistralnom putu između Sarajeva i Rogatice.",
+      "The ban applies on the main road between Sarajevo and Rogatica."
+     ],
+     [
+      "To je objavio Auto-moto savez Republike Srpske, ali nije rekao koliko će zabrana trajati.",
+      "The Auto-moto Association of Republika Srpska announced this, but did not say how long the ban will last."
+     ]
+    ],
+    [
+     [
+      "Kamioni s prikolicama i poluprikolicama ne smiju ići tim putem.",
+      "Trucks with trailers and semi-trailers may not use that road."
+     ],
+     [
+      "BIHAMK kaže da su skoro svi putevi u BiH mokri ili pod snijegom.",
+      "BIHAMK says that almost all roads in BiH are wet or under snow."
+     ],
+     [
+      "Magla i niski oblaci smanjuju vidljivost u dolinama i pored rijeka.",
+      "Fog and low clouds reduce visibility in valleys and along rivers."
+     ],
+     [
+      "Na mnogim mjestima kamenje pada na cestu.",
+      "In many places rocks fall onto the road."
+     ]
+    ],
+    [
+     [
+      "Vozači trebaju voziti vrlo oprezno i imati zimsku opremu u autu.",
+      "Drivers should drive very carefully and have winter equipment in the car."
+     ],
+     [
+      "Za vikend se očekuje više saobraćaja, posebno na izlazima iz većih gradova.",
+      "More traffic is expected over the weekend, especially on the exits from larger cities."
+     ],
+     [
+      "Sutra bi temperatura mogla pasti do -6 stepeni.",
+      "Tomorrow the temperature could fall to -6 degrees."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zabraniti",
+     "to ban"
+    ],
+    [
+     "teretno vozilo",
+     "freight vehicle"
+    ],
+    [
+     "kamion",
+     "truck"
+    ],
+    [
+     "prikolica",
+     "trailer"
+    ],
+    [
+     "magla",
+     "fog"
+    ],
+    [
+     "vidljivost",
+     "visibility"
+    ],
+    [
+     "zimska oprema",
+     "winter equipment"
+    ]
+   ]
+  },
+  {
+   "id": "261211222",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/lifestyle/putovanja/na-bjelasnici-pada-snijeg-skijasi-cekaju-otvaranje-novih-staza/261211222",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211222.jpg",
+   "published": "2026-12-11T18:05:00+01:00",
+   "title": [
+    "Na Bjelašnici pada snijeg, skijaši čekaju nove staze",
+    "Snow is falling on Bjelašnica, skiers are waiting for new slopes"
+   ],
+   "body": [
+    [
+     [
+      "Na Bjelašnici od večeras pada snijeg, a putevi, parkinzi i naselja već su bijeli.",
+      "Snow has been falling on Bjelašnica since this evening, and the roads, car parks and settlements are already white."
+     ],
+     [
+      "Skijaši se nadaju da će prirodni snijeg pomoći da se otvori više staza.",
+      "Skiers hope that natural snow will help more slopes to open."
+     ],
+     [
+      "Sezona je počela u srijedu, 9. decembra.",
+      "The season started on Wednesday, 9 December."
+     ]
+    ],
+    [
+     [
+      "Za sada je otvorena samo staza Kolijevka, na umjetnom snijegu.",
+      "For now only the Kolijevka slope is open, on artificial snow."
+     ],
+     [
+      "U 17 sati na planini je bilo -2 stepena i 7 centimetara snijega.",
+      "At 17:00 it was -2 degrees on the mountain, with 7 centimetres of snow."
+     ],
+     [
+      "Do subote ujutro očekuje se još oko 7 centimetara snijega.",
+      "About 7 more centimetres of snow are expected by Saturday morning."
+     ],
+     [
+      "U subotu će biti oko -10 stepeni ujutro i -9 tokom dana, a u nedjelju između -8 i -3.",
+      "On Saturday it will be about -10 degrees in the morning and -9 during the day, and on Sunday between -8 and -3."
+     ]
+    ],
+    [
+     [
+      "Olimpijski centar kaže da ima dovoljno umjetnog snijega za najmanje 30 dana skijanja.",
+      "The Olympic Centre says that it has enough artificial snow for at least 30 days of skiing."
+     ],
+     [
+      "Dnevna karta za odrasle košta 65 KM ako se kupi online, a noćno skijanje 46 KM.",
+      "A day pass for adults costs 65 KM if bought online, and night skiing 46 KM."
+     ],
+     [
+      "Vozači trebaju biti oprezni, jer su putevi do planine pod snijegom.",
+      "Drivers should be careful, because the roads to the mountain are under snow."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "staza",
+     "slope, trail"
+    ],
+    [
+     "skijaš",
+     "skier"
+    ],
+    [
+     "umjetni",
+     "artificial"
+    ],
+    [
+     "stepen",
+     "degree"
+    ],
+    [
+     "karta",
+     "ticket, pass"
+    ],
+    [
+     "oprezan",
+     "careful"
+    ]
+   ]
+  },
+  {
+   "id": "261211224",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/poznata-imena-sedam-ministara-sda-u-vladi-zdk-huskic-jednoglasno-podrzan-za-premijera/261211224",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211224.jpg",
+   "published": "2026-12-11T18:00:00+01:00",
+   "title": [
+    "SDA predložila Huskića za premijera i sedam ministara u ZDK",
+    "SDA nominates Huskić for prime minister and seven ministers in ZDK"
+   ],
+   "body": [
+    [
+     [
+      "SDA u Zeničko-dobojskom kantonu jednoglasno je podržala Suada Huskića za novog premijera kantona.",
+      "The SDA in Zenica-Doboj Canton unanimously supported Suad Huskić as the new prime minister of the canton."
+     ],
+     [
+      "Huskić je od 2012. godine bio načelnik Tešnja, a sada je zastupnik u parlamentu FBiH.",
+      "Huskić was the mayor of Tešanj from 2012, and he is now a member of the FBiH parliament."
+     ],
+     [
+      "Na tom mjestu bi zamijenio Nezira Pivića, kojeg SDA predlaže za premijera Federacije.",
+      "In that position he would replace Nezir Pivić, whom the SDA is proposing as prime minister of the Federation."
+     ]
+    ],
+    [
+     [
+      "Stranka je odobrila i imena sedam ministara.",
+      "The party also approved the names of seven ministers."
+     ],
+     [
+      "Ministar zdravstva bi trebao biti Nebojša Nikolić, a ministar obrazovanja ponovo Spahija Kozlić.",
+      "The health minister should be Nebojša Nikolić, and the education minister again Spahija Kozlić."
+     ],
+     [
+      "Za ministra unutrašnjih poslova predložen je Mirnes Bašić, koji je ranije bio premijer kantona.",
+      "Mirnes Bašić, who was earlier prime minister of the canton, was proposed as interior minister."
+     ],
+     [
+      "Tri ministarstva dobit će partneri SBiH, HDZ BiH i DF, ali njihova imena još nisu poznata.",
+      "Three ministries will go to the partners SBiH, HDZ BiH and DF, but their names are not yet known."
+     ]
+    ],
+    [
+     [
+      "Ove četiri stranke potpisale su koalicijski sporazum krajem novembra.",
+      "These four parties signed a coalition agreement at the end of November."
+     ],
+     [
+      "Huskić je rekao da će njegova vlada raditi na jačanju privrede i reformi javnog sektora.",
+      "Huskić said that his government will work on strengthening the economy and reforming the public sector."
+     ],
+     [
+      "Dodao je da SDA ima jasnu većinu u skupštini.",
+      "He added that the SDA has a clear majority in the assembly."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "jednoglasno",
+     "unanimously"
+    ],
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "ministar",
+     "minister"
+    ],
+    [
+     "načelnik",
+     "mayor (of a municipality)"
+    ],
+    [
+     "zamijeniti",
+     "to replace"
+    ],
+    [
+     "sporazum",
+     "agreement"
+    ],
+    [
+     "privreda",
+     "economy"
+    ]
+   ]
+  },
+  {
+   "id": "261211094",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/novi-potez-u-americkom-kongresu-keating-trazi-provjeru-procedure-kojom-su-ukinute-sankcije-dodiku/261211094",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211094.jpg",
+   "published": "2026-12-11T17:45:00+01:00",
+   "title": [
+    "Američki kongresmen traži provjeru ukidanja sankcija Dodiku",
+    "US congressman asks for a review of the lifting of sanctions on Dodik"
+   ],
+   "body": [
+    [
+     [
+      "Američki kongresmen Bill Keating poslao je pismo Uredu za odgovornost vlade, koji se zove GAO.",
+      "US Congressman Bill Keating has sent a letter to the Government Accountability Office, which is called the GAO."
+     ],
+     [
+      "On traži da se provjeri da li su poštovana pravila kada su ukinute sankcije Miloradu Dodiku.",
+      "He is asking for a check of whether the rules were followed when the sanctions on Milorad Dodik were lifted."
+     ],
+     [
+      "Trumpova administracija ukinula je te sankcije krajem oktobra 2025. godine.",
+      "The Trump administration lifted those sanctions at the end of October 2025."
+     ]
+    ],
+    [
+     [
+      "Keating je demokrata i član pododbora za Evropu u Predstavničkom domu.",
+      "Keating is a Democrat and a member of the subcommittee for Europe in the House of Representatives."
+     ],
+     [
+      "U pismu traži i provjeru uloge američkih kompanija u projektu Južna interkonekcija, novom plinovodu u BiH.",
+      "In the letter he also asks for a review of the role of American companies in the Southern Interconnection project, a new gas pipeline in BiH."
+     ],
+     [
+      "Smatra da bi novac američkih poreskih obveznika mogao ići u taj projekt preko agencije USTDA.",
+      "He believes that American taxpayers' money could go into that project through the USTDA agency."
+     ],
+     [
+      "Ta agencija pomaže američkim firmama da pripreme velike projekte infrastrukture.",
+      "That agency helps American firms prepare large infrastructure projects."
+     ]
+    ],
+    [
+     [
+      "GAO je nezavisno tijelo koje Kongresu daje činjenice i prati kako država troši novac.",
+      "The GAO is an independent body that gives Congress facts and monitors how the state spends money."
+     ],
+     [
+      "Keating tvrdi i da administracija ne provodi zakon o demokratiji i napretku Zapadnog Balkana.",
+      "Keating also claims that the administration is not implementing the law on democracy and prosperity of the Western Balkans."
+     ],
+     [
+      "Rekao je da će učiniti sve što može kako bi SAD ostale aktivne u BiH i podržavale Dejtonski sporazum.",
+      "He said that he will do everything he can so that the US stays active in BiH and supports the Dayton Agreement."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kongresmen",
+     "congressman"
+    ],
+    [
+     "sankcija",
+     "sanction"
+    ],
+    [
+     "ukinuti",
+     "to lift, to abolish"
+    ],
+    [
+     "provjera",
+     "check, review"
+    ],
+    [
+     "plinovod",
+     "gas pipeline"
+    ],
+    [
+     "poreski obveznik",
+     "taxpayer"
+    ],
+    [
+     "nezavisan",
+     "independent"
+    ]
+   ]
+  },
+  {
+   "id": "261211221",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/sanin-mirvic-i-zvanicno-preuzeo-upravljanje-fk-unis-iz-vogosce-prvi-cilj-ulazak-u-elitni-rang/261211221",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211221.jpg",
+   "published": "2026-12-11T17:35:00+01:00",
+   "title": [
+    "Sanin Mirvić preuzeo upravljanje klubom Unis iz Vogošće",
+    "Sanin Mirvić takes over management of the club Unis from Vogošća"
+   ],
+   "body": [
+    [
+     [
+      "Sanin Mirvić je zvanično preuzeo upravljanje nogometnim klubom Unis iz Vogošće.",
+      "Sanin Mirvić has officially taken over management of the football club Unis from Vogošća."
+     ],
+     [
+      "Ministarstvo pravde Kantona Sarajevo registrovalo je novi statut kluba, a Mirvić je postao predsjednik Skupštine.",
+      "The Ministry of Justice of Sarajevo Canton registered the club's new statute, and Mirvić became president of the Assembly."
+     ],
+     [
+      "Klub je to objavio u petak i rekao da počinje nova era.",
+      "The club announced this on Friday and said that a new era is beginning."
+     ]
+    ],
+    [
+     [
+      "Mirvić je u augustu došao u Unis kao strateški partner.",
+      "Mirvić came to Unis in August as a strategic partner."
+     ],
+     [
+      "Prije toga je krajem juna napustio vodstvo Željezničara, jer saradnja s tim klubom nije uspjela.",
+      "Before that, at the end of June, he left the leadership of Željezničar, because the cooperation with that club did not work out."
+     ],
+     [
+      "Unis sada igra u Drugoj ligi FBiH, koja je treći rang nogometa u BiH.",
+      "Unis now plays in the Second League of FBiH, which is the third tier of football in BiH."
+     ],
+     [
+      "Prvi cilj je da seniori uđu u Premijer ligu BiH i ostanu u njoj.",
+      "The first goal is for the senior team to enter the Premier League of BiH and stay in it."
+     ]
+    ],
+    [
+     [
+      "Klub želi napraviti i jednu od najboljih nogometnih akademija u regiji.",
+      "The club also wants to build one of the best football academies in the region."
+     ],
+     [
+      "Mirvić je rekao da želi organizaciju svjetske klase na koju će cijela Vogošća biti ponosna.",
+      "Mirvić said that he wants a world-class organization that all of Vogošća will be proud of."
+     ],
+     [
+      "Klub je obećao da će redovno informisati javnost o svim promjenama.",
+      "The club promised that it will regularly inform the public about all changes."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "upravljanje",
+     "management"
+    ],
+    [
+     "preuzeti",
+     "to take over"
+    ],
+    [
+     "statut",
+     "statute"
+    ],
+    [
+     "cilj",
+     "goal"
+    ],
+    [
+     "rang",
+     "tier, level"
+    ],
+    [
+     "akademija",
+     "academy"
+    ],
+    [
+     "ponosan",
+     "proud"
+    ]
+   ]
+  },
+  {
+   "id": "261211032",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/istrazivanje-na-2700-sarajlija-povezalo-zagaden-zrak-s-bolestima-djece-i-odraslih-niko-iz-vlasti-nije-dosao-cuti-rezultate/261211032",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211032.jpg",
+   "published": "2026-12-11T17:20:00+01:00",
+   "title": [
+    "Istraživanje: zagađen zrak u Sarajevu šteti djeci i odraslima",
+    "Study: polluted air in Sarajevo harms children and adults"
+   ],
+   "body": [
+    [
+     [
+      "Naučnici Akademije nauka i umjetnosti BiH predstavili su veliko istraživanje o zagađenom zraku u Sarajevu.",
+      "Scientists of the Academy of Sciences and Arts of BiH presented a large study on polluted air in Sarajevo."
+     ],
+     [
+      "U istraživanju je učestvovalo 2.700 stanovnika iz šest općina Kantona Sarajevo.",
+      "2,700 residents from six municipalities of Sarajevo Canton took part in the study."
+     ],
+     [
+      "Na predstavljanje rezultata nije došao niko iz vlasti.",
+      "No one from the government came to the presentation of the results."
+     ]
+    ],
+    [
+     [
+      "Istraživanje je trajalo tokom 2024. i 2025. godine, a mjerenja su rađena na 9 lokacija.",
+      "The study lasted through 2024 and 2025, and measurements were made at 9 locations."
+     ],
+     [
+      "Akademkinja Senka Mesihović-Dinarević rekla je da je zagađenje povezano s bolestima pluća, srca i problemima mentalnog zdravlja.",
+      "Academician Senka Mesihović-Dinarević said that pollution is linked to diseases of the lungs and heart and to mental health problems."
+     ],
+     [
+      "Opasno je za sve, od beba do starijih ljudi.",
+      "It is dangerous for everyone, from babies to older people."
+     ],
+     [
+      "Inženjerka Esma Kreso kaže da skoro 60 posto zagađenja dolazi iz domaćinstava, jer se više od 40.000 kuća grije na čvrsto gorivo.",
+      "Engineer Esma Kreso says that almost 60 percent of the pollution comes from households, because more than 40,000 homes are heated with solid fuel."
+     ]
+    ],
+    [
+     [
+      "Drugi veliki izvor zagađenja je saobraćaj.",
+      "The second big source of pollution is traffic."
+     ],
+     [
+      "Stručnjaci traže hitne mjere za prijevoz, grijanje i bolju energetsku efikasnost.",
+      "Experts are asking for urgent measures for transport, heating and better energy efficiency."
+     ],
+     [
+      "Mesihović-Dinarević je rekla da Sarajevo može koristiti dobra rješenja iz Beča.",
+      "Mesihović-Dinarević said that Sarajevo can use good solutions from Vienna."
+     ],
+     [
+      "Sljedeće godine tim će objaviti knjigu o istraživanju i na engleskom jeziku.",
+      "Next year the team will also publish a book about the study in English."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zagađen",
+     "polluted"
+    ],
+    [
+     "zrak",
+     "air"
+    ],
+    [
+     "istraživanje",
+     "study, research"
+    ],
+    [
+     "stanovnik",
+     "resident"
+    ],
+    [
+     "domaćinstvo",
+     "household"
+    ],
+    [
+     "čvrsto gorivo",
+     "solid fuel"
+    ],
+    [
+     "saobraćaj",
+     "traffic"
+    ],
+    [
+     "mjera",
+     "measure"
+    ]
+   ]
+  },
+  {
+   "id": "261210297",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/nakon-pada-moze-li-se-benjamin-netanyahu-opet-vratiti-na-vlast-kao-sto-je-to-uradio-ranije-za-samo-18-mjeseci/261210297",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261210297.jpg",
+   "published": "2026-12-11T17:05:00+01:00",
+   "title": [
+    "Može li se Netanyahu ponovo vratiti na vlast u Izraelu?",
+    "Can Netanyahu return to power in Israel again?"
+   ],
+   "body": [
+    [
+     [
+      "Benjamin Netanyahu više nije premijer Izraela, jer je nova vlada Gadija Eisenkota preuzela vlast.",
+      "Benjamin Netanyahu is no longer the prime minister of Israel, because Gadi Eisenkot's new government has taken power."
+     ],
+     [
+      "Netanyahu ima 77 godina i bio je na vlasti više od 18 godina.",
+      "Netanyahu is 77 years old and was in power for more than 18 years."
+     ],
+     [
+      "Rekao je da neće otići iz politike i najavio je jaku opoziciju.",
+      "He said that he will not leave politics and announced a strong opposition."
+     ]
+    ],
+    [
+     [
+      "Agencija Reuters piše da se njegov povratak ne može isključiti.",
+      "The Reuters agency writes that his return cannot be ruled out."
+     ],
+     [
+      "Kada su ga protivnici zadnji put smijenili, vratio se nakon samo 18 mjeseci.",
+      "When his opponents last removed him, he came back after only 18 months."
+     ],
+     [
+      "Njegov desni blok osvojio je 53 mjesta na izborima, a nova vlada nema sigurnu većinu.",
+      "His right-wing bloc won 53 seats in the elections, and the new government has no secure majority."
+     ],
+     [
+      "Da bi srušili vladu, najmanje 61 zastupnik mora izabrati novu vladu ili glasati za nove izbore.",
+      "To bring down the government, at least 61 members of parliament must elect a new government or vote for new elections."
+     ]
+    ],
+    [
+     [
+      "Nova koalicija ima stranke lijevo, desno i u centru, a zavisi i od arapskih stranaka.",
+      "The new coalition has parties on the left, the right and in the centre, and it also depends on Arab parties."
+     ],
+     [
+      "Netanyahu se nada da će se ta koalicija sama raspasti.",
+      "Netanyahu hopes that this coalition will fall apart on its own."
+     ],
+     [
+      "Protiv njega traje suđenje za korupciju, a Međunarodni krivični sud izdao je nalog za njegovo hapšenje.",
+      "A corruption trial against him is ongoing, and the International Criminal Court has issued a warrant for his arrest."
+     ],
+     [
+      "U Tel Avivu su mnogi ljudi u četvrtak navečer slavili dolazak nove vlade.",
+      "In Tel Aviv many people celebrated the arrival of the new government on Thursday evening."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vlast",
+     "power, government"
+    ],
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "opozicija",
+     "opposition"
+    ],
+    [
+     "smijeniti",
+     "to remove from office"
+    ],
+    [
+     "većina",
+     "majority"
+    ],
+    [
+     "koalicija",
+     "coalition"
+    ],
+    [
+     "suđenje",
+     "trial"
+    ],
+    [
+     "nalog za hapšenje",
+     "arrest warrant"
+    ]
+   ]
+  },
+  {
+   "id": "261211201",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/splitski-vijecnik-o-cifri-merlinovog-koncerta-ona-nikada-nije-bila-300000-eura/261211201",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211201.jpg",
+   "published": "2026-12-11T16:50:00+01:00",
+   "title": [
+    "Vijećnik iz Splita: Merlinov koncert nije koštao 300.000 eura",
+    "Split councillor: Merlin's concert did not cost 300,000 euros"
+   ],
+   "body": [
+    [
+     [
+      "Gradski vijećnik iz Splita Igor Skoko reagovao je na priče o cijeni koncerta Dine Merlina.",
+      "Split city councillor Igor Skoko reacted to stories about the price of a Dino Merlin concert."
+     ],
+     [
+      "Rekao je da cijena nikada nije bila 300.000 eura.",
+      "He said that the price was never 300,000 euros."
+     ],
+     [
+      "Merlin bi trebao nastupiti na splitskoj Rivi 30. decembra.",
+      "Merlin is expected to perform on the Split waterfront on 30 December."
+     ]
+    ],
+    [
+     [
+      "Skoko kaže da je prije 3 ili 4 godine u Dubrovniku neformalno razgovarao s Merlinovim menadžerom.",
+      "Skoko says that 3 or 4 years ago in Dubrovnik he had an informal conversation with Merlin's manager."
+     ],
+     [
+      "Pitao je da li bi Merlin mogao pjevati za Novu godinu i koliko bi to koštalo.",
+      "He asked whether Merlin could sing for New Year's and how much it would cost."
+     ],
+     [
+      "Nije želio reći iznos, jer misli da to ne bi bilo profesionalno.",
+      "He did not want to say the amount, because he thinks that would not be professional."
+     ],
+     [
+      "Merlinov honorar sada je 140.000 eura, a novac daju privatne firme i sponzori Adventa.",
+      "Merlin's fee is now 140,000 euros, and the money comes from private companies and Advent sponsors."
+     ]
+    ],
+    [
+     [
+      "Gradonačelnik Splita Tomislav Šuta odlučio je 20. novembra da grad neće potpisati ugovor s Merlinom.",
+      "Split mayor Tomislav Šuta decided on 20 November that the city would not sign a contract with Merlin."
+     ],
+     [
+      "Peticiju protiv koncerta potpisalo je više od 19.000 ljudi.",
+      "More than 19,000 people signed a petition against the concert."
+     ],
+     [
+      "Nakon toga su ugostitelji i privrednici iz Splita počeli skupljati novac za koncert.",
+      "After that, restaurant owners and businesspeople from Split started collecting money for the concert."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vijećnik",
+     "councillor"
+    ],
+    [
+     "koncert",
+     "concert"
+    ],
+    [
+     "nastupiti",
+     "to perform"
+    ],
+    [
+     "iznos",
+     "amount"
+    ],
+    [
+     "honorar",
+     "fee"
+    ],
+    [
+     "ugovor",
+     "contract"
+    ],
+    [
+     "peticija",
+     "petition"
+    ]
+   ]
+  },
+  {
+   "id": "261211210",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/130-godina-od-otkrica-antickog-svetista-u-konjicu-zemaljski-muzej-bih-predstavlja-izlozbu-o-kultu-mitre/261211210",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211210.jpg",
+   "published": "2026-12-11T16:25:00+01:00",
+   "title": [
+    "Zemaljski muzej priprema izložbu o drevnom bogu Mitri",
+    "The National Museum is preparing an exhibition about the ancient god Mithras"
+   ],
+   "body": [
+    [
+     [
+      "Zemaljski muzej BiH u Sarajevu otvorit će 1. februara 2027. izložbu o kultu boga Mitre.",
+      "The National Museum of BiH in Sarajevo will open an exhibition about the cult of the god Mithras on 1 February 2027."
+     ],
+     [
+      "Tada će prvi put na jednom mjestu biti spomenici iz cijele BiH povezani s tim kultom.",
+      "Then, for the first time, monuments from all over BiH connected with this cult will be in one place."
+     ],
+     [
+      "Izložba će trajati do 1. oktobra 2027. godine.",
+      "The exhibition will last until 1 October 2027."
+     ]
+    ],
+    [
+     [
+      "Prije 130 godina, 1897. godine, u Konjicu su pronađeni ostaci antičkog svetišta posvećenog Mitri.",
+      "130 years ago, in 1897, the remains of an ancient sanctuary dedicated to Mithras were found in Konjic."
+     ],
+     [
+      "Mitra je bog iz Perzije, a njegov kult bio je vrlo popularan u Rimskom carstvu.",
+      "Mithras is a god from Persia, and his cult was very popular in the Roman Empire."
+     ],
+     [
+      "Na području današnje BiH kult je bio najjači u 3. stoljeću.",
+      "In the area of today's BiH the cult was strongest in the 3rd century."
+     ],
+     [
+      "Najvažniji dio izložbe je kameni reljef s dvije strane, pronađen u Konjicu.",
+      "The most important part of the exhibition is a two-sided stone relief found in Konjic."
+     ]
+    ],
+    [
+     [
+      "Posjetioci će vidjeti i 3D rekonstrukciju svetišta u Konjicu.",
+      "Visitors will also see a 3D reconstruction of the sanctuary in Konjic."
+     ],
+     [
+      "Posebna instalacija koristit će svjetlo, zvuk i miris da pokaže kako je svetište izgledalo.",
+      "A special installation will use light, sound and smell to show what the sanctuary looked like."
+     ],
+     [
+      "Izložbu organizuju Zemaljski muzej i Austrijski arheološki institut iz Beča.",
+      "The exhibition is organised by the National Museum and the Austrian Archaeological Institute from Vienna."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "izložba",
+     "exhibition"
+    ],
+    [
+     "kult",
+     "cult"
+    ],
+    [
+     "svetište",
+     "sanctuary"
+    ],
+    [
+     "spomenik",
+     "monument"
+    ],
+    [
+     "antički",
+     "ancient"
+    ],
+    [
+     "reljef",
+     "relief (sculpture)"
+    ],
+    [
+     "posjetilac",
+     "visitor"
+    ]
+   ]
+  },
+  {
+   "id": "261211207",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/niskokaloricno-povrce-moze-sniziti-holesterol/261211207",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211207.jpg",
+   "published": "2026-12-11T16:15:00+01:00",
+   "title": [
+    "Mahune mogu pomoći da se snizi loš holesterol",
+    "Green beans can help lower bad cholesterol"
+   ],
+   "body": [
+    [
+     [
+      "Mahune su povrće s malo kalorija koje može pomoći srcu.",
+      "Green beans are a low-calorie vegetable that can help the heart."
+     ],
+     [
+      "Prema podacima američkog ministarstva poljoprivrede, 100 grama svježih mahuna ima samo 31 kaloriju.",
+      "According to data from the US Department of Agriculture, 100 grams of fresh green beans have only 31 calories."
+     ],
+     [
+      "Imaju i 2,7 grama vlakana, a nemaju holesterola.",
+      "They also have 2.7 grams of fibre, and they have no cholesterol."
+     ]
+    ],
+    [
+     [
+      "Vlakna u probavi vežu holesterol, pa ga tijelo lakše izbaci.",
+      "During digestion fibre binds cholesterol, so the body gets rid of it more easily."
+     ],
+     [
+      "Zato hrana s mnogo vlakana može sniziti loš holesterol, koji se zove LDL.",
+      "That is why food with a lot of fibre can lower bad cholesterol, which is called LDL."
+     ],
+     [
+      "Mahune imaju malo soli i dosta kalija, a to je dobro za krvni pritisak.",
+      "Green beans have little salt and quite a lot of potassium, and that is good for blood pressure."
+     ],
+     [
+      "U njima ima i vitamina C i K, kao i folata, koji je važan u trudnoći.",
+      "They also contain vitamins C and K, as well as folate, which is important in pregnancy."
+     ]
+    ],
+    [
+     [
+      "Ipak, tekst naglašava da mahune same nisu lijek za visok holesterol.",
+      "However, the text stresses that green beans alone are not a cure for high cholesterol."
+     ],
+     [
+      "Pomažu kada su dio ishrane s mnogo povrća, voća i cjelovitih žitarica.",
+      "They help when they are part of a diet with a lot of vegetables, fruit and whole grains."
+     ],
+     [
+      "Mahune iz konzerve često imaju dodanu so, a kuhanje na pari čuva više hranljivih tvari.",
+      "Canned green beans often have added salt, and steaming keeps more nutrients."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "mahune",
+     "green beans"
+    ],
+    [
+     "povrće",
+     "vegetables"
+    ],
+    [
+     "holesterol",
+     "cholesterol"
+    ],
+    [
+     "vlakna",
+     "fibre"
+    ],
+    [
+     "sniziti",
+     "to lower"
+    ],
+    [
+     "krvni pritisak",
+     "blood pressure"
+    ],
+    [
+     "ishrana",
+     "diet, nutrition"
+    ]
+   ]
+  },
   {
    "id": "261211130",
    "source": "Klix.ba",
@@ -4742,954 +5658,6 @@
     [
      "nacrt",
      "draft"
-    ]
-   ]
-  },
-  {
-   "id": "261209253",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/georgina-rodriguez-drugi-put-upisala-autoskolu-sebi-je-kupila-automobil-od-200000-eura/261209253",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209253.jpg",
-   "published": "2026-12-09T17:47:00+01:00",
-   "title": [
-    "Georgina Rodriguez ponovo u autoškoli, kupila auto od 200.000 eura",
-    "Georgina Rodriguez back at driving school, bought a car worth 200,000 euros"
-   ],
-   "body": [
-    [
-     [
-      "Georgina Rodriguez, partnerica Cristiana Ronalda, krajem oktobra upisala je kurs vožnje u Španiji.",
-      "Georgina Rodriguez, Cristiano Ronaldo's partner, enrolled in a driving course in Spain at the end of October."
-     ],
-     [
-      "Izabrala je autoškolu San Cristóbal u gradu Cuenca, koju zovu autoškolom za poznate.",
-      "She chose the San Cristóbal driving school in the town of Cuenca, which is called the driving school for celebrities."
-     ],
-     [
-      "Svaki dan je putovala iz Madrida, umjesto da spava u hotelu.",
-      "She travelled from Madrid every day instead of sleeping in a hotel."
-     ]
-    ],
-    [
-     [
-      "Kurs traje oko dvije sedmice i košta oko 1.400 eura.",
-      "The course lasts about two weeks and costs about 1,400 euros."
-     ],
-     [
-      "Teorija traje pet do šest dana, a vožnja otprilike isto toliko, po tri do četiri sata dnevno.",
-      "Theory takes five to six days, and driving about the same, three to four hours a day."
-     ],
-     [
-      "Prema magazinu Hola, Georgina je prvi put išla u autoškolu u Madridu 2018. godine.",
-      "According to Hola magazine, Georgina first went to a driving school in Madrid in 2018."
-     ]
-    ],
-    [
-     [
-      "Nekoliko sedmica kasnije pokazala je novi Range Rover vrijedan oko 200.000 eura.",
-      "A few weeks later she showed a new Range Rover worth about 200,000 euros."
-     ],
-     [
-      "Mnogi su mislili da joj ga je poklonio Ronaldo, ali prema listu El Español, auto je kupila sama.",
-      "Many thought that Ronaldo had given it to her, but according to the newspaper El Español, she bought the car herself."
-     ],
-     [
-      "Kolekcija automobila ovog para vrijedi više od 30 miliona eura.",
-      "This couple's car collection is worth more than 30 million euros."
-     ],
-     [
-      "U njoj je i Bugatti, jedan od samo 10 takvih automobila na svijetu.",
-      "It also includes a Bugatti, one of only 10 such cars in the world."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "autoškola",
-     "driving school"
-    ],
-    [
-     "kurs",
-     "course"
-    ],
-    [
-     "vožnja",
-     "driving"
-    ],
-    [
-     "upisati",
-     "to enrol"
-    ],
-    [
-     "poklon",
-     "gift"
-    ],
-    [
-     "kolekcija",
-     "collection"
-    ],
-    [
-     "vrijedan",
-     "worth, valuable"
-    ]
-   ]
-  },
-  {
-   "id": "261209254",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/provala-u-bh-posti-u-kladnju-lopovi-odnijeli-veci-iznos-novca-iz-prostorije-s-blagajnom/261209254",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209254.jpg",
-   "published": "2026-12-09T17:43:00+01:00",
-   "title": [
-    "Lopovi provalili u poštu u Kladnju i ukrali novac",
-    "Thieves broke into the post office in Kladanj and stole money"
-   ],
-   "body": [
-    [
-     [
-      "Nepoznati lopovi provalili su u prostorije BH Pošte u Ulici Alije Izetbegovića u Kladnju.",
-      "Unknown thieves broke into the premises of BH Pošta in Alije Izetbegovića Street in Kladanj."
-     ],
-     [
-      "Iz prostorije u kojoj je blagajna odnijeli su veći iznos novca.",
-      "They took a larger amount of money from the room where the cash desk is."
-     ],
-     [
-      "Policija u Kladnju dobila je prijavu oko 5:40 ujutro, kada se uključio alarm.",
-      "The police in Kladanj received the report at about 5:40 in the morning, when the alarm went off."
-     ]
-    ],
-    [
-     [
-      "Policajci su na mjestu potvrdili da alarm radi.",
-      "At the scene, the police officers confirmed that the alarm was on."
-     ],
-     [
-      "Zajedno s jednim radnikom pošte ušli su unutra i vidjeli oštećena vrata prostorije s blagajnom.",
-      "Together with a post office worker they went inside and saw the damaged door of the room with the cash desk."
-     ],
-     [
-      "Istražitelji kriminalističke policije zatim su obavili uviđaj, odnosno pregled mjesta događaja.",
-      "Criminal police investigators then carried out an on-site inspection, that is, an examination of the scene."
-     ],
-     [
-      "Tačan iznos ukradenog novca još nije poznat.",
-      "The exact amount of stolen money is not yet known."
-     ]
-    ],
-    [
-     [
-      "Portparolka MUP-a Tuzlanskog kantona Adnana Sprečić rekla je za Klix.ba da je ukraden veći iznos novca.",
-      "The spokeswoman for the Tuzla Canton Interior Ministry, Adnana Sprečić, told Klix.ba that a larger amount of money was stolen."
-     ],
-     [
-      "O provali je obaviješten i dežurni tužilac.",
-      "The prosecutor on duty was also informed about the burglary."
-     ],
-     [
-      "Policija sada radi na tome da utvrdi štetu i pronađe lopove.",
-      "The police are now working to determine the damage and find the thieves."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "lopov",
-     "thief"
-    ],
-    [
-     "provaliti",
-     "to break in"
-    ],
-    [
-     "pošta",
-     "post office"
-    ],
-    [
-     "blagajna",
-     "cash desk"
-    ],
-    [
-     "uviđaj",
-     "on-site inspection"
-    ],
-    [
-     "šteta",
-     "damage"
-    ],
-    [
-     "tužilac",
-     "prosecutor"
-    ]
-   ]
-  },
-  {
-   "id": "261209173",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/elektroprivreda-bih-mreza-nije-projektovana-za-ovoliku-potrosnju-povecanje-cijene-mrezarine-je-jedino-rjesenje/261209173",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209173.jpg",
-   "published": "2026-12-09T16:37:00+01:00",
-   "title": [
-    "Elektroprivreda BiH: Mreža ne može izdržati ovoliku potrošnju",
-    "Elektroprivreda BiH: The grid cannot handle this much consumption"
-   ],
-   "body": [
-    [
-     [
-      "U nedjelju su dijelovi sarajevskog naselja Velešići i naselja Semizovac i Poturovići u Vogošći nekoliko sati bili bez struje.",
-      "On Sunday, parts of the Sarajevo neighbourhood of Velešići and the Semizovac and Poturovići neighbourhoods in Vogošća were without electricity for several hours."
-     ],
-     [
-      "Elektroprivreda BiH rekla je za Klix.ba da je mreža bila preopterećena zbog velike potrošnje.",
-      "Elektroprivreda BiH told Klix.ba that the grid was overloaded because of high consumption."
-     ],
-     [
-      "Zato se u trafostanicama isključila zaštita.",
-      "That is why the protection in the substations switched off."
-     ]
-    ],
-    [
-     [
-      "Kompanija kaže da ima dovoljno struje i da snabdijevanje nije u pitanju.",
-      "The company says it has enough electricity and that supply is not in question."
-     ],
-     [
-      "Ove godine dobila je manje uglja, a bilo je i malo vode za hidroelektrane.",
-      "This year it received less coal, and there was also little water for hydropower plants."
-     ],
-     [
-      "Zimi ne proizvodi dovoljno struje, pa ono što nedostaje kupuje na tržištu.",
-      "In winter it does not produce enough electricity, so it buys what is missing on the market."
-     ],
-     [
-      "Glavni razlog za veću potrošnju je to što sve više ljudi grije stanove na struju.",
-      "The main reason for higher consumption is that more and more people heat their flats with electricity."
-     ]
-    ],
-    [
-     [
-      "Elektroprivreda kaže da u nekim dijelovima mreža nije projektovana za toliku potrošnju.",
-      "Elektroprivreda says that in some areas the grid was not designed for so much consumption."
-     ],
-     [
-      "Za jaču mrežu potrebno je mnogo više ulaganja.",
-      "A stronger grid requires much more investment."
-     ],
-     [
-      "Prema kompaniji, taj novac može doći samo ako se značajno poveća cijena mrežarine, odnosno naknade za korištenje mreže.",
-      "According to the company, that money can only come if the price of the grid fee, that is, the fee for using the grid, rises significantly."
-     ],
-     [
-      "Brzina radova zavisit će i od toga koliko brzo se izdaju dozvole za gradnju.",
-      "The speed of the work will also depend on how quickly building permits are issued."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "struja",
-     "electricity"
-    ],
-    [
-     "mreža",
-     "grid, network"
-    ],
-    [
-     "potrošnja",
-     "consumption"
-    ],
-    [
-     "trafostanica",
-     "substation"
-    ],
-    [
-     "mrežarina",
-     "grid fee"
-    ],
-    [
-     "ulaganje",
-     "investment"
-    ],
-    [
-     "grijanje",
-     "heating"
-    ]
-   ]
-  },
-  {
-   "id": "261209026",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/magnezij-obecava-bolji-san-i-manje-anksioznosti-ali-dokazi-ne-prate-popularni-suplement/261209026",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209026.jpg",
-   "published": "2026-12-09T15:07:00+01:00",
-   "title": [
-    "Magnezij je popularan za san, ali dokaza je malo",
-    "Magnesium is popular for sleep, but there is little evidence"
-   ],
-   "body": [
-    [
-     [
-      "Sve više ljudi uzima magnezij jer vjeruju da pomaže kod nesanice i anksioznosti.",
-      "More and more people take magnesium because they believe it helps with insomnia and anxiety."
-     ],
-     [
-      "Stručnjaci za san ipak kažu da za to nema dovoljno dokaza.",
-      "Sleep experts, however, say that there is not enough evidence for that."
-     ],
-     [
-      "Doktor Muhammad A. Rishi sa Univerziteta Indiana kaže da je magnezij postao neka vrsta čarolije godine.",
-      "Doctor Muhammad A. Rishi from Indiana University says that magnesium has become a kind of magic of the year."
-     ]
-    ],
-    [
-     [
-      "Prema njemu, istraživanja o magneziju i snu često su kratka ili mala.",
-      "According to him, studies on magnesium and sleep are often short or small."
-     ],
-     [
-      "Pregled 15 studija iz 2026. godine nije pronašao dovoljno dokaza za redovnu upotrebu.",
-      "A review of 15 studies from 2026 did not find enough evidence for regular use."
-     ],
-     [
-      "Doktor Samuel Gurevich s klinike u Clevelandu kaže da ljudi koji se zdravo hrane dobiju dovoljno magnezija.",
-      "Doctor Samuel Gurevich from the clinic in Cleveland says that people who eat healthily get enough magnesium."
-     ],
-     [
-      "Odrasli trebaju 310 do 420 miligrama dnevno, a ima ga u zelenom povrću, orasima i sjemenkama.",
-      "Adults need 310 to 420 milligrams a day, and it is found in green vegetables, nuts and seeds."
-     ]
-    ],
-    [
-     [
-      "Previše magnezija može izazvati proljev, mučninu i grčeve u stomaku.",
-      "Too much magnesium can cause diarrhoea, nausea and stomach cramps."
-     ],
-     [
-      "Stručnjaci savjetuju da ljudi prvo idu na spavanje u isto vrijeme i navečer piju manje kafe i alkohola.",
-      "Experts advise people to first go to bed at the same time and to drink less coffee and alcohol in the evening."
-     ],
-     [
-      "Ako nesanica traje dugo, treba otići kod doktora.",
-      "If insomnia lasts a long time, you should go to a doctor."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "magnezij",
-     "magnesium"
-    ],
-    [
-     "san",
-     "sleep"
-    ],
-    [
-     "nesanica",
-     "insomnia"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "stručnjak",
-     "expert"
-    ],
-    [
-     "istraživanje",
-     "study, research"
-    ],
-    [
-     "povrće",
-     "vegetables"
-    ]
-   ]
-  },
-  {
-   "id": "261209201",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/nasa-ugasila-mars-odyssey-najdugovjecniju-letjelicu-u-orbiti-crvene-planete/261209201",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209201.jpg",
-   "published": "2026-12-09T14:53:00+01:00",
-   "title": [
-    "NASA ugasila letjelicu Mars Odyssey nakon 25 godina",
-    "NASA shuts down the Mars Odyssey spacecraft after 25 years"
-   ],
-   "body": [
-    [
-     [
-      "Američka svemirska agencija NASA završila je misiju letjelice Mars Odyssey.",
-      "The American space agency NASA has ended the mission of the Mars Odyssey spacecraft."
-     ],
-     [
-      "Letjelica je više od 25 godina kružila oko Marsa, duže od bilo koje druge.",
-      "The spacecraft circled Mars for more than 25 years, longer than any other."
-     ],
-     [
-      "Inženjeri su joj 7. decembra poslali posljednju komandu, a NASA je to objavila sljedeći dan.",
-      "Engineers sent it the last command on 7 December, and NASA announced it the next day."
-     ]
-    ],
-    [
-     [
-      "Odyssey je imala 4 točka koja okreću letjelicu, a za upravljanje su potrebna najmanje 3.",
-      "Odyssey had 4 wheels that turn the spacecraft, and at least 3 are needed for steering."
-     ],
-     [
-      "Jedan se pokvario 2013. godine, a drugi je počeo praviti probleme početkom novembra.",
-      "One broke down in 2013, and a second started causing problems at the beginning of November."
-     ],
-     [
-      "Tim je zatim pokušao upravljati pomoću motora, ali gorivo je bilo pri kraju.",
-      "The team then tried to steer with engines, but the fuel was running out."
-     ],
-     [
-      "Letjelica nema mjerač goriva, pa se količina mogla samo procijeniti.",
-      "The spacecraft has no fuel gauge, so the amount could only be estimated."
-     ]
-    ],
-    [
-     [
-      "Odyssey je u orbitu oko Marsa ušla 24. oktobra 2001. godine.",
-      "Odyssey entered orbit around Mars on 24 October 2001."
-     ],
-     [
-      "Napravila je prvu kartu minerala na Marsu i pronašla velike količine zaleđene vode.",
-      "It made the first map of minerals on Mars and found large amounts of frozen water."
-     ],
-     [
-      "Godinama je slala podatke s rovera na Zemlju i pomagala u izboru mjesta za slijetanje.",
-      "For years it sent data from the rovers to Earth and helped choose landing sites."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "letjelica",
-     "spacecraft"
-    ],
-    [
-     "misija",
-     "mission"
-    ],
-    [
-     "gorivo",
-     "fuel"
-    ],
-    [
-     "orbita",
-     "orbit"
-    ],
-    [
-     "upravljati",
-     "to steer, to control"
-    ],
-    [
-     "podaci",
-     "data"
-    ],
-    [
-     "slijetanje",
-     "landing"
-    ]
-   ]
-  },
-  {
-   "id": "261209164",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/madarska-istrazuje-exim-banku-sporan-kredit-sjevernoj-makedoniji-od-milijardu-eura-a-ista-banka-kreditirala-i-rs/261209164",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209164.jpg",
-   "published": "2026-12-09T13:30:00+01:00",
-   "title": [
-    "Mađarska istražuje poslove banke koja je kreditirala i RS",
-    "Hungary investigates deals of a bank that also lent money to RS"
-   ],
-   "body": [
-    [
-     [
-      "Mađarska je podnijela krivične prijave zbog 6 poslova državne banke EXIM.",
-      "Hungary has filed criminal complaints over 6 deals of the state-owned EXIM bank."
-     ],
-     [
-      "Ti poslovi zajedno vrijede oko 3,6 milijardi eura, a u 4 slučaja već je počela istraga.",
-      "Together these deals are worth about 3.6 billion euros, and an investigation has already started in 4 cases."
-     ],
-     [
-      "Najveći pojedinačni posao je kredit od oko milijardu eura Sjevernoj Makedoniji.",
-      "The largest single deal is a loan of about a billion euros to North Macedonia."
-     ]
-    ],
-    [
-     [
-      "Na listi je i posao s vagonima u Egiptu, vrijedan oko 1,8 milijardi eura.",
-      "The list also includes a deal for railway wagons in Egypt, worth about 1.8 billion euros."
-     ],
-     [
-      "Prve 4 prijave podnesene su 23. jula, a još 2 u oktobru.",
-      "The first 4 complaints were filed on 23 July, and 2 more in October."
-     ],
-     [
-      "Od iste banke Republika Srpska je 2022. i 2023. godine dobila kredite od oko 140 miliona eura.",
-      "Republika Srpska received loans of about 140 million euros from the same bank in 2022 and 2023."
-     ],
-     [
-      "Tim novcem je finansirala budžetski deficit i vraćala stare dugove.",
-      "It used that money to finance its budget deficit and repay old debts."
-     ],
-     [
-      "Krajem 2024. godine dug prema toj banci bio je 6 posto vanjskog duga RS-a.",
-      "At the end of 2024, the debt to that bank made up 6 percent of RS's foreign debt."
-     ]
-    ],
-    [
-     [
-      "Krediti za RS nisu dio prijava i nema javnih podataka da se istražuju.",
-      "The loans to RS are not part of the complaints, and there is no public data that they are being investigated."
-     ],
-     [
-      "Novi direktor banke Zalán Kiss rekao je da je banka morala izdvojiti oko 39 miliona eura za moguće gubitke.",
-      "The bank's new director, Zalán Kiss, said that the bank had to set aside about 39 million euros for possible losses."
-     ],
-     [
-      "Važno je znati da prijave i istrage ne znače da je neko kriv.",
-      "It is important to know that complaints and investigations do not mean that anyone is guilty."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "banka",
-     "bank"
-    ],
-    [
-     "kredit",
-     "loan"
-    ],
-    [
-     "prijava",
-     "report, complaint"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "posao",
-     "deal, job"
-    ],
-    [
-     "dug",
-     "debt"
-    ],
-    [
-     "milijarda",
-     "billion"
-    ],
-    [
-     "gubitak",
-     "loss"
-    ]
-   ]
-  },
-  {
-   "id": "261209162",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/odbijene-zalbe-naseru-oricu-i-ostalima-ostaju-u-pritvoru-u-kpz-banja-luka/261209162",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209162.jpg",
-   "published": "2026-12-09T13:15:00+01:00",
-   "title": [
-    "Naser Orić i ostali osumnjičeni ostaju u pritvoru",
-    "Naser Orić and the other suspects remain in custody"
-   ],
-   "body": [
-    [
-     [
-      "Okružni sud u Banjoj Luci odbio je žalbe odbrane Nasera Orića i drugih osumnjičenih u akciji „Emisar“.",
-      "The District Court in Banja Luka rejected the defence appeals of Naser Orić and other suspects in Operation \"Emisar\"."
-     ],
-     [
-      "Zbog toga svi ostaju u pritvoru u KPZ Banja Luka najmanje do 24. decembra.",
-      "Because of that, all of them remain in custody in the Banja Luka prison at least until 24 December."
-     ],
-     [
-      "O odluci suda izvijestila je televizija ATV.",
-      "Television station ATV reported on the court's decision."
-     ]
-    ],
-    [
-     [
-      "Odbijene su i žalbe bivše zastupnice Nikoline Šljivić, advokata Siniše Derganca te oca i sina Mesuda i Mustafe Mustafića.",
-      "The appeals of former MP Nikolina Šljivić, lawyer Siniša Derganac, and father and son Mesud and Mustafa Mustafić were also rejected."
-     ],
-     [
-      "Tužilaštvo Republike Srpske tvrdi da su oni bili kriminalna grupa sa podijeljenim ulogama.",
-      "The Republika Srpska prosecutor's office claims that they were a criminal group with divided roles."
-     ],
-     [
-      "Prema tužilaštvu, Orić je organizovao grupu nakon pokušaja ubistva Koste Pandurevića.",
-      "According to the prosecution, Orić organised the group after the attempted murder of Kosta Pandurević."
-     ],
-     [
-      "Grupa je navodno pomagala osumnjičenima da pobjegnu i pokušala je spriječiti prikupljanje dokaza.",
-      "The group allegedly helped the suspects escape and tried to prevent the gathering of evidence."
-     ],
-     [
-      "Tužilaštvo kaže i da su htjeli natjerati žrtvu da da lažan iskaz.",
-      "The prosecution also says that they wanted to make the victim give a false statement."
-     ]
-    ],
-    [
-     [
-      "Za pokušaj ubistva sumnjiči se Đorđe Ždrale, koji je još u bijegu.",
-      "Đorđe Ždrale, who is still on the run, is suspected of the attempted murder."
-     ],
-     [
-      "Na sudu je istog dana održano otvaranje dokaza.",
-      "A hearing to open the evidence was held at the court the same day."
-     ],
-     [
-      "Advokati su mogli vidjeti predmete koji su oduzeti tokom pretresa.",
-      "The lawyers were able to see the items that were seized during searches."
-     ],
-     [
-      "Ipak, kako navodi ATV, još nisu dobili detalje o dokazima iz istrage.",
-      "However, as ATV reports, they have not yet received details about the evidence from the investigation."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "žalba",
-     "appeal"
-    ],
-    [
-     "pritvor",
-     "custody, detention"
-    ],
-    [
-     "sud",
-     "court"
-    ],
-    [
-     "osumnjičeni",
-     "suspect"
-    ],
-    [
-     "tužilaštvo",
-     "prosecutor's office"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "ubistvo",
-     "murder"
-    ],
-    [
-     "bijeg",
-     "escape, flight"
-    ]
-   ]
-  },
-  {
-   "id": "261209135",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/kina-pokazala-vojnika-21-stoljeca-robota-koji-puze-salutira-i-vrsi-sve-vojnicke-duznosti/261209135",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209135.jpg",
-   "published": "2026-12-09T12:50:00+01:00",
-   "title": [
-    "Kina na sajmu u Zhuhaiju pokazala vojnog robota",
-    "China showed a military robot at the fair in Zhuhai"
-   ],
-   "body": [
-    [
-     [
-      "Kineska državna firma Norinco pokazala je na sajmu Airshow China u Zhuhaiju humanoidnog vojnog robota.",
-      "The Chinese state company Norinco showed a humanoid military robot at the Airshow China fair in Zhuhai."
-     ],
-     [
-      "Humanoidni robot izgleda i kreće se slično kao čovjek.",
-      "A humanoid robot looks and moves similarly to a human."
-     ],
-     [
-      "Ovaj robot nosi kacigu i zaštitnu opremu, a posjetioce je oduševio jer puže po zemlji i salutira.",
-      "This robot wears a helmet and protective gear, and it impressed visitors because it crawls on the ground and salutes."
-     ]
-    ],
-    [
-     [
-      "Prema državnoj televiziji CCTV, robot može raditi zajedno s robotima na četiri noge i razmjenjivati informacije s njima.",
-      "According to state television CCTV, the robot can work together with four-legged robots and exchange information with them."
-     ],
-     [
-      "Jedan takav robot imao je pušku na leđima, a ona se okretala prema posjetiocima.",
-      "One such robot had a rifle on its back, and it turned towards the visitors."
-     ],
-     [
-      "Na sajmu su pokazani i mali naoružani dronovi, neki široki samo 20 centimetara.",
-      "Small armed drones were also shown at the fair, some only 20 centimetres wide."
-     ],
-     [
-      "Za brze dronove CS-200 i CS-500 planirana je proizvodnja od 10.000 komada godišnje.",
-      "Production of 10,000 units a year is planned for the fast CS-200 and CS-500 drones."
-     ]
-    ],
-    [
-     [
-      "Posjetilac Lin Zezhao rekao je da bi takva oprema mogla smanjiti ljudske gubitke u ratu.",
-      "Visitor Lin Zezhao said that such equipment could reduce human losses in war."
-     ],
-     [
-      "Neki sistemi su još samo prototipovi, odnosno prvi modeli.",
-      "Some systems are still only prototypes, that is, first models."
-     ],
-     [
-      "Ipak, jedan direktor iz strane vojne industrije rekao je za Reuters da rivali moraju pretpostaviti da je kineska tehnologija stvarna i opasna.",
-      "Still, a director from a foreign defence company told Reuters that rivals must assume that Chinese technology is real and dangerous."
-     ],
-     [
-      "Sajam se održava svake dvije godine i traje do 13. decembra.",
-      "The fair is held every two years and lasts until 13 December."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "robot",
-     "robot"
-    ],
-    [
-     "sajam",
-     "fair, trade show"
-    ],
-    [
-     "vojni",
-     "military"
-    ],
-    [
-     "posjetilac",
-     "visitor"
-    ],
-    [
-     "puška",
-     "rifle"
-    ],
-    [
-     "dron",
-     "drone"
-    ],
-    [
-     "proizvodnja",
-     "production"
-    ],
-    [
-     "oprema",
-     "equipment"
-    ]
-   ]
-  },
-  {
-   "id": "261209149",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/dodik-cestitao-siegmundu-iz-afd-a-razumijemo-se-bez-prevoda/261209149",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209149.jpg",
-   "published": "2026-12-09T12:45:00+01:00",
-   "title": [
-    "Dodik čestitao novom premijeru iz AfD-a u Njemačkoj",
-    "Dodik congratulated the new AfD premier in Germany"
-   ],
-   "body": [
-    [
-     [
-      "Predsjednik SNSD-a Milorad Dodik čestitao je Ulrichu Siegmundu iz njemačke stranke AfD.",
-      "SNSD president Milorad Dodik congratulated Ulrich Siegmund of the German party AfD."
-     ],
-     [
-      "Siegmund je u utorak izabran za premijera njemačke pokrajine Saska-Anhalt.",
-      "On Tuesday, Siegmund was elected premier of the German state of Saxony-Anhalt."
-     ],
-     [
-      "Dodik je čestitku objavio na mreži X.",
-      "Dodik published his congratulations on the X network."
-     ]
-    ],
-    [
-     [
-      "Siegmund je u drugom krugu glasanja u parlamentu u Magdeburgu dobio 44 od 83 glasa.",
-      "In the second round of voting in the parliament in Magdeburg, Siegmund won 44 of 83 votes."
-     ],
-     [
-      "U prvom krugu imao je 41 glas, samo jedan manje od potrebne većine.",
-      "In the first round he had 41 votes, just one short of the necessary majority."
-     ],
-     [
-      "Ovo je prvi put da član AfD-a postaje premijer jedne njemačke pokrajine.",
-      "This is the first time that a member of AfD has become premier of a German state."
-     ],
-     [
-      "AfD je krajnje desna stranka.",
-      "AfD is a far-right party."
-     ]
-    ],
-    [
-     [
-      "Dodik je napisao da SNSD i AfD imaju dobre odnose i zajedničke vrijednosti, kao što su porodica, tradicija i vjera.",
-      "Dodik wrote that SNSD and AfD have good relations and shared values, such as family, tradition and faith."
-     ],
-     [
-      "Rekao je i da se dvije stranke razumiju bez prevoda.",
-      "He also said that the two parties understand each other without translation."
-     ],
-     [
-      "Prema Dodiku, građani Njemačke sve više vide štetu od politike koja je donijela skuplju energiju.",
-      "According to Dodik, German citizens increasingly see the harm of the policy that brought more expensive energy."
-     ],
-     [
-      "Njemački kancelar Friedrich Merz rezultat je nazvao dubokom cezurom, odnosno velikim prekidom, ali je Siegmundu ipak poslao čestitku.",
-      "German Chancellor Friedrich Merz called the result a deep caesura, that is, a big break, but he still sent Siegmund his congratulations."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "čestitati",
-     "to congratulate"
-    ],
-    [
-     "stranka",
-     "political party"
-    ],
-    [
-     "premijer",
-     "premier, prime minister"
-    ],
-    [
-     "pokrajina",
-     "state, province"
-    ],
-    [
-     "glas",
-     "vote, voice"
-    ],
-    [
-     "većina",
-     "majority"
-    ],
-    [
-     "vrijednost",
-     "value"
-    ],
-    [
-     "prevod",
-     "translation"
-    ]
-   ]
-  },
-  {
-   "id": "261209129",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/samo-se-ti-raskomoti-djevojcica-ukrala-show-melaniji-trump-usred-citanja-price-tokom-posjete-bolnici/261209129",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209129.jpg",
-   "published": "2026-12-09T12:35:00+01:00",
-   "title": [
-    "Djevojčica oduševila Melaniju Trump tokom čitanja priče u bolnici",
-    "A little girl charmed Melania Trump during a story reading at a hospital"
-   ],
-   "body": [
-    [
-     [
-      "Melania Trump, supruga američkog predsjednika, posjetila je u utorak dječiju bolnicu Children's National u Washingtonu.",
-      "Melania Trump, the wife of the US president, visited the Children's National children's hospital in Washington on Tuesday."
-     ],
-     [
-      "Tamo je malim pacijentima čitala božićnu priču „Santa Mouse“ autora Michaela Browna.",
-      "There she read the Christmas story \"Santa Mouse\" by Michael Brown to young patients."
-     ],
-     [
-      "Prije toga je obišla djecu koja se liječe na odjelu intenzivne njege za srce.",
-      "Before that, she visited children who are being treated in the cardiac intensive care unit."
-     ]
-    ],
-    [
-     [
-      "Nakon nekoliko minuta čitanja, jedna djevojčica u ružičastoj odjeći prišla joj je i sjela do njenih nogu.",
-      "After a few minutes of reading, a girl in pink clothes came up to her and sat down by her feet."
-     ],
-     [
-      "Melania je nastavila čitati i rekla joj je da se samo raskomoti.",
-      "Melania kept reading and told her to just make herself comfortable."
-     ],
-     [
-      "Kasnije je pohvalila njene male cipele i rekla da se lijepo sjaje.",
-      "Later she praised her little shoes and said that they shone nicely."
-     ],
-     [
-      "Kada je završila priču, poklonila je knjigu djevojčici, koja je otišla s njom.",
-      "When she finished the story, she gave the book to the girl, who left with it."
-     ]
-    ],
-    [
-     [
-      "Snimak tog trenutka objavila je agencija Reuters.",
-      "The video of that moment was published by the Reuters agency."
-     ],
-     [
-      "Melania se zatim obratila djeci i njihovim porodicama u holu bolnice.",
-      "Melania then addressed the children and their families in the hospital lobby."
-     ],
-     [
-      "Rekla je da su svi oni inspiracija i da ova godina nije bila laka.",
-      "She said that they are all an inspiration and that this year had not been easy."
-     ],
-     [
-      "Posjete prvih dama ovoj bolnici tokom praznika duga su američka tradicija.",
-      "Visits by first ladies to this hospital during the holidays are a long American tradition."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "bolnica",
-     "hospital"
-    ],
-    [
-     "pacijent",
-     "patient"
-    ],
-    [
-     "priča",
-     "story"
-    ],
-    [
-     "djevojčica",
-     "little girl"
-    ],
-    [
-     "knjiga",
-     "book"
-    ],
-    [
-     "cipela",
-     "shoe"
-    ],
-    [
-     "pokloniti",
-     "to give (as a gift)"
-    ],
-    [
-     "tradicija",
-     "tradition"
     ]
    ]
   }
