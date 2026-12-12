@@ -1,18 +1,864 @@
 {
- "updated": "2026-12-12T13:45:00+01:00",
+ "updated": "2026-12-12T18:50:00+01:00",
  "front": [
-  "261212105",
-  "261212090",
-  "261212091",
-  "261212052",
-  "261212066",
-  "261212095",
+  "261212174",
+  "261212169",
+  "261212149",
+  "261212171",
+  "261212163",
+  "261212160",
   "261211227",
-  "261212088",
-  "261212012",
-  "261212069"
+  "261212165",
+  "261212138",
+  "261212151"
  ],
  "articles": [
+  {
+   "id": "261212174",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/vanredno-obracanje-cupica-sazvao-savjet-za-nacionalnu-sigurnost-i-porucio-da-gradani-zasluzuju-istinu/261212174",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212174.jpg",
+   "published": "2026-12-12T18:24:00+01:00",
+   "title": [
+    "Čupić sazvao Savjet za nacionalnu sigurnost nakon tragedije",
+    "Čupić calls the National Security Council after the tragedy"
+   ],
+   "body": [
+    [
+     [
+      "Vršilac dužnosti predsjednika Srbije Aleksandar Čupić u subotu navečer se vanredno obratio građanima.",
+      "Acting President of Serbia Aleksandar Čupić gave an extraordinary address to citizens on Saturday evening."
+     ],
+     [
+      "Govorio je iz zgrade Narodne skupštine u Beogradu, nakon eksplozija u fabrici kod Obrenovca.",
+      "He spoke from the National Assembly building in Belgrade, after the explosions at the factory near Obrenovac."
+     ],
+     [
+      "Za nedjelju je sazvao hitnu sjednicu Savjeta za nacionalnu sigurnost.",
+      "He called an urgent session of the National Security Council for Sunday."
+     ]
+    ],
+    [
+     [
+      "U eksplozijama u fabrici „Prva iskra“ u Bariču poginulo je 11 ljudi.",
+      "Eleven people were killed in the explosions at the \"Prva iskra\" factory in Barič."
+     ],
+     [
+      "Do 15 sati pomoć u bolnicama tražilo je 1.772 ljudi, a u Beogradu je u bolnici 41 dijete.",
+      "By 3 p.m., 1,772 people had sought help in hospitals, and 41 children are in hospital in Belgrade."
+     ],
+     [
+      "Dvoje teško povrijeđenih prebačeno je na liječenje u Beč.",
+      "Two seriously injured people were taken to Vienna for treatment."
+     ],
+     [
+      "U Srbiji je proglašena žalost od 13. do 15. decembra.",
+      "Mourning has been declared in Serbia from 13 to 15 December."
+     ]
+    ],
+    [
+     [
+      "Čupić je rekao da građani zaslužuju istinu i potpune informacije o sigurnosti.",
+      "Čupić said that citizens deserve the truth and complete information about safety."
+     ],
+     [
+      "Zamolio je ljude da ne šire neprovjerene vijesti i da se ne vraćaju u Barič, jer to još nije sigurno.",
+      "He asked people not to spread unverified news and not to return to Barič, because it is not yet safe."
+     ],
+     [
+      "O uzroku eksplozija nije govorio, a ministar odbrane ne isključuje sabotažu.",
+      "He did not talk about the cause of the explosions, and the defence minister does not rule out sabotage."
+     ],
+     [
+      "Provjerene informacije građani bi trebali dobiti nakon sjednice u nedjelju.",
+      "Citizens should receive verified information after the session on Sunday."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "savjet",
+     "council"
+    ],
+    [
+     "sigurnost",
+     "security, safety"
+    ],
+    [
+     "sjednica",
+     "session"
+    ],
+    [
+     "istina",
+     "truth"
+    ],
+    [
+     "žalost",
+     "mourning"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ]
+   ]
+  },
+  {
+   "id": "261212171",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/vlada-republike-srpske-proglasila-dva-dana-zalosti-zbog-tragedije-kod-obrenovca/261212171",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212171.jpg",
+   "published": "2026-12-12T18:19:00+01:00",
+   "title": [
+    "Republika Srpska proglasila dva dana žalosti zbog Obrenovca",
+    "Republika Srpska declares two days of mourning over Obrenovac"
+   ],
+   "body": [
+    [
+     [
+      "Vlada Republike Srpske proglasila je dva dana žalosti zbog tragedije kod Obrenovca u Srbiji.",
+      "The Government of Republika Srpska has declared two days of mourning over the tragedy near Obrenovac in Serbia."
+     ],
+     [
+      "Žalost će trajati u nedjelju, 13. decembra, i u ponedjeljak, 14. decembra.",
+      "The mourning will last on Sunday, 13 December, and on Monday, 14 December."
+     ],
+     [
+      "Odluka je donesena na telefonskoj sjednici vlade.",
+      "The decision was made at a government session held by telephone."
+     ]
+    ],
+    [
+     [
+      "U eksplozijama u fabrici „Prva iskra“ u Bariču poginulo je 11 ljudi.",
+      "Eleven people were killed in the explosions at the \"Prva iskra\" factory in Barič."
+     ],
+     [
+      "Do 15 sati 1.772 ljudi tražilo je pomoć u bolnicama u Srbiji.",
+      "By 3 p.m., 1,772 people had sought help in hospitals in Serbia."
+     ],
+     [
+      "Tokom žalosti zastave će biti spuštene na pola koplja, a bit će i minuta šutnje.",
+      "During the mourning, flags will be lowered to half-mast, and there will also be a minute of silence."
+     ],
+     [
+      "Kulturni, školski i sportski događaji moraju se prilagoditi.",
+      "Cultural, school and sports events must be adjusted."
+     ],
+     [
+      "Firme koje ne poštuju zakon mogu platiti kaznu od 800 do 3.000 KM.",
+      "Companies that do not respect the law can pay a fine of 800 to 3,000 KM."
+     ]
+    ],
+    [
+     [
+      "Vlada je saopćila da tako pokazuje solidarnost sa Srbijom i porodicama žrtava.",
+      "The government said that in this way it shows solidarity with Serbia and the families of the victims."
+     ],
+     [
+      "Srbija je proglasila tri dana žalosti, a Crna Gora dva dana.",
+      "Serbia declared three days of mourning, and Montenegro two days."
+     ],
+     [
+      "Uzrok eksplozija još nije poznat.",
+      "The cause of the explosions is not yet known."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "žalost",
+     "mourning"
+    ],
+    [
+     "proglasiti",
+     "to declare"
+    ],
+    [
+     "zastava",
+     "flag"
+    ],
+    [
+     "šutnja",
+     "silence"
+    ],
+    [
+     "kazna",
+     "fine, punishment"
+    ],
+    [
+     "žrtva",
+     "victim"
+    ],
+    [
+     "prilagoditi",
+     "to adjust"
+    ]
+   ]
+  },
+  {
+   "id": "261212169",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/vanredne-mjere-u-srbiji-fabrika-oruzja-krusik-obustavila-rad-nakon-tragedije-u-baricu/261212169",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212169.jpg",
+   "published": "2026-12-12T18:05:00+01:00",
+   "title": [
+    "Fabrika oružja Krušik privremeno zaustavila rad",
+    "Krušik arms factory temporarily halts work"
+   ],
+   "body": [
+    [
+     [
+      "Državna fabrika oružja i municije Krušik iz Valjeva privremeno je prekinula rad.",
+      "The state arms and ammunition factory Krušik from Valjevo has temporarily stopped work."
+     ],
+     [
+      "Odluka je donesena nakon eksplozija u fabrici „Prva iskra“ u Bariču kod Obrenovca.",
+      "The decision was made after the explosions at the \"Prva iskra\" factory in Barič near Obrenovac."
+     ],
+     [
+      "Radnici su na plaćenom odsustvu do 18. decembra.",
+      "The workers are on paid leave until 18 December."
+     ]
+    ],
+    [
+     [
+      "U fabrici ostaju samo oni koji popisuju skladišta i rade na sigurnosti.",
+      "Only those who are taking stock of the warehouses and working on security remain at the factory."
+     ],
+     [
+      "Uprava može odsustvo skratiti ili produžiti.",
+      "The management can shorten or extend the leave."
+     ],
+     [
+      "U Bariču je u subotu oko 03:15 počeo niz eksplozija, a poginulo je 11 ljudi, među njima i jedan vatrogasac.",
+      "A series of explosions began in Barič on Saturday at about 03:15, and 11 people were killed, among them one firefighter."
+     ],
+     [
+      "Prema podacima, 1.772 ljudi tražilo je ljekarsku pomoć.",
+      "According to the data, 1,772 people sought medical help."
+     ]
+    ],
+    [
+     [
+      "Uzrok još nije poznat, a slučaj je preuzelo tužilaštvo za organizovani kriminal.",
+      "The cause is not yet known, and the prosecutor's office for organized crime has taken over the case."
+     ],
+     [
+      "Stručnjaci za zračenje kažu da nema opasnosti od radijacije.",
+      "Radiation experts say there is no danger of radiation."
+     ],
+     [
+      "Krušik postoji od 1939. godine i proizvodi granate, mine i rakete.",
+      "Krušik has existed since 1939 and produces shells, mines and rockets."
+     ],
+     [
+      "I u ovoj fabrici bilo je nesreća u kojima su radnici poginuli, 2014. i 2020. godine.",
+      "This factory has also had accidents in which workers were killed, in 2014 and 2020."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "oružje",
+     "weapons, arms"
+    ],
+    [
+     "municija",
+     "ammunition"
+    ],
+    [
+     "odsustvo",
+     "leave, absence"
+    ],
+    [
+     "skladište",
+     "warehouse"
+    ],
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "zračenje",
+     "radiation"
+    ],
+    [
+     "nesreća",
+     "accident"
+    ]
+   ]
+  },
+  {
+   "id": "261212160",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/procurili-licni-podaci-pola-miliona-putnika-ryanaira/261212160",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212160.jpg",
+   "published": "2026-12-12T18:02:00+01:00",
+   "title": [
+    "Procurili podaci oko pola miliona putnika Ryanaira",
+    "Data of about half a million Ryanair passengers leaked"
+   ],
+   "body": [
+    [
+     [
+      "Avioprijevoznik Ryanair saopćio je da su procurili lični podaci oko pola miliona putnika.",
+      "The airline Ryanair announced that the personal data of about half a million passengers have leaked."
+     ],
+     [
+      "Problem se desio u sistemu firme Apexx, koja za Ryanair obrađuje plaćanja.",
+      "The problem happened in the system of the company Apexx, which processes payments for Ryanair."
+     ],
+     [
+      "Kompanija kaže da njeni vlastiti sistemi nisu napadnuti.",
+      "The company says that its own systems were not attacked."
+     ]
+    ],
+    [
+     [
+      "Procurila su imena putnika, njihovi kontakti i brojevi rezervacija.",
+      "Passengers' names, their contact details and booking numbers leaked."
+     ],
+     [
+      "Prema Ryanairu, podaci o plaćanju i karticama nisu ugroženi.",
+      "According to Ryanair, payment and card data have not been compromised."
+     ],
+     [
+      "Kompanija sada obavještava putnike kojih se ovo tiče.",
+      "The company is now notifying the passengers who are affected."
+     ],
+     [
+      "Uvela je i mjere da niko ne može mijenjati njihove rezervacije bez dozvole.",
+      "It has also introduced measures so that nobody can change their bookings without permission."
+     ]
+    ],
+    [
+     [
+      "Ryanair je obavijestio i agencije koje štite lične podatke.",
+      "Ryanair has also informed the agencies that protect personal data."
+     ],
+     [
+      "Iz kompanije su rekli da blisko sarađuju s Apexxom kako bi saznali koliko je incident velik.",
+      "The company said that it is working closely with Apexx to find out how big the incident is."
+     ],
+     [
+      "Prema pisanju Guardiana, Apexx neće obrađivati plaćanja za Ryanair dok se problem ne riješi.",
+      "According to the Guardian, Apexx will not process payments for Ryanair until the problem is solved."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "podaci",
+     "data"
+    ],
+    [
+     "procuriti",
+     "to leak"
+    ],
+    [
+     "putnik",
+     "passenger"
+    ],
+    [
+     "plaćanje",
+     "payment"
+    ],
+    [
+     "rezervacija",
+     "booking"
+    ],
+    [
+     "dozvola",
+     "permission"
+    ],
+    [
+     "sarađivati",
+     "to cooperate"
+    ]
+   ]
+  },
+  {
+   "id": "261212165",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/netflixov-hit-ima-i-regionalni-potpis-hrvatica-maja-vrvilo-rezirala-dvije-epizode-serije-trinity/261212165",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212165.jpg",
+   "published": "2026-12-12T17:59:00+01:00",
+   "title": [
+    "Hrvatica Maja Vrvilo režirala dvije epizode Netflixovog hita",
+    "Croatian Maja Vrvilo directed two episodes of a Netflix hit"
+   ],
+   "body": [
+    [
+     [
+      "Rediteljica Maja Vrvilo, koja je rođena i odrasla u Hrvatskoj, režirala je dvije epizode serije „Trinity“.",
+      "Director Maja Vrvilo, who was born and raised in Croatia, directed two episodes of the series \"Trinity\"."
+     ],
+     [
+      "Ovaj triler bio je prošle sedmice najgledanija serija na engleskom jeziku na Netflixu.",
+      "This thriller was the most-watched English-language series on Netflix last week."
+     ],
+     [
+      "Vrvilo je režirala četvrtu i petu epizodu.",
+      "Vrvilo directed the fourth and fifth episodes."
+     ]
+    ],
+    [
+     [
+      "Seriju je napravio Jed Mercurio, autor poznate serije „Bodyguard“.",
+      "The series was created by Jed Mercurio, the author of the well-known series \"Bodyguard\"."
+     ],
+     [
+      "Glavne uloge igraju Gugu Mbatha-Raw i Richard Madden.",
+      "The main roles are played by Gugu Mbatha-Raw and Richard Madden."
+     ],
+     [
+      "Priča prati oficirku mornarice koja otkriva tajni program i zavjeru.",
+      "The story follows a navy officer who discovers a secret programme and a conspiracy."
+     ],
+     [
+      "Od 30. novembra do 6. decembra serija je imala 13,5 miliona pregleda.",
+      "From 30 November to 6 December the series had 13.5 million views."
+     ],
+     [
+      "Bila je među 10 najgledanijih u 90 zemalja, iako su je kritičari loše ocijenili.",
+      "It was among the 10 most watched in 90 countries, although critics rated it poorly."
+     ]
+    ],
+    [
+     [
+      "Vrvilo je 1992. godine završila filmsku montažu u Zagrebu.",
+      "In 1992 Vrvilo graduated in film editing in Zagreb."
+     ],
+     [
+      "Dugo je radila kao montažerka na američkim serijama, a režira od 2015. godine.",
+      "She worked for a long time as an editor on American series, and she has been directing since 2015."
+     ],
+     [
+      "Režirala je i epizode serija „Star Trek: Discovery“, „Picard“ i „Prison Break“.",
+      "She has also directed episodes of the series \"Star Trek: Discovery\", \"Picard\" and \"Prison Break\"."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "rediteljica",
+     "director (female)"
+    ],
+    [
+     "režirati",
+     "to direct"
+    ],
+    [
+     "epizoda",
+     "episode"
+    ],
+    [
+     "najgledaniji",
+     "most watched"
+    ],
+    [
+     "uloga",
+     "role"
+    ],
+    [
+     "zavjera",
+     "conspiracy"
+    ],
+    [
+     "montaža",
+     "film editing"
+    ]
+   ]
+  },
+  {
+   "id": "261212163",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/odlicni-muharemovic-i-leeds-uzeli-bod-na-anfieldu-dedic-propustio-potop-ipswicha/261212163",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212163.jpg",
+   "published": "2026-12-12T17:54:00+01:00",
+   "title": [
+    "Muharemović odličan, Leeds uzeo bod protiv Liverpoola",
+    "Muharemović excellent as Leeds take a point against Liverpool"
+   ],
+   "body": [
+    [
+     [
+      "Leeds je u subotu igrao 0:0 protiv Liverpoola na Anfieldu u Premier ligi.",
+      "Leeds drew 0-0 against Liverpool at Anfield in the Premier League on Saturday."
+     ],
+     [
+      "Bosanskohercegovački reprezentativac Tarik Muharemović bio je jedan od najboljih igrača Leedsa.",
+      "Bosnia and Herzegovina international Tarik Muharemović was one of Leeds' best players."
+     ],
+     [
+      "U 45. minuti spasio je loptu na gol-liniji, a glavom je skoro i zabio gol.",
+      "In the 45th minute he saved the ball on the goal line, and he almost scored a goal with a header."
+     ]
+    ],
+    [
+     [
+      "Liverpool je imao više šansi, ali golman Leedsa Trafford dobro je branio.",
+      "Liverpool had more chances, but Leeds goalkeeper Trafford defended well."
+     ],
+     [
+      "Isak i Gakpo promašili su u drugom poluvremenu.",
+      "Isak and Gakpo missed in the second half."
+     ],
+     [
+      "Newcastle je na gostovanju pobijedio Ipswich 3:0, a sva tri gola pala su u prvih 10 minuta.",
+      "Newcastle beat Ipswich 3-0 away, and all three goals came in the first 10 minutes."
+     ],
+     [
+      "Fernandez Pardo zabio je dva gola, a O'Shea je zabio autogol.",
+      "Fernandez Pardo scored two goals, and O'Shea scored an own goal."
+     ],
+     [
+      "Brentford je u Londonu pobijedio Fulham 2:0.",
+      "Brentford beat Fulham 2-0 in London."
+     ]
+    ],
+    [
+     [
+      "Amar Dedić nije igrao za Ipswich, jer je bio suspendovan.",
+      "Amar Dedić did not play for Ipswich, because he was suspended."
+     ],
+     [
+      "Nakon ovog kola Liverpool je treći sa 26 bodova.",
+      "After this round Liverpool are third with 26 points."
+     ],
+     [
+      "Leeds je šesti sa 24 boda.",
+      "Leeds are sixth with 24 points."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "bod",
+     "point"
+    ],
+    [
+     "šansa",
+     "chance"
+    ],
+    [
+     "golman",
+     "goalkeeper"
+    ],
+    [
+     "promašiti",
+     "to miss"
+    ],
+    [
+     "poluvrijeme",
+     "half (of a match)"
+    ],
+    [
+     "gostovanje",
+     "away game"
+    ],
+    [
+     "kolo",
+     "round (of matches)"
+    ]
+   ]
+  },
+  {
+   "id": "261212149",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/vjestak-za-eksplozive-objasnio-razlog-velikog-razaranja-eksplozije-kod-obrenovca/261212149",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212149.jpg",
+   "published": "2026-12-12T17:24:00+01:00",
+   "title": [
+    "Stručnjak objasnio zašto je eksplozija napravila toliku štetu",
+    "Expert explains why the explosion caused so much damage"
+   ],
+   "body": [
+    [
+     [
+      "Bivši policajac i sudski vještak Tomislav Matović objasnio je zašto je eksplozija kod Obrenovca bila tako razorna.",
+      "Former police officer and court expert Tomislav Matović explained why the explosion near Obrenovac was so destructive."
+     ],
+     [
+      "On se bavi uklanjanjem eksploziva, a za portal Danas govorio je o fabrici „Prva iskra“ u Bariču.",
+      "He works on removing explosives, and he spoke to the portal Danas about the \"Prva iskra\" factory in Barič."
+     ]
+    ],
+    [
+     [
+      "Prema njegovim riječima, eksplozija je izgledala kao lančana reakcija.",
+      "According to him, the explosion looked like a chain reaction."
+     ],
+     [
+      "Najviše štete nisu napravili geleri, nego udarni talas.",
+      "Most of the damage was not caused by shrapnel, but by the shock wave."
+     ],
+     [
+      "Talas ide prema van, udari u prepreku, vrati se i napravi vakuum, a vakuum ruši još više.",
+      "The wave goes outwards, hits an obstacle, comes back and creates a vacuum, and the vacuum destroys even more."
+     ],
+     [
+      "Fabrika je proizvodila jake eksplozive, kao što su TNT i oktogen.",
+      "The factory produced strong explosives, such as TNT and HMX."
+     ],
+     [
+      "Takvi eksplozivi ne mogu se aktivirati vatrom ili udarcem, nego im treba detonator.",
+      "Such explosives cannot be set off by fire or a blow; they need a detonator."
+     ],
+     [
+      "Ali kada se aktivira jedan, on može pokrenuti druge, kao domine.",
+      "But when one is set off, it can trigger the others, like dominoes."
+     ]
+    ],
+    [
+     [
+      "Matović nije htio reći šta je izazvalo eksploziju, ali nije isključio ljudsku grešku.",
+      "Matović did not want to say what caused the explosion, but he did not rule out human error."
+     ],
+     [
+      "Rekao je da se takve nesreće često dešavaju noću, kada je pažnja slabija.",
+      "He said that such accidents often happen at night, when attention is weaker."
+     ],
+     [
+      "U eksploziji je poginulo 11 ljudi, a više od 1.600 je povrijeđeno.",
+      "Eleven people were killed in the explosion, and more than 1,600 were injured."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vještak",
+     "expert witness"
+    ],
+    [
+     "eksploziv",
+     "explosive"
+    ],
+    [
+     "šteta",
+     "damage"
+    ],
+    [
+     "talas",
+     "wave"
+    ],
+    [
+     "prepreka",
+     "obstacle"
+    ],
+    [
+     "greška",
+     "error, mistake"
+    ],
+    [
+     "pažnja",
+     "attention"
+    ]
+   ]
+  },
+  {
+   "id": "261212151",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/elektricni/zimi-elektricni-automobili-gube-i-pola-dometa-pomaze-predgrijavanje/261212151",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212151.jpg",
+   "published": "2026-12-12T16:59:00+01:00",
+   "title": [
+    "Električni automobili zimi gube i pola dometa",
+    "Electric cars lose up to half their range in winter"
+   ],
+   "body": [
+    [
+     [
+      "Organizacija Green NCAP testirala je 21 popularni električni automobil na hladnoći.",
+      "The organisation Green NCAP tested 21 popular electric cars in the cold."
+     ],
+     [
+      "Testovi su trajali dvije godine i rađeni su u laboratoriji, na 23 i na minus 7 stepeni.",
+      "The tests lasted two years and were done in a laboratory, at 23 and at minus 7 degrees."
+     ],
+     [
+      "Pokazalo se da neki automobili zimi mogu preći samo pola puta koji pređu ljeti.",
+      "It turned out that some cars can travel only half the distance in winter that they travel in summer."
+     ]
+    ],
+    [
+     [
+      "Mercedes EQE 350+ na toplom prelazi 591 kilometar, a nakon hladne noći samo 253 kilometra.",
+      "The Mercedes EQE 350+ travels 591 kilometres in warm weather, but only 253 kilometres after a cold night."
+     ],
+     [
+      "Tesla Model Y pala je sa 481 na 232 kilometra.",
+      "The Tesla Model Y dropped from 481 to 232 kilometres."
+     ],
+     [
+      "Mnogo pomaže predgrijavanje, odnosno grijanje kabine dok je auto još na punjaču.",
+      "Preheating helps a lot, that is, heating the cabin while the car is still on the charger."
+     ],
+     [
+      "Tako je EQE prešao 394 kilometra, a Model Y 333 kilometra.",
+      "That way the EQE travelled 394 kilometres, and the Model Y 333 kilometres."
+     ],
+     [
+      "Najbolji zimski rezultat imao je Mercedes CLA, sa 484 kilometra uz predgrijavanje.",
+      "The best winter result was achieved by the Mercedes CLA, with 484 kilometres with preheating."
+     ]
+    ],
+    [
+     [
+      "Stručnjaci savjetuju da se kabina grije 15 do 20 minuta prije polaska, dok je auto na struji.",
+      "Experts advise heating the cabin 15 to 20 minutes before departure, while the car is plugged in."
+     ],
+     [
+      "Grijanje sjedišta i volana troši manje struje nego grijanje cijele kabine.",
+      "Heating the seats and steering wheel uses less electricity than heating the whole cabin."
+     ],
+     [
+      "Proizvođači trenutno ne moraju navoditi poseban domet za ljeto i zimu, zato su ovakvi testovi važni kupcima.",
+      "Manufacturers currently do not have to state separate ranges for summer and winter, so tests like these are important for buyers."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "domet",
+     "range"
+    ],
+    [
+     "hladnoća",
+     "cold"
+    ],
+    [
+     "predgrijavanje",
+     "preheating"
+    ],
+    [
+     "punjač",
+     "charger"
+    ],
+    [
+     "sjedište",
+     "seat"
+    ],
+    [
+     "volan",
+     "steering wheel"
+    ],
+    [
+     "proizvođač",
+     "manufacturer"
+    ]
+   ]
+  },
+  {
+   "id": "261212138",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/koliko-mandarina-je-preporucljivo-pojesti-dnevno-i-kakve-posljedice-moze-izazvati-njihov-prekomjeran-unos/261212138",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212138.jpg",
+   "published": "2026-12-12T15:16:00+01:00",
+   "title": [
+    "Koliko mandarina dnevno je dobro pojesti",
+    "How many mandarins a day are good to eat"
+   ],
+   "body": [
+    [
+     [
+      "Mandarine su jedna od najpopularnijih vrsta voća zimi.",
+      "Mandarins are one of the most popular kinds of fruit in winter."
+     ],
+     [
+      "Stručnjaci kažu da su 2 do 4 mandarine dnevno sasvim u redu za odrasle.",
+      "Experts say that 2 to 4 mandarins a day are completely fine for adults."
+     ],
+     [
+      "Ali ako ih ljudi jedu previše i dugo, to može imati posljedice.",
+      "But if people eat too many of them for a long time, it can have consequences."
+     ]
+    ],
+    [
+     [
+      "Jedna srednja mandarina ima oko 45 kalorija, 9 grama šećera i 22 do 24 miligrama vitamina C.",
+      "One medium mandarin has about 45 calories, 9 grams of sugar and 22 to 24 milligrams of vitamin C."
+     ],
+     [
+      "Britanska zdravstvena služba preporučuje najmanje 5 porcija voća i povrća dnevno.",
+      "The British health service recommends at least 5 portions of fruit and vegetables a day."
+     ],
+     [
+      "Dvije mandarine čine jednu porciju, a ostale porcije trebaju biti od drugog voća i povrća.",
+      "Two mandarins make one portion, and the other portions should be from other fruit and vegetables."
+     ],
+     [
+      "Previše vitamina C iz mandarina skoro je nemoguće, jer bi trebalo pojesti oko 90 komada.",
+      "Too much vitamin C from mandarins is almost impossible, because you would have to eat about 90 of them."
+     ],
+     [
+      "Veći problem je šećer, jer 10 mandarina ima oko 90 grama šećera i 450 kalorija.",
+      "A bigger problem is sugar, because 10 mandarins have about 90 grams of sugar and 450 calories."
+     ]
+    ],
+    [
+     [
+      "Ako neko dugo jede previše mandarina, dlanovi i tabani mogu postati žuto-narandžasti.",
+      "If someone eats too many mandarins for a long time, the palms and soles can turn yellow-orange."
+     ],
+     [
+      "To nije opasno i prolazi za nekoliko sedmica kada se jede manje.",
+      "This is not dangerous and goes away in a few weeks when you eat less."
+     ],
+     [
+      "Ljudi s dijabetesom ili bolestima bubrega trebali bi o voću razgovarati s ljekarom.",
+      "People with diabetes or kidney diseases should talk to a doctor about fruit."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "mandarina",
+     "mandarin, tangerine"
+    ],
+    [
+     "voće",
+     "fruit"
+    ],
+    [
+     "povrće",
+     "vegetables"
+    ],
+    [
+     "šećer",
+     "sugar"
+    ],
+    [
+     "porcija",
+     "portion"
+    ],
+    [
+     "posljedica",
+     "consequence"
+    ],
+    [
+     "dlan",
+     "palm (of the hand)"
+    ],
+    [
+     "bubreg",
+     "kidney"
+    ]
+   ]
+  },
   {
    "id": "261212105",
    "source": "Klix.ba",
@@ -4780,840 +5626,6 @@
     [
      "slikarstvo",
      "painting (art)"
-    ]
-   ]
-  },
-  {
-   "id": "261210231",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/burno-u-izraelskom-parlamentu-vikom-prekinut-eisenkotov-govor-dvojica-zastupnika-izbacena/261210231",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210231.jpg",
-   "published": "2026-12-10T17:10:00+01:00",
-   "title": [
-    "Vika u izraelskom parlamentu tokom Eisenkotovog govora",
-    "Shouting in the Israeli parliament during Eisenkot's speech"
-   ],
-   "body": [
-    [
-     [
-      "Gadi Eisenkot, bivši načelnik izraelske vojske, u četvrtak je govorio u Knessetu, izraelskom parlamentu.",
-      "Gadi Eisenkot, the former chief of the Israeli army, spoke on Thursday in the Knesset, the Israeli parliament."
-     ],
-     [
-      "On je predstavio program nove vlade i zatražio podršku zastupnika.",
-      "He presented the programme of the new government and asked for the support of the members of parliament."
-     ],
-     [
-      "Manje od 5 minuta nakon početka govora, zastupnici Netanyahuove koalicije počeli su vikati.",
-      "Less than 5 minutes after the start of the speech, members of Netanyahu's coalition began to shout."
-     ]
-    ],
-    [
-     [
-      "Prvi je vikao Almog Cohen iz krajnje desne stranke Otzma Yehudit, pa je izbačen iz sale.",
-      "The first to shout was Almog Cohen from the far-right party Otzma Yehudit, so he was thrown out of the hall."
-     ],
-     [
-      "Nakon njega su Eisenkota prekidali i Ofir Katz i Tally Gotliv iz Likuda.",
-      "After him, Ofir Katz and Tally Gotliv from Likud also interrupted Eisenkot."
-     ],
-     [
-      "Predsjednik Knesseta Matan Kahana izbacio je i Katza, jer je stalno vikao preko govornika.",
-      "The Speaker of the Knesset, Matan Kahana, also threw out Katz, because he kept shouting over the speaker."
-     ],
-     [
-      "Kahana je član Eisenkotove stranke Yashar.",
-      "Kahana is a member of Eisenkot's party Yashar."
-     ]
-    ],
-    [
-     [
-      "Eisenkot je rekao da će se njegova vlada boriti protiv prijetnji iz Irana i uništiti vojnu moć Hamasa u Gazi.",
-      "Eisenkot said that his government will fight threats from Iran and destroy Hamas's military power in Gaza."
-     ],
-     [
-      "Rekao je i da Izraelu treba novo vodstvo i novo poglavlje nakon 7. oktobra i godina podjela.",
-      "He also said that Israel needs new leadership and a new chapter after 7 October and the years of division."
-     ],
-     [
-      "Ako Knesset da povjerenje novoj vladi, Eisenkot će zamijeniti Benjamina Netanyahua.",
-      "If the Knesset gives its confidence to the new government, Eisenkot will replace Benjamin Netanyahu."
-     ],
-     [
-      "Netanyahu je premijer koji je najduže vodio Izrael.",
-      "Netanyahu is the prime minister who has led Israel the longest."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "parlament",
-     "parliament"
-    ],
-    [
-     "govor",
-     "speech"
-    ],
-    [
-     "zastupnik",
-     "member of parliament"
-    ],
-    [
-     "vikati",
-     "to shout"
-    ],
-    [
-     "izbaciti",
-     "to throw out"
-    ],
-    [
-     "povjerenje",
-     "confidence, trust"
-    ],
-    [
-     "poglavlje",
-     "chapter"
-    ]
-   ]
-  },
-  {
-   "id": "261210209",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/haris-dzinovic-se-naljutio-zbog-pitanja-o-sesiru-traziti-da-ga-skinem-je-kao-reci-djevojci-da-skine-dzemper/261210209",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210209.jpg",
-   "published": "2026-12-10T15:48:00+01:00",
-   "title": [
-    "Haris Džinović ne želi skinuti svoj poznati šešir",
-    "Haris Džinović does not want to take off his famous hat"
-   ],
-   "body": [
-    [
-     [
-      "Pjevač Haris Džinović održat će 24. decembra koncert u Sava centru u Beogradu.",
-      "Singer Haris Džinović will hold a concert at Sava Centar in Belgrade on 24 December."
-     ],
-     [
-      "Pred koncert je dao intervju za Telegraf.",
-      "Before the concert he gave an interview to Telegraf."
-     ],
-     [
-      "U razgovoru se naljutio zbog pitanja o šeširu, koji decenijama nosi na nastupima.",
-      "In the conversation he got angry about a question about his hat, which he has worn on stage for decades."
-     ]
-    ],
-    [
-     [
-      "Džinović kaže da se oblači jednostavno i da je šešir dovoljan detalj po kojem ga ljudi prepoznaju.",
-      "Džinović says he dresses simply and that the hat is enough of a detail for people to recognise him."
-     ],
-     [
-      "Neki su ga pokušali nagovoriti da ga skine, ali on misli da to nije pristojno.",
-      "Some people have tried to persuade him to take it off, but he thinks that is not polite."
-     ],
-     [
-      "To je uporedio s tim kada bi neko djevojci rekao da skine džemper.",
-      "He compared it to someone telling a girl to take off her sweater."
-     ],
-     [
-      "Rekao je i da niko ne bi tražio od Eltona Johna da skine šešir i naočale.",
-      "He also said that no one would ask Elton John to take off his hat and glasses."
-     ]
-    ],
-    [
-     [
-      "Za koncert se ne priprema mnogo, nego svira sa svojim bendom i ima možda jednu probu.",
-      "He does not prepare much for the concert, but plays with his band and has perhaps one rehearsal."
-     ],
-     [
-      "Ako muzičari pogriješe, ne viče na njih, nego zaustavi pjesmu i počne ponovo.",
-      "If the musicians make a mistake, he does not shout at them, but stops the song and starts again."
-     ],
-     [
-      "Ovu godinu opisao je kao stresnu zbog situacije u zemlji i nezadovoljnih ljudi.",
-      "He described this year as stressful because of the situation in the country and dissatisfied people."
-     ],
-     [
-      "Za doček Nove godine kaže da još ništa ne planira.",
-      "For New Year's Eve he says he is not planning anything yet."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "šešir",
-     "hat"
-    ],
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "naljutiti se",
-     "to get angry"
-    ],
-    [
-     "pristojan",
-     "polite"
-    ],
-    [
-     "proba",
-     "rehearsal"
-    ],
-    [
-     "pogriješiti",
-     "to make a mistake"
-    ],
-    [
-     "doček Nove godine",
-     "New Year's Eve celebration"
-    ]
-   ]
-  },
-  {
-   "id": "261210192",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/devet-namirnica-dobrih-za-bubrege-uvrstite-ih-u-jelovnik/261210192",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210192.jpg",
-   "published": "2026-12-10T15:15:00+01:00",
-   "title": [
-    "Devet namirnica koje su dobre za zdravlje bubrega",
-    "Nine foods that are good for kidney health"
-   ],
-   "body": [
-    [
-     [
-      "Američka nacionalna fondacija za bubrege (NKF) kaže da nijedna namirnica sama ne može čuvati zdravlje bubrega.",
-      "The American National Kidney Foundation (NKF) says that no single food can keep the kidneys healthy on its own."
-     ],
-     [
-      "Ipak, uravnotežena ishrana s malo soli i dosta vitamina može spriječiti ili usporiti bolesti bubrega.",
-      "However, a balanced diet with little salt and plenty of vitamins can prevent or slow down kidney disease."
-     ],
-     [
-      "Fondacija upozorava i da takozvana superhrana nema čarobnu moć.",
-      "The foundation also warns that so-called superfoods have no magic power."
-     ]
-    ],
-    [
-     [
-      "Na listi su jabuke i borovnice, jer imaju malo kalija i fosfora, a mnogo vitamina i vlakana.",
-      "Apples and blueberries are on the list, because they have little potassium and phosphorus, but a lot of vitamins and fibre."
-     ],
-     [
-      "Grah i sočivo imaju malo masti, a pola šolje kuhanog graha daje 7 do 9 grama proteina.",
-      "Beans and lentils have little fat, and half a cup of cooked beans gives 7 to 9 grams of protein."
-     ],
-     [
-      "Grčki jogurt bez masti ima oko 10 grama proteina na 100 grama.",
-      "Fat-free Greek yogurt has about 10 grams of protein per 100 grams."
-     ],
-     [
-      "Na listi su i orašasti plodovi, zeleno lisnato povrće, riba i tofu.",
-      "Nuts, green leafy vegetables, fish and tofu are also on the list."
-     ]
-    ],
-    [
-     [
-      "Umjesto soli, fondacija preporučuje začinsko bilje kao što su ruzmarin, timijan i kopar.",
-      "Instead of salt, the foundation recommends herbs such as rosemary, thyme and dill."
-     ],
-     [
-      "Ruzmarin ide uz piletinu, a kopar uz kupus i grašak.",
-      "Rosemary goes with chicken, and dill with cabbage and peas."
-     ],
-     [
-      "Ljudi koji imaju bolest bubrega ili idu na dijalizu, odnosno čišćenje krvi aparatom, trebali bi razgovarati s ljekarom o ishrani.",
-      "People who have kidney disease or are on dialysis, that is, blood cleaning by a machine, should talk to a doctor about their diet."
-     ],
-     [
-      "Oni ponekad moraju jesti manje kalija i fosfora.",
-      "They sometimes have to eat less potassium and phosphorus."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "bubreg",
-     "kidney"
-    ],
-    [
-     "namirnica",
-     "food item"
-    ],
-    [
-     "ishrana",
-     "diet, nutrition"
-    ],
-    [
-     "so",
-     "salt"
-    ],
-    [
-     "grah",
-     "beans"
-    ],
-    [
-     "sočivo",
-     "lentils"
-    ],
-    [
-     "začinsko bilje",
-     "herbs"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ]
-   ]
-  },
-  {
-   "id": "261210060",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/ko-su-ljudi-koji-ruse-netanyahua-buduci-izraelski-ministri-prijetili-gladu-u-gazi-i-zagovarali-sirenje-biblijskih-granica/261210060",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210060.jpg",
-   "published": "2026-12-10T13:33:00+01:00",
-   "title": [
-    "Ko su ministri nove vlade koja smjenjuje Netanyahua",
-    "Who are the ministers of the new government replacing Netanyahu"
-   ],
-   "body": [
-    [
-     [
-      "Izraelski parlament Kneset danas glasa o novoj vladi koja bi trebala završiti vlast Benjamina Netanyahua.",
-      "Israel's parliament, the Knesset, votes today on a new government that should end Benjamin Netanyahu's rule."
-     ],
-     [
-      "Netanyahu je Izraelom vladao ukupno 18 godina.",
-      "Netanyahu has ruled Israel for 18 years in total."
-     ],
-     [
-      "Novu vladu vodi Gadi Eisenkot, bivši načelnik izraelske vojske.",
-      "The new government is led by Gadi Eisenkot, a former chief of the Israeli army."
-     ]
-    ],
-    [
-     [
-      "Eisenkot ima podršku 54 od 120 poslanika, pa će to biti manjinska vlada.",
-      "Eisenkot has the support of 54 of the 120 members, so it will be a minority government."
-     ],
-     [
-      "Obećao je da će kasnije imati najmanje 61 poslanika, a do tada mu treba pomoć arapskih stranaka.",
-      "He promised that he would later have at least 61 members, and until then he needs help from the Arab parties."
-     ],
-     [
-      "Ministar odbrane bit će Avigdor Liberman, koji je 2018. rekao da u Gazi nema nevinih ljudi.",
-      "The defence minister will be Avigdor Liberman, who said in 2018 that there are no innocent people in Gaza."
-     ],
-     [
-      "Yair Lapid trebao bi biti ministar vanjskih poslova.",
-      "Yair Lapid should be foreign minister."
-     ],
-     [
-      "On je u februaru rekao da podržava širenje granica Izraela do „biblijskih“ granica.",
-      "In February he said that he supports expanding Israel's borders to \"biblical\" borders."
-     ]
-    ],
-    [
-     [
-      "Klix.ba piše da su ovi ljudi politički rivali, ali da imaju slične, oštre stavove o Palestincima.",
-      "Klix.ba writes that these people are political rivals, but that they have similar, harsh views on Palestinians."
-     ],
-     [
-      "Yair Golan je nakon napada Hamasa 2023. rekao da Gazi treba isključiti struju i ne dozvoliti pomoć.",
-      "After the Hamas attack in 2023, Yair Golan said that Gaza's electricity should be cut off and aid should not be allowed."
-     ],
-     [
-      "Eisenkot je u junu rekao da nikada nije govorio o dvije države.",
-      "In June, Eisenkot said that he had never talked about two states."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "poslanik",
-     "member of parliament"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "manjinski",
-     "minority (adj.)"
-    ],
-    [
-     "granica",
-     "border"
-    ],
-    [
-     "podrška",
-     "support"
-    ],
-    [
-     "stav",
-     "view, position"
-    ]
-   ]
-  },
-  {
-   "id": "261210152",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/vucic-objavio-da-je-glumac-koji-je-govorio-samo-da-vucic-ode-danas-pristupio-sns-u/261210152",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210152.jpg",
-   "published": "2026-12-10T13:31:00+01:00",
-   "title": [
-    "Glumac iz spota „samo da Vučić ode“ ušao u SNS",
-    "Actor from the \"just let Vučić leave\" ad joins the SNS"
-   ],
-   "body": [
-    [
-     [
-      "Aleksandar Vučić objavio je u srijedu da je mladi glumac Dušan Ivanović postao član njegove stranke SNS.",
-      "Aleksandar Vučić announced on Wednesday that the young actor Dušan Ivanović had become a member of his party, the SNS."
-     ],
-     [
-      "Ivanović je prije izbora glumio u reklami te stranke i u njoj rekao rečenicu „samo da Vučić ode“.",
-      "Before the elections, Ivanović acted in an advert for that party and said the line \"just let Vučić leave\" in it."
-     ],
-     [
-      "Vučić je vijest objavio na mreži X i napisao: „Dobro došao, Dušane, u našu veliku porodicu!“",
-      "Vučić posted the news on X and wrote: \"Welcome, Dušan, to our big family!\""
-     ]
-    ],
-    [
-     [
-      "U reklami članovi jedne porodice govore šta žele da nova vlast uradi.",
-      "In the advert, members of a family say what they want a new government to do."
-     ],
-     [
-      "Ivanović je u njoj imao ulogu mladića koji želi da Vučić ode.",
-      "In it, Ivanović played a young man who wants Vučić to leave."
-     ],
-     [
-      "Sada je tu rečenicu promijenio i rekao da ne želi da Vučić ode, nego da se vrati.",
-      "Now he has changed that line and said that he does not want Vučić to leave, but to come back."
-     ],
-     [
-      "Vučić je podijelio i snimak njihovog susreta, na kojem mu zahvaljuje na povjerenju.",
-      "Vučić also shared a video of their meeting, in which he thanks him for his trust."
-     ]
-    ],
-    [
-     [
-      "SNS je izgubio vlast na izborima 25. oktobra i sada je u opoziciji.",
-      "The SNS lost power in the elections on 25 October and is now in opposition."
-     ],
-     [
-      "Stranka ima 104 poslanika u Narodnoj skupštini Srbije.",
-      "The party has 104 members in the National Assembly of Serbia."
-     ],
-     [
-      "Stranka 13. decembra održava vanrednu skupštinu, na kojoj bi Vučić trebao postati predsjednik stranke.",
-      "On 13 December the party holds an extraordinary assembly, at which Vučić is expected to become party president."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "stranka",
-     "party (political)"
-    ],
-    [
-     "reklama",
-     "advert"
-    ],
-    [
-     "rečenica",
-     "sentence, line"
-    ],
-    [
-     "vlast",
-     "power, government"
-    ],
-    [
-     "opozicija",
-     "opposition"
-    ],
-    [
-     "povjerenje",
-     "trust"
-    ]
-   ]
-  },
-  {
-   "id": "261210121",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/zanimljivosti/kako-je-jadrolinija-povezala-zenu-s-hvara-i-pomorca-trazila-ga-27-godina-kako-bi-mu-se-zahvalila-za-voznju-iz-1999/261210121",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210121.jpg",
-   "published": "2026-12-10T13:23:00+01:00",
-   "title": [
-    "Nakon 27 godina pronašla kapetana trajekta da mu zahvali",
-    "After 27 years she found the ferry captain to thank him"
-   ],
-   "body": [
-    [
-     [
-      "Žena s Hvara nakon 27 godina je pronašla kapetana trajekta koji ju je 1999. prevezao do Splita.",
-      "A woman from Hvar has found, after 27 years, the ferry captain who took her to Split in 1999."
-     ],
-     [
-      "Priču je na društvenim mrežama objavila hrvatska kompanija Jadrolinija.",
-      "The story was published on social media by the Croatian company Jadrolinija."
-     ],
-     [
-      "Angie J. Dulcic zamolila je kompaniju da joj pomogne pronaći kapetana trajekta „Petar Hektorović“.",
-      "Angie J. Dulcic asked the company to help her find the captain of the ferry \"Petar Hektorović\"."
-     ]
-    ],
-    [
-     [
-      "Bilo je to 19. novembra 1999. godine, kada je Angie imala 18 godina i bila trudna.",
-      "It was on 19 November 1999, when Angie was 18 years old and pregnant."
-     ],
-     [
-      "Morala je hitno putovati iz Starog Grada u porodilište u Splitu, iako je tog dana bila velika oluja.",
-      "She had to travel urgently from Stari Grad to the maternity hospital in Split, although there was a big storm that day."
-     ],
-     [
-      "Kapetan Ante Granić nije otkazao putovanje i trajekt je plovio po redu vožnje.",
-      "Captain Ante Granić did not cancel the trip, and the ferry sailed on schedule."
-     ],
-     [
-      "Njen sin Zoran rođen je tog jutra, skoro dva mjeseca prije termina.",
-      "Her son Zoran was born that morning, almost two months before the due date."
-     ]
-    ],
-    [
-     [
-      "Kapetan je rekao da se ne sjeća baš tog dana, jer je plovio kroz mnogo oluja.",
-      "The captain said that he does not remember that exact day, because he has sailed through many storms."
-     ],
-     [
-      "Kada je čuo da mu žena želi zahvaliti, odgovorio je da je to samo bio njegov posao.",
-      "When he heard that the woman wanted to thank him, he replied that it had just been his job."
-     ],
-     [
-      "Jadrolinija je napisala da su pomorci tihi heroji koji povezuju otoke s kopnom.",
-      "Jadrolinija wrote that seafarers are quiet heroes who connect the islands with the mainland."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "trajekt",
-     "ferry"
-    ],
-    [
-     "kapetan",
-     "captain"
-    ],
-    [
-     "zahvaliti",
-     "to thank"
-    ],
-    [
-     "oluja",
-     "storm"
-    ],
-    [
-     "trudna",
-     "pregnant"
-    ],
-    [
-     "porodilište",
-     "maternity hospital"
-    ],
-    [
-     "pomorac",
-     "seafarer, sailor"
-    ]
-   ]
-  },
-  {
-   "id": "261210147",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/ostali-sportovi/pobjednica-olympije-optuzena-da-je-ubrizgavala-pleksiglas-za-lazne-misice-ona-kaze-da-nema-dokaza/261210147",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210147.jpg",
-   "published": "2026-12-10T13:14:00+01:00",
-   "title": [
-    "Prvakinja u bodybuildingu optužena za lažne mišiće",
-    "Bodybuilding champion accused of fake muscles"
-   ],
-   "body": [
-    [
-     [
-      "Natalia Coelho, aktuelna pobjednica takmičenja Olympia u kategoriji Women's Physique, optužena je za varanje.",
-      "Natalia Coelho, the current winner of the Olympia competition in the Women's Physique category, has been accused of cheating."
-     ],
-     [
-      "Njena rivalka Sarah Villegas tvrdi da je Coelho ubrizgavala PMMA, poznat kao pleksiglas, da bi mišići izgledali veći.",
-      "Her rival Sarah Villegas claims that Coelho injected PMMA, known as plexiglass, to make her muscles look bigger."
-     ],
-     [
-      "Coelho kaže da za to nema dokaza.",
-      "Coelho says there is no evidence for that."
-     ]
-    ],
-    [
-     [
-      "Villegas je četiri puta osvojila ovo takmičenje, ali je posljednja dva puta izgubila od Coelho.",
-      "Villegas has won this competition four times, but lost to Coelho the last two times."
-     ],
-     [
-      "Prema pisanju lista USA Today, primijetila je da su noge rivalke naglo postale mnogo veće.",
-      "According to USA Today, she noticed that her rival's legs had suddenly become much bigger."
-     ],
-     [
-      "Šef takmičenja Bob Cicherillo kaže da pravila ne zabranjuju takve injekcije.",
-      "The head of the competition, Bob Cicherillo, says the rules do not ban such injections."
-     ],
-     [
-      "Sudije odlučuju samo na osnovu onoga što vide na bini.",
-      "The judges decide only on the basis of what they see on stage."
-     ]
-    ],
-    [
-     [
-      "Coelho je krajem novembra na Instagramu objavila snimke magnetne rezonance i rekla da je dokumentaciju dala ligi.",
-      "At the end of November, Coelho posted MRI scans on Instagram and said she had given the documents to the league."
-     ],
-     [
-      "Villegas traži nezavisne preglede i jasna pravila od lige IFBB Pro.",
-      "Villegas is asking for independent examinations and clear rules from the IFBB Pro league."
-     ],
-     [
-      "U Brazilu je upotreba PMMA u estetske svrhe zabranjena u junu, nakon smrti jedne žene.",
-      "In Brazil, the use of PMMA for cosmetic purposes was banned in June, after the death of a woman."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "optužiti",
-     "to accuse"
-    ],
-    [
-     "mišić",
-     "muscle"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "takmičenje",
-     "competition"
-    ],
-    [
-     "pravilo",
-     "rule"
-    ],
-    [
-     "zabraniti",
-     "to ban"
-    ],
-    [
-     "sudija",
-     "judge"
-    ]
-   ]
-  },
-  {
-   "id": "261210145",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/muslic-o-pricama-da-dzeko-zeli-napustiti-schalke-prvi-put-to-cujem-to-nije-tema/261210145",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210145.jpg",
-   "published": "2026-12-10T13:03:00+01:00",
-   "title": [
-    "Muslić kaže da odlazak Džeke iz Schalkea nije tema",
-    "Muslić says Džeko leaving Schalke is not an issue"
-   ],
-   "body": [
-    [
-     [
-      "Trener Schalkea Miron Muslić rekao je u srijedu da Edin Džeko ne traži odlazak iz kluba.",
-      "Schalke coach Miron Muslić said on Wednesday that Edin Džeko is not asking to leave the club."
-     ],
-     [
-      "Njemački list Sport Bild ove sedmice je pisao da bi Schalke pustio Džeku ako on to zatraži.",
-      "The German paper Sport Bild wrote this week that Schalke would let Džeko go if he asked for it."
-     ],
-     [
-      "Muslić je na konferenciji za medije rekao da to prvi put čuje.",
-      "At a press conference, Muslić said he was hearing that for the first time."
-     ]
-    ],
-    [
-     [
-      "Objasnio je da bi Džeko prvo razgovarao s njim ili sa sportskim direktorom Yourijem Mulderom.",
-      "He explained that Džeko would first talk to him or to sporting director Youri Mulder."
-     ],
-     [
-      "Ipak, novinari WDR-a pišu da Džeko zimi ipak može otići iz kluba.",
-      "However, WDR journalists write that Džeko could still leave the club in winter."
-     ],
-     [
-      "Muslić je odbacio i priču da uprava od njega traži najmanje 4 boda u naredne dvije utakmice.",
-      "Muslić also rejected the story that the board is asking him for at least 4 points in the next two matches."
-     ],
-     [
-      "Rekao je da mu to niko nije rekao, a Mulder je potvrdio da takvog zahtjeva nema.",
-      "He said nobody had told him that, and Mulder confirmed that there is no such demand."
-     ]
-    ],
-    [
-     [
-      "Schalke je nakon 12 kola na 16. mjestu sa samo 7 bodova.",
-      "After 12 rounds, Schalke is in 16th place with only 7 points."
-     ],
-     [
-      "U petak u 20:30 igra u gostima protiv Hamburgera.",
-      "On Friday at 20:30 it plays away against Hamburger."
-     ],
-     [
-      "Posljednju utakmicu ove godine igra 20. decembra kod kuće protiv Borussije Mönchengladbach.",
-      "It plays its last match of this year on 20 December at home against Borussia Mönchengladbach."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "trener",
-     "coach"
-    ],
-    [
-     "odlazak",
-     "departure"
-    ],
-    [
-     "klub",
-     "club"
-    ],
-    [
-     "bod",
-     "point"
-    ],
-    [
-     "uprava",
-     "board, management"
-    ],
-    [
-     "utakmica",
-     "match"
-    ],
-    [
-     "kolo",
-     "round (of a league)"
-    ]
-   ]
-  },
-  {
-   "id": "261210124",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/doprinosi-za-pio-u-fbih-za-11-mjeseci-pali-za-515-miliona-km/261210124",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210124.jpg",
-   "published": "2026-12-10T12:44:00+01:00",
-   "title": [
-    "U FBiH manje novca za penzije, a penzije rastu",
-    "Less money for pensions in FBiH, while pensions are rising"
-   ],
-   "body": [
-    [
-     [
-      "U Federaciji BiH ove godine je uplaćeno manje novca za penzijsko osiguranje nego prošle godine.",
-      "In the Federation of BiH, less money was paid into pension insurance this year than last year."
-     ],
-     [
-      "Podatke za prvih 11 mjeseci objavila je Porezna uprava FBiH.",
-      "The Tax Administration of FBiH published the data for the first 11 months."
-     ],
-     [
-      "Od januara do novembra uplaćeno je 3,003 milijarde KM, a godinu ranije 3,054 milijarde KM.",
-      "From January to November, 3.003 billion KM was paid, and a year earlier 3.054 billion KM."
-     ]
-    ],
-    [
-     [
-      "To je pad od 51,5 miliona KM, odnosno 1,69 posto.",
-      "That is a drop of 51.5 million KM, or 1.69 percent."
-     ],
-     [
-      "Ovi doprinosi su jedini veliki javni prihod koji je ove godine pao.",
-      "These contributions are the only large public revenue that fell this year."
-     ],
-     [
-      "Glavni razlog je niža stopa doprinosa koju poslodavci plaćaju od 1. jula 2025. godine.",
-      "The main reason is the lower contribution rate that employers have paid since 1 July 2025."
-     ],
-     [
-      "Porez na dohodak je u isto vrijeme porastao za 10,34 posto.",
-      "Income tax rose by 10.34 percent in the same period."
-     ],
-     [
-      "Ukupni javni prihodi iznose 8,104 milijarde KM, samo 1,73 posto više nego lani.",
-      "Total public revenue is 8.104 billion KM, only 1.73 percent more than last year."
-     ]
-    ],
-    [
-     [
-      "Problem je u tome što prihodi padaju u godini kada penzije rastu.",
-      "The problem is that revenue is falling in a year when pensions are rising."
-     ],
-     [
-      "Vlada FBiH je u decembru 2025. najavila da će penzije tokom 2026. porasti ukupno 17,2 posto.",
-      "In December 2025, the FBiH government announced that pensions would rise by a total of 17.2 percent during 2026."
-     ],
-     [
-      "Krajem novembra u Federaciji je radilo 548.929 ljudi, a 32 posto njih ima manje od 35 godina.",
-      "At the end of November, 548,929 people were working in the Federation, and 32 percent of them are under 35."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "penzija",
-     "pension"
-    ],
-    [
-     "doprinos",
-     "contribution"
-    ],
-    [
-     "prihod",
-     "revenue, income"
-    ],
-    [
-     "pad",
-     "drop, fall"
-    ],
-    [
-     "poslodavac",
-     "employer"
-    ],
-    [
-     "porez",
-     "tax"
-    ],
-    [
-     "porasti",
-     "to rise, to grow"
     ]
    ]
   }
