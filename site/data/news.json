@@ -1,18 +1,806 @@
 {
- "updated": "2026-12-12T07:45:00+01:00",
+ "updated": "2026-12-12T13:45:00+01:00",
  "front": [
-  "261212001",
-  "261212002",
-  "261212014",
-  "261212013",
-  "261212010",
-  "261212003",
+  "261212105",
+  "261212090",
+  "261212091",
+  "261212052",
+  "261212066",
+  "261212095",
   "261211227",
-  "261212006",
+  "261212088",
   "261212012",
-  "261211209"
+  "261212069"
  ],
  "articles": [
+  {
+   "id": "261212105",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/policija-u-srbiji-izasla-s-prvim-zvanicnim-informacijama-u-fabrici-kod-obrenovca-poginulo-najmanje-sedam-osoba/261212105",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212105.jpg",
+   "published": "2026-12-12T13:37:00+01:00",
+   "title": [
+    "Policija: u eksploziji kod Obrenovca poginulo najmanje 7 ljudi",
+    "Police: at least 7 people killed in the explosion near Obrenovac"
+   ],
+   "body": [
+    [
+     [
+      "Policija u Srbiji objavila je prve zvanične informacije o eksploziji u fabrici kod Obrenovca.",
+      "The police in Serbia have published the first official information about the explosion at the factory near Obrenovac."
+     ],
+     [
+      "U fabrici „Prva iskra“ u Bariču jutros je poginulo najmanje 7 osoba.",
+      "At least 7 people were killed this morning at the \"Prva iskra\" factory in Barič."
+     ],
+     [
+      "Fabrika pripada namjenskoj industriji, koja proizvodi oružje i opremu za vojsku.",
+      "The factory belongs to the defence industry, which makes weapons and equipment for the army."
+     ]
+    ],
+    [
+     [
+      "Broj mrtvih saopšten je na sjednici skupštinskog Odbora za odbranu i unutrašnje poslove.",
+      "The number of dead was announced at a session of the parliamentary Committee for Defence and Internal Affairs."
+     ],
+     [
+      "Među poginulima je i jedan pripadnik Sektora za vanredne situacije.",
+      "Among the dead is also a member of the Sector for Emergency Situations."
+     ],
+     [
+      "Oko 1.300 ljudi tražilo je pomoć u bolnicama u Beogradu.",
+      "About 1,300 people sought help in hospitals in Belgrade."
+     ],
+     [
+      "Pomoćnik načelnika beogradske policije rekao je da su to podaci do 11:30, pa se izvinio ako nisu sasvim tačni.",
+      "The assistant chief of the Belgrade police said these were data up to 11:30, so he apologised if they were not completely accurate."
+     ]
+    ],
+    [
+     [
+      "Mile Jelić iz Ministarstva odbrane potvrdio je da je u fabrici tada bilo 7 ljudi.",
+      "Mile Jelić from the Ministry of Defence confirmed that there were 7 people in the factory at the time."
+     ],
+     [
+      "Ivica Dačić, koji vodi Republički štab za vanredne situacije, sazvao je hitnu sjednicu.",
+      "Ivica Dačić, who heads the Republic Staff for Emergency Situations, called an urgent session."
+     ],
+     [
+      "Na njoj će se razgovarati o broju žrtava i novim mjerama za zaštitu stanovnika.",
+      "It will discuss the number of victims and new measures to protect residents."
+     ],
+     [
+      "Crveni krst Srbije već je otvorio račun za pomoć ljudima koji su ostali bez doma.",
+      "The Red Cross of Serbia has already opened an account to help people who were left without a home."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "poginuti",
+     "to be killed"
+    ],
+    [
+     "fabrika",
+     "factory"
+    ],
+    [
+     "namjenska industrija",
+     "defence industry"
+    ],
+    [
+     "sjednica",
+     "session, meeting"
+    ],
+    [
+     "vanredna situacija",
+     "emergency"
+    ],
+    [
+     "podatak",
+     "piece of data"
+    ],
+    [
+     "mjera",
+     "measure"
+    ],
+    [
+     "račun",
+     "bank account"
+    ]
+   ]
+  },
+  {
+   "id": "261212095",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/u-bratuncu-pocela-rekonstrukcija-sportske-dvorane-vrijedna-15-miliona-km/261212095",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212095.jpg",
+   "published": "2026-12-12T13:28:00+01:00",
+   "title": [
+    "U Bratuncu počela obnova sportske dvorane za 1,5 miliona KM",
+    "Renovation of a sports hall worth 1.5 million KM begins in Bratunac"
+   ],
+   "body": [
+    [
+     [
+      "U Bratuncu je danas počela rekonstrukcija gradske sportske dvorane.",
+      "Reconstruction of the town sports hall began today in Bratunac."
+     ],
+     [
+      "Radovi bi trebali koštati oko 1,5 miliona KM, javlja agencija SRNA.",
+      "The works should cost about 1.5 million KM, the SRNA agency reports."
+     ],
+     [
+      "Izvođač radova prvo mijenja krov, koji je bio oštećen i prokišnjavao.",
+      "The contractor is first replacing the roof, which was damaged and leaking."
+     ],
+     [
+      "Prije nekoliko mjeseci vjetar je odnio i jedan dio krova.",
+      "A few months ago the wind also blew away one part of the roof."
+     ]
+    ],
+    [
+     [
+      "Načelnik Lazar Prodanović rekao je da će nakon krova biti zamijenjeni svi prozori i vrata.",
+      "Mayor Lazar Prodanović said that after the roof all the windows and doors will be replaced."
+     ],
+     [
+      "Dvorana će dobiti i novu fasadu i toplotne pumpe za grijanje.",
+      "The hall will also get a new facade and heat pumps for heating."
+     ],
+     [
+      "Unutra se planiraju nova ventilacija, rasvjeta, semafor i parket.",
+      "Inside, new ventilation, lighting, a scoreboard and parquet flooring are planned."
+     ],
+     [
+      "Obnovit će se i svlačionice i kupatila.",
+      "The changing rooms and bathrooms will also be renovated."
+     ]
+    ],
+    [
+     [
+      "Radovi bi trebali biti završeni do iduće jeseni, kada počinje nova takmičarska sezona.",
+      "The works should be finished by next autumn, when the new competition season starts."
+     ],
+     [
+      "Tada bi se lokalni klubovi mogli vratiti u dvoranu.",
+      "Then the local clubs could return to the hall."
+     ],
+     [
+      "Sportisti će imati bolje uslove za treninge, a učenici za časove tjelesnog odgoja.",
+      "Athletes will have better conditions for training, and pupils for physical education classes."
+     ],
+     [
+      "U dvorani će se moći održavati i koncerti i drugi događaji.",
+      "Concerts and other events will also be able to take place in the hall."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "dvorana",
+     "hall"
+    ],
+    [
+     "rekonstrukcija",
+     "reconstruction"
+    ],
+    [
+     "krov",
+     "roof"
+    ],
+    [
+     "izvođač radova",
+     "contractor"
+    ],
+    [
+     "načelnik",
+     "mayor"
+    ],
+    [
+     "svlačionica",
+     "changing room"
+    ],
+    [
+     "jesen",
+     "autumn"
+    ],
+    [
+     "uslovi",
+     "conditions"
+    ]
+   ]
+  },
+  {
+   "id": "261212091",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/povrijedeni-u-eksploziji-u-srbiji-opisali-trenutke-udara-kao-bomba-od-200-kvadrata-kuce-nije-ostalo-nista/261212091",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212091.jpg",
+   "published": "2026-12-12T12:46:00+01:00",
+   "title": [
+    "Povrijeđeni iz Bariča opisali trenutke eksplozije",
+    "The injured from Barič described the moments of the explosion"
+   ],
+   "body": [
+    [
+     [
+      "Ljudi povrijeđeni u eksplozijama u fabrici „Prva iskra“ u Bariču ispričali su šta su doživjeli.",
+      "People injured in the explosions at the \"Prva iskra\" factory in Barič told what they had experienced."
+     ],
+     [
+      "S novinarima agencije Reuters razgovarali su ispred jedne bolnice u Beogradu.",
+      "They talked to journalists from the Reuters agency outside a hospital in Belgrade."
+     ],
+     [
+      "Eksplozije su razbile prozore, srušile kuće i raznijele staklo po ulicama.",
+      "The explosions broke windows, destroyed houses and scattered glass across the streets."
+     ]
+    ],
+    [
+     [
+      "Jedna žena rekla je da je spavala kada je počela prva eksplozija.",
+      "One woman said that she was asleep when the first explosion started."
+     ],
+     [
+      "Prvo je mislila da joj neko razbija vrata, a nakon druge eksplozije sakrila se u ćošak.",
+      "At first she thought someone was breaking her door, and after the second explosion she hid in a corner."
+     ],
+     [
+      "Oko nje su padali lampe, prozori i krov.",
+      "Lamps, windows and the roof were falling around her."
+     ],
+     [
+      "Jedan muškarac rekao je da ga je udar bacio oko 10 metara unazad i da su bile 4 eksplozije.",
+      "One man said that the blast threw him about 10 metres backwards and that there were 4 explosions."
+     ],
+     [
+      "Od njegove kuće od 200 kvadrata nije ostalo ništa.",
+      "Nothing was left of his 200-square-metre house."
+     ]
+    ],
+    [
+     [
+      "Jedna osoba čekala je pod ruševinama da je spasioci izvuku, dok su automobili goreli na parkingu.",
+      "One person waited under the rubble for rescuers to pull them out, while cars were burning in the car park."
+     ],
+     [
+      "Ispred bolnice roditelji su čekali vijesti o svojoj djeci.",
+      "Outside the hospital, parents were waiting for news about their children."
+     ],
+     [
+      "Ministarstvo zdravlja kaže da je liječeno više od 1.000 ljudi, a među poginulima je i jedan vatrogasac.",
+      "The Ministry of Health says that more than 1,000 people were treated, and among the dead is also one firefighter."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "eksplozija",
+     "explosion"
+    ],
+    [
+     "doživjeti",
+     "to experience"
+    ],
+    [
+     "razbiti",
+     "to break"
+    ],
+    [
+     "sakriti se",
+     "to hide"
+    ],
+    [
+     "udar",
+     "blast, impact"
+    ],
+    [
+     "ruševine",
+     "rubble, ruins"
+    ],
+    [
+     "spasilac",
+     "rescuer"
+    ],
+    [
+     "vatrogasac",
+     "firefighter"
+    ]
+   ]
+  },
+  {
+   "id": "261212088",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/josipa-lisac-o-35-godina-od-smrti-partnera-karla-metikose-nikada-se-nismo-svadali-briznost-je-bila-ogromna/261212088",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212088.jpg",
+   "published": "2026-12-12T12:43:00+01:00",
+   "title": [
+    "Josipa Lisac sjeća se Karla Metikoša 35 godina nakon njegove smrti",
+    "Josipa Lisac remembers Karlo Metikoš 35 years after his death"
+   ],
+   "body": [
+    [
+     [
+      "Hrvatska pjevačica Josipa Lisac obilježila je 35 godina od smrti svog partnera Karla Metikoša.",
+      "Croatian singer Josipa Lisac marked 35 years since the death of her partner Karlo Metikoš."
+     ],
+     [
+      "Metikoš je umro 10. decembra 1991. godine u 52. godini, nakon srčanog udara.",
+      "Metikoš died on 10 December 1991, at the age of 52, after a heart attack."
+     ],
+     [
+      "Lisac je tim povodom na Instagramu objavila njegovu fotografiju.",
+      "On this occasion Lisac posted his photograph on Instagram."
+     ]
+    ],
+    [
+     [
+      "Njih dvoje upoznali su se 1971. godine u Petrinji i bili su zajedno 20 godina.",
+      "The two of them met in 1971 in Petrinja and were together for 20 years."
+     ],
+     [
+      "Svoju ljubav opjevali su na albumu „Dnevnik jedne ljubavi“ iz 1973. godine.",
+      "They sang about their love on the 1973 album \"Dnevnik jedne ljubavi\" (Diary of a Love)."
+     ],
+     [
+      "Metikoš je bio poznat rok i pop muzičar.",
+      "Metikoš was a well-known rock and pop musician."
+     ],
+     [
+      "Karijeru je počeo u Francuskoj pod imenom Matt Collins i nastupao je širom svijeta.",
+      "He started his career in France under the name Matt Collins and performed all over the world."
+     ]
+    ],
+    [
+     [
+      "Pjevačica je prije dvije godine u jednoj emisiji rekla da se nikada nisu svađali.",
+      "Two years ago, on a TV show, the singer said that they had never argued."
+     ],
+     [
+      "Ispričala je da su jedno o drugom brinuli s velikom pažnjom.",
+      "She said that they took care of each other with great attention."
+     ],
+     [
+      "Nakon njegove smrti prošla je najteži period u životu.",
+      "After his death she went through the hardest period of her life."
+     ],
+     [
+      "Lisac je rekla da nikada nije razmišljala o drugom muškarcu.",
+      "Lisac said that she had never thought about another man."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjevačica",
+     "singer (female)"
+    ],
+    [
+     "obilježiti",
+     "to mark"
+    ],
+    [
+     "smrt",
+     "death"
+    ],
+    [
+     "srčani udar",
+     "heart attack"
+    ],
+    [
+     "upoznati se",
+     "to meet"
+    ],
+    [
+     "nastupati",
+     "to perform"
+    ],
+    [
+     "svađati se",
+     "to argue"
+    ],
+    [
+     "brinuti",
+     "to take care"
+    ]
+   ]
+  },
+  {
+   "id": "261212090",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/ministarstvo-zdravstva-srbije-zbrinuto-vise-od-1000-povrijedenih-nakon-eksplozije-hospitalizirana-i-djeca/261212090",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212090.jpg",
+   "published": "2026-12-12T12:32:00+01:00",
+   "title": [
+    "Više od 1.000 povrijeđenih nakon eksplozije, u bolnici i djeca",
+    "More than 1,000 injured after the explosion, children in hospital too"
+   ],
+   "body": [
+    [
+     [
+      "Ministarstvo zdravlja Srbije saopćilo je da su ljekari pregledali više od 1.000 povrijeđenih nakon eksplozije u Bariču.",
+      "Serbia's Ministry of Health announced that doctors examined more than 1,000 injured people after the explosion in Barič."
+     ],
+     [
+      "Eksplozije su se dogodile u fabrici namjenske industrije kod Obrenovca, blizu Beograda.",
+      "The explosions happened at a defence-industry factory near Obrenovac, close to Belgrade."
+     ],
+     [
+      "U bolnici ili pod nadzorom ljekara još su 122 osobe.",
+      "122 people are still in hospital or under doctors' supervision."
+     ]
+    ],
+    [
+     [
+      "Najviše ljudi, njih 575, došlo je u Urgentni centar u Beogradu, a 43 su zadržana na liječenju.",
+      "Most people, 575 of them, came to the Emergency Centre in Belgrade, and 43 were kept for treatment."
+     ],
+     [
+      "U bolnici u Zemunu pregledano je 235 ljudi do 11:00 sati.",
+      "In the hospital in Zemun, 235 people were examined by 11:00."
+     ],
+     [
+      "Povrijeđena su i mnoga djeca.",
+      "Many children were injured too."
+     ],
+     [
+      "U dječijoj klinici u Tiršovoj ulici u bolnici je 26 djece, a jedno dijete je na intenzivnoj njezi.",
+      "At the children's clinic in Tiršova Street, 26 children are in hospital, and one child is in intensive care."
+     ]
+    ],
+    [
+     [
+      "Ministarstvo je nabavilo dodatne vakcine protiv tetanusa, bolesti koja može nastati nakon dubokih rana.",
+      "The ministry obtained additional tetanus vaccines, a disease that can develop after deep wounds."
+     ],
+     [
+      "Institut za transfuziju krvi radi duže kako bi prikupio više krvi.",
+      "The Institute for Blood Transfusion is working longer hours in order to collect more blood."
+     ],
+     [
+      "Ljudi koji su u šoku mogu dobiti i psihološku pomoć preko telefona.",
+      "People who are in shock can also get psychological help by phone."
+     ],
+     [
+      "Iz ministarstva su poručili da će redovno obavještavati javnost o stanju povrijeđenih.",
+      "The ministry said that it would regularly inform the public about the condition of the injured."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "ljekar",
+     "doctor"
+    ],
+    [
+     "pregledati",
+     "to examine"
+    ],
+    [
+     "liječenje",
+     "treatment"
+    ],
+    [
+     "intenzivna njega",
+     "intensive care"
+    ],
+    [
+     "vakcina",
+     "vaccine"
+    ],
+    [
+     "krv",
+     "blood"
+    ],
+    [
+     "javnost",
+     "the public"
+    ]
+   ]
+  },
+  {
+   "id": "261212069",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/objavljeni-novi-snimci-sa-sonde-hera-na-asteroidu-se-vide-klizista/261212069",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212069.jpg",
+   "published": "2026-12-12T11:51:00+01:00",
+   "title": [
+    "Sonda Hera snimila klizišta na asteroidu",
+    "The Hera probe photographed landslides on an asteroid"
+   ],
+   "body": [
+    [
+     [
+      "Evropska svemirska agencija ESA objavila je nove snimke sa svoje sonde Hera.",
+      "The European Space Agency ESA published new images from its Hera probe."
+     ],
+     [
+      "Na njima se vidi mali asteroid Dimorphos ispred većeg asteroida Didymos.",
+      "They show the small asteroid Dimorphos in front of the larger asteroid Didymos."
+     ],
+     [
+      "Sonda je fotografije napravila 7. decembra, sa udaljenosti od 27 kilometara.",
+      "The probe took the photos on 7 December, from a distance of 27 kilometres."
+     ]
+    ],
+    [
+     [
+      "Dimorphos je širok oko 151 metar, a Didymos oko 730 metara.",
+      "Dimorphos is about 151 metres wide, and Didymos about 730 metres."
+     ],
+     [
+      "Razmak između njih je otprilike 1 kilometar.",
+      "The distance between them is roughly 1 kilometre."
+     ],
+     [
+      "Na snimcima se vide veliki kameni blokovi i klizišta koja idu prema ekvatoru Didymosa.",
+      "The images show large rock blocks and landslides that move towards Didymos's equator."
+     ],
+     [
+      "Didymos se okrene jednom u 2,2 sata, pa naučnici misle da ga ta brza rotacija mijenja.",
+      "Didymos turns once every 2.2 hours, so scientists think that this fast rotation changes it."
+     ]
+    ],
+    [
+     [
+      "Američka letjelica DART udarila je u Dimorphos 2022. godine i promijenila njegovu putanju.",
+      "The American spacecraft DART struck Dimorphos in 2022 and changed its orbit."
+     ],
+     [
+      "Hera je prva ESA-ina misija za odbranu planete od asteroida.",
+      "Hera is ESA's first mission to defend the planet from asteroids."
+     ],
+     [
+      "Ona treba pokazati da se asteroid može sigurno skrenuti udarom.",
+      "It should show that an asteroid can be safely diverted by an impact."
+     ],
+     [
+      "Sonda će se sada približiti asteroidima, a detaljniji snimci očekuju se od iduće sedmice.",
+      "The probe will now move closer to the asteroids, and more detailed images are expected from next week."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sonda",
+     "probe"
+    ],
+    [
+     "svemirski",
+     "space (adj.)"
+    ],
+    [
+     "snimak",
+     "image, recording"
+    ],
+    [
+     "udaljenost",
+     "distance"
+    ],
+    [
+     "klizište",
+     "landslide"
+    ],
+    [
+     "naučnik",
+     "scientist"
+    ],
+    [
+     "putanja",
+     "orbit, path"
+    ],
+    [
+     "odbrana",
+     "defence"
+    ]
+   ]
+  },
+  {
+   "id": "261212052",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/napadac-na-dzamiju-u-milwaukeeju-nosio-svastiku-ubijen-cuvar/261212052",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212052.jpg",
+   "published": "2026-12-12T11:11:00+01:00",
+   "title": [
+    "Napad na džamiju u Milwaukeeju, ubijen mladi čuvar",
+    "Attack on a mosque in Milwaukee, a young guard killed"
+   ],
+   "body": [
+    [
+     [
+      "Jedan mladić u petak je pucao ispred džamije Islamskog centra Da'wa u Milwaukeeju u SAD-u.",
+      "On Friday a young man opened fire outside the mosque of the Da'wa Islamic Centre in Milwaukee in the USA."
+     ],
+     [
+      "Napad se dogodio oko 13:15 sati po lokalnom vremenu, malo nakon džume, petkove molitve.",
+      "The attack happened at about 13:15 local time, shortly after jumu'ah, the Friday prayer."
+     ],
+     [
+      "Ubijen je David Alston (21), koji je radio kao čuvar džamije, a još jedna osoba je ranjena.",
+      "David Alston (21), who worked as a guard at the mosque, was killed, and one more person was wounded."
+     ]
+    ],
+    [
+     [
+      "Napadač ima 19 godina i nosio je prsluk sa svastikom.",
+      "The attacker is 19 years old and was wearing a vest with a swastika."
+     ],
+     [
+      "Policija kaže da je imao nekoliko komada oružja, među njima i puške.",
+      "The police say that he had several weapons, among them rifles."
+     ],
+     [
+      "Jedan naoružani čovjek pucao je u njega na parkingu, a napadač je kasnije umro u bolnici.",
+      "An armed man shot him in the car park, and the attacker later died in hospital."
+     ],
+     [
+      "Šef policije Jeffrey Norman rekao je da je taj brzi postupak spriječio nove žrtve.",
+      "Police chief Jeffrey Norman said that this quick action prevented more victims."
+     ]
+    ],
+    [
+     [
+      "Policija napad smatra ciljanim napadom na muslimansku zajednicu, a istraga je u toku.",
+      "The police consider the attack a targeted attack on the Muslim community, and the investigation is ongoing."
+     ],
+     [
+      "Napadač je, kako se čini, napad prenosio uživo na internetu.",
+      "The attacker, it seems, was streaming the attack live on the internet."
+     ],
+     [
+      "Vijeće za američko-islamske odnose CAIR osudilo je napad.",
+      "The Council on American-Islamic Relations, CAIR, condemned the attack."
+     ],
+     [
+      "Ta organizacija kaže da je prošle sedmice više od 100 džamija i islamskih škola dobilo prijetnje.",
+      "This organisation says that last week more than 100 mosques and Islamic schools received threats."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "džamija",
+     "mosque"
+    ],
+    [
+     "čuvar",
+     "guard"
+    ],
+    [
+     "napadač",
+     "attacker"
+    ],
+    [
+     "pucati",
+     "to shoot"
+    ],
+    [
+     "ranjen",
+     "wounded"
+    ],
+    [
+     "zajednica",
+     "community"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ],
+    [
+     "prijetnja",
+     "threat"
+    ]
+   ]
+  },
+  {
+   "id": "261212066",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/predsjednistvo-bih-se-oglasilo-o-tragediji-u-srbiji-spremni-na-hitnoj-sjednici-omoguciti-pomoc-oruzanih-snaga/261212066",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212066.jpg",
+   "published": "2026-12-12T10:55:00+01:00",
+   "title": [
+    "Predsjedništvo BiH spremno poslati vojsku u pomoć Srbiji",
+    "The BiH Presidency ready to send the army to help Serbia"
+   ],
+   "body": [
+    [
+     [
+      "Predsjedništvo Bosne i Hercegovine oglasilo se nakon velike nesreće u fabrici u Bariču u Srbiji.",
+      "The Presidency of Bosnia and Herzegovina spoke out after the big accident at the factory in Barič in Serbia."
+     ],
+     [
+      "U eksplozijama u toj fabrici namjenske industrije ima mrtvih i mnogo povrijeđenih.",
+      "There are dead and many injured in the explosions at this defence-industry factory."
+     ],
+     [
+      "Predsjedništvo je izrazilo solidarnost sa Srbijom i saučešće porodicama poginulih.",
+      "The Presidency expressed solidarity with Serbia and condolences to the families of the dead."
+     ]
+    ],
+    [
+     [
+      "Članovi Predsjedništva kažu da su spremni da se sastanu na hitnoj sjednici.",
+      "The members of the Presidency say that they are ready to meet at an urgent session."
+     ],
+     [
+      "Na njoj bi donijeli odluke kako bi Ministarstvo odbrane i Oružane snage BiH mogli poslati pomoć.",
+      "There they would make decisions so that the Ministry of Defence and the Armed Forces of BiH could send help."
+     ],
+     [
+      "Ta pomoć bi služila za otklanjanje posljedica razornih eksplozija.",
+      "This help would serve to deal with the consequences of the devastating explosions."
+     ],
+     [
+      "Ministar odbrane BiH Zukan Helez već je ranije ponudio slično.",
+      "The BiH Minister of Defence, Zukan Helez, had already offered something similar earlier."
+     ]
+    ],
+    [
+     [
+      "I Vlada Republike Srpske oglasila se saopćenjem.",
+      "The Government of Republika Srpska also spoke out with a statement."
+     ],
+     [
+      "U njemu je izrazila solidarnost sa Srbijom i njenim građanima.",
+      "In it, it expressed solidarity with Serbia and its citizens."
+     ],
+     [
+      "Vlada je navela da veze dva naroda traže međusobnu podršku u teškim trenucima.",
+      "The government stated that the ties between the two peoples call for mutual support in difficult moments."
+     ],
+     [
+      "Dodala je da su sve institucije RS-a spremne pružiti potrebnu pomoć.",
+      "It added that all RS institutions are ready to provide the necessary help."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "Predsjedništvo",
+     "Presidency"
+    ],
+    [
+     "nesreća",
+     "accident"
+    ],
+    [
+     "saučešće",
+     "condolences"
+    ],
+    [
+     "hitan",
+     "urgent"
+    ],
+    [
+     "odluka",
+     "decision"
+    ],
+    [
+     "Oružane snage",
+     "Armed Forces"
+    ],
+    [
+     "posljedica",
+     "consequence"
+    ],
+    [
+     "saopćenje",
+     "statement"
+    ]
+   ]
+  },
   {
    "id": "261212013",
    "source": "Klix.ba",
@@ -4826,782 +5614,6 @@
     [
      "porasti",
      "to rise, to grow"
-    ]
-   ]
-  },
-  {
-   "id": "261210123",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/arheolozi-ispred-pakostana-kod-zadra-pronasli-prahistorijske-drvene-temelje-duge-150-metara/261210123",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210123.jpg",
-   "published": "2026-12-10T12:40:00+01:00",
-   "title": [
-    "Ispod mora kod Zadra pronađena prahistorijska građevina",
-    "Prehistoric structure found under the sea near Zadar"
-   ],
-   "body": [
-    [
-     [
-      "Arheolozi su u moru ispred Pakoštana kod Zadra pronašli drvene temelje velike prahistorijske građevine.",
-      "Archaeologists have found the wooden foundations of a large prehistoric structure in the sea off Pakoštane near Zadar."
-     ],
-     [
-      "Temelji su na dubini od oko 5 metara, između rta Punta i otočića Babuljaš.",
-      "The foundations are at a depth of about 5 metres, between the Punta headland and the islet of Babuljaš."
-     ],
-     [
-      "Istraživanje vodi Mate Parica sa Sveučilišta u Zadru.",
-      "The research is led by Mate Parica from the University of Zadar."
-     ]
-    ],
-    [
-     [
-      "Građevina je duga oko 150 metara i široka prosječno 13 metara.",
-      "The structure is about 150 metres long and on average 13 metres wide."
-     ],
-     [
-      "Do sada je istražen samo manji dio, a još se ne zna čemu je služila.",
-      "So far only a smaller part has been explored, and it is not yet known what it was used for."
-     ],
-     [
-      "Drvena debla su poredana pravilno i dobro su sačuvana.",
-      "The wooden logs are arranged regularly and are well preserved."
-     ],
-     [
-      "Parica kaže da je gradnja bila planirana i da je za nju trebalo mnogo ljudi.",
-      "Parica says that the construction was planned and that it needed many people."
-     ],
-     [
-      "Ronioci su pronašli i dijelove prahistorijske keramike i nekoliko kremenih noževa.",
-      "The divers also found pieces of prehistoric pottery and several flint blades."
-     ]
-    ],
-    [
-     [
-      "Uzorci drveta poslani su na analizu, koja će pokazati koliko je građevina stara.",
-      "Wood samples have been sent for analysis, which will show how old the structure is."
-     ],
-     [
-      "Isti tim je ranije kod Korčule pronašao kameni put star oko 7.000 godina.",
-      "The same team earlier found a stone path about 7,000 years old near Korčula."
-     ],
-     [
-      "Ovakva otkrića pokazuju da su dijelovi obale gdje su ljudi nekada živjeli danas pod morem.",
-      "Such discoveries show that parts of the coast where people once lived are under the sea today."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "arheolog",
-     "archaeologist"
-    ],
-    [
-     "temelj",
-     "foundation"
-    ],
-    [
-     "građevina",
-     "structure, building"
-    ],
-    [
-     "dubina",
-     "depth"
-    ],
-    [
-     "ronilac",
-     "diver"
-    ],
-    [
-     "uzorak",
-     "sample"
-    ],
-    [
-     "otkriće",
-     "discovery"
-    ]
-   ]
-  },
-  {
-   "id": "261210116",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/al-dino-nakon-duze-pauze-najavio-koncert-u-sarajevu-13-februara-zakazao-bkc/261210116",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210116.jpg",
-   "published": "2026-12-10T12:00:00+01:00",
-   "title": [
-    "Al Dino nakon duge pauze pjeva u Sarajevu",
-    "Al Dino sings in Sarajevo after a long break"
-   ],
-   "body": [
-    [
-     [
-      "Pjevač i kantautor Al Dino nakon duže pauze ponovo će nastupiti pred publikom u Sarajevu.",
-      "Singer-songwriter Al Dino will perform again in front of an audience in Sarajevo after a long break."
-     ],
-     [
-      "Koncert će biti 13. februara 2027. u Bosanskom kulturnom centru, poznatom kao BKC.",
-      "The concert will be on 13 February 2027 at the Bosnian Cultural Centre, known as BKC."
-     ],
-     [
-      "Počinje u 20 sati.",
-      "It starts at 8 pm."
-     ]
-    ],
-    [
-     [
-      "Publika će čuti poznate pjesme koje bi trebale probuditi mnoge uspomene.",
-      "The audience will hear well-known songs that should bring back many memories."
-     ],
-     [
-      "Na programu su, između ostalih, „Kopriva“, „Čaršija“, „Odlaziš“ i „Sedam godina“.",
-      "The programme includes, among others, \"Kopriva\", \"Čaršija\", \"Odlaziš\" and \"Sedam godina\"."
-     ],
-     [
-      "Bit će tu i pjesme „Srce se predalo“ i „Otkud ti to“.",
-      "There will also be the songs \"Srce se predalo\" and \"Otkud ti to\"."
-     ]
-    ],
-    [
-     [
-      "Prodaja ulaznica počela je danas, 10. decembra.",
-      "Ticket sales started today, 10 December."
-     ],
-     [
-      "Ulaznice se mogu kupiti na blagajni BKC-a, na prodajnom mjestu na platou Skenderije i preko interneta, na stranici Ulaznice.org.",
-      "Tickets can be bought at the BKC box office, at the sales point on the Skenderija plaza and online, on the Ulaznice.org site."
-     ],
-     [
-      "Organizatori očekuju veliko interesovanje, zato savjetuju da ljudi ulaznice kupe na vrijeme.",
-      "The organisers expect great interest, so they advise people to buy tickets in time."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "koncert",
-     "concert"
-    ],
-    [
-     "nastupiti",
-     "to perform"
-    ],
-    [
-     "pjesma",
-     "song"
-    ],
-    [
-     "ulaznica",
-     "ticket"
-    ],
-    [
-     "uspomena",
-     "memory"
-    ],
-    [
-     "blagajna",
-     "box office"
-    ]
-   ]
-  },
-  {
-   "id": "261210043",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/mislite-da-je-samo-zimski-umor-devet-simptoma-koji-ukazuju-na-probleme-sa-stitnom-zlijezdom/261210043",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210043.jpg",
-   "published": "2026-12-10T08:46:00+01:00",
-   "title": [
-    "Zimski umor ili problem sa štitnom žlijezdom?",
-    "Winter tiredness or a thyroid problem?"
-   ],
-   "body": [
-    [
-     [
-      "Umor, osjećaj hladnoće i suha koža zimi su česti, pa ih mnogi povezuju s kratkim danima.",
-      "Tiredness, feeling cold and dry skin are common in winter, so many people link them to short days."
-     ],
-     [
-      "Ipak, isti simptomi mogu biti znak da štitna žlijezda ne radi dovoljno.",
-      "However, the same symptoms can be a sign that the thyroid is not working enough."
-     ],
-     [
-      "Štitna žlijezda je mala žlijezda na prednjem dijelu vrata, a njeni hormoni upravljaju metabolizmom.",
-      "The thyroid is a small gland at the front of the neck, and its hormones control metabolism."
-     ]
-    ],
-    [
-     [
-      "Britanski zdravstveni sistem NHS navodi devet simptoma, među njima jak umor koji ne prolazi nakon odmora.",
-      "The British health system NHS lists nine symptoms, among them strong tiredness that does not go away after rest."
-     ],
-     [
-      "Tu su i debljanje bez jasnog razloga, zatvor, loše raspoloženje i problemi s koncentracijom.",
-      "There is also weight gain without a clear reason, constipation, low mood and problems with concentration."
-     ],
-     [
-      "Prema američkim stručnjacima, oko 5 od 100 ljudi starijih od 12 godina ima ovaj problem.",
-      "According to American experts, about 5 in 100 people older than 12 have this problem."
-     ],
-     [
-      "Do 60 posto ljudi s bolešću štitne žlijezde ne zna da je ima.",
-      "Up to 60 percent of people with thyroid disease do not know they have it."
-     ],
-     [
-      "Žene imaju ovaj problem 5 do 8 puta češće od muškaraca.",
-      "Women have this problem 5 to 8 times more often than men."
-     ]
-    ],
-    [
-     [
-      "Ako nekoliko simptoma traje sedmicama, treba otići porodičnom ljekaru.",
-      "If several symptoms last for weeks, you should go to your family doctor."
-     ],
-     [
-      "Dijagnoza se postavlja jednostavnim testom krvi.",
-      "The diagnosis is made with a simple blood test."
-     ],
-     [
-      "Liječenje je obično lako, jer tablete svaki dan zamjenjuju hormon koji nedostaje.",
-      "Treatment is usually easy, because daily tablets replace the missing hormone."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "umor",
-     "tiredness"
-    ],
-    [
-     "štitna žlijezda",
-     "thyroid gland"
-    ],
-    [
-     "simptom",
-     "symptom"
-    ],
-    [
-     "koža",
-     "skin"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "krv",
-     "blood"
-    ],
-    [
-     "liječenje",
-     "treatment"
-    ]
-   ]
-  },
-  {
-   "id": "261210011",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/macron-zna-sta-ce-nakon-predsjednickog-mandata-stvara-poslovno-carstvo-ne-zeli-raditi-za-milijardere/261210011",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210011.jpg",
-   "published": "2026-12-10T07:08:00+01:00",
-   "title": [
-    "Macron nakon mandata planira kompaniju i međunarodnu fondaciju",
-    "After his term, Macron plans a company and an international foundation"
-   ],
-   "body": [
-    [
-     [
-      "Francuski predsjednik Emmanuel Macron razmišlja o poslovnoj karijeri nakon što mu u maju završi mandat.",
-      "French President Emmanuel Macron is thinking about a business career after his term ends in May."
-     ],
-     [
-      "O tome piše britanski list The Telegraph, koji se poziva na francuski Le Figaro.",
-      "The British newspaper The Telegraph writes about this, citing the French Le Figaro."
-     ],
-     [
-      "Planovi, koje mediji zovu „Macron Corp“, uključuju kompaniju, inkubator za startupe i međunarodnu fondaciju.",
-      "The plans, which the media call \"Macron Corp\", include a company, a start-up incubator and an international foundation."
-     ],
-     [
-      "Inkubator je mjesto koje pomaže mladim kompanijama da rastu.",
-      "An incubator is a place that helps young companies grow."
-     ]
-    ],
-    [
-     [
-      "Prvi korak bio bi njegov ured bivšeg predsjednika, za koji budžet predviđa oko 2,3 miliona eura.",
-      "The first step would be his office as former president, for which the budget sets aside about 2.3 million euros."
-     ],
-     [
-      "Fondacija bi bila slična fondacijama Tonyja Blaira i Baracka Obame.",
-      "The foundation would be similar to the foundations of Tony Blair and Barack Obama."
-     ],
-     [
-      "Macron je odbacio tvrdnje da bi mogao raditi za milijardera Xaviera Niela.",
-      "Macron rejected claims that he could work for billionaire Xavier Niel."
-     ],
-     [
-      "Kada napusti funkciju, imat će 49 godina.",
-      "When he leaves office, he will be 49 years old."
-     ]
-    ],
-    [
-     [
-      "Tokom deset godina vlasti Macron je razvio jake veze s tehnološkim kompanijama.",
-      "During ten years in power, Macron developed strong ties with technology companies."
-     ],
-     [
-      "U Elizejskoj palati ugostio je Elona Muska i Marka Zuckerberga, a Telegraph piše da redovno koristi chatbot Claude.",
-      "He hosted Elon Musk and Mark Zuckerberg at the Élysée Palace, and the Telegraph writes that he regularly uses the Claude chatbot."
-     ],
-     [
-      "Ustav mu ne dozvoljava treći uzastopni mandat, ali bi se mogao kandidovati 2032. godine.",
-      "The constitution does not allow him a third consecutive term, but he could run in 2032."
-     ],
-     [
-      "Za magazin Time rekao je da bi vjerovatno ponovo bio kandidat kada bi mogao.",
-      "He told Time magazine that he would probably be a candidate again if he could."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "mandat",
-     "term of office"
-    ],
-    [
-     "karijera",
-     "career"
-    ],
-    [
-     "fondacija",
-     "foundation"
-    ],
-    [
-     "ured",
-     "office"
-    ],
-    [
-     "milijarder",
-     "billionaire"
-    ],
-    [
-     "veza",
-     "tie, connection"
-    ],
-    [
-     "ustav",
-     "constitution"
-    ],
-    [
-     "kandidovati se",
-     "to run (for office)"
-    ]
-   ]
-  },
-  {
-   "id": "261210010",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/americki-komandant-uoci-napada-na-iran-imao-zelju-da-teheran-potpise-predaju-ili-primirje-na-nosacu-aviona/261210010",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210010.jpg",
-   "published": "2026-12-10T06:58:00+01:00",
-   "title": [
-    "Američki komandant prije rata želio predaju Irana na nosaču aviona",
-    "Before the war, a US commander wanted Iran's surrender on an aircraft carrier"
-   ],
-   "body": [
-    [
-     [
-      "Admiral Brad Cooper, komandant američkih snaga na Bliskom istoku, predložio je da Iran potpiše predaju na nosaču aviona.",
-      "Admiral Brad Cooper, commander of US forces in the Middle East, proposed that Iran sign its surrender on an aircraft carrier."
-     ],
-     [
-      "To je predložio 13 dana prije početka rata s Iranom, piše list The New York Times.",
-      "He proposed this 13 days before the start of the war with Iran, writes The New York Times."
-     ],
-     [
-      "Ceremonija je mogla biti i potpisivanje primirja, odnosno prekida borbi.",
-      "The ceremony could also have been the signing of a ceasefire, that is, a halt to the fighting."
-     ]
-    ],
-    [
-     [
-      "U e-mailu od 15. februara Cooper je opisao 4 moguća scenarija za budućnost Irana.",
-      "In an email of 15 February, Cooper described 4 possible scenarios for Iran's future."
-     ],
-     [
-      "Najboljim je smatrao oslabljeni Iran na koji bi SAD aktivno utjecao.",
-      "He considered the best one to be a weakened Iran that the US would actively influence."
-     ],
-     [
-      "Upozorio je i da nema dovoljno planova za period nakon napada.",
-      "He also warned that there were not enough plans for the period after the attacks."
-     ],
-     [
-      "Predložio je i zauzimanje ostrva Kharg, glavne iranske luke za izvoz nafte.",
-      "He also proposed seizing Kharg Island, Iran's main port for oil exports."
-     ]
-    ],
-    [
-     [
-      "Trump je napade objavio 28. februara, ali operacija na ostrvu Kharg nije izvedena.",
-      "Trump announced the attacks on 28 February, but the operation on Kharg Island was not carried out."
-     ],
-     [
-      "Prema listu, Cooper je očekivao potpuni vojni poraz Irana.",
-      "According to the paper, Cooper expected Iran's total military defeat."
-     ],
-     [
-      "Nije predvidio da će Iran nastaviti napadati američke baze i saveznike.",
-      "He did not foresee that Iran would continue attacking US bases and allies."
-     ],
-     [
-      "Deset mjeseci nakon početka sukoba, u Iranu je i dalje na vlasti tvrdi režim.",
-      "Ten months after the start of the conflict, a hardline regime is still in power in Iran."
-     ],
-     [
-      "Glasnogovornik komande rekao je da je vojno planiranje uobičajeno.",
-      "The command's spokesman said that military planning is routine."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "komandant",
-     "commander"
-    ],
-    [
-     "predaja",
-     "surrender"
-    ],
-    [
-     "nosač aviona",
-     "aircraft carrier"
-    ],
-    [
-     "primirje",
-     "ceasefire"
-    ],
-    [
-     "ostrvo",
-     "island"
-    ],
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "saveznik",
-     "ally"
-    ],
-    [
-     "upozoriti",
-     "to warn"
-    ]
-   ]
-  },
-  {
-   "id": "261210004",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/rusija-u-ukrajinskom-napadu-na-taganrog-osam-mrtvih-i-78-povrijedenih/261210004",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210004.jpg",
-   "published": "2026-12-10T06:52:00+01:00",
-   "title": [
-    "U ukrajinskom napadu na ruski Taganrog poginulo 8 ljudi",
-    "8 people killed in a Ukrainian attack on Russia's Taganrog"
-   ],
-   "body": [
-    [
-     [
-      "Ukrajina je u srijedu poslijepodne napala ruski grad Taganrog raketama i dronovima.",
-      "On Wednesday afternoon, Ukraine attacked the Russian city of Taganrog with missiles and drones."
-     ],
-     [
-      "Guverner Rostovske oblasti Jurij Sljusar objavio je da je poginulo 8 ljudi, a 78 je povrijeđeno.",
-      "The governor of the Rostov region, Yuri Slyusar, announced that 8 people were killed and 78 injured."
-     ],
-     [
-      "On je posjetio gradsku bolnicu i napad nazvao velikom tragedijom.",
-      "He visited the city hospital and called the attack a great tragedy."
-     ],
-     [
-      "Pohvalio je ljekare jer su mnogi povrijeđeni dobili pomoć već u prvim minutama.",
-      "He praised the doctors because many of the injured received help in the very first minutes."
-     ]
-    ],
-    [
-     [
-      "Prema agenciji TASS, u bolnice je primljeno 27 osoba, a 10 ih je u teškom stanju.",
-      "According to the TASS agency, 27 people were admitted to hospitals, and 10 of them are in critical condition."
-     ],
-     [
-      "Oštećene su 4 stambene zgrade, zgrada jednog koledža, jedna fabrika i više od 50 automobila.",
-      "4 residential buildings, a college building, a factory and more than 50 cars were damaged."
-     ],
-     [
-      "Vlasti su uvele vanredno stanje, a petak je proglašen danom žalosti.",
-      "The authorities declared a state of emergency, and Friday was declared a day of mourning."
-     ]
-    ],
-    [
-     [
-      "Ruski istražni komitet pokrenuo je istragu zbog terorizma.",
-      "The Russian Investigative Committee opened an investigation for terrorism."
-     ],
-     [
-      "Ukrajinski mediji pišu da je cilj napada bila fabrika dronova Atlant-Aero.",
-      "Ukrainian media write that the target of the attack was the Atlant-Aero drone factory."
-     ],
-     [
-      "Te tvrdnje još nisu službeno potvrđene.",
-      "These claims have not yet been officially confirmed."
-     ],
-     [
-      "Iste večeri Rusija je napala trgovački centar u ukrajinskom Černihivu.",
-      "The same evening, Russia attacked a shopping centre in Ukraine's Chernihiv."
-     ],
-     [
-      "Jedna žena je poginula, a više od 30 ljudi je povrijeđeno.",
-      "One woman was killed, and more than 30 people were injured."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "raketa",
-     "missile"
-    ],
-    [
-     "dron",
-     "drone"
-    ],
-    [
-     "poginuti",
-     "to be killed"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "bolnica",
-     "hospital"
-    ],
-    [
-     "vanredno stanje",
-     "state of emergency"
-    ],
-    [
-     "dan žalosti",
-     "day of mourning"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ]
-   ]
-  },
-  {
-   "id": "261210008",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/kisa-u-bih-danas-i-sutra-za-vikend-suncano-uz-jutarnje-minuse/261210008",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210008.jpg",
-   "published": "2026-12-10T06:47:00+01:00",
-   "title": [
-    "Kiša u BiH danas i sutra, za vikend sunčano i hladno",
-    "Rain in BiH today and tomorrow, sunny and cold at the weekend"
-   ],
-   "body": [
-    [
-     [
-      "U većem dijelu Bosne i Hercegovine danas pada kiša, a oko Livna je moguća i grmljavina.",
-      "Today it is raining in most of Bosnia and Herzegovina, and thunder is possible around Livno."
-     ],
-     [
-      "Prognozu je objavio Federalni hidrometeorološki zavod.",
-      "The forecast was published by the Federal Hydrometeorological Institute."
-     ],
-     [
-      "Kiša koja pada noću mogla bi se lediti na tlu, zato vozači i pješaci rano ujutro trebaju biti oprezni.",
-      "Rain falling at night could freeze on the ground, so drivers and pedestrians need to be careful early in the morning."
-     ],
-     [
-      "Dnevna temperatura danas je od 3 stepena u Sarajevu do 12 u Bihaću.",
-      "Today's daytime temperature ranges from 3 degrees in Sarajevo to 12 in Bihać."
-     ]
-    ],
-    [
-     [
-      "U petak se očekuje oblačno vrijeme s kišom, a na planinama će padati snijeg.",
-      "On Friday, cloudy weather with rain is expected, and snow will fall in the mountains."
-     ],
-     [
-      "Noću bi snijeg mogao pasti i u nižim dijelovima centralne i istočne Bosne.",
-      "At night, snow could also fall in lower parts of central and eastern Bosnia."
-     ],
-     [
-      "Najtoplije će biti u Bihaću i Sanskom Mostu, do 13 stepeni, a u Sarajevu samo 4.",
-      "It will be warmest in Bihać and Sanski Most, up to 13 degrees, and only 4 in Sarajevo."
-     ]
-    ],
-    [
-     [
-      "Vikend donosi sunčano i suho vrijeme, ali i mnogo niže temperature.",
-      "The weekend brings sunny and dry weather, but also much lower temperatures."
-     ],
-     [
-      "U subotu ujutro bit će od -7 do 0 stepeni, a na jugu će puhati bura, hladan i jak vjetar.",
-      "On Saturday morning it will be from -7 to 0 degrees, and in the south the bora, a cold and strong wind, will blow."
-     ],
-     [
-      "U Sarajevu se u subotu očekuje od -4 do 1 stepen.",
-      "In Sarajevo, from -4 to 1 degree is expected on Saturday."
-     ],
-     [
-      "U nedjelju će najhladnije jutro biti na Kupresu, gdje se očekuje -8 stepeni.",
-      "On Sunday, the coldest morning will be on Kupres, where -8 degrees is expected."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kiša",
-     "rain"
-    ],
-    [
-     "snijeg",
-     "snow"
-    ],
-    [
-     "prognoza",
-     "forecast"
-    ],
-    [
-     "stepen",
-     "degree"
-    ],
-    [
-     "oprezan",
-     "careful"
-    ],
-    [
-     "vjetar",
-     "wind"
-    ],
-    [
-     "sunčano",
-     "sunny"
-    ],
-    [
-     "oblačno",
-     "cloudy"
-    ]
-   ]
-  },
-  {
-   "id": "261210009",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/trump-na-prijemu-povodom-hanuke-nagovijestio-novi-napad-na-iran-mozda-imamo-jos-jedan-da-uradimo/261210009",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210009.jpg",
-   "published": "2026-12-10T06:35:00+01:00",
-   "title": [
-    "Trump na prijemu za Hanuku nagovijestio novi napad na Iran",
-    "At a Hanukkah reception, Trump hinted at a new attack on Iran"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump u srijedu je nagovijestio da bi SAD mogao ponovo napasti iranski nuklearni program.",
-      "US President Donald Trump hinted on Wednesday that the US could attack Iran's nuclear programme again."
-     ],
-     [
-      "To je rekao na prijemu povodom jevrejskog praznika Hanuke u Bijeloj kući.",
-      "He said this at a reception for the Jewish holiday of Hanukkah at the White House."
-     ],
-     [
-      "„Možda imamo još jedan da uradimo“, rekao je Trump i spomenuo iransku lokaciju Pickaxe Mountain.",
-      "\"Maybe we have one more to do,\" Trump said, and mentioned the Iranian site Pickaxe Mountain."
-     ]
-    ],
-    [
-     [
-      "Dodao je da Iran, dok je on predsjednik, neće imati nuklearno oružje.",
-      "He added that Iran will not have nuclear weapons while he is president."
-     ],
-     [
-      "Ipak, nije objavio odluku o napadu niti je rekao kada bi se on mogao dogoditi.",
-      "However, he did not announce a decision on an attack, nor did he say when it could happen."
-     ],
-     [
-      "U ponedjeljak je govorio drugačije, kada je rekao da je Iran blizu „kraja puta“.",
-      "On Monday he spoke differently, when he said that Iran was near \"the end of the road\"."
-     ],
-     [
-      "Tada je tvrdio da se SAD više ne mora baviti Iranom.",
-      "At that time he claimed that the US no longer had to deal with Iran."
-     ]
-    ],
-    [
-     [
-      "Na prijemu su bile i porodice dvojice izraelsko-američkih vojnika koji su ubijeni u napadu 7. oktobra 2023. godine.",
-      "The families of two Israeli-American soldiers who were killed in the attack on 7 October 2023 were also at the reception."
-     ],
-     [
-      "Njihova tijela odnesena su u Gazu, a kasnije su vraćena porodicama.",
-      "Their bodies were taken to Gaza and later returned to the families."
-     ],
-     [
-      "Trump je rekao da su porodice na to čekale više od 750 dana.",
-      "Trump said that the families had waited more than 750 days for that."
-     ],
-     [
-      "Govorio je i o borbi protiv antisemitizma, odnosno mržnje prema Jevrejima.",
-      "He also spoke about the fight against antisemitism, that is, hatred of Jews."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "prijem",
-     "reception"
-    ],
-    [
-     "praznik",
-     "holiday"
-    ],
-    [
-     "nagovijestiti",
-     "to hint"
-    ],
-    [
-     "nuklearni",
-     "nuclear"
-    ],
-    [
-     "oružje",
-     "weapon(s)"
-    ],
-    [
-     "odluka",
-     "decision"
-    ],
-    [
-     "porodica",
-     "family"
-    ],
-    [
-     "tijelo",
-     "body"
     ]
    ]
   }
