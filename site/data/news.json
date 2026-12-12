@@ -1,18 +1,758 @@
 {
- "updated": "2026-12-11T18:50:00+01:00",
+ "updated": "2026-12-12T07:45:00+01:00",
  "front": [
-  "261211094",
-  "261210297",
-  "261211032",
-  "261211221",
-  "261211222",
-  "261211224",
+  "261212001",
+  "261212002",
+  "261212014",
+  "261212013",
+  "261212010",
+  "261212003",
   "261211227",
-  "261211201",
-  "261211207",
-  "261211210"
+  "261212006",
+  "261212012",
+  "261211209"
  ],
  "articles": [
+  {
+   "id": "261212013",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/axios-tezak-telefonski-razgovor-trumpa-i-zelenskog-americki-predsjednik-u-nekoliko-navrata-vikao-na-sagovornika/261212013",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212013.jpg",
+   "published": "2026-12-12T07:33:00+01:00",
+   "title": [
+    "Axios: Trump vikao na Zelenskog tokom teškog razgovora",
+    "Axios: Trump shouted at Zelensky during a difficult call"
+   ],
+   "body": [
+    [
+     [
+      "Američki predsjednik Donald Trump i ukrajinski predsjednik Volodimir Zelenski razgovarali su telefonom 50 minuta.",
+      "American president Donald Trump and Ukrainian president Volodymyr Zelensky talked by phone for 50 minutes."
+     ],
+     [
+      "Prema portalu Axios, razgovor nije bio nimalo lak, a Trump je nekoliko puta povisio ton.",
+      "According to the Axios portal, the conversation was not easy at all, and Trump raised his voice several times."
+     ],
+     [
+      "Prije toga Trump je 45 minuta razgovarao s ruskim predsjednikom Vladimirom Putinom.",
+      "Before that, Trump talked with Russian president Vladimir Putin for 45 minutes."
+     ]
+    ],
+    [
+     [
+      "Glavne teme bile su primirje za praznike i velika razmjena zarobljenika.",
+      "The main topics were a holiday ceasefire and a large prisoner exchange."
+     ],
+     [
+      "Zelenski želi da primirje traje od 24. do 26. decembra, kada Ukrajina slavi Božić.",
+      "Zelensky wants the ceasefire to last from 24 to 26 December, when Ukraine celebrates Christmas."
+     ],
+     [
+      "Trump je objavio da je Putin pristao na primirje od 31. decembra do 2. januara i od 6. do 8. januara.",
+      "Trump announced that Putin agreed to a ceasefire from 31 December to 2 January and from 6 to 8 January."
+     ],
+     [
+      "Putin se o još 3 dana mora dogovoriti sa svojim komandantima.",
+      "Putin must agree on 3 more days with his commanders."
+     ],
+     [
+      "Trump i Putin dogovorili su i razmjenu 3.404 zarobljenika, po 1.702 sa svake strane.",
+      "Trump and Putin also agreed on an exchange of 3,404 prisoners, 1,702 from each side."
+     ]
+    ],
+    [
+     [
+      "To bi bila najveća razmjena od početka rata 2022. godine.",
+      "That would be the largest exchange since the start of the war in 2022."
+     ],
+     [
+      "Zelenski se požalio i da nije pozvan na samit G20 u Miamiju.",
+      "Zelensky also complained that he was not invited to the G20 summit in Miami."
+     ],
+     [
+      "Trump mu je odgovorio da će se na samitu govoriti o ekonomiji i vještačkoj inteligenciji, a ne o ratu.",
+      "Trump replied that the summit will be about the economy and artificial intelligence, not about the war."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "razgovor",
+     "conversation"
+    ],
+    [
+     "primirje",
+     "ceasefire"
+    ],
+    [
+     "razmjena",
+     "exchange"
+    ],
+    [
+     "zarobljenik",
+     "prisoner"
+    ],
+    [
+     "praznik",
+     "holiday"
+    ],
+    [
+     "pristati",
+     "to agree"
+    ],
+    [
+     "samit",
+     "summit"
+    ]
+   ]
+  },
+  {
+   "id": "261212014",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/ulice-obrenovca-nakon-eksplozije-u-baricu-staklo-rasuto-po-ulicama-osteceni-automobili/261212014",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212014.jpg",
+   "published": "2026-12-12T07:29:00+01:00",
+   "title": [
+    "Razbijeno staklo i blokirane ulice u centru Obrenovca",
+    "Broken glass and blocked streets in the centre of Obrenovac"
+   ],
+   "body": [
+    [
+     [
+      "Eksplozije u fabrici u Bariču oštetile su i centar Obrenovca, koji je nekoliko kilometara dalje.",
+      "The explosions at the factory in Barič also damaged the centre of Obrenovac, which is a few kilometres away."
+     ],
+     [
+      "Mnogim trgovinama su razbijeni izlozi, a oštećeni su i automobili.",
+      "The shop windows of many stores were broken, and cars were also damaged."
+     ],
+     [
+      "Prema portalu Telegraf, sve raskrsnice u gradu su blokirane, a ulice su pune stakla.",
+      "According to the Telegraf portal, all intersections in the town are blocked, and the streets are full of glass."
+     ]
+    ],
+    [
+     [
+      "Mnogi stanovnici su izašli na ulice i čekaju nove informacije.",
+      "Many residents went out into the streets and are waiting for new information."
+     ],
+     [
+      "Sve ekipe hitne pomoći su na terenu, a bolnice rade u dežurstvu.",
+      "All ambulance crews are in the field, and hospitals are working on duty."
+     ],
+     [
+      "Ministarstvo zdravlja kaže da će doći još osoblja kada stignu povrijeđeni iz Bariča.",
+      "The health ministry says that more staff will come when the injured arrive from Barič."
+     ],
+     [
+      "Ministar Ivica Dačić ranije je rekao da se strahuje da ima poginulih.",
+      "Minister Ivica Dačić said earlier that it is feared there are dead."
+     ]
+    ],
+    [
+     [
+      "Studenti u Srbiji objavili su da su 2 osnovne škole spremne primiti evakuisane stanovnike.",
+      "Students in Serbia announced that 2 primary schools are ready to take in evacuated residents."
+     ],
+     [
+      "Oni mole građane da doniraju vodu, suhu hranu, maske, dušeke i posteljinu.",
+      "They are asking citizens to donate water, dry food, masks, mattresses and bedding."
+     ],
+     [
+      "Ljude su zamolili i da puste ceste slobodnim za hitnu pomoć i vatrogasce.",
+      "They also asked people to keep the roads clear for ambulances and firefighters."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "staklo",
+     "glass"
+    ],
+    [
+     "ulica",
+     "street"
+    ],
+    [
+     "izlog",
+     "shop window"
+    ],
+    [
+     "raskrsnica",
+     "intersection"
+    ],
+    [
+     "donirati",
+     "to donate"
+    ],
+    [
+     "dušek",
+     "mattress"
+    ],
+    [
+     "osnovna škola",
+     "primary school"
+    ]
+   ]
+  },
+  {
+   "id": "261212012",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/cesto-se-budite-sa-zgaravicom-ove-navike-nakon-vecere-mogu-pogorsati-simptome/261212012",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212012.jpg",
+   "published": "2026-12-12T07:14:00+01:00",
+   "title": [
+    "Žgaravica noću: navike nakon večere koje je pogoršavaju",
+    "Heartburn at night: habits after dinner that make it worse"
+   ],
+   "body": [
+    [
+     [
+      "Mnogi ljudi se noću bude sa žgaravicom, a često su krive navike nakon večere.",
+      "Many people wake up at night with heartburn, and habits after dinner are often to blame."
+     ],
+     [
+      "Žgaravica nastaje kada se želučana kiselina vrati u jednjak, cijev koja vodi od usta do želuca.",
+      "Heartburn happens when stomach acid comes back into the oesophagus, the tube that leads from the mouth to the stomach."
+     ],
+     [
+      "Tada osoba osjeća pečenje iza grudne kosti, a ponekad i kiseo ukus.",
+      "Then a person feels burning behind the breastbone, and sometimes a sour taste too."
+     ]
+    ],
+    [
+     [
+      "Stručnjaci savjetuju da ne legnete najmanje 3 sata nakon jela.",
+      "Experts advise that you do not lie down for at least 3 hours after eating."
+     ],
+     [
+      "Bolje je jesti manje obroke tokom dana nego jedan veliki navečer.",
+      "It is better to eat smaller meals during the day than one big one in the evening."
+     ],
+     [
+      "Nakon jela ne treba se saginjati, dizati teške stvari ni jako vježbati.",
+      "After eating you should not bend over, lift heavy things or exercise hard."
+     ],
+     [
+      "Problem mogu izazvati kafa, čokolada, alkohol, masna i ljuta hrana, paradajz i citrusi.",
+      "Coffee, chocolate, alcohol, fatty and spicy food, tomatoes and citrus fruits can cause the problem."
+     ],
+     [
+      "Ako se žgaravica javlja noću, može pomoći da malo podignete uzglavlje kreveta.",
+      "If heartburn appears at night, it can help to raise the head of the bed a little."
+     ]
+    ],
+    [
+     [
+      "Ljekaru treba otići ako se žgaravica javlja skoro svaki dan ili ako ne prolazi.",
+      "You should go to a doctor if heartburn appears almost every day or if it does not go away."
+     ],
+     [
+      "Bol u grudima ne mora uvijek biti žgaravica.",
+      "Chest pain does not always have to be heartburn."
+     ],
+     [
+      "Ako bol ide prema ruci ili vilici i teško se diše, odmah treba zvati hitnu pomoć.",
+      "If the pain goes towards the arm or jaw and breathing is difficult, you should call an ambulance immediately."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "žgaravica",
+     "heartburn"
+    ],
+    [
+     "navika",
+     "habit"
+    ],
+    [
+     "večera",
+     "dinner"
+    ],
+    [
+     "kiselina",
+     "acid"
+    ],
+    [
+     "obrok",
+     "meal"
+    ],
+    [
+     "ljekar",
+     "doctor"
+    ],
+    [
+     "bol",
+     "pain"
+    ]
+   ]
+  },
+  {
+   "id": "261212010",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/eksplozija-u-baricu-u-srbiji-zabiljezena-kao-zemljotres-magnitude-28/261212010",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212010.jpg",
+   "published": "2026-12-12T07:09:00+01:00",
+   "title": [
+    "Seizmografi eksploziju u Bariču zabilježili kao zemljotres",
+    "Seismographs recorded the explosion in Barič as an earthquake"
+   ],
+   "body": [
+    [
+     [
+      "Evropski seizmološki centar EMSC zabilježio je noćas zemljotres magnitude 2,8 kod Bariča u Srbiji.",
+      "The European seismological centre EMSC recorded an earthquake of magnitude 2.8 near Barič in Serbia last night."
+     ],
+     [
+      "Ustvari se radilo o eksplozijama u fabrici „Prva iskra“, koja proizvodi eksploziv za vojsku.",
+      "In fact it was explosions at the \"Prva iskra\" factory, which makes explosives for the army."
+     ],
+     [
+      "Potres je zabilježen u 03:40, 24 kilometra južno od Beograda, na dubini od 0 kilometara.",
+      "The tremor was recorded at 03:40, 24 kilometres south of Belgrade, at a depth of 0 kilometres."
+     ]
+    ],
+    [
+     [
+      "Ljudi su ga osjetili i u Beogradu, više od 15 kilometara dalje.",
+      "People felt it in Belgrade too, more than 15 kilometres away."
+     ],
+     [
+      "Jedan stanovnik Čukarice napisao je da se njegov krevet pomjerio nakon tupog udarca.",
+      "A resident of Čukarica wrote that his bed moved after a dull thud."
+     ],
+     [
+      "Drugi su mislili da je pala bomba, a neki su čuli 3 ili 4 detonacije.",
+      "Others thought that a bomb had fallen, and some heard 3 or 4 detonations."
+     ],
+     [
+      "U Obrenovcu je stanovnicima sa zidova padao malter.",
+      "In Obrenovac, plaster was falling from the walls of residents' homes."
+     ]
+    ],
+    [
+     [
+      "Luka Čaušić iz službe za vanredne situacije rekao je da je oštećena skoro svaka kuća u blizini.",
+      "Luka Čaušić from the emergency service said that almost every house nearby was damaged."
+     ],
+     [
+      "On je dodao da je najveći izazov zaštititi blok B, gdje je mnogo eksploziva.",
+      "He added that the biggest challenge is to protect block B, where there are a lot of explosives."
+     ],
+     [
+      "Uzrok eksplozija još se ne zna.",
+      "The cause of the explosions is still unknown."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zemljotres",
+     "earthquake"
+    ],
+    [
+     "magnituda",
+     "magnitude"
+    ],
+    [
+     "dubina",
+     "depth"
+    ],
+    [
+     "osjetiti",
+     "to feel"
+    ],
+    [
+     "krevet",
+     "bed"
+    ],
+    [
+     "udarac",
+     "blow, thud"
+    ],
+    [
+     "izazov",
+     "challenge"
+    ]
+   ]
+  },
+  {
+   "id": "261212006",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/gotye-tuzio-doechii-za-10-miliona-dolara-zbog-koristenja-uzorka-njegove-pjesme-u-hitu-anxiety/261212006",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212006.jpg",
+   "published": "2026-12-12T07:03:00+01:00",
+   "title": [
+    "Gotye traži 10 miliona dolara od reperke Doechii",
+    "Gotye wants 10 million dollars from rapper Doechii"
+   ],
+   "body": [
+    [
+     [
+      "Australski muzičar Gotye tužio je američku reperku Doechii zbog kršenja autorskih prava.",
+      "Australian musician Gotye sued American rapper Doechii for copyright infringement."
+     ],
+     [
+      "On traži najmanje 10 miliona dolara odštete, a tužba je podnesena u petak, 11. decembra.",
+      "He is seeking at least 10 million dollars in damages, and the lawsuit was filed on Friday, 11 December."
+     ],
+     [
+      "Spor je nastao zbog njenog hita „Anxiety“ iz 2025. godine.",
+      "The dispute arose over her hit \"Anxiety\" from 2025."
+     ]
+    ],
+    [
+     [
+      "U toj pjesmi se ponavlja velik dio muzike iz Gotyeovog hita „Somebody That I Used to Know“ iz 2011. godine.",
+      "In that song a large part of the music from Gotye's 2011 hit \"Somebody That I Used to Know\" is repeated."
+     ],
+     [
+      "Gotyeov tim je prvo tražio 80 posto zarade, a strana Doechii nudila je pola.",
+      "Gotye's team first asked for 80 percent of the earnings, and Doechii's side offered half."
+     ],
+     [
+      "Kasnije je izdavačka kuća Universal ponudila 60 posto prihoda od digitalnog slušanja.",
+      "Later the record label Universal offered 60 percent of the income from digital listening."
+     ],
+     [
+      "Dogovor nikada nije postignut, ali pjesma je ipak objavljena 4. marta 2025. godine.",
+      "An agreement was never reached, but the song was released anyway on 4 March 2025."
+     ]
+    ],
+    [
+     [
+      "Gotyeova advokatica Sarah Moses rekla je da su pokušali sve riješiti mirno.",
+      "Gotye's lawyer Sarah Moses said that they tried to solve everything peacefully."
+     ],
+     [
+      "Ona tvrdi da druga strana nije htjela sarađivati, pa nisu imali drugog izbora.",
+      "She claims that the other side did not want to cooperate, so they had no other choice."
+     ],
+     [
+      "Prema njenim riječima, Gotye do danas nije dobio nijedan dolar za svoju muziku.",
+      "According to her, Gotye has not received a single dollar for his music to this day."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "tužiti",
+     "to sue"
+    ],
+    [
+     "tužba",
+     "lawsuit"
+    ],
+    [
+     "odšteta",
+     "damages, compensation"
+    ],
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "zarada",
+     "earnings"
+    ],
+    [
+     "advokatica",
+     "lawyer (female)"
+    ],
+    [
+     "dogovor",
+     "agreement"
+    ]
+   ]
+  },
+  {
+   "id": "261212002",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/ovako-izgleda-baric-nakon-eksplozija-u-fabrici-namjenske-industrije-strahuje-se-da-ima-stradalih/261212002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212002.jpg",
+   "published": "2026-12-12T07:02:00+01:00",
+   "title": [
+    "Barič nakon eksplozija: oštećeno pedesetak kuća",
+    "Barič after the explosions: about fifty houses damaged"
+   ],
+   "body": [
+    [
+     [
+      "Nakon noćnih eksplozija u fabrici „Prva iskra“ u Bariču oštećeno je pedesetak kuća.",
+      "After the night explosions at the \"Prva iskra\" factory in Barič, about fifty houses were damaged."
+     ],
+     [
+      "Poslije detonacija izbio je i požar, a strahuje se da ima poginulih.",
+      "After the detonations a fire also broke out, and it is feared that there are dead."
+     ],
+     [
+      "Općina Obrenovac zato je naredila evakuaciju cijelog Bariča.",
+      "The Obrenovac municipality therefore ordered the evacuation of all of Barič."
+     ]
+    ],
+    [
+     [
+      "Ministar unutrašnjih poslova Ivica Dačić posjetio je Barič i rekao da je prvo eksplodirao objekat T3.",
+      "Interior minister Ivica Dačić visited Barič and said that facility T3 exploded first."
+     ],
+     [
+      "U tom objektu se eksploziv suši prije daljeg korištenja.",
+      "In that facility explosives are dried before further use."
+     ],
+     [
+      "Direktor fabrike rekao je da je nakon toga lančana reakcija izazvala eksplozije u drugim zgradama.",
+      "The factory director said that after that a chain reaction caused explosions in other buildings."
+     ],
+     [
+      "Za stanovnike koji nisu povrijeđeni otvorena su 3 privremena skloništa u školama.",
+      "3 temporary shelters were opened in schools for residents who were not injured."
+     ],
+     [
+      "Sve bolnice u Srbiji su dežurne i primaju povrijeđene.",
+      "All hospitals in Serbia are on duty and are receiving the injured."
+     ]
+    ],
+    [
+     [
+      "Fabrika proizvodi eksploziv za vojsku i bila je skoro uništena u NATO bombardovanju 1999. godine.",
+      "The factory makes explosives for the army and was almost destroyed in the NATO bombing in 1999."
+     ],
+     [
+      "Ovdje su se nesreće događale i ranije.",
+      "Accidents have happened here before as well."
+     ],
+     [
+      "U eksploziji 1996. godine poginula su 2 radnika, a 2006. godine još 3 radnika.",
+      "In an explosion in 1996, 2 workers were killed, and in 2006 another 3 workers."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kuća",
+     "house"
+    ],
+    [
+     "požar",
+     "fire"
+    ],
+    [
+     "oštećen",
+     "damaged"
+    ],
+    [
+     "sklonište",
+     "shelter"
+    ],
+    [
+     "bolnica",
+     "hospital"
+    ],
+    [
+     "radnik",
+     "worker"
+    ],
+    [
+     "nesreća",
+     "accident"
+    ]
+   ]
+  },
+  {
+   "id": "261212003",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/borilacki-sportovi/pobjeda-joshue-sramota-za-boks-cardiff-izvizdao-spektakl-od-200-miliona-dolara/261212003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212003.jpg",
+   "published": "2026-12-12T06:59:00+01:00",
+   "title": [
+    "Joshua pobijedio Furyja, publika izviždala dosadnu borbu",
+    "Joshua beat Fury, the crowd booed a boring fight"
+   ],
+   "body": [
+    [
+     [
+      "Anthony Joshua pobijedio je Tysona Furyja u Cardiffu i osvojio pojas WBA u teškoj kategoriji.",
+      "Anthony Joshua beat Tyson Fury in Cardiff and won the WBA belt in the heavyweight division."
+     ],
+     [
+      "Borba je počela malo prije 03:00 po našem vremenu, a prenosio ju je Netflix.",
+      "The fight started a little before 03:00 our time, and Netflix broadcast it."
+     ],
+     [
+      "Stadion je bio rasprodan, a borbu je gledalo 74.074 ljudi.",
+      "The stadium was sold out, and 74,074 people watched the fight."
+     ]
+    ],
+    [
+     [
+      "Joshua je pobijedio odlukom sudija, koji su dali 114:114, 116:112 i 116:112.",
+      "Joshua won by the judges' decision, who gave 114:114, 116:112 and 116:112."
+     ],
+     [
+      "Imao je čistije udarce, ali nijedan nije bio odlučujući.",
+      "He had cleaner punches, but none was decisive."
+     ],
+     [
+      "Fury ga je često hvatao i držao, pa je publika zviždala tokom cijele borbe.",
+      "Fury often grabbed and held him, so the crowd booed during the whole fight."
+     ],
+     [
+      "Sudija Howard Foster rekao je boksačima da im publika zviždi i da se moraju boriti.",
+      "Referee Howard Foster told the boxers that the crowd was booing them and that they had to fight."
+     ],
+     [
+      "Mnogi navijači otišli su prije kraja, a borbu su nazvali spektaklom grljenja od 200 miliona dolara.",
+      "Many fans left before the end, and they called the fight a 200 million dollar hugging spectacle."
+     ]
+    ],
+    [
+     [
+      "Joshua ima 37 godina i ovo mu je treća titula svjetskog prvaka.",
+      "Joshua is 37 years old and this is his third world champion title."
+     ],
+     [
+      "Nakon borbe rekao je da poštuje Furyja i njegov tim.",
+      "After the fight he said that he respects Fury and his team."
+     ],
+     [
+      "Prošle godine u Nigeriji je preživio saobraćajnu nesreću u kojoj su poginula 2 njegova prijatelja.",
+      "Last year in Nigeria he survived a traffic accident in which 2 of his friends died."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "borba",
+     "fight"
+    ],
+    [
+     "pojas",
+     "belt"
+    ],
+    [
+     "publika",
+     "audience, crowd"
+    ],
+    [
+     "zviždati",
+     "to boo, to whistle"
+    ],
+    [
+     "sudija",
+     "judge, referee"
+    ],
+    [
+     "udarac",
+     "punch, blow"
+    ],
+    [
+     "titula",
+     "title"
+    ]
+   ]
+  },
+  {
+   "id": "261212001",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/srbija-niz-eksplozija-odjeknuo-u-fabrici-namjenske-industrije-kod-obrenovca-naredena-evakuacija-stanovnika/261212001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212001.jpg",
+   "published": "2026-12-12T06:54:00+01:00",
+   "title": [
+    "Eksplozije u fabrici kod Obrenovca, stanovnici se evakuišu",
+    "Explosions at a factory near Obrenovac, residents are being evacuated"
+   ],
+   "body": [
+    [
+     [
+      "U fabrici „Prva iskra“ u Bariču kod Obrenovca u Srbiji noćas se dogodio niz jakih eksplozija.",
+      "A series of strong explosions happened last night at the \"Prva iskra\" factory in Barič near Obrenovac in Serbia."
+     ],
+     [
+      "Fabrika proizvodi eksploziv za vojsku, a prva detonacija bila je oko 03:30.",
+      "The factory makes explosives for the army, and the first detonation was at around 03:30."
+     ],
+     [
+      "Eksplozije su se čule u velikom dijelu Beograda, a iznad Bariča se vidio stub vatre.",
+      "The explosions were heard in a large part of Belgrade, and a column of fire could be seen above Barič."
+     ]
+    ],
+    [
+     [
+      "Služba za vanredne situacije potvrdila je da je eksplodirao blok A i da ima mnogo povrijeđenih.",
+      "The emergency service confirmed that block A exploded and that there are many injured."
+     ],
+     [
+      "Tačan broj povrijeđenih još nije poznat, a o mrtvima nema zvaničnih informacija.",
+      "The exact number of injured is not yet known, and there is no official information about deaths."
+     ],
+     [
+      "Na teren je poslano više od 60 vatrogasaca, mnogo policajaca i ekipe hitne pomoći.",
+      "More than 60 firefighters, many police officers and ambulance crews were sent to the site."
+     ],
+     [
+      "Vatrogasci pokušavaju spriječiti da vatra dođe do bloka B, gdje se čuva eksploziv.",
+      "Firefighters are trying to prevent the fire from reaching block B, where explosives are stored."
+     ]
+    ],
+    [
+     [
+      "Općinski štab u Obrenovcu naredio je evakuaciju dijela Bariča, jer prijeti nova eksplozija.",
+      "The municipal headquarters in Obrenovac ordered the evacuation of part of Barič, because a new explosion is a threat."
+     ],
+     [
+      "Štab je pozvao firme koje imaju slobodne autobuse da pomognu u prevozu ljudi.",
+      "The headquarters called on companies that have free buses to help transport people."
+     ],
+     [
+      "Stanovnici okolnih naselja kažu da su im eksplozije razbile prozore i izbacile vrata.",
+      "Residents of nearby settlements say the explosions broke their windows and blew out doors."
+     ],
+     [
+      "Uzrok eksplozija još nije poznat.",
+      "The cause of the explosions is not yet known."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "eksplozija",
+     "explosion"
+    ],
+    [
+     "fabrika",
+     "factory"
+    ],
+    [
+     "evakuacija",
+     "evacuation"
+    ],
+    [
+     "eksploziv",
+     "explosive"
+    ],
+    [
+     "vatrogasac",
+     "firefighter"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ]
+   ]
+  },
   {
    "id": "261211227",
    "source": "Klix.ba",
@@ -836,6 +1576,100 @@
     [
      "posjetilac",
      "visitor"
+    ]
+   ]
+  },
+  {
+   "id": "261211209",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/kodak-ponovo-proizvodi-mikrofilm-nudi-ga-kao-zastitu-od-cyber-napada/261211209",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261211209.jpg",
+   "published": "2026-12-11T16:23:00+01:00",
+   "title": [
+    "Kodak ponovo pravi mikrofilm, kao zaštitu od hakera",
+    "Kodak is making microfilm again, as protection from hackers"
+   ],
+   "body": [
+    [
+     [
+      "Američka kompanija Kodak ponovo će proizvoditi mikrofilm, nakon što je posljednji veliki proizvođač napustio tržište 2025. godine.",
+      "The American company Kodak will produce microfilm again, after the last big manufacturer left the market in 2025."
+     ],
+     [
+      "Mikrofilm je film na kojem se čuvaju vrlo male slike dokumenata.",
+      "Microfilm is film on which very small images of documents are kept."
+     ],
+     [
+      "Kodak ga nudi vladama, univerzitetima i bibliotekama kao zaštitu od cyber napada.",
+      "Kodak offers it to governments, universities and libraries as protection from cyber attacks."
+     ]
+    ],
+    [
+     [
+      "Kompanija kaže da mikrofilm može trajati 500 godina ako se dobro čuva.",
+      "The company says that microfilm can last 500 years if it is kept well."
+     ],
+     [
+      "Za razliku od digitalnih arhiva, ne treba mu struja, novi softver ni nova oprema.",
+      "Unlike digital archives, it does not need electricity, new software or new equipment."
+     ],
+     [
+      "Kodak će prodavati 8 proizvoda, u širini od 16 i 35 milimetara.",
+      "Kodak will sell 8 products, in widths of 16 and 35 millimetres."
+     ],
+     [
+      "Mikrofilm će se od 2027. godine prodavati širom svijeta preko britanske firme Genus.",
+      "From 2027 the microfilm will be sold around the world through the British firm Genus."
+     ],
+     [
+      "Cijene još nisu objavljene.",
+      "Prices have not yet been published."
+     ]
+    ],
+    [
+     [
+      "Direktor Kodaka Jim Continenza rekao je da je kompanija ponosna što vraća ovaj važan medij.",
+      "Kodak's director Jim Continenza said that the company is proud to bring back this important medium."
+     ],
+     [
+      "Iz firme Genus kažu da je budućnost u kombinaciji stare i nove tehnologije.",
+      "The firm Genus says that the future is in a combination of old and new technology."
+     ],
+     [
+      "Kodak je prvi veliki sistem za mikrofilm razvio prije skoro 100 godina.",
+      "Kodak developed the first big microfilm system almost 100 years ago."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "proizvoditi",
+     "to produce"
+    ],
+    [
+     "kompanija",
+     "company"
+    ],
+    [
+     "zaštita",
+     "protection"
+    ],
+    [
+     "biblioteka",
+     "library"
+    ],
+    [
+     "trajati",
+     "to last"
+    ],
+    [
+     "struja",
+     "electricity"
+    ],
+    [
+     "tržište",
+     "market"
     ]
    ]
   },
@@ -4768,896 +5602,6 @@
     [
      "tijelo",
      "body"
-    ]
-   ]
-  },
-  {
-   "id": "261210007",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/crvena-linija-predena-novembar-dva-stepena-topliji-od-predindustrijskog-doba-2026-mogla-bi-oboriti-rekord/261210007",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210007.jpg",
-   "published": "2026-12-10T06:33:00+01:00",
-   "title": [
-    "Novembar prvi put 2 stepena topliji nego prije industrijskog doba",
-    "November 2 degrees warmer than the pre-industrial era for the first time"
-   ],
-   "body": [
-    [
-     [
-      "Prema evropskoj službi Copernicus, novembar je bio rekordno topao mjesec.",
-      "According to the European service Copernicus, November was a record-warm month."
-     ],
-     [
-      "Prvi put je prosječna temperatura zraka na Zemlji bila više od 2 stepena iznad predindustrijskog nivoa.",
-      "For the first time, the average air temperature on Earth was more than 2 degrees above the pre-industrial level."
-     ],
-     [
-      "Predindustrijski nivo je prosjek iz perioda od 1850. do 1900. godine.",
-      "The pre-industrial level is the average from the period from 1850 to 1900."
-     ]
-    ],
-    [
-     [
-      "Prosječna temperatura u novembru bila je 14,53 stepena, što je 2,05 stepeni više od tog prosjeka.",
-      "The average temperature in November was 14.53 degrees, which is 2.05 degrees higher than that average."
-     ],
-     [
-      "Prethodni novembarski rekord iz 2023. godine oboren je za 0,30 stepeni.",
-      "The previous November record from 2023 was broken by 0.30 degrees."
-     ],
-     [
-      "Od 19. do 30. novembra temperatura je 12 dana zaredom bila na granici od 2 stepena ili iznad nje.",
-      "From 19 to 30 November, the temperature was at or above the 2-degree mark for 12 days in a row."
-     ],
-     [
-      "Postoji više od 70 posto šanse da 2026. bude topla kao 2024. ili još toplija.",
-      "There is a more than 70 percent chance that 2026 will be as warm as 2024 or even warmer."
-     ],
-     [
-      "Godina 2024. zasad je najtoplija u historiji mjerenja.",
-      "2024 is so far the warmest year on record."
-     ]
-    ],
-    [
-     [
-      "Direktor službe Carlo Buontempo rekao je da ovaj rezultat nije neočekivan.",
-      "The director of the service, Carlo Buontempo, said that this result is not unexpected."
-     ],
-     [
-      "Dodao je da cilj od 1,5 stepeni iz Pariškog sporazuma još nije potpuno izgubljen.",
-      "He added that the 1.5-degree goal from the Paris Agreement is not yet completely lost."
-     ],
-     [
-      "Copernicus kaže da su tome djelimično doprinijeli jak El Niño i neobični poremećaji vjetrova iznad Arktika.",
-      "Copernicus says that a strong El Niño and unusual disruptions of the winds above the Arctic partly contributed to this."
-     ],
-     [
-      "Zbog toga su neki dijelovi Evrope bili hladniji nego obično.",
-      "Because of this, some parts of Europe were colder than usual."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "temperatura",
-     "temperature"
-    ],
-    [
-     "stepen",
-     "degree"
-    ],
-    [
-     "rekord",
-     "record"
-    ],
-    [
-     "prosjek",
-     "average"
-    ],
-    [
-     "topao",
-     "warm"
-    ],
-    [
-     "nivo",
-     "level"
-    ],
-    [
-     "sporazum",
-     "agreement"
-    ],
-    [
-     "mjerenje",
-     "measurement"
-    ]
-   ]
-  },
-  {
-   "id": "261210005",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/masovni-ai-napadi-u-sad-u-najmanje-sedam-drzava-ugasilo-portale-za-nezaposlene/261210005",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210005.jpg",
-   "published": "2026-12-10T06:16:00+01:00",
-   "title": [
-    "Napadi s umjetnom inteligencijom ugasili portale za nezaposlene u SAD-u",
-    "AI attacks shut down unemployment portals in the US"
-   ],
-   "body": [
-    [
-     [
-      "U posljednjih šest dana napadi uz pomoć umjetne inteligencije pogodili su sisteme za nezaposlene u najmanje 17 američkih država.",
-      "Over the past six days, attacks using artificial intelligence have hit unemployment systems in at least 17 US states."
-     ],
-     [
-      "Najmanje sedam država zato je ugasilo svoje internetske portale.",
-      "At least seven states have therefore shut down their online portals."
-     ],
-     [
-      "To je agenciji AP rekao jedan vladin službenik, koji nije smio javno govoriti.",
-      "A government official, who was not allowed to speak publicly, told the AP agency this."
-     ],
-     [
-      "Napadi su počeli u petak, a Ministarstvo rada o njima je u srijedu razgovaralo s predstavnicima država.",
-      "The attacks began on Friday, and the Department of Labor discussed them with state representatives on Wednesday."
-     ]
-    ],
-    [
-     [
-      "Prema njegovim riječima, naglo je porastao broj zahtjeva za naknadu na ime umrlih osoba.",
-      "According to him, the number of benefit claims in the names of deceased people rose sharply."
-     ],
-     [
-      "Države su vidjele i neobično mnogo promjena e-mail adresa i bankovnih podataka korisnika.",
-      "States also saw an unusually large number of changes to users' email addresses and bank details."
-     ],
-     [
-      "AP je u srijedu navečer utvrdio da stranice ne rade u najmanje 9 država, među njima u Teksasu i Wisconsinu.",
-      "On Wednesday evening, AP found that the sites were not working in at least 9 states, including Texas and Wisconsin."
-     ],
-     [
-      "Neke države poručile su ljudima da zahtjeve predaju telefonom.",
-      "Some states told people to submit their claims by phone."
-     ]
-    ],
-    [
-     [
-      "Glasnogovornica guvernera Wisconsina rekla je da su portal zatvorili kako bi zaštitili podatke korisnika.",
-      "The spokeswoman for Wisconsin's governor said that they closed the portal to protect users' data."
-     ],
-     [
-      "Haywood Talcove iz kompanije LexisNexis upozorio je da bi ovakvi napadi uskoro mogli biti još češći.",
-      "Haywood Talcove of the company LexisNexis warned that such attacks could soon become even more frequent."
-     ],
-     [
-      "On smatra da vladine agencije moraju blokirati AI agente, odnosno programe koji sami obavljaju zadatke.",
-      "He believes that government agencies must block AI agents, that is, programs that carry out tasks on their own."
-     ],
-     [
-      "Prošlog mjeseca meta sličnih napada bili su i kanadska vlada i jedno britansko ministarstvo.",
-      "Last month, the Canadian government and a British ministry were also targets of similar attacks."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "umjetna inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "nezaposlen",
-     "unemployed"
-    ],
-    [
-     "naknada",
-     "benefit, allowance"
-    ],
-    [
-     "zahtjev",
-     "claim, request"
-    ],
-    [
-     "podaci",
-     "data"
-    ],
-    [
-     "ugasiti",
-     "to shut down"
-    ],
-    [
-     "upozoriti",
-     "to warn"
-    ]
-   ]
-  },
-  {
-   "id": "261209311",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/rade-serbedzija-uprilicio-noc-za-pamcenje-sarajevskoj-publici-nastupio-u-ispunjenom-bkc-u/261209311",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209311.jpg",
-   "published": "2026-12-09T23:00:00+01:00",
-   "title": [
-    "Rade Šerbedžija oduševio publiku na koncertu u punom BKC-u",
-    "Rade Šerbedžija delighted the audience at a concert in a full BKC"
-   ],
-   "body": [
-    [
-     [
-      "Glumac, pjesnik i muzičar Rade Šerbedžija u srijedu je navečer nastupio u Sarajevu.",
-      "Actor, poet and musician Rade Šerbedžija performed in Sarajevo on Wednesday evening."
-     ],
-     [
-      "S bendom Zapadni kolodvor napunio je dvoranu BKC-a.",
-      "With the band Zapadni kolodvor, he filled the BKC hall."
-     ],
-     [
-      "Koncert se zvao „Jesen stiže, dunjo moja“, a večer je otvorila violončelistica Belma Alić.",
-      "The concert was called \"Jesen stiže, dunjo moja\" (Autumn is coming, my quince), and the cellist Belma Alić opened the evening."
-     ],
-     [
-      "Kada je Šerbedžija izašao na scenu, publika ga je dočekala velikim aplauzom.",
-      "When Šerbedžija came on stage, the audience welcomed him with loud applause."
-     ]
-    ],
-    [
-     [
-      "Program je bio mješavina pjesama, poezije i ličnih priča iz njegove duge karijere.",
-      "The programme was a mix of songs, poetry and personal stories from his long career."
-     ],
-     [
-      "Izveo je i jednu posebnu pjesmu koju dugo nije pjevao.",
-      "He also performed one special song that he had not sung for a long time."
-     ],
-     [
-      "Publika je čula i pjesme „Ne daj se Ines“, „Kose boje maka“ i „Bella Ciao“.",
-      "The audience also heard the songs \"Ne daj se Ines\", \"Kose boje maka\" and \"Bella Ciao\"."
-     ],
-     [
-      "Najjača reakcija bila je tokom pjesme „Imam pjesmu za tebe“, kada je Šerbedžija sišao među publiku.",
-      "The strongest reaction came during the song \"Imam pjesmu za tebe\", when Šerbedžija went down into the audience."
-     ]
-    ],
-    [
-     [
-      "Njegovi koncerti nastaju na sceni, kroz pjesmu, recitovanje i razgovor s publikom.",
-      "His concerts take shape on stage, through song, recitation and conversation with the audience."
-     ],
-     [
-      "Zato je svaki nastup drugačiji, s mnogo emocija, nostalgije i humora.",
-      "That is why every performance is different, with a lot of emotion, nostalgia and humour."
-     ],
-     [
-      "Bend danas nastupa u Mostaru, gdje završava turneju po Bosni i Hercegovini.",
-      "The band performs in Mostar today, where it ends its tour of Bosnia and Herzegovina."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "pjesnik",
-     "poet"
-    ],
-    [
-     "koncert",
-     "concert"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "pjesma",
-     "song"
-    ],
-    [
-     "nastup",
-     "performance"
-    ],
-    [
-     "turneja",
-     "tour"
-    ],
-    [
-     "scena",
-     "stage"
-    ]
-   ]
-  },
-  {
-   "id": "261209328",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/upala-bartolinijeve-zlijezde-moze-izazvati-bol-i-oticanje-kako-prepoznati-simptome-i-lijeciti-ovo-stanje/261209328",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209328.jpg",
-   "published": "2026-12-09T22:46:00+01:00",
-   "title": [
-    "Upala Bartolinijeve žlijezde: koji su simptomi i kako se liječi",
-    "Inflammation of the Bartholin's gland: what the symptoms are and how it is treated"
-   ],
-   "body": [
-    [
-     [
-      "Bartolinijeva žlijezda nalazi se kod ulaza u vaginu i pomaže da intimni dio tijela ostane vlažan.",
-      "The Bartholin's gland is located near the vaginal opening and helps keep the intimate area of the body moist."
-     ],
-     [
-      "Kada se njen kanal začepi, može nastati cista, odnosno mala vrećica s tekućinom.",
-      "When its duct gets blocked, a cyst can form, that is, a small sac with fluid."
-     ],
-     [
-      "Ako se cista inficira, može se pretvoriti u bolan apsces.",
-      "If the cyst becomes infected, it can turn into a painful abscess."
-     ]
-    ],
-    [
-     [
-      "Male ciste često ne bole, pa ih neke žene uopće ne primijete.",
-      "Small cysts often do not hurt, so some women do not notice them at all."
-     ],
-     [
-      "Najčešći znak je otok ili kvržica s jedne strane ulaza u vaginu.",
-      "The most common sign is a swelling or lump on one side of the vaginal opening."
-     ],
-     [
-      "Kod infekcije se javljaju bol, crvenilo i pritisak, posebno kada osoba sjedi ili hoda.",
-      "With an infection, pain, redness and pressure appear, especially when the person sits or walks."
-     ],
-     [
-      "Apsces može izazvati i temperaturu i opću slabost.",
-      "An abscess can also cause a fever and general weakness."
-     ]
-    ],
-    [
-     [
-      "Male ciste bez bolova obično ne treba liječiti.",
-      "Small painless cysts usually do not need to be treated."
-     ],
-     [
-      "Kod bolnih ili inficiranih cista pomažu tople kupke, lijekovi protiv bolova, antibiotici ili ispuštanje tekućine.",
-      "For painful or infected cysts, warm baths, painkillers, antibiotics or draining the fluid help."
-     ],
-     [
-      "Cistu ne treba istiskivati ili probijati kod kuće.",
-      "A cyst should not be squeezed or pierced at home."
-     ],
-     [
-      "Žene starije od 40 godina i žene u menopauzi ne bi trebale zanemariti novu kvržicu.",
-      "Women over 40 and women in menopause should not ignore a new lump."
-     ],
-     [
-      "Ljekar tada može preporučiti biopsiju kako bi se isključila rijetka mogućnost raka.",
-      "A doctor may then recommend a biopsy to rule out the rare possibility of cancer."
-     ],
-     [
-      "Savjeti se zasnivaju na preporukama britanske zdravstvene službe NHS.",
-      "The advice is based on recommendations of the British health service NHS."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "žlijezda",
-     "gland"
-    ],
-    [
-     "upala",
-     "inflammation"
-    ],
-    [
-     "cista",
-     "cyst"
-    ],
-    [
-     "otok",
-     "swelling"
-    ],
-    [
-     "bol",
-     "pain"
-    ],
-    [
-     "liječiti",
-     "to treat"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "simptom",
-     "symptom"
-    ]
-   ]
-  },
-  {
-   "id": "261204047",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/nekome-se-moralo-dogoditi-godinama-su-u-binjezevu-prijavljivali-curenje-plina-a-onda-je-eksplozija-ubila-mirzu/261204047",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261204047.jpg",
-   "published": "2026-12-09T22:13:00+01:00",
-   "title": [
-    "Porodica iz Binježeva još čeka pravdu nakon eksplozije plina",
-    "A family from Binježevo is still waiting for justice after a gas explosion"
-   ],
-   "body": [
-    [
-     [
-      "U januaru 2024. godine u kući porodice Delija u Binježevu kod Hadžića eksplodirao je plin.",
-      "In January 2024, gas exploded in the Delija family's house in Binježevo near Hadžići."
-     ],
-     [
-      "U eksploziji je poginuo 27-godišnji Mirza Delija, a njegov otac Hamdo teško je povrijeđen.",
-      "27-year-old Mirza Delija was killed in the explosion, and his father Hamdo was seriously injured."
-     ],
-     [
-      "Hamdo se liječio u jednoj bolnici u Zagrebu.",
-      "Hamdo was treated in a hospital in Zagreb."
-     ],
-     [
-      "Komšije su godinama prijavljivale da plin curi, ali problem nije riješen.",
-      "For years, the neighbours reported that gas was leaking, but the problem was not solved."
-     ]
-    ],
-    [
-     [
-      "Plin je u kuću uveden u novembru 2018. godine, a cijev je popravljana 2019. i 2020. godine.",
-      "Gas was connected to the house in November 2018, and the pipe was repaired in 2019 and 2020."
-     ],
-     [
-      "Opasna količina plina pronađena je u susjednoj kući 2020. godine i dan nakon eksplozije.",
-      "A dangerous amount of gas was found in the neighbouring house in 2020 and on the day after the explosion."
-     ],
-     [
-      "Pred Kantonalnim sudom u Sarajevu sudi se dvojici muškaraca iz firmi Arting BH i Sarajevogas.",
-      "Two men from the companies Arting BH and Sarajevogas are on trial at the Cantonal Court in Sarajevo."
-     ],
-     [
-      "Optužnica kaže da cijev nije postavljena na dovoljnu dubinu i da nisu provjerili zaštitni sloj pijeska.",
-      "The indictment says that the pipe was not laid at a sufficient depth and that they did not check the protective layer of sand."
-     ]
-    ],
-    [
-     [
-      "Odbrana tvrdi da su radovi tehnički primljeni i da su kasnije na trasi radile i druge firme.",
-      "The defence claims that the works were technically accepted and that other companies later also worked on the route."
-     ],
-     [
-      "Suđenje ide sporo, a sudije su se mijenjale.",
-      "The trial is moving slowly, and the judges have changed."
-     ],
-     [
-      "Porodica je u maju 2025. podnijela i krivičnu prijavu protiv općine Hadžići i Sarajevogasa.",
-      "In May 2025, the family also filed a criminal complaint against the Hadžići municipality and Sarajevogas."
-     ],
-     [
-      "Hamdo kaže da su se s tužiocima sreli samo jednom, a plin im je i dalje isključen.",
-      "Hamdo says that they have met the prosecutors only once, and their gas is still switched off."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "eksplozija",
-     "explosion"
-    ],
-    [
-     "plin",
-     "gas"
-    ],
-    [
-     "curiti",
-     "to leak"
-    ],
-    [
-     "cijev",
-     "pipe"
-    ],
-    [
-     "sud",
-     "court"
-    ],
-    [
-     "optužnica",
-     "indictment"
-    ],
-    [
-     "suđenje",
-     "trial"
-    ],
-    [
-     "krivična prijava",
-     "criminal complaint"
-    ]
-   ]
-  },
-  {
-   "id": "261209265",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/americka-glumica-rita-moreno-otkrila-da-je-vec-isplanirala-vlastitu-sahranu-zeli-veseli-ispracaj/261209265",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209265.jpg",
-   "published": "2026-12-09T18:26:00+01:00",
-   "title": [
-    "Glumica Rita Moreno već je isplanirala veselu sahranu",
-    "Actress Rita Moreno has already planned a cheerful funeral"
-   ],
-   "body": [
-    [
-     [
-      "Američka glumica Rita Moreno, poznata po filmu „West Side Story“, u petak puni 95 godina.",
-      "American actress Rita Moreno, known for the film \"West Side Story\", turns 95 on Friday."
-     ],
-     [
-      "U razgovoru za magazin People otvoreno je govorila o starenju i zdravlju.",
-      "In an interview with People magazine, she spoke openly about ageing and health."
-     ],
-     [
-      "Otkrila je i da je već isplanirala vlastitu sahranu.",
-      "She also revealed that she has already planned her own funeral."
-     ]
-    ],
-    [
-     [
-      "Moreno kaže da ima problema s koljenima i da joj pamćenje nije kao prije.",
-      "Moreno says that she has problems with her knees and that her memory is not what it used to be."
-     ],
-     [
-      "Često se sjeća lica i životnih priča ljudi, ali ne i njihovih imena.",
-      "She often remembers people's faces and life stories, but not their names."
-     ],
-     [
-      "Rekla je da je gubitak pamćenja velikim dijelom dio starenja.",
-      "She said that memory loss is largely part of ageing."
-     ],
-     [
-      "Ove godine ponovo je počela ići na psihoterapiju.",
-      "This year she started going to psychotherapy again."
-     ]
-    ],
-    [
-     [
-      "O sahrani je razgovarala s kćerkom Fernandom, koja danas ima 60 godina.",
-      "She talked about the funeral with her daughter Fernanda, who is now 60."
-     ],
-     [
-      "Želi ispraćaj u stilu karnevala Mardi Gras, s muzikom i povorkom kroz ulice.",
-      "She wants a send-off in the style of the Mardi Gras carnival, with music and a procession through the streets."
-     ],
-     [
-      "Rekla je da bi voljela da to bude nešto veselo i zabavno.",
-      "She said that she would like it to be something cheerful and fun."
-     ],
-     [
-      "Rođendan će proslaviti na večeri s bliskim prijateljima.",
-      "She will celebrate her birthday at a dinner with close friends."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumica",
-     "actress"
-    ],
-    [
-     "sahrana",
-     "funeral"
-    ],
-    [
-     "starenje",
-     "ageing"
-    ],
-    [
-     "pamćenje",
-     "memory"
-    ],
-    [
-     "koljeno",
-     "knee"
-    ],
-    [
-     "povorka",
-     "procession"
-    ],
-    [
-     "veseo",
-     "cheerful"
-    ]
-   ]
-  },
-  {
-   "id": "261209213",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/evo-kako-je-vlada-fbih-podijelila-preko-80-miliona-km-za-puteve-najvise-za-brzu-cestu-do-gorazda/261209213",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209213.jpg",
-   "published": "2026-12-09T18:23:00+01:00",
-   "title": [
-    "Vlada FBiH dala 80 miliona KM za puteve, najviše za Goražde",
-    "FBiH government gives 80 million KM for roads, most for Goražde"
-   ],
-   "body": [
-    [
-     [
-      "Vlada Federacije BiH na posljednjoj sjednici promijenila je dva programa za izgradnju puteva.",
-      "At its last session, the Government of the Federation of BiH changed two programmes for road construction."
-     ],
-     [
-      "Prema objavljenim odlukama, za projekte je predviđeno ukupno 80,6 miliona KM.",
-      "According to the published decisions, a total of 80.6 million KM is planned for the projects."
-     ],
-     [
-      "Novac će ići za projekte, izgradnju, nadzor i otkup zemljišta.",
-      "The money will go to designs, construction, supervision and the purchase of land."
-     ]
-    ],
-    [
-     [
-      "Najviše novca, 18,5 miliona KM, dobit će brza cesta od Prače do Goražda.",
-      "The most money, 18.5 million KM, will go to the fast road from Prača to Goražde."
-     ],
-     [
-      "Za brzu cestu od Mostara preko Širokog Brijega do granice s Hrvatskom planirano je 16,6 miliona KM.",
-      "For the fast road from Mostar via Široki Brijeg to the border with Croatia, 16.6 million KM is planned."
-     ],
-     [
-      "Brza cesta od Bihaća do Velike Kladuše dobit će 6 miliona KM.",
-      "The fast road from Bihać to Velika Kladuša will get 6 million KM."
-     ],
-     [
-      "Dionica Šićki Brod – Đurđevik na putu Tuzla – Sarajevo nalazi se u oba programa, a ukupno za nju je planirano 15 miliona KM.",
-      "The Šićki Brod – Đurđevik section on the Tuzla – Sarajevo road is in both programmes, and a total of 15 million KM is planned for it."
-     ],
-     [
-      "Manji iznosi idu i za obilaznice, kružne tokove i sigurnost na putevima.",
-      "Smaller amounts also go to bypasses, roundabouts and road safety."
-     ]
-    ],
-    [
-     [
-      "Većinu projekata vodit će JP Ceste FBiH, a autoputeve i brze ceste JP Autoceste FBiH.",
-      "JP Ceste FBiH will run most of the projects, and JP Autoceste FBiH the motorways and fast roads."
-     ],
-     [
-      "Odluke počinju važiti u četvrtak.",
-      "The decisions come into force on Thursday."
-     ],
-     [
-      "Vlada je u septembru odobrila i dva kredita Raiffeisen banke, svaki do 50 miliona KM, za puteve.",
-      "In September, the government also approved two loans from Raiffeisen bank, each up to 50 million KM, for roads."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "put",
-     "road"
-    ],
-    [
-     "brza cesta",
-     "fast road, expressway"
-    ],
-    [
-     "dionica",
-     "section (of a road)"
-    ],
-    [
-     "izgradnja",
-     "construction"
-    ],
-    [
-     "obilaznica",
-     "bypass"
-    ],
-    [
-     "kredit",
-     "loan"
-    ],
-    [
-     "sjednica",
-     "session, meeting"
-    ]
-   ]
-  },
-  {
-   "id": "261209238",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/americki-kongresmeni-djevojcicu-iz-gaze-nazvali-izmisljenom-ona-odgovorila-izgubila-sam-nogu-zar-to-nije-stvarno/261209238",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209238.jpg",
-   "published": "2026-12-09T18:19:00+01:00",
-   "title": [
-    "Kongresmeni rekli da djevojčica iz Gaze nije stvarna",
-    "Congressmen said a girl from Gaza is not real"
-   ],
-   "body": [
-    [
-     [
-      "Tri američka kongresmena napisala su pismo televiziji NBC zbog jedne reklame o Gazi.",
-      "Three American congressmen wrote a letter to the NBC television network because of an advert about Gaza."
-     ],
-     [
-      "U pismu su devetogodišnju Meral al-Babli iz Gaze nazvali izmišljenom djevojčicom.",
-      "In the letter they called nine-year-old Meral al-Babli from Gaza a made-up girl."
-     ],
-     [
-      "Pismo su potpisali demokrate Jared Moskowitz i Josh Gottheimer i republikanac Randy Fine.",
-      "The letter was signed by Democrats Jared Moskowitz and Josh Gottheimer and Republican Randy Fine."
-     ]
-    ],
-    [
-     [
-      "Reklama od 30 sekundi prikazana je 25. novembra, a platila ju je grupa koja se bori za prava Palestinaca.",
-      "The 30-second advert was shown on 25 November, and it was paid for by a group that fights for the rights of Palestinians."
-     ],
-     [
-      "U njoj se vidi djevojčica sa štakama i jednom nogom među ruševinama u Gazi.",
-      "It shows a girl with crutches and one leg among the ruins in Gaza."
-     ],
-     [
-      "Kongresmeni traže javno izvinjenje i istragu o tome kako je reklama odobrena.",
-      "The congressmen are asking for a public apology and an investigation into how the advert was approved."
-     ],
-     [
-      "Meral je nogu izgubila u novembru 2024., kada je izraelska raketa pogodila kuću njene porodice.",
-      "Meral lost her leg in November 2024, when an Israeli missile hit her family's house."
-     ],
-     [
-      "Tada je poginulo 7 članova porodice, među njima njena majka i nana.",
-      "Seven family members were killed then, among them her mother and grandmother."
-     ]
-    ],
-    [
-     [
-      "Meral je za agenciju Anadolu rekla da je izgubila nogu u bombardovanju i pitala zar to nije stvarno.",
-      "Meral told the Anadolu agency that she lost her leg in the bombing and asked whether that was not real."
-     ],
-     [
-      "Moskowitz je kasnije rekao da je njegova rečenica o djevojčici bila greška.",
-      "Moskowitz later said that his sentence about the girl had been a mistake."
-     ],
-     [
-      "Fine je ostao pri svom stavu.",
-      "Fine stuck to his position."
-     ],
-     [
-      "Prema američkim medijima, NBC reklamu više neće prikazivati.",
-      "According to American media, NBC will no longer show the advert."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pismo",
-     "letter"
-    ],
-    [
-     "reklama",
-     "advert"
-    ],
-    [
-     "izmišljen",
-     "made-up, fictional"
-    ],
-    [
-     "noga",
-     "leg"
-    ],
-    [
-     "štake",
-     "crutches"
-    ],
-    [
-     "izvinjenje",
-     "apology"
-    ],
-    [
-     "ruševine",
-     "ruins"
-    ]
-   ]
-  },
-  {
-   "id": "261209192",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/banja-luka-ceka-novi-urbanisticki-plan-kraj-betonizacije-ili-nastavak-gradnje-po-mjeri-investitora/261209192",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261209192.jpg",
-   "published": "2026-12-09T18:09:00+01:00",
-   "title": [
-    "Banja Luka 50 godina čeka novi urbanistički plan",
-    "Banja Luka has waited 50 years for a new urban plan"
-   ],
-   "body": [
-    [
-     [
-      "Banja Luka bi novi urbanistički plan mogla dobiti tek 2028. godine.",
-      "Banja Luka could get a new urban plan only in 2028."
-     ],
-     [
-      "Posljednji takav plan grad je usvojio još 1975. godine.",
-      "The city adopted its last such plan back in 1975."
-     ],
-     [
-      "Od tada se grad razvija preko manjih regulacionih planova, koji se često mijenjaju.",
-      "Since then the city has developed through smaller regulation plans, which often change."
-     ]
-    ],
-    [
-     [
-      "Samo u martu gradska skupština usvojila je 14 izmjena takvih planova.",
-      "In March alone, the city assembly adopted 14 changes to such plans."
-     ],
-     [
-      "Grupa građana „Za Plan“ kaže da je pokrenuto više od 30 novih planova ili izmjena.",
-      "The citizens' group \"Za Plan\" says that more than 30 new plans or changes were launched."
-     ],
-     [
-      "Zato je tražila inspekciju, jer smatra da ti planovi moraju pratiti glavni plan.",
-      "That is why it asked for an inspection, because it believes those plans must follow the main plan."
-     ],
-     [
-      "Inspekcija je u julu zaustavila postupak za 4 plana, među njima Vrbanju i Kumsale.",
-      "In July, the inspection stopped the procedure for 4 plans, among them Vrbanja and Kumsale."
-     ]
-    ],
-    [
-     [
-      "Gradonačelnik Draško Stanivuković rekao je da novi plan treba zaštititi zelene površine oko grada.",
-      "Mayor Draško Stanivuković said that the new plan should protect the green areas around the city."
-     ],
-     [
-      "Rekao je i da neki utjecajni ljudi pokušavaju usporiti usvajanje plana, ali nije rekao ko.",
-      "He also said that some influential people are trying to slow down the adoption of the plan, but he did not say who."
-     ],
-     [
-      "Direktorica Urbis centra Mirjana Sinadinović kaže da je urađeno više od 70 posto posla.",
-      "The director of Urbis centar, Mirjana Sinadinović, says that more than 70 percent of the work is done."
-     ],
-     [
-      "Nacrt se očekuje krajem 2027., a konačno usvajanje u prvoj polovini 2028. godine.",
-      "The draft is expected at the end of 2027, and final adoption in the first half of 2028."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "plan",
-     "plan"
-    ],
-    [
-     "usvojiti",
-     "to adopt"
-    ],
-    [
-     "izmjena",
-     "change, amendment"
-    ],
-    [
-     "skupština",
-     "assembly"
-    ],
-    [
-     "gradonačelnik",
-     "mayor"
-    ],
-    [
-     "zelena površina",
-     "green area"
-    ],
-    [
-     "nacrt",
-     "draft"
     ]
    ]
   }
