@@ -1,18 +1,884 @@
 {
- "updated": "2026-12-13T07:50:00+01:00",
+ "updated": "2026-12-13T13:45:00+01:00",
  "front": [
-  "261213003",
-  "261213013",
-  "261212036",
-  "261213004",
-  "261213007",
-  "261213005",
+  "261213064",
+  "261213061",
+  "261213055",
+  "261213058",
+  "261213072",
+  "261213068",
   "261212183",
-  "261212212",
-  "261212138",
-  "261212172"
+  "261213056",
+  "261213063",
+  "261213044"
  ],
  "articles": [
+  {
+   "id": "261213072",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/dzeko-s-alajbegovicevim-ocem-obradovao-djecake-u-kolnu-pogledajte-radost-kada-su-ga-ugledali/261213072",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213072.jpg",
+   "published": "2026-12-13T13:21:00+01:00",
+   "title": [
+    "Džeko posjetio dječake u školi nogometa u Kelnu",
+    "Džeko visits boys at a football school in Cologne"
+   ],
+   "body": [
+    [
+     [
+      "Edin Džeko posjetio je centar za treninge KM1 Training u njemačkom gradu Kelnu.",
+      "Edin Džeko visited the KM1 Training centre in the German city of Cologne."
+     ],
+     [
+      "S njim je bio Semin Alajbegović, otac reprezentativca BiH Kerima Alajbegovića.",
+      "With him was Semin Alajbegović, father of BiH international Kerim Alajbegović."
+     ],
+     [
+      "Džeko je proveo vrijeme s dječacima koji tamo treniraju, a oni su bili oduševljeni.",
+      "Džeko spent time with the boys who train there, and they were thrilled."
+     ]
+    ],
+    [
+     [
+      "Centar je na Instagramu objavio fotografije i video i napisao da djeca taj trenutak nikada neće zaboraviti.",
+      "The centre posted photos and a video on Instagram and wrote that the children will never forget that moment."
+     ],
+     [
+      "U centru trenira 142 djece, a s njima rade 4 trenera.",
+      "142 children train at the centre, and 4 coaches work with them."
+     ],
+     [
+      "Tamo su ranije trenirali i Kerim i njegov mlađi brat Emre.",
+      "Kerim and his younger brother Emre also trained there earlier."
+     ]
+    ],
+    [
+     [
+      "Džeko ima 40 godina i najbolji je strijelac u historiji reprezentacije BiH.",
+      "Džeko is 40 years old and is the best scorer in the history of the BiH national team."
+     ],
+     [
+      "Od reprezentacije se oprostio početkom oktobra, ali i dalje igra za Schalke.",
+      "He said goodbye to the national team at the start of October, but he still plays for Schalke."
+     ],
+     [
+      "U petak je ušao u igru u posljednjih 15 minuta, a Schalke je pobijedio HSV sa 3:1.",
+      "On Friday he came on for the last 15 minutes, and Schalke beat HSV 3:1."
+     ],
+     [
+      "Kerim Alajbegović igra za Juventus i jedan je od najtraženijih mladih igrača iz BiH.",
+      "Kerim Alajbegović plays for Juventus and is one of the most sought-after young players from BiH."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "posjetiti",
+     "to visit"
+    ],
+    [
+     "dječak",
+     "boy"
+    ],
+    [
+     "trening",
+     "training"
+    ],
+    [
+     "trener",
+     "coach"
+    ],
+    [
+     "oduševljen",
+     "thrilled, delighted"
+    ],
+    [
+     "strijelac",
+     "goal scorer"
+    ],
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "oprostiti se",
+     "to say goodbye"
+    ]
+   ]
+  },
+  {
+   "id": "261213064",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/novi-sef-izraelske-diplomatije-mijenja-ton-ministar-koji-kaze-da-treba-baciti-atomsku-bombu-na-gazu-bit-ce-smijenjen/261213064",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213064.jpg",
+   "published": "2026-12-13T13:20:00+01:00",
+   "title": [
+    "Novi izraelski ministar vanjskih poslova Lapid najavio drugačiji ton",
+    "New Israeli foreign minister Lapid announces a different tone"
+   ],
+   "body": [
+    [
+     [
+      "Yair Lapid, novi ministar vanjskih poslova Izraela, govorio je u nedjelju na svečanosti u Jerusalemu.",
+      "Yair Lapid, Israel's new foreign minister, spoke on Sunday at a ceremony in Jerusalem."
+     ],
+     [
+      "Rekao je da djeca ne smiju umirati u ratovima odraslih, bez obzira na to jesu li Jevreji ili Arapi.",
+      "He said that children must not die in the wars of adults, regardless of whether they are Jews or Arabs."
+     ],
+     [
+      "Dodao je da patnja stanovnika Gaze Izraelu ne donosi sigurnost.",
+      "He added that the suffering of Gaza's residents does not bring Israel security."
+     ]
+    ],
+    [
+     [
+      "Lapid je najavio da će biti smijenjen svaki ministar koji kaže da treba baciti atomsku bombu na Gazu.",
+      "Lapid announced that any minister who says an atomic bomb should be dropped on Gaza will be dismissed."
+     ],
+     [
+      "Isto važi za ministra koji kaže da se djeca mogu izgladnjivati.",
+      "The same applies to a minister who says that children can be starved."
+     ],
+     [
+      "Ministar Amichai Eliyahu je 2023. godine rekao da je atomska bomba jedna od opcija, ali Netanyahu ga tada nije smijenio.",
+      "In 2023 minister Amichai Eliyahu said that an atomic bomb was one of the options, but Netanyahu did not dismiss him at the time."
+     ],
+     [
+      "Lapid je također rekao da je terorista svako ko napada Palestince na Zapadnoj obali.",
+      "Lapid also said that anyone who attacks Palestinians in the West Bank is a terrorist."
+     ]
+    ],
+    [
+     [
+      "Nova vlada Gadija Eisenkota želi vratiti ambasadora u Španiju i ponovo otvoriti ambasadu u Irskoj.",
+      "Gadi Eisenkot's new government wants to return the ambassador to Spain and reopen the embassy in Ireland."
+     ],
+     [
+      "Ipak, Lapid je rekao da palestinska država neće nastati u narednim godinama.",
+      "However, Lapid said that a Palestinian state will not be created in the coming years."
+     ],
+     [
+      "Kao razlog je naveo sigurnost i to da većina u Izraelu nakon 7. oktobra ne podržava tu ideju.",
+      "As the reason he cited security and the fact that after 7 October a majority in Israel does not support the idea."
+     ],
+     [
+      "Predložio je oprezan napredak, korak po korak.",
+      "He proposed cautious progress, step by step."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ministar vanjskih poslova",
+     "foreign minister"
+    ],
+    [
+     "svečanost",
+     "ceremony"
+    ],
+    [
+     "patnja",
+     "suffering"
+    ],
+    [
+     "smijeniti",
+     "to dismiss"
+    ],
+    [
+     "izgladnjivati",
+     "to starve"
+    ],
+    [
+     "ambasada",
+     "embassy"
+    ],
+    [
+     "država",
+     "state"
+    ],
+    [
+     "oprezan",
+     "cautious"
+    ]
+   ]
+  },
+  {
+   "id": "261213068",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/preminula-majka-srebrenice-behija-dzananovic-u-genocidu-je-izgubila-sina-supruga-i-brojne-clanove-porodice/261213068",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213068.jpg",
+   "published": "2026-12-13T13:10:00+01:00",
+   "title": [
+    "Preminula Behija Džananović, jedna od majki Srebrenice",
+    "Behija Džananović, one of the mothers of Srebrenica, has died"
+   ],
+   "body": [
+    [
+     [
+      "Preminula je Behija Džananović, jedna od majki Srebrenice.",
+      "Behija Džananović, one of the mothers of Srebrenica, has died."
+     ],
+     [
+      "Vijest o njenoj smrti objavila je humanitarna organizacija MFS-EMMAUS.",
+      "The news of her death was announced by the humanitarian organisation MFS-EMMAUS."
+     ],
+     [
+      "U ratu i genocidu izgubila je sina, supruga i mnoge članove porodice.",
+      "In the war and the genocide she lost her son, her husband and many members of her family."
+     ]
+    ],
+    [
+     [
+      "Behija je bila dio projekta \"Ljubav za majke Srebrenice\", kojim organizacija pomaže tim ženama.",
+      "Behija was part of the project \"Love for the Mothers of Srebrenica\", through which the organisation helps these women."
+     ],
+     [
+      "Samo nekoliko dana prije smrti dobila je drva za ogrjev za zimu koja dolazi.",
+      "Only a few days before her death she received firewood for the coming winter."
+     ],
+     [
+      "Ipak, nije dočekala da ih iskoristi.",
+      "However, she did not live to use it."
+     ],
+     [
+      "Organizacija kaže da je to bio jedan od njihovih posljednjih susreta s njom.",
+      "The organisation says that this was one of their last meetings with her."
+     ]
+    ],
+    [
+     [
+      "U saopćenju organizacija piše da je Behija otišla tiho, noseći bol i sjećanja na voljene ljude.",
+      "In a statement the organisation writes that Behija left quietly, carrying pain and memories of her loved ones."
+     ],
+     [
+      "Dodali su da će njen osmijeh ostati s njima.",
+      "They added that her smile will stay with them."
+     ],
+     [
+      "Organizacija moli da joj Bog podari džennet i da je spoji s njenim najmilijima.",
+      "The organisation prays that God grants her paradise and reunites her with her dearest ones."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "preminuti",
+     "to pass away"
+    ],
+    [
+     "majka",
+     "mother"
+    ],
+    [
+     "genocid",
+     "genocide"
+    ],
+    [
+     "suprug",
+     "husband"
+    ],
+    [
+     "drva za ogrjev",
+     "firewood"
+    ],
+    [
+     "susret",
+     "meeting"
+    ],
+    [
+     "bol",
+     "pain"
+    ],
+    [
+     "sjećanje",
+     "memory"
+    ]
+   ]
+  },
+  {
+   "id": "261213061",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/papa-lav-imenovao-prve-kardinale-medu-njima-i-zagrebacki-nadbiskup-drazen-kutlesa-rodom-iz-bih/261213061",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213061.jpg",
+   "published": "2026-12-13T12:38:00+01:00",
+   "title": [
+    "Papa Lav imenovao prve kardinale, među njima i Kutleša iz BiH",
+    "Pope Leo names his first cardinals, among them Kutleša from BiH"
+   ],
+   "body": [
+    [
+     [
+      "Papa Lav XIV je u nedjelju nakon molitve Angelus objavio imena svojih prvih kardinala.",
+      "On Sunday after the Angelus prayer, Pope Leo XIV announced the names of his first cardinals."
+     ],
+     [
+      "Među njima je i zagrebački nadbiskup Dražen Kutleša, koji je rođen u Tomislavgradu.",
+      "Among them is the Archbishop of Zagreb, Dražen Kutleša, who was born in Tomislavgrad."
+     ],
+     [
+      "Novi kardinali bit će svečano postavljeni 22. februara.",
+      "The new cardinals will be formally installed on 22 February."
+     ]
+    ],
+    [
+     [
+      "Papa je imenovao 7 kardinala, a svi su mlađi od 80 godina.",
+      "The Pope named 7 cardinals, and all of them are younger than 80."
+     ],
+     [
+      "Zato mogu glasati na konklavi, sastanku na kojem kardinali biraju novog papu.",
+      "That is why they can vote in a conclave, the meeting at which cardinals choose a new pope."
+     ],
+     [
+      "Četiri kardinala dolaze iz Evrope, dva iz Afrike, a jedan iz Sjeverne Amerike.",
+      "Four cardinals come from Europe, two from Africa and one from North America."
+     ],
+     [
+      "Među njima su nadbiskupi Pariza, Westminstera, New Yorka i Addis Abebe.",
+      "Among them are the archbishops of Paris, Westminster, New York and Addis Ababa."
+     ]
+    ],
+    [
+     [
+      "Kutleša je odrastao u selu Prisoje kod Tomislavgrada, a studirao je u Sarajevu.",
+      "Kutleša grew up in the village of Prisoje near Tomislavgrad, and he studied in Sarajevo."
+     ],
+     [
+      "Od 2023. godine vodi Zagrebačku nadbiskupiju i predsjednik je Hrvatske biskupske konferencije.",
+      "Since 2023 he has led the Archdiocese of Zagreb and he is president of the Croatian Bishops' Conference."
+     ],
+     [
+      "On je drugi kardinal rođen u BiH, nakon Vinka Puljića.",
+      "He is the second cardinal born in BiH, after Vinko Puljić."
+     ],
+     [
+      "Očekuje se da papa u maju posjeti Hrvatsku i Sloveniju.",
+      "The Pope is expected to visit Croatia and Slovenia in May."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "papa",
+     "pope"
+    ],
+    [
+     "kardinal",
+     "cardinal"
+    ],
+    [
+     "nadbiskup",
+     "archbishop"
+    ],
+    [
+     "molitva",
+     "prayer"
+    ],
+    [
+     "imenovati",
+     "to appoint, to name"
+    ],
+    [
+     "glasati",
+     "to vote"
+    ],
+    [
+     "odrasti",
+     "to grow up"
+    ],
+    [
+     "selo",
+     "village"
+    ]
+   ]
+  },
+  {
+   "id": "261213063",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/dugo-uzimanje-melatonina-povezano-s-vecim-rizikom-od-zatajenja-srca/261213063",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213063.jpg",
+   "published": "2026-12-13T12:31:00+01:00",
+   "title": [
+    "Dugo uzimanje melatonina povezano s većim rizikom za srce",
+    "Long-term melatonin use linked to a higher risk for the heart"
+   ],
+   "body": [
+    [
+     [
+      "Novo istraživanje pokazuje da odrasli s hroničnom nesanicom imaju veći rizik od zatajenja srca ako dugo uzimaju melatonin.",
+      "New research shows that adults with chronic insomnia have a higher risk of heart failure if they take melatonin for a long time."
+     ],
+     [
+      "Melatonin je hormon koji tijelo samo proizvodi kada padne mrak.",
+      "Melatonin is a hormone that the body produces itself when it gets dark."
+     ],
+     [
+      "Rezultati su predstavljeni na kongresu Američkog udruženja za srce.",
+      "The results were presented at a congress of the American Heart Association."
+     ]
+    ],
+    [
+     [
+      "Naučnici su pregledali podatke o 130.828 odraslih osoba i pratili ih 5 godina.",
+      "Scientists reviewed data on 130,828 adults and followed them for 5 years."
+     ],
+     [
+      "Polovina njih uzimala je melatonin najmanje godinu dana.",
+      "Half of them took melatonin for at least a year."
+     ],
+     [
+      "Zatajenje srca dobilo je 4,6 posto osoba koje su uzimale melatonin, a 2,7 posto ostalih.",
+      "Heart failure was diagnosed in 4.6 percent of people who took melatonin, and in 2.7 percent of the others."
+     ],
+     [
+      "Umrlo je 7,8 posto korisnika melatonina, što je skoro dvostruko više nego u drugoj grupi.",
+      "7.8 percent of melatonin users died, which is almost twice as many as in the other group."
+     ]
+    ],
+    [
+     [
+      "Glavni autor studije rekao je da istraživanje ne dokazuje da melatonin direktno uzrokuje bolest.",
+      "The lead author of the study said that the research does not prove that melatonin directly causes the disease."
+     ],
+     [
+      "Kardiolozi upozoravaju da problem može biti i sama nesanica ili druge bolesti.",
+      "Cardiologists warn that the problem may also be the insomnia itself or other illnesses."
+     ],
+     [
+      "Studija još nije objavljena u stručnom časopisu.",
+      "The study has not yet been published in a scientific journal."
+     ],
+     [
+      "Autori savjetuju da ljudi koji dugo uzimaju melatonin razgovaraju sa svojim ljekarom.",
+      "The authors advise that people who take melatonin for a long time talk to their doctor."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "nesanica",
+     "insomnia"
+    ],
+    [
+     "zatajenje srca",
+     "heart failure"
+    ],
+    [
+     "rizik",
+     "risk"
+    ],
+    [
+     "hormon",
+     "hormone"
+    ],
+    [
+     "istraživanje",
+     "research, study"
+    ],
+    [
+     "dokazati",
+     "to prove"
+    ],
+    [
+     "uzrokovati",
+     "to cause"
+    ],
+    [
+     "ljekar",
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "id": "261213058",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/u-crnoj-gori-uhapsen-imam-sead-jasavic-sumnjici-se-za-govor-mrznje-zbog-objave-o-eksploziji-kod-obrenovca/261213058",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213058.jpg",
+   "published": "2026-12-13T12:10:00+01:00",
+   "title": [
+    "U Plavu uhapšen imam zbog objave o eksploziji kod Obrenovca",
+    "Imam arrested in Plav over a post about the explosion near Obrenovac"
+   ],
+   "body": [
+    [
+     [
+      "Policija u Plavu u Crnoj Gori uhapsila je imama Seada Jasavića.",
+      "Police in Plav in Montenegro have arrested imam Sead Jasavić."
+     ],
+     [
+      "Sumnja se da je počinio teški govor mržnje.",
+      "He is suspected of committing serious hate speech."
+     ],
+     [
+      "To je objavio portal Vijesti, koji se poziva na nekoliko neslužbenih izvora.",
+      "This was reported by the Vijesti portal, which cites several unofficial sources."
+     ]
+    ],
+    [
+     [
+      "Jasavić je uhapšen po nalogu državnog tužioca u Plavu.",
+      "Jasavić was arrested on the order of the state prosecutor in Plav."
+     ],
+     [
+      "Razlog je njegova objava na Facebooku o eksplozijama u fabrici \"Prva iskra\" u Bariču kod Obrenovca.",
+      "The reason is his Facebook post about the explosions at the \"Prva iskra\" factory in Barič near Obrenovac."
+     ],
+     [
+      "Prema pisanju medija, u objavi postoje elementi krivičnog djela.",
+      "According to media reports, the post contains elements of a criminal offence."
+     ]
+    ],
+    [
+     [
+      "Fabrika u Bariču proizvodi za vojnu industriju, a eksplozije su se dogodile u subotu ujutro.",
+      "The factory in Barič produces for the military industry, and the explosions happened on Saturday morning."
+     ],
+     [
+      "U nizu snažnih eksplozija poginulo je 13 ljudi.",
+      "13 people were killed in a series of strong explosions."
+     ],
+     [
+      "Više od 1.700 osoba zatražilo je medicinsku pomoć.",
+      "More than 1,700 people asked for medical help."
+     ],
+     [
+      "Još nije poznato kakve će optužbe imam dobiti i da li je on nešto izjavio.",
+      "It is not yet known what charges the imam will face and whether he has said anything."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "uhapsiti",
+     "to arrest"
+    ],
+    [
+     "govor mržnje",
+     "hate speech"
+    ],
+    [
+     "objava",
+     "post, announcement"
+    ],
+    [
+     "tužilac",
+     "prosecutor"
+    ],
+    [
+     "nalog",
+     "order, warrant"
+    ],
+    [
+     "krivično djelo",
+     "criminal offence"
+    ],
+    [
+     "eksplozija",
+     "explosion"
+    ],
+    [
+     "fabrika",
+     "factory"
+    ]
+   ]
+  },
+  {
+   "id": "261213056",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/seka-aleksic-odgodila-nastup-na-jahorini-zbog-tragedije-u-baricu-postoje-trenuci-kada-je-tisina-glasnija-od-pjesme/261213056",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213056.jpg",
+   "published": "2026-12-13T12:04:00+01:00",
+   "title": [
+    "Seka Aleksić odgodila koncert na Jahorini zbog tragedije u Bariču",
+    "Seka Aleksić postpones her Jahorina concert because of the tragedy in Barič"
+   ],
+   "body": [
+    [
+     [
+      "Pjevačica Seka Aleksić odgodila je koncert na Jahorini, koji je trebao biti 15. decembra.",
+      "Singer Seka Aleksić has postponed her concert on Jahorina, which was supposed to take place on 15 December."
+     ],
+     [
+      "Novi datum koncerta je 16. januar 2027. godine.",
+      "The new date of the concert is 16 January 2027."
+     ],
+     [
+      "Razlog je tragedija u Bariču kod Obrenovca i dan žalosti u Srbiji.",
+      "The reason is the tragedy in Barič near Obrenovac and the day of mourning in Serbia."
+     ]
+    ],
+    [
+     [
+      "Odluku je objavila na Instagramu, a o njoj su pisali i mediji u Srbiji.",
+      "She announced the decision on Instagram, and media in Serbia also wrote about it."
+     ],
+     [
+      "Napisala je da postoje trenuci kada muzika treba utihnuti.",
+      "She wrote that there are moments when music should fall silent."
+     ],
+     [
+      "Prema njenim riječima, tada su važniji tišina, ljudskost i saosjećanje.",
+      "According to her words, at such times silence, humanity and compassion are more important."
+     ],
+     [
+      "Dodala je da su njene misli s porodicama žrtava.",
+      "She added that her thoughts are with the families of the victims."
+     ]
+    ],
+    [
+     [
+      "Ranije je objavila broj računa i pozvala ljude da pomognu stradalima.",
+      "Earlier she posted bank account details and called on people to help those affected."
+     ],
+     [
+      "U eksploziji u fabrici \"Prva iskra\" poginulo je više ljudi, a stotine su povrijeđene.",
+      "Several people were killed in the explosion at the \"Prva iskra\" factory, and hundreds were injured."
+     ],
+     [
+      "I drugi muzičari su otkazali ili odgodili nastupe.",
+      "Other musicians have also cancelled or postponed their shows."
+     ],
+     [
+      "Aleksandra Prijović je, na primjer, otkazala koncert na Vlašiću.",
+      "Aleksandra Prijović, for example, cancelled a concert on Vlašić."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjevačica",
+     "singer (female)"
+    ],
+    [
+     "odgoditi",
+     "to postpone"
+    ],
+    [
+     "nastup",
+     "performance, show"
+    ],
+    [
+     "dan žalosti",
+     "day of mourning"
+    ],
+    [
+     "tišina",
+     "silence"
+    ],
+    [
+     "saosjećanje",
+     "compassion"
+    ],
+    [
+     "žrtva",
+     "victim"
+    ],
+    [
+     "otkazati",
+     "to cancel"
+    ]
+   ]
+  },
+  {
+   "id": "261213055",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/nevjerovatan-slucaj-u-ceskoj-zena-kupila-polovnu-jaknu-za-220-kruna-u-rukavu-pronasla-10000-eura/261213055",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213055.jpg",
+   "published": "2026-12-13T12:03:00+01:00",
+   "title": [
+    "Žena u Češkoj u polovnoj jakni pronašla 10.000 eura",
+    "Woman in Czechia finds 10,000 euros in a second-hand jacket"
+   ],
+   "body": [
+    [
+     [
+      "Jedna žena iz okoline Lovosica na sjeveru Češke kupila je preko interneta polovnu jaknu.",
+      "A woman from the area around Lovosice in northern Czechia bought a second-hand jacket online."
+     ],
+     [
+      "Jakna je s poštarinom koštala 220 čeških kruna, što je oko 9 eura.",
+      "With postage the jacket cost 220 Czech crowns, which is about 9 euros."
+     ],
+     [
+      "Prodavačica je bila iz Slovačke, a paket je stigao u paketomat u jednom selu.",
+      "The seller was from Slovakia, and the parcel arrived at a parcel locker in a village."
+     ]
+    ],
+    [
+     [
+      "Kada je došla kući, žena je u rukavu napipala plavu kovertu jedne slovačke banke.",
+      "When she got home, the woman felt a blue envelope from a Slovak bank in the sleeve."
+     ],
+     [
+      "U koverti je bilo 100 novčanica od 100 eura, ukupno 10.000 eura.",
+      "In the envelope there were 100 banknotes of 100 euros, 10,000 euros in total."
+     ],
+     [
+      "Žena nije zadržala novac, nego ga je odnijela u policijsku stanicu u Lovosicama.",
+      "The woman did not keep the money, but took it to the police station in Lovosice."
+     ],
+     [
+      "Policija je brzo pronašla vlasnika novca.",
+      "The police quickly found the owner of the money."
+     ]
+    ],
+    [
+     [
+      "Otac prodavačice godinama je svaki mjesec odvajao dio plate za kćerku.",
+      "For years the seller's father set aside part of his salary every month for his daughter."
+     ],
+     [
+      "Ušteđevinu je sakrio u rukav njene zimske jakne, a ona to nije znala i prodala je jaknu.",
+      "He hid the savings in the sleeve of her winter jacket, but she did not know and sold the jacket."
+     ],
+     [
+      "Glasnogovornik policije David Novák rekao je da će zbog poštenja žene priča imati sretan kraj.",
+      "Police spokesperson David Novák said that because of the woman's honesty the story will have a happy ending."
+     ],
+     [
+      "Šef lokalne policije lično joj je zahvalio i dao joj nekoliko malih poklona.",
+      "The head of the local police thanked her personally and gave her several small gifts."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "jakna",
+     "jacket"
+    ],
+    [
+     "polovan",
+     "second-hand, used"
+    ],
+    [
+     "rukav",
+     "sleeve"
+    ],
+    [
+     "koverta",
+     "envelope"
+    ],
+    [
+     "novčanica",
+     "banknote"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "ušteđevina",
+     "savings"
+    ],
+    [
+     "poštenje",
+     "honesty"
+    ]
+   ]
+  },
+  {
+   "id": "261213044",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/kina-i-pakistan-na-svemirskoj-stanici-vrse-eksperiment-s-cijanobakterijama-cilj-proizvodnja-kisika-za-duge-misije/261213044",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213044.jpg",
+   "published": "2026-12-13T10:49:00+01:00",
+   "title": [
+    "Kina i Pakistan u svemiru testiraju bakterije koje proizvode kisik",
+    "China and Pakistan test oxygen-producing bacteria in space"
+   ],
+   "body": [
+    [
+     [
+      "Na kineskoj svemirskoj stanici Tiangong traje zajednički eksperiment Kine i Pakistana s cijanobakterijama.",
+      "A joint Chinese-Pakistani experiment with cyanobacteria is underway on China's Tiangong space station."
+     ],
+     [
+      "Cijanobakterije su sitni organizmi koji fotosintezom proizvode kisik, kao i biljke.",
+      "Cyanobacteria are tiny organisms that produce oxygen through photosynthesis, like plants."
+     ],
+     [
+      "Cilj je da se u budućnosti tako proizvodi kisik za svemirske stanice i baze daleko od Zemlje.",
+      "The goal is to produce oxygen in this way in the future for space stations and bases far from Earth."
+     ]
+    ],
+    [
+     [
+      "Eksperiment izvode astronauti Tang Hongbo, Wu Yi i Zhu Yangzhu.",
+      "The experiment is carried out by astronauts Tang Hongbo, Wu Yi and Zhu Yangzhu."
+     ],
+     [
+      "Oni fotografišu i posmatraju uzorke, a zatim ih protresu i sakupljaju.",
+      "They photograph and observe the samples, then shake and collect them."
+     ],
+     [
+      "Naučnici prate kako bakterije rastu u bestežinskom stanju i pod svemirskim zračenjem.",
+      "Scientists are tracking how the bacteria grow in weightlessness and under space radiation."
+     ],
+     [
+      "Prvi uzorci vraćeni su na Zemlju 30. novembra, a ostali i dalje rastu u orbiti.",
+      "The first samples were returned to Earth on 30 November, while the others are still growing in orbit."
+     ]
+    ],
+    [
+     [
+      "Eksperiment će ukupno trajati 14 dana.",
+      "The experiment will last 14 days in total."
+     ],
+     [
+      "Astronauti su obavili i redovne ljekarske preglede srca, mišića i očiju.",
+      "The astronauts also had regular medical checks of the heart, muscles and eyes."
+     ],
+     [
+      "Ti podaci trebali bi pomoći u pripremi budućih dugih letova u svemir.",
+      "This data should help in preparing future long flights into space."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "svemirska stanica",
+     "space station"
+    ],
+    [
+     "kisik",
+     "oxygen"
+    ],
+    [
+     "biljka",
+     "plant"
+    ],
+    [
+     "uzorak",
+     "sample"
+    ],
+    [
+     "zračenje",
+     "radiation"
+    ],
+    [
+     "bestežinsko stanje",
+     "weightlessness"
+    ],
+    [
+     "pregled",
+     "check-up, examination"
+    ],
+    [
+     "let",
+     "flight"
+    ]
+   ]
+  },
   {
    "id": "261213013",
    "source": "Klix.ba",
@@ -4776,844 +5642,6 @@
     [
      "cijena",
      "price"
-    ]
-   ]
-  },
-  {
-   "id": "261211080",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/ovo-su-imena-potencijalnih-ministara-u-novoj-vladi-kantona-sarajevo/261211080",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211080.jpg",
-   "published": "2026-12-11T12:00:00+01:00",
-   "title": [
-    "Poznata su imena mogućih ministara u Kantonu Sarajevo",
-    "Names of possible ministers in Sarajevo Canton are known"
-   ],
-   "body": [
-    [
-     [
-      "Stranke koje imaju većinu u Skupštini Kantona Sarajevo predložile su Faruka Kapidžića za mandatara.",
-      "The parties that have a majority in the Assembly of Sarajevo Canton have proposed Faruk Kapidžić as prime minister-designate."
-     ],
-     [
-      "Mandatar je osoba koja treba sastaviti novu vladu.",
-      "The prime minister-designate is the person who has to put together the new government."
-     ],
-     [
-      "Klix.ba je saznao ko bi mogli biti novi ministri, ali imena još nisu službena.",
-      "Klix.ba has learned who the new ministers could be, but the names are not yet official."
-     ]
-    ],
-    [
-     [
-      "Kanton sada ima 12 ministarstava, a neka će se podijeliti ili spojiti.",
-      "The canton now has 12 ministries, and some will be split or merged."
-     ],
-     [
-      "Ministarstvo kulture i sporta bit će podijeljeno na dva ministarstva.",
-      "The Ministry of Culture and Sport will be split into two ministries."
-     ],
-     [
-      "Prema informacijama portala, SDA bi dobila četiri ministra, a SBiH tri.",
-      "According to the portal's information, SDA would get four ministers and SBiH three."
-     ],
-     [
-      "Ministarstvo zdravstva mogla bi voditi Enra Suljić, profesorica na Medicinskom fakultetu.",
-      "The Ministry of Health could be led by Enra Suljić, a professor at the Faculty of Medicine."
-     ],
-     [
-      "DF bi dobio dva ministarstva, za rad i socijalnu politiku te za sport.",
-      "DF would get two ministries, for labour and social policy and for sport."
-     ]
-    ],
-    [
-     [
-      "Još nije poznato ko će voditi saobraćaj, obrazovanje i pitanja boraca.",
-      "It is not yet known who will lead transport, education and veterans' affairs."
-     ],
-     [
-      "Kapidžić sada ima rok da predloži sastav vlade i program rada.",
-      "Kapidžić now has a deadline to propose the government's composition and work programme."
-     ],
-     [
-      "Vlada će biti izabrana ako je podrži najmanje 18 zastupnika u skupštini.",
-      "The government will be elected if at least 18 members of the assembly support it."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ministar",
-     "minister"
-    ],
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "kanton",
-     "canton"
-    ],
-    [
-     "skupština",
-     "assembly"
-    ],
-    [
-     "stranka",
-     "party"
-    ],
-    [
-     "većina",
-     "majority"
-    ],
-    [
-     "mandatar",
-     "prime minister-designate"
-    ]
-   ]
-  },
-  {
-   "id": "261211098",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/policija-rs-a-uhapsila-vladimira-mandica-sns-ovca-za-kojim-je-tragala-srbija/261211098",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211098.jpg",
-   "published": "2026-12-11T11:52:00+01:00",
-   "title": [
-    "Policija u Istočnom Sarajevu uhapsila bivšeg rukometaša Vladimira Mandića",
-    "Police in Istočno Sarajevo arrest former handball player Vladimir Mandić"
-   ],
-   "body": [
-    [
-     [
-      "Policija Republike Srpske uhapsila je danas u Istočnom Sarajevu Vladimira Mandića, za kojim je tragala Srbija.",
-      "The police of Republika Srpska today arrested Vladimir Mandić in Istočno Sarajevo, who was wanted by Serbia."
-     ],
-     [
-      "Mandić je bivši rukometaš i član Glavnog odbora Srpske napredne stranke.",
-      "Mandić is a former handball player and a member of the Main Board of the Serbian Progressive Party."
-     ],
-     [
-      "Rođen je 1980. godine u Sarajevu, a kao dječak je otišao u Beograd.",
-      "He was born in 1980 in Sarajevo, and as a boy he moved to Belgrade."
-     ]
-    ],
-    [
-     [
-      "Sumnja se da je zloupotrijebio položaj u projektu koji je finansirala Evropska unija.",
-      "He is suspected of abusing his position in a project that was financed by the European Union."
-     ],
-     [
-      "Tužilaštvo u Nišu je krajem novembra naredilo njegovo hapšenje.",
-      "The prosecutor's office in Niš ordered his arrest at the end of November."
-     ],
-     [
-      "Tužilac je rekao da je Mandić napustio Srbiju 9. novembra, dvije sedmice prije početka istrage.",
-      "The prosecutor said that Mandić left Serbia on 9 November, two weeks before the start of the investigation."
-     ],
-     [
-      "U BiH je ušao preko graničnog prelaza Sremska Rača.",
-      "He entered BiH through the Sremska Rača border crossing."
-     ]
-    ],
-    [
-     [
-      "Policija je radila zajedno s OSA-om, a Interpol je tražio da bude izručen Srbiji.",
-      "The police worked together with OSA, and Interpol asked for him to be extradited to Serbia."
-     ],
-     [
-      "Sudija Suda BiH naredio je da Mandić danas bude doveden pred sud.",
-      "A judge of the Court of BiH ordered that Mandić be brought before the court today."
-     ],
-     [
-      "Javnost ga pamti po snimku iz maja prošle godine, na kojem nogom udara studenta na protestu u Beogradu.",
-      "The public remembers him for a video from May last year in which he kicks a student at a protest in Belgrade."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "tražiti",
-     "to search for, to want"
-    ],
-    [
-     "sumnjati",
-     "to suspect"
-    ],
-    [
-     "tužilaštvo",
-     "prosecutor's office"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "izručiti",
-     "to extradite"
-    ],
-    [
-     "sud",
-     "court"
-    ]
-   ]
-  },
-  {
-   "id": "261211073",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/cips-u-pubertetu-mogao-bi-se-osvetiti-kasnije-grickalice-povezane-s-upalnim-bolestima-crijeva/261211073",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211073.jpg",
-   "published": "2026-12-11T10:20:00+01:00",
-   "title": [
-    "Čips u mladosti povezan s bolestima crijeva",
-    "Crisps in youth linked to bowel diseases"
-   ],
-   "body": [
-    [
-     [
-      "Nova studija pokazuje da djeca koja jedu mnogo slanih grickalica kasnije češće obolijevaju od upalnih bolesti crijeva.",
-      "A new study shows that children who eat a lot of salty snacks later get inflammatory bowel diseases more often."
-     ],
-     [
-      "Studija je objavljena u medicinskom časopisu Gut.",
-      "The study was published in the medical journal Gut."
-     ],
-     [
-      "Istraživači su koristili podatke iz Norveške, Danske i Švedske.",
-      "The researchers used data from Norway, Denmark and Sweden."
-     ]
-    ],
-    [
-     [
-      "U istraživanju je bilo 111.999 djece, koja su između 7. i 15. godine opisala šta jedu.",
-      "There were 111,999 children in the research, who described what they eat between the ages of 7 and 15."
-     ],
-     [
-      "Kasnije je 653 učesnika dobilo upalnu bolest crijeva, na primjer Crohnovu bolest.",
-      "Later 653 participants got an inflammatory bowel disease, for example Crohn's disease."
-     ],
-     [
-      "Mladi koji su jeli najviše čipsa imali su 32 posto veći rizik od ove bolesti.",
-      "Young people who ate the most crisps had a 32 percent higher risk of this disease."
-     ],
-     [
-      "Djeca koja su jela više voća i ribe rjeđe su dobila Crohnovu bolest.",
-      "Children who ate more fruit and fish got Crohn's disease less often."
-     ]
-    ],
-    [
-     [
-      "Autori misle da voće pomaže dobrim bakterijama u crijevima, a riba ima korisne omega-3 masne kiseline.",
-      "The authors think that fruit helps good bacteria in the gut, and fish has useful omega-3 fatty acids."
-     ],
-     [
-      "Ipak, studija ne dokazuje da grickalice izazivaju bolest, nego samo pokazuje vezu.",
-      "However, the study does not prove that snacks cause the disease, but only shows a link."
-     ],
-     [
-      "Autori su napisali da bi zdrava ishrana mogla pomoći u prevenciji ako drugi naučnici potvrde rezultate.",
-      "The authors wrote that a healthy diet could help with prevention if other scientists confirm the results."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "grickalica",
-     "snack"
-    ],
-    [
-     "crijevo",
-     "intestine, bowel"
-    ],
-    [
-     "upalni",
-     "inflammatory"
-    ],
-    [
-     "rizik",
-     "risk"
-    ],
-    [
-     "voće",
-     "fruit"
-    ],
-    [
-     "istraživač",
-     "researcher"
-    ],
-    [
-     "ishrana",
-     "diet, nutrition"
-    ]
-   ]
-  },
-  {
-   "id": "261211013",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/utah-u-posljednjim-sekundama-preokrenuo-i-slavio-protiv-lakersa-nurkic-imao-dobar-all-around-ucinak/261211013",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211013.jpg",
-   "published": "2026-12-11T07:12:00+01:00",
-   "title": [
-    "Utah u posljednjim sekundama pobijedio Lakerse, Nurkić dobar",
-    "Utah beats the Lakers in the final seconds, Nurkić plays well"
-   ],
-   "body": [
-    [
-     [
-      "Košarkaši Utaha pobijedili su Los Angeles Lakerse rezultatom 120:119 u NBA ligi.",
-      "Utah's basketball players beat the Los Angeles Lakers 120-119 in the NBA."
-     ],
-     [
-      "Utah je 30 sekundi prije kraja gubio sa 6 poena razlike, ali je ipak slavio.",
-      "Utah was losing by 6 points 30 seconds before the end, but still won."
-     ],
-     [
-      "Pobjedu je donijela trojka Keyontea Georgea u posljednjim sekundama.",
-      "The win came from a three-pointer by Keyonte George in the final seconds."
-     ]
-    ],
-    [
-     [
-      "George je postigao 26 poena i imao 13 asistencija.",
-      "George scored 26 points and had 13 assists."
-     ],
-     [
-      "Bosanskohercegovački centar Jusuf Nurkić igrao je 22 minute.",
-      "Bosnian-Herzegovinian centre Jusuf Nurkić played 22 minutes."
-     ],
-     [
-      "Za to vrijeme imao je 8 poena, 11 skokova i 6 asistencija.",
-      "In that time he had 8 points, 11 rebounds and 6 assists."
-     ],
-     [
-      "Lakersi su nakon treće četvrtine vodili 101:87, ali je Utah posljednju četvrtinu dobio sa 33:18.",
-      "The Lakers led 101-87 after the third quarter, but Utah won the last quarter 33-18."
-     ],
-     [
-      "Za Lakerse je Austin Reaves postigao 34 poena, a Luka Dončić nije igrao zbog povrede.",
-      "For the Lakers, Austin Reaves scored 34 points, and Luka Dončić did not play because of an injury."
-     ]
-    ],
-    [
-     [
-      "Nurkić se nedavno vratio nakon povrede stopala i igra sve bolje.",
-      "Nurkić recently returned after a foot injury and is playing better and better."
-     ],
-     [
-      "Utah sada ima 7 pobjeda i 18 poraza, a Lakersi 18 pobjeda i 6 poraza.",
-      "Utah now has 7 wins and 18 losses, and the Lakers 18 wins and 6 losses."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "košarkaš",
-     "basketball player"
-    ],
-    [
-     "pobijediti",
-     "to beat, to win"
-    ],
-    [
-     "poen",
-     "point"
-    ],
-    [
-     "trojka",
-     "three-pointer"
-    ],
-    [
-     "skok",
-     "rebound"
-    ],
-    [
-     "četvrtina",
-     "quarter"
-    ],
-    [
-     "povreda",
-     "injury"
-    ],
-    [
-     "poraz",
-     "defeat, loss"
-    ]
-   ]
-  },
-  {
-   "id": "261211007",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/rak-starlink-jos-nije-ispunio-sigurnosne-uslove-za-pocetak-rada-u-bih/261211007",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211007.jpg",
-   "published": "2026-12-11T06:43:00+01:00",
-   "title": [
-    "Starlink još ne može početi s radom u BiH",
-    "Starlink still cannot start operating in BiH"
-   ],
-   "body": [
-    [
-     [
-      "Satelitski internet Starlink još nije ispunio sigurnosne uslove za rad u Bosni i Hercegovini.",
-      "Starlink satellite internet has not yet met the security conditions for operating in Bosnia and Herzegovina."
-     ],
-     [
-      "To je saopćila Regulatorna agencija za komunikacije (RAK), prenijela je agencija Srna.",
-      "This was announced by the Communications Regulatory Agency (RAK), the Srna agency reported."
-     ]
-    ],
-    [
-     [
-      "Problem je zakonito presretanje komunikacija, jer postupak s drugim institucijama nije završen.",
-      "The problem is the lawful interception of communications, because the procedure with other institutions has not been completed."
-     ],
-     [
-      "Presretanje znači da ovlaštene službe, uz odobrenje, mogu pratiti komunikaciju korisnika.",
-      "Interception means that authorised agencies, with approval, can monitor users' communication."
-     ],
-     [
-      "Prema zakonu, svaki operater mora o svom trošku omogućiti tu funkciju i čuvati podatke.",
-      "According to the law, every operator must provide this function at its own expense and keep data."
-     ],
-     [
-      "RAK je Starlinku dao dozvolu za satelitski internet 25. septembra.",
-      "RAK gave Starlink a licence for satellite internet on 25 September."
-     ],
-     [
-      "Kompanija zasad nema nijednog službeno prijavljenog korisnika u BiH.",
-      "The company so far has no officially registered users in BiH."
-     ]
-    ],
-    [
-     [
-      "Starlink je prekinuo rad u BiH samo nekoliko sedmica nakon što je usluga postala dostupna.",
-      "Starlink stopped operating in BiH only a few weeks after the service became available."
-     ],
-     [
-      "Kompanija nije objasnila zašto, a neki mediji su to povezali s domaćim propisima.",
-      "The company did not explain why, and some media linked it to local regulations."
-     ],
-     [
-      "RAK očekuje promjene kada se svi potrebni postupci završe.",
-      "RAK expects changes when all the necessary procedures are completed."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "uslov",
-     "condition"
-    ],
-    [
-     "sigurnosni",
-     "security (adj.)"
-    ],
-    [
-     "presretanje",
-     "interception"
-    ],
-    [
-     "postupak",
-     "procedure"
-    ],
-    [
-     "dozvola",
-     "licence, permit"
-    ],
-    [
-     "korisnik",
-     "user"
-    ],
-    [
-     "usluga",
-     "service"
-    ],
-    [
-     "propis",
-     "regulation"
-    ]
-   ]
-  },
-  {
-   "id": "261211005",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/kako-je-svijet-reagirao-na-izbor-eisenkota-trump-odmah-zvao-iran-i-hamas-poslali-ostre-poruke/261211005",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211005.jpg",
-   "published": "2026-12-11T06:39:00+01:00",
-   "title": [
-    "Svijet reagovao na novu vladu Izraela: Trump zvao, Iran kritikovao",
-    "The world reacts to Israel's new government: Trump calls, Iran criticises"
-   ],
-   "body": [
-    [
-     [
-      "Izraelski parlament potvrdio je u četvrtak navečer novu vladu premijera Gadija Eisenkota.",
-      "The Israeli parliament confirmed the new government of Prime Minister Gadi Eisenkot on Thursday evening."
-     ],
-     [
-      "Američki predsjednik Donald Trump odmah ga je nazvao telefonom, a čestitali su mu i mnogi evropski lideri.",
-      "US President Donald Trump immediately called him by phone, and many European leaders also congratulated him."
-     ],
-     [
-      "Hamas i Iran poslali su, s druge strane, oštre poruke.",
-      "Hamas and Iran, on the other hand, sent harsh messages."
-     ]
-    ],
-    [
-     [
-      "Eisenkot je zahvalio Trumpu i rekao da su SAD ključni partner Izraela.",
-      "Eisenkot thanked Trump and said that the US is Israel's key partner."
-     ],
-     [
-      "Britanski premijer Andy Burnham nada se da bi ovo mogla biti prilika za rješenje s dvije države.",
-      "British Prime Minister Andy Burnham hopes that this could be a chance for a two-state solution."
-     ],
-     [
-      "Šefica evropske diplomatije Kaja Kallas rekla je da nova vlada donosi priliku za promjene.",
-      "The EU's foreign policy chief Kaja Kallas said that the new government brings a chance for change."
-     ],
-     [
-      "Francuski predsjednik Emmanuel Macron nada se novom poglavlju u odnosima Francuske i Izraela.",
-      "French President Emmanuel Macron hopes for a new chapter in relations between France and Israel."
-     ]
-    ],
-    [
-     [
-      "Hamas je poručio da nova vlada mora poštovati primirje i pustiti pomoć u Gazu.",
-      "Hamas said that the new government must respect the ceasefire and let aid into Gaza."
-     ],
-     [
-      "Mohsen Rezaei iz Irana nazvao je bivšeg premijera Netanyahua „kasapinom Gaze“.",
-      "Mohsen Rezaei from Iran called the former prime minister Netanyahu \"the butcher of Gaza\"."
-     ],
-     [
-      "Eisenkot je ipak ponovio da je protiv palestinske države, kako bi smirio desne partnere u koaliciji.",
-      "Eisenkot nevertheless repeated that he is against a Palestinian state, in order to calm the right-wing partners in the coalition."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "čestitati",
-     "to congratulate"
-    ],
-    [
-     "lider",
-     "leader"
-    ],
-    [
-     "poruka",
-     "message"
-    ],
-    [
-     "oštar",
-     "harsh, sharp"
-    ],
-    [
-     "prilika",
-     "chance, opportunity"
-    ],
-    [
-     "poglavlje",
-     "chapter"
-    ],
-    [
-     "primirje",
-     "ceasefire"
-    ],
-    [
-     "pomoć",
-     "aid, help"
-    ]
-   ]
-  },
-  {
-   "id": "261211003",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/zrak-u-sarajevu-jutros-je-veoma-zagaden-najgore-je-bilo-oko-ponoci/261211003",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211003.jpg",
-   "published": "2026-12-11T06:37:00+01:00",
-   "title": [
-    "Zrak u Sarajevu jutros veoma zagađen",
-    "Air in Sarajevo very polluted this morning"
-   ],
-   "body": [
-    [
-     [
-      "Zrak u Sarajevu bio je jutros veoma zagađen, a najgore stanje bilo je oko ponoći.",
-      "The air in Sarajevo was very polluted this morning, and the worst situation was around midnight."
-     ],
-     [
-      "Podatke je objavio Federalni hidrometeorološki zavod, koji mjeri kvalitet zraka na više mjesta u gradu.",
-      "The data were published by the Federal Hydrometeorological Institute, which measures air quality at several places in the city."
-     ]
-    ],
-    [
-     [
-      "U 22 sata prosječna vrijednost sitnih čestica PM2.5 bila je 159 mikrograma po kubnom metru.",
-      "At 22:00 the average value of fine PM2.5 particles was 159 micrograms per cubic metre."
-     ],
-     [
-      "Najviša vrijednost, 173, izmjerena je u 1 sat, a do 5 sati pala je na 97.",
-      "The highest value, 173, was measured at 01:00, and by 05:00 it had fallen to 97."
-     ],
-     [
-      "Svjetska zdravstvena organizacija preporučuje da dnevni prosjek ne bude veći od 15.",
-      "The World Health Organization recommends that the daily average be no higher than 15."
-     ],
-     [
-      "U 5 sati najgori zrak imali su Otoka i Saraj Polje, gdje su vrijednosti bile iznad 115.",
-      "At 05:00 the worst air was in Otoka and Saraj Polje, where the values were above 115."
-     ],
-     [
-      "Na Ivan-sedlu zrak je bio najčišći, s vrijednošću od samo 3.",
-      "On Ivan-sedlo the air was the cleanest, with a value of only 3."
-     ]
-    ],
-    [
-     [
-      "Stanovnicima se savjetuje da ne borave dugo napolju i da prozore otvaraju kada je zagađenje manje.",
-      "Residents are advised not to spend long outside and to open windows when pollution is lower."
-     ],
-     [
-      "Ako moraju izaći, trebali bi biti kratko vani i nositi masku s dobrim filterom.",
-      "If they must go out, they should be outside briefly and wear a mask with a good filter."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zrak",
-     "air"
-    ],
-    [
-     "zagađen",
-     "polluted"
-    ],
-    [
-     "zagađenje",
-     "pollution"
-    ],
-    [
-     "čestica",
-     "particle"
-    ],
-    [
-     "vrijednost",
-     "value"
-    ],
-    [
-     "prosjek",
-     "average"
-    ],
-    [
-     "stanovnik",
-     "resident"
-    ],
-    [
-     "maska",
-     "mask"
-    ]
-   ]
-  },
-  {
-   "id": "261211002",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/finansije/wall-street-potonuo-zbog-inflacije-i-straha-od-ai-pad-zabiljezen-i-u-aziji/261211002",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211002.jpg",
-   "published": "2026-12-11T06:25:00+01:00",
-   "title": [
-    "Berze u SAD-u i Aziji pale zbog inflacije i straha od AI",
-    "Stock markets in the US and Asia fall over inflation and fear of AI"
-   ],
-   "body": [
-    [
-     [
-      "Američke berze imale su u četvrtak najveći pad u posljednje gotovo 3 sedmice.",
-      "US stock markets had their biggest fall in almost 3 weeks on Thursday."
-     ],
-     [
-      "Ulagači su se uplašili zbog inflacije, ali i zbog sumnji oko vještačke inteligencije.",
-      "Investors became frightened because of inflation, but also because of doubts about artificial intelligence."
-     ],
-     [
-      "U petak ujutro pad se nastavio i na berzama u Aziji.",
-      "On Friday morning the fall continued on stock markets in Asia as well."
-     ]
-    ],
-    [
-     [
-      "Indeks S&P 500 pao je 2,9 posto, a Dow Jones je izgubio 3,1 posto.",
-      "The S&P 500 index fell 2.9 percent, and the Dow Jones lost 3.1 percent."
-     ],
-     [
-      "Cijene u SAD-u u novembru bile su 3,7 posto veće nego prije godinu dana.",
-      "Prices in the US in November were 3.7 percent higher than a year earlier."
-     ],
-     [
-      "Zato mnogi očekuju da će centralna banka Fed ponovo povećati kamate.",
-      "That is why many expect that the central bank, the Fed, will raise interest rates again."
-     ],
-     [
-      "Dionice kompanije Nvidia pale su 5,5 posto, dok je japanski indeks Nikkei izgubio 3 posto.",
-      "Shares of the company Nvidia fell 5.5 percent, while the Japanese Nikkei index lost 3 percent."
-     ],
-     [
-      "U Južnoj Koreji i na Tajvanu pad je bio veći od 4 posto.",
-      "In South Korea and Taiwan the fall was bigger than 4 percent."
-     ]
-    ],
-    [
-     [
-      "Banka Mizuho navela je da ulagači više ne pitaju da li ljudi žele AI.",
-      "Mizuho Bank stated that investors no longer ask whether people want AI."
-     ],
-     [
-      "Oni sada pitaju da li se ogromna ulaganja u AI mogu isplatiti.",
-      "They now ask whether huge investments in AI can pay off."
-     ],
-     [
-      "Pale su i cijene nafte, a bitcoin je pao ispod 47.000 dolara.",
-      "Oil prices fell as well, and bitcoin dropped below 47,000 dollars."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "berza",
-     "stock exchange"
-    ],
-    [
-     "pad",
-     "fall, drop"
-    ],
-    [
-     "ulagač",
-     "investor"
-    ],
-    [
-     "inflacija",
-     "inflation"
-    ],
-    [
-     "kamata",
-     "interest (rate)"
-    ],
-    [
-     "dionica",
-     "share, stock"
-    ],
-    [
-     "ulaganje",
-     "investment"
-    ],
-    [
-     "nafta",
-     "oil"
-    ]
-   ]
-  },
-  {
-   "id": "261211001",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/sta-donosi-nova-vlada-izraela-eisenkot-odustaje-od-aneksije-zapadne-obale-ali-palestinske-drzave-nema-na-vidiku/261211001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211001.jpg",
-   "published": "2026-12-11T06:20:00+01:00",
-   "title": [
-    "Nova vlada Izraela odustaje od aneksije Zapadne obale",
-    "Israel's new government drops the annexation of the West Bank"
-   ],
-   "body": [
-    [
-     [
-      "Novi izraelski premijer Gadi Eisenkot preuzeo je vlast u četvrtak, nakon što je Kneset podržao njegovu vladu.",
-      "New Israeli Prime Minister Gadi Eisenkot took power on Thursday, after the Knesset backed his government."
-     ],
-     [
-      "Njegova koalicija više ne traži aneksiju Zapadne obale, iako palestinsku državu ne spominje.",
-      "His coalition no longer seeks the annexation of the West Bank, although it does not mention a Palestinian state."
-     ],
-     [
-      "Aneksija znači da država uzme tuđu teritoriju i proglasi je svojom.",
-      "Annexation means that a state takes someone else's territory and declares it its own."
-     ]
-    ],
-    [
-     [
-      "Vlada obećava strože mjere protiv nasilja doseljenika i protiv naselja koja država nije odobrila.",
-      "The government promises tougher measures against settler violence and against settlements that the state has not approved."
-     ],
-     [
-      "Koalicija je manjinska, pa zavisi od glasova zastupnika iz arapskih stranaka.",
-      "The coalition is a minority one, so it depends on votes from lawmakers from Arab parties."
-     ],
-     [
-      "Eisenkot želi bolje odnose s arapskim susjedima i jači savez sa SAD-om.",
-      "Eisenkot wants better relations with Arab neighbours and a stronger alliance with the US."
-     ],
-     [
-      "Vlada planira i državnu komisiju koja bi istražila napade od 7. oktobra 2023. godine.",
-      "The government also plans a state commission that would investigate the attacks of 7 October 2023."
-     ]
-    ],
-    [
-     [
-      "Novinar Anshel Pfeffer rekao je da Eisenkot nije mirotvorac, ali da bi više koristio diplomatiju.",
-      "Journalist Anshel Pfeffer said that Eisenkot is not a peacemaker, but that he would use diplomacy more."
-     ],
-     [
-      "Stručnjaci upozoravaju da u koaliciji postoje velike podjele, posebno oko vojne službe ultraortodoksnih Jevreja.",
-      "Experts warn that there are big divisions in the coalition, especially over military service for ultra-Orthodox Jews."
-     ],
-     [
-      "Ako Kneset početkom iduće godine ne usvoji budžet, vlada automatski pada.",
-      "If the Knesset does not pass a budget early next year, the government automatically falls."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "premijer",
-     "prime minister"
-    ],
-    [
-     "aneksija",
-     "annexation"
-    ],
-    [
-     "koalicija",
-     "coalition"
-    ],
-    [
-     "doseljenik",
-     "settler"
-    ],
-    [
-     "zastupnik",
-     "lawmaker, member of parliament"
-    ],
-    [
-     "podjela",
-     "division"
-    ],
-    [
-     "budžet",
-     "budget"
     ]
    ]
   }
