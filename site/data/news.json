@@ -1,18 +1,856 @@
 {
- "updated": "2026-12-12T18:50:00+01:00",
+ "updated": "2026-12-13T07:50:00+01:00",
  "front": [
-  "261212174",
-  "261212169",
-  "261212149",
-  "261212171",
-  "261212163",
-  "261212160",
-  "261211227",
-  "261212165",
+  "261213003",
+  "261213013",
+  "261212036",
+  "261213004",
+  "261213007",
+  "261213005",
+  "261212183",
+  "261212212",
   "261212138",
-  "261212151"
+  "261212172"
  ],
  "articles": [
+  {
+   "id": "261213013",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/dvije-osobe-poginule-u-sudaru-dva-automobila-i-minibusa-kod-zepca-saobracaj-potpuno-obustavljen/261213013",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213013.jpg",
+   "published": "2026-12-13T07:35:00+01:00",
+   "title": [
+    "Dvije osobe poginule u sudaru kod Žepča",
+    "Two people killed in a collision near Žepče"
+   ],
+   "body": [
+    [
+     [
+      "U teškoj saobraćajnoj nesreći kod Žepča jutros su poginule dvije osobe.",
+      "Two people were killed in a serious traffic accident near Žepče this morning."
+     ],
+     [
+      "Nesreća se dogodila u 03:40 u mjestu Goliješnica, u Zeničko-dobojskom kantonu.",
+      "The accident happened at 03:40 in the village of Goliješnica, in Zenica-Doboj Canton."
+     ],
+     [
+      "U sudaru su bila dva automobila i jedan minibus.",
+      "Two cars and a minibus were involved in the collision."
+     ]
+    ],
+    [
+     [
+      "Policija je rekla da je jedna osoba umrla na mjestu nesreće.",
+      "The police said that one person died at the scene of the accident."
+     ],
+     [
+      "Druga osoba je kasnije umrla u Kantonalnoj bolnici u Zenici, gdje su je prevezli.",
+      "The other person later died at the Cantonal Hospital in Zenica, where they had been taken."
+     ],
+     [
+      "Više osoba je povrijeđeno, ali tačan broj još nije poznat.",
+      "Several people were injured, but the exact number is not yet known."
+     ],
+     [
+      "Imena i godine poginulih nisu objavljeni.",
+      "The names and ages of those killed have not been released."
+     ]
+    ],
+    [
+     [
+      "Na mjestu nesreće radi uviđaj, zato je saobraćaj potpuno obustavljen do daljnjeg.",
+      "An on-site investigation is under way at the scene, so traffic has been completely stopped until further notice."
+     ],
+     [
+      "Uviđaj je pregled mjesta nesreće koji rade policija i tužilaštvo.",
+      "An on-site investigation is an examination of the accident scene done by the police and the prosecutor's office."
+     ],
+     [
+      "MUP Zeničko-dobojskog kantona potvrdio je ove informacije za Klix.ba.",
+      "The Interior Ministry of Zenica-Doboj Canton confirmed this information to Klix.ba."
+     ],
+     [
+      "Iz MUP-a su rekli da će više detalja objaviti kasnije.",
+      "The ministry said that it would release more details later."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "nesreća",
+     "accident"
+    ],
+    [
+     "poginuti",
+     "to be killed"
+    ],
+    [
+     "sudar",
+     "collision"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "bolnica",
+     "hospital"
+    ],
+    [
+     "uviđaj",
+     "on-site investigation"
+    ],
+    [
+     "obustaviti",
+     "to stop, suspend"
+    ]
+   ]
+  },
+  {
+   "id": "261213005",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/carles-puigdemont-se-vratio-u-spaniju-docekale-ga-brojne-pristalice-nikad-se-necu-predati-nastavljamo-borbu/261213005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213005.jpg",
+   "published": "2026-12-13T07:22:00+01:00",
+   "title": [
+    "Puigdemont se nakon devet godina vratio u Španiju",
+    "Puigdemont returns to Spain after nine years"
+   ],
+   "body": [
+    [
+     [
+      "Bivši katalonski lider Carles Puigdemont vratio se u subotu u Španiju nakon devet godina u egzilu.",
+      "Former Catalan leader Carles Puigdemont returned to Spain on Saturday after nine years in exile."
+     ],
+     [
+      "Egzil znači život izvan svoje zemlje, najčešće iz političkih razloga.",
+      "Exile means living outside one's own country, most often for political reasons."
+     ],
+     [
+      "Dočekalo ga je nekoliko hiljada pristalica s katalonskim zastavama, koji su uzvikivali njegovo ime.",
+      "He was welcomed by several thousand supporters with Catalan flags, who chanted his name."
+     ]
+    ],
+    [
+     [
+      "Puigdemont je 2017. godine vodio neuspješan pokušaj da se Katalonija odvoji od Španije.",
+      "In 2017 Puigdemont led a failed attempt for Catalonia to separate from Spain."
+     ],
+     [
+      "Tada je pobjegao u Belgiju, jer su mu prijetili hapšenje i optužbe za pobunu i zloupotrebu novca.",
+      "He then fled to Belgium, because he faced arrest and charges of rebellion and misuse of money."
+     ],
+     [
+      "U novembru je Vrhovni sud Španije zatvorio slučaj protiv njega na osnovu zakona o amnestiji.",
+      "In November, Spain's Supreme Court closed the case against him on the basis of an amnesty law."
+     ],
+     [
+      "Amnestija je odluka države da se neka djela više ne kažnjavaju.",
+      "An amnesty is a decision by the state that certain acts are no longer punished."
+     ]
+    ],
+    [
+     [
+      "U avionu za Barcelonu Puigdemont je rekao da se nikada neće predati.",
+      "On the plane to Barcelona, Puigdemont said that he would never give up."
+     ],
+     [
+      "Najavio je da će sljedeće sedmice pokrenuti novu kampanju za nezavisnost Katalonije.",
+      "He announced that next week he would launch a new campaign for Catalan independence."
+     ],
+     [
+      "Očekuje se da posjeti i svoj rodni grad Amer.",
+      "He is expected to also visit his hometown of Amer."
+     ],
+     [
+      "Gradonačelnica Amera rekla je da očekuje da on ponovo pokrene pokret za nezavisnost.",
+      "The mayor of Amer said that she expects him to drive the independence movement forward again."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "lider",
+     "leader"
+    ],
+    [
+     "pristalica",
+     "supporter"
+    ],
+    [
+     "zastava",
+     "flag"
+    ],
+    [
+     "nezavisnost",
+     "independence"
+    ],
+    [
+     "pobjeći",
+     "to flee"
+    ],
+    [
+     "hapšenje",
+     "arrest"
+    ],
+    [
+     "predati se",
+     "to give up, surrender"
+    ]
+   ]
+  },
+  {
+   "id": "261213007",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/breskvica-otkrila-zasto-nije-otkazala-nastup-honorar-ide-porodici-vatrogasca-poginulog-u-baricu/261213007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213007.jpg",
+   "published": "2026-12-13T07:16:00+01:00",
+   "title": [
+    "Breskvica honorar s koncerta daje porodici poginulog vatrogasca",
+    "Breskvica gives her concert fee to the family of a killed firefighter"
+   ],
+   "body": [
+    [
+     [
+      "Srbijanska pjevačica Anđela Ignjatović, poznata kao Breskvica, imala je u subotu koncert u Frankfurtu.",
+      "Serbian singer Anđela Ignjatović, known as Breskvica, had a concert in Frankfurt on Saturday."
+     ],
+     [
+      "Ona je objavila da će cijeli honorar s tog nastupa dati porodici jednog vatrogasca.",
+      "She announced that she would give her entire fee from that performance to the family of a firefighter."
+     ],
+     [
+      "Vatrogasac Vladimir Garić poginuo je u eksplozijama u Bariču kod Obrenovca u Srbiji.",
+      "Firefighter Vladimir Garić was killed in the explosions in Barič near Obrenovac in Serbia."
+     ]
+    ],
+    [
+     [
+      "Breskvica je to napisala na Instagramu, a srbijanski mediji su prenijeli njenu poruku.",
+      "Breskvica wrote this on Instagram, and Serbian media passed on her message."
+     ],
+     [
+      "Ona i njen bend stigli su u Frankfurt tokom dana, a nastup je bio zakazan za veče.",
+      "She and her band arrived in Frankfurt during the day, and the performance was scheduled for the evening."
+     ],
+     [
+      "Napisala je da su razmišljali da otkažu koncert.",
+      "She wrote that they had thought about cancelling the concert."
+     ],
+     [
+      "Ipak, odlučili su nastupiti, jer tako mogu pomoći tamo gdje je pomoć najpotrebnija.",
+      "Still, they decided to perform, because that way they can help where help is most needed."
+     ]
+    ],
+    [
+     [
+      "Pjevačica je Garića nazvala herojem koji je dao život za svoje sugrađane i zemlju.",
+      "The singer called Garić a hero who gave his life for his fellow citizens and his country."
+     ],
+     [
+      "Rekla je da je on iza sebe ostavio dvoje djece.",
+      "She said that he left behind two children."
+     ],
+     [
+      "Izrazila je saučešće porodicama poginulih i poželjela brz oporavak povrijeđenima, posebno djeci.",
+      "She expressed condolences to the families of those killed and wished a quick recovery to the injured, especially the children."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjevačica",
+     "singer (female)"
+    ],
+    [
+     "honorar",
+     "fee"
+    ],
+    [
+     "vatrogasac",
+     "firefighter"
+    ],
+    [
+     "nastup",
+     "performance"
+    ],
+    [
+     "otkazati",
+     "to cancel"
+    ],
+    [
+     "saučešće",
+     "condolences"
+    ],
+    [
+     "oporavak",
+     "recovery"
+    ]
+   ]
+  },
+  {
+   "id": "261212036",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/skoro-80-posto-mladih-nijemaca-ocijenilo-interes-za-vojsku-nulom-pistorius-novi-vojni-rok-naziva-uspjehom/261212036",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212036.jpg",
+   "published": "2026-12-13T07:15:00+01:00",
+   "title": [
+    "Većina mladih Nijemaca nema nikakav interes za vojsku",
+    "Most young Germans have no interest at all in the army"
+   ],
+   "body": [
+    [
+     [
+      "Skoro 80 posto mladih muškaraca u Njemačkoj ocijenilo je svoj interes za vojnu službu nulom.",
+      "Almost 80 percent of young men in Germany rated their interest in military service as zero."
+     ],
+     [
+      "To pokazuju podaci njemačkog ministarstva odbrane, o kojima je pisao magazin Der Spiegel.",
+      "This is shown by data from the German defence ministry, which the magazine Der Spiegel wrote about."
+     ],
+     [
+      "Od januara svaki muškarac koji napuni 18 godina mora ispuniti online upitnik, a za žene je on dobrovoljan.",
+      "Since January, every man who turns 18 must fill in an online questionnaire, while for women it is voluntary."
+     ]
+    ],
+    [
+     [
+      "U upitniku mladi ocjenjuju svoju spremnost za službu od 0 do 10.",
+      "In the questionnaire, young people rate their willingness to serve from 0 to 10."
+     ],
+     [
+      "Od 89.289 mladih koji su ga ispunili, njih 69.947 dalo je ocjenu nula.",
+      "Of the 89,289 young people who filled it in, 69,947 gave a score of zero."
+     ],
+     [
+      "Samo 1.443 osobe dale su najvišu ocjenu.",
+      "Only 1,443 people gave the highest score."
+     ],
+     [
+      "Do kraja novembra stiglo je više od 18.000 zahtjeva za prigovor savjesti, što je pet puta više nego prošle godine.",
+      "By the end of November, more than 18,000 applications for conscientious objection had arrived, five times more than last year."
+     ],
+     [
+      "Prigovor savjesti znači da neko odbija nositi oružje zbog svojih uvjerenja.",
+      "Conscientious objection means that someone refuses to carry weapons because of their beliefs."
+     ]
+    ],
+    [
+     [
+      "Ministar odbrane Boris Pistorius ipak kaže da je novi model vojnog roka uspjeh.",
+      "Defence minister Boris Pistorius nevertheless says that the new model of military service is a success."
+     ],
+     [
+      "Vojska sada ima oko 190.600 aktivnih vojnika, što je više od plana za ovu godinu.",
+      "The army now has about 190,600 active soldiers, which is more than the plan for this year."
+     ],
+     [
+      "Ali potreba za novim vojnicima trebala bi naglo rasti od 2028. godine.",
+      "But the need for new soldiers is expected to rise sharply from 2028."
+     ],
+     [
+      "Poslanica Desiree Becker iz stranke Die Linke rekla je da većina mladih ne želi vojni rok.",
+      "MP Desiree Becker of the Die Linke party said that most young people do not want military service."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vojska",
+     "army"
+    ],
+    [
+     "služba",
+     "service"
+    ],
+    [
+     "upitnik",
+     "questionnaire"
+    ],
+    [
+     "ocjena",
+     "score, grade"
+    ],
+    [
+     "dobrovoljan",
+     "voluntary"
+    ],
+    [
+     "vojni rok",
+     "military service"
+    ],
+    [
+     "zahtjev",
+     "application, request"
+    ]
+   ]
+  },
+  {
+   "id": "261213003",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/new-york-times-o-eksploziji-u-srbiji-fabrika-bila-dobavljac-za-municiju-za-ukrajinu-kijev-je-2023-uradio-inspekciju/261213003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213003.jpg",
+   "published": "2026-12-13T07:12:00+01:00",
+   "title": [
+    "NYT: Fabrika u Bariču prodavala eksploziv za municiju Ukrajini",
+    "NYT: Factory in Barič sold explosives for ammunition to Ukraine"
+   ],
+   "body": [
+    [
+     [
+      "Američki list New York Times objavio je tekst o fabrici „Prva iskra“ u Bariču, gdje su u subotu bile razorne eksplozije.",
+      "The American newspaper The New York Times published a story about the \"Prva iskra\" factory in Barič, where there were devastating explosions on Saturday."
+     ],
+     [
+      "Prema listu, fabrika je snabdijevala srpske proizvođače municije koja je išla u Ukrajinu.",
+      "According to the paper, the factory supplied Serbian ammunition makers whose ammunition went to Ukraine."
+     ],
+     [
+      "To je rekao bivši zaposlenik ukrajinske državne odbrambene kompanije, koji nije smio javno govoriti.",
+      "This was said by a former employee of a Ukrainian state defence company, who was not allowed to speak publicly."
+     ]
+    ],
+    [
+     [
+      "On je rekao da je 2023. godine lično pregledao fabriku prije nego što je Ukrajina odobrila kupovinu.",
+      "He said that in 2023 he personally inspected the factory before Ukraine approved the purchase."
+     ],
+     [
+      "Jedan ukrajinski izvještaj, koji je procurio u javnost, pokazuje da su srpske fabrike prodavale oružje preko posrednika, a ne direktno.",
+      "A Ukrainian report that leaked to the public shows that Serbian factories sold weapons through intermediaries, not directly."
+     ],
+     [
+      "Posrednik je firma koja kupuje robu i prodaje je dalje.",
+      "An intermediary is a company that buys goods and sells them on."
+     ],
+     [
+      "Prva iskra proizvodi eksploziv TNT od 1946. godine, i za vojsku i za rudnike.",
+      "Prva iskra has been producing the explosive TNT since 1946, both for the army and for mines."
+     ]
+    ],
+    [
+     [
+      "List piše da nema dokaza da je eksplozija bila sabotaža, jer se u takvim fabrikama nesreće često dešavaju.",
+      "The paper writes that there is no evidence the explosion was sabotage, because accidents often happen in such factories."
+     ],
+     [
+      "Ipak, prodaja Ukrajini mogla bi izazvati sumnju da je Rusija umiješana.",
+      "Still, the sales to Ukraine could raise suspicion that Russia was involved."
+     ],
+     [
+      "Evropski zvaničnici ranije su optužili Rusiju za više požara i eksplozija u evropskim fabrikama oružja, ali Rusija to negira.",
+      "European officials have earlier accused Russia of several fires and explosions in European weapons factories, but Russia denies it."
+     ],
+     [
+      "Vlada Srbije nikada nije priznala da njena industrija pomaže Kijevu.",
+      "The Serbian government has never admitted that its industry helps Kyiv."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "eksplozija",
+     "explosion"
+    ],
+    [
+     "fabrika",
+     "factory"
+    ],
+    [
+     "municija",
+     "ammunition"
+    ],
+    [
+     "posrednik",
+     "intermediary"
+    ],
+    [
+     "dokaz",
+     "evidence, proof"
+    ],
+    [
+     "sumnja",
+     "suspicion"
+    ],
+    [
+     "negirati",
+     "to deny"
+    ]
+   ]
+  },
+  {
+   "id": "261213004",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/jokic-odveo-denver-do-pobjede-nad-utahom-jazzerima-uzaludan-nurkicev-double-double-bez-promasaja-iz-igre/261213004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261213004.jpg",
+   "published": "2026-12-13T07:05:00+01:00",
+   "title": [
+    "Denver pobijedio Utah, Nurkić bez promašaja iz igre",
+    "Denver beats Utah, Nurkić without a missed shot"
+   ],
+   "body": [
+    [
+     [
+      "Košarkaši Denvera pobijedili su Utah Jazz rezultatom 137:123 u Salt Lake Cityju.",
+      "The Denver basketball players beat the Utah Jazz 137–123 in Salt Lake City."
+     ],
+     [
+      "Najbolji igrač Denvera bio je Nikola Jokić, iako je igrao samo 30 minuta.",
+      "Denver's best player was Nikola Jokić, although he played only 30 minutes."
+     ],
+     [
+      "Utah je izgubio i pored odlične igre bh. reprezentativca Jusufa Nurkića.",
+      "Utah lost despite the excellent play of Bosnian national team player Jusuf Nurkić."
+     ]
+    ],
+    [
+     [
+      "Jokić je postigao 19 poena i dao 10 asistencija, a imao je i 5 skokova.",
+      "Jokić scored 19 points and made 10 assists, and he also had 5 rebounds."
+     ],
+     [
+      "Jamal Murray je za Denver ubacio čak 31 poen.",
+      "Jamal Murray scored as many as 31 points for Denver."
+     ],
+     [
+      "Nurkić je prije utakmice bio bolestan, ali je ipak igrao 25 minuta.",
+      "Nurkić was ill before the game, but he still played 25 minutes."
+     ],
+     [
+      "On je pogodio svih 6 šuteva, postigao 15 poena i imao 11 skokova i 6 asistencija.",
+      "He made all 6 of his shots, scored 15 points and had 11 rebounds and 6 assists."
+     ],
+     [
+      "Takav učinak, kada igrač ima dvocifren broj u dvije kategorije, zove se double-double.",
+      "Such a performance, when a player has double figures in two categories, is called a double-double."
+     ]
+    ],
+    [
+     [
+      "Najviše poena na utakmici imao je Brice Sensabaugh iz Utaha, koji je ubacio 35.",
+      "Brice Sensabaugh of Utah had the most points in the game, scoring 35."
+     ],
+     [
+      "Keyonte George dodao je 12 poena i 8 asistencija.",
+      "Keyonte George added 12 points and 8 assists."
+     ],
+     [
+      "Denver sada ima 13 pobjeda i 10 poraza, dok Utah ima samo 7 pobjeda i 19 poraza.",
+      "Denver now has 13 wins and 10 losses, while Utah has only 7 wins and 19 losses."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarka",
+     "basketball"
+    ],
+    [
+     "pobijediti",
+     "to beat, win"
+    ],
+    [
+     "poen",
+     "point"
+    ],
+    [
+     "skok",
+     "rebound (also: jump)"
+    ],
+    [
+     "šut",
+     "shot"
+    ],
+    [
+     "poraz",
+     "defeat, loss"
+    ],
+    [
+     "bolestan",
+     "ill, sick"
+    ]
+   ]
+  },
+  {
+   "id": "261212212",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/noc-emocija-i-humanosti-u-tuzli-peda-jovanovic-odrzao-sjajan-koncert-u-mejdanu/261212212",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212212.jpg",
+   "published": "2026-12-12T23:15:00+01:00",
+   "title": [
+    "Peđa Jovanović održao humanitarni koncert u Tuzli",
+    "Peđa Jovanović holds a charity concert in Tuzla"
+   ],
+   "body": [
+    [
+     [
+      "Pjevač Peđa Jovanović održao je veliki koncert u dvorani Mejdan u Tuzli.",
+      "Singer Peđa Jovanović held a big concert in the Mejdan hall in Tuzla."
+     ],
+     [
+      "Publika je uživala u njegovim poznatim pjesmama, koje je pratio veliki orkestar.",
+      "The audience enjoyed his well-known songs, which were accompanied by a big orchestra."
+     ],
+     [
+      "Kao gosti su nastupili i Slađana Mandić i Mahir Mulalić.",
+      "Slađana Mandić and Mahir Mulalić also performed as guests."
+     ]
+    ],
+    [
+     [
+      "Koncert je bio humanitarni, jer se Jovanović, njegov orkestar i producentska kuća Kamarad odrekli cijele zarade.",
+      "The concert was a charity one, because Jovanović, his orchestra and the production company Kamarad gave up all the earnings."
+     ],
+     [
+      "Novac će dobiti porodice koje su stradale u eksploziji u fabrici „Prva iskra“ u Bariču kod Obrenovca.",
+      "The money will go to families affected by the explosion at the \"Prva iskra\" factory in Barič near Obrenovac."
+     ],
+     [
+      "Dio novca ići će i za obrazovne programe za djecu u Domu za djecu bez roditeljskog staranja u Tuzli.",
+      "Part of the money will also go to educational programmes for children at the Home for Children Without Parental Care in Tuzla."
+     ]
+    ],
+    [
+     [
+      "Jovanović je napisao da ga je tragedija duboko potresla.",
+      "Jovanović wrote that the tragedy had deeply shaken him."
+     ],
+     [
+      "On je izrazio saučešće porodicama žrtava i rekao da misli na njih u ovim teškim danima.",
+      "He expressed condolences to the families of the victims and said that he was thinking of them in these difficult days."
+     ],
+     [
+      "Koncert su organizovale firme Kamarad iz Beograda i Wint Events iz Tuzle, koja je već radila nekoliko događaja u Mejdanu.",
+      "The concert was organised by the companies Kamarad from Belgrade and Wint Events from Tuzla, which has already done several events in Mejdan."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjevač",
+     "singer"
+    ],
+    [
+     "koncert",
+     "concert"
+    ],
+    [
+     "dvorana",
+     "hall"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "humanitarni",
+     "charity, humanitarian"
+    ],
+    [
+     "zarada",
+     "earnings"
+    ],
+    [
+     "žrtva",
+     "victim"
+    ]
+   ]
+  },
+  {
+   "id": "261212172",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/u-indiji-otkrivena-nova-vrsta-kornjace-stara-66-miliona-godina/261212172",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212172.jpg",
+   "published": "2026-12-12T22:30:00+01:00",
+   "title": [
+    "U Indiji otkrivena kornjača stara 66 miliona godina",
+    "A 66-million-year-old turtle discovered in India"
+   ],
+   "body": [
+    [
+     [
+      "Paleontolozi su opisali novu vrstu kornjače koja je živjela prije oko 66 miliona godina.",
+      "Palaeontologists have described a new species of turtle that lived around 66 million years ago."
+     ],
+     [
+      "Paleontolozi su naučnici koji proučavaju fosile, odnosno ostatke davnih biljaka i životinja.",
+      "Palaeontologists are scientists who study fossils, that is, the remains of ancient plants and animals."
+     ],
+     [
+      "Lobanja kornjače slučajno je pronađena u indijskoj državi Karnataka, između dva sloja stare lave.",
+      "The turtle's skull was found by chance in the Indian state of Karnataka, between two layers of old lava."
+     ]
+    ],
+    [
+     [
+      "Nova vrsta dobila je ime Gokakelys eos, a rezultati su objavljeni u stručnom časopisu.",
+      "The new species was named Gokakelys eos, and the results were published in a scientific journal."
+     ],
+     [
+      "Lobanja je cijela, dobro očuvana i duga oko 6,5 centimetara.",
+      "The skull is complete, well preserved and about 6.5 centimetres long."
+     ],
+     [
+      "Na istom mjestu pronađeni su i dijelovi oklopa, ali ih naučnici još nisu očistili.",
+      "Parts of the shell were also found at the same place, but the scientists have not cleaned them yet."
+     ],
+     [
+      "Ova kornjača savija vrat u stranu, a ne uvlači ga u oklop.",
+      "This turtle bends its neck to the side and does not pull it into its shell."
+     ]
+    ],
+    [
+     [
+      "Fosil je iz vremena kada je asteroid udario u Zemlju i kada su nestali dinosaurusi.",
+      "The fossil is from the time when an asteroid hit the Earth and the dinosaurs disappeared."
+     ],
+     [
+      "Još nije jasno da li je kornjača živjela s dinosaurusima ili nešto kasnije.",
+      "It is not yet clear whether the turtle lived with the dinosaurs or somewhat later."
+     ],
+     [
+      "Naučnici misle da su se kornjače sklonile u jezero koje se sušilo, a uginule su kada je voda nestala.",
+      "Scientists think that the turtles took refuge in a pond that was drying up, and they died when the water disappeared."
+     ],
+     [
+      "Kasnije ih je prekrilo blato, a zatim lava, koja ih je sačuvala do danas.",
+      "Later they were covered by mud and then by lava, which preserved them until today."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kornjača",
+     "turtle"
+    ],
+    [
+     "vrsta",
+     "species, kind"
+    ],
+    [
+     "lobanja",
+     "skull"
+    ],
+    [
+     "naučnik",
+     "scientist"
+    ],
+    [
+     "oklop",
+     "shell"
+    ],
+    [
+     "vrat",
+     "neck"
+    ],
+    [
+     "nestati",
+     "to disappear"
+    ]
+   ]
+  },
+  {
+   "id": "261212183",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/od-srijede-zatopljenje-u-bih-na-sjeveru-bosne-i-do-14-stepeni-topljenje-snijega-na-planinama/261212183",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261212183.jpg",
+   "published": "2026-12-12T19:55:00+01:00",
+   "title": [
+    "Od srijede toplije vrijeme, snijeg na planinama će se topiti",
+    "Warmer weather from Wednesday, snow on the mountains will melt"
+   ],
+   "body": [
+    [
+     [
+      "Nakon hladnog početka decembra, u Bosnu i Hercegovinu od srijede, 16. decembra, stiže toplije vrijeme.",
+      "After a cold start to December, warmer weather arrives in Bosnia and Herzegovina from Wednesday, 16 December."
+     ],
+     [
+      "Federalni hidrometeorološki zavod najavljuje sunčanu srijedu s temperaturom od 6 do 12 stepeni.",
+      "The Federal Hydrometeorological Institute forecasts a sunny Wednesday with temperatures from 6 to 12 degrees."
+     ],
+     [
+      "Na sjeveru Bosne moglo bi biti i do 14 stepeni.",
+      "In the north of Bosnia it could be as warm as 14 degrees."
+     ]
+    ],
+    [
+     [
+      "Do tada će ipak biti hladno, a u nedjelju ujutro temperatura će biti od -6 do 1 stepen.",
+      "Until then, though, it will be cold, and on Sunday morning the temperature will be from -6 to 1 degree."
+     ],
+     [
+      "U ponedjeljak i utorak bit će oblačno, s kišom u nižim krajevima i snijegom na planinama.",
+      "On Monday and Tuesday it will be cloudy, with rain in lower areas and snow in the mountains."
+     ],
+     [
+      "Prema prognozama, toplo vrijeme moglo bi trajati do 21. decembra.",
+      "According to the forecasts, the warm weather could last until 21 December."
+     ],
+     [
+      "Tada bi u Banjoj Luci moglo biti oko 15 stepeni, a u Sarajevu oko 10.",
+      "Then it could be around 15 degrees in Banja Luka and around 10 in Sarajevo."
+     ]
+    ],
+    [
+     [
+      "Na Jahorini bi dnevna temperatura od srijede mogla biti od 7 do 9 stepeni.",
+      "On Jahorina the daytime temperature from Wednesday could be from 7 to 9 degrees."
+     ],
+     [
+      "Od 18. do 21. decembra ni noću ne bi trebalo biti minusa, zato se očekuje topljenje snijega.",
+      "From 18 to 21 December there should be no sub-zero temperatures even at night, so the snow is expected to melt."
+     ],
+     [
+      "Prognostičari kažu da bi se hladnije vrijeme s kišom moglo vratiti od 22. decembra.",
+      "Forecasters say that colder weather with rain could return from 22 December."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zatopljenje",
+     "warming, warm spell"
+    ],
+    [
+     "temperatura",
+     "temperature"
+    ],
+    [
+     "stepen",
+     "degree"
+    ],
+    [
+     "oblačno",
+     "cloudy"
+    ],
+    [
+     "kiša",
+     "rain"
+    ],
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "topljenje",
+     "melting"
+    ],
+    [
+     "prognoza",
+     "forecast"
+    ]
+   ]
+  },
   {
    "id": "261212174",
    "source": "Klix.ba",
@@ -4776,856 +5614,6 @@
     [
      "budžet",
      "budget"
-    ]
-   ]
-  },
-  {
-   "id": "261211004",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/gaming/gta-vi-proglasen-igrom-godine-osvojio-cak-osam-nagrada-na-game-awardsu/261211004",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261211004.jpg",
-   "published": "2026-12-11T06:19:00+01:00",
-   "title": [
-    "GTA VI proglašen igrom godine i osvojio 8 nagrada",
-    "GTA VI named game of the year and wins 8 awards"
-   ],
-   "body": [
-    [
-     [
-      "Video igra Grand Theft Auto VI proglašena je igrom godine na dodjeli nagrada The Game Awards.",
-      "The video game Grand Theft Auto VI was named game of the year at The Game Awards ceremony."
-     ],
-     [
-      "Svečanost je održana u četvrtak navečer u Los Angelesu, i to 13. put.",
-      "The ceremony was held on Thursday evening in Los Angeles, for the 13th time."
-     ],
-     [
-      "Igra je ukupno osvojila 8 nagrada, a izgubila je samo u kategoriji vizualnog stila.",
-      "The game won a total of 8 awards, and lost only in the visual style category."
-     ]
-    ],
-    [
-     [
-      "GTA VI je dobio nagrade za režiju, priču, muziku i zvuk, ali i nagradu publike.",
-      "GTA VI received awards for direction, story, music and sound, and also the audience award."
-     ],
-     [
-      "Glumica Manni L. Perez nagrađena je za ulogu Lucie Caminos.",
-      "Actress Manni L. Perez was awarded for the role of Lucia Caminos."
-     ],
-     [
-      "Rekord ipak nije oboren, jer je prošle godine jedna igra osvojila 9 nagrada.",
-      "The record was not broken, however, because last year one game won 9 awards."
-     ],
-     [
-      "Pobjednike bira žiri od više od 100 medija, a publika odlučuje o 10 posto rezultata.",
-      "The winners are chosen by a jury of more than 100 media outlets, and the public decides 10 percent of the result."
-     ]
-    ],
-    [
-     [
-      "Igra je izašla 19. novembra, 13 godina nakon GTA V.",
-      "The game came out on 19 November, 13 years after GTA V."
-     ],
-     [
-      "Prema agenciji AFP, u prvih 24 sata zaradila je gotovo 3,8 milijardi dolara.",
-      "According to the AFP agency, it earned almost 3.8 billion dollars in its first 24 hours."
-     ],
-     [
-      "Rob Nelson iz kompanije Rockstar zahvalio je fanovima, koji su na igru čekali uglavnom strpljivo.",
-      "Rob Nelson from the company Rockstar thanked the fans, who had waited for the game mostly patiently."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "igra",
-     "game"
-    ],
-    [
-     "nagrada",
-     "award"
-    ],
-    [
-     "svečanost",
-     "ceremony"
-    ],
-    [
-     "kategorija",
-     "category"
-    ],
-    [
-     "žiri",
-     "jury"
-    ],
-    [
-     "publika",
-     "audience, public"
-    ],
-    [
-     "rekord",
-     "record"
-    ],
-    [
-     "strpljivo",
-     "patiently"
-    ]
-   ]
-  },
-  {
-   "id": "261210292",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/uzarena-atmosfera-na-koncertu-zostera-u-sarajevu-legendarna-grupa-uvijek-nastupa-pred-punom-salom/261210292",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210292.jpg",
-   "published": "2026-12-10T23:41:00+01:00",
-   "title": [
-    "Grupa Zoster održala koncert pred punim klubom u Sarajevu",
-    "The band Zoster plays a concert to a full club in Sarajevo"
-   ],
-   "body": [
-    [
-     [
-      "Mostarska grupa Zoster održala je u srijedu navečer koncert u sarajevskom klubu Sloga.",
-      "The Mostar band Zoster held a concert on Wednesday evening at the Sarajevo club Sloga."
-     ],
-     [
-      "Klub je bio pun, a atmosfera je bila odlična od prve do posljednje pjesme.",
-      "The club was full, and the atmosphere was excellent from the first to the last song."
-     ]
-    ],
-    [
-     [
-      "Koncert je počeo pjesmom „Mozak na pašnjak“, a zatim su došle „Sve u svoje vrijeme“ i „Sin Tadijin“.",
-      "The concert began with the song \"Mozak na pašnjak\", and then came \"Sve u svoje vrijeme\" and \"Sin Tadijin\"."
-     ],
-     [
-      "Kako je večer odmicala, energija u klubu bila je sve jača.",
-      "As the evening went on, the energy in the club grew stronger and stronger."
-     ],
-     [
-      "Grupa je svirala i poznate hitove kao što su „Najgori“, „Policija“ i „Čovjek zvani činjenica“.",
-      "The band also played well-known hits such as \"Najgori\", \"Policija\" and \"Čovjek zvani činjenica\"."
-     ],
-     [
-      "Publika je zajedno s grupom pjevala stare pjesme, ali je uživala i u novim.",
-      "The audience sang the old songs together with the band, but also enjoyed the new ones."
-     ]
-    ],
-    [
-     [
-      "Autor teksta piše da je potražnja za kartama za koncerte grupe Zoster sve veća.",
-      "The author of the text writes that demand for tickets for Zoster's concerts is growing."
-     ],
-     [
-      "Njihovi koncerti su uvijek rasprodani, a nastupi uživo ostavljaju jak utisak.",
-      "Their concerts are always sold out, and their live shows leave a strong impression."
-     ],
-     [
-      "Mnogi posjetioci nakon takve večeri žele doći i na svaki sljedeći koncert.",
-      "After an evening like that, many visitors want to come to every next concert too."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "grupa",
-     "band, group"
-    ],
-    [
-     "koncert",
-     "concert"
-    ],
-    [
-     "pjesma",
-     "song"
-    ],
-    [
-     "atmosfera",
-     "atmosphere"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "karta",
-     "ticket"
-    ],
-    [
-     "rasprodan",
-     "sold out"
-    ],
-    [
-     "nastup",
-     "performance, show"
-    ]
-   ]
-  },
-  {
-   "id": "261210307",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/kako-prepoznati-nedostatak-zeljeza-ove-promjene-na-licu-mogu-biti-jedan-od-znakova/261210307",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210307.jpg",
-   "published": "2026-12-10T22:49:00+01:00",
-   "title": [
-    "Kako prepoznati nedostatak željeza u organizmu",
-    "How to recognise a lack of iron in the body"
-   ],
-   "body": [
-    [
-     [
-      "Promjene na koži, kosi i noktima mogu biti znak da tijelu nedostaje željeza.",
-      "Changes to the skin, hair and nails can be a sign that the body lacks iron."
-     ],
-     [
-      "Stručnjaci ipak upozoravaju da se to ne može potvrditi samo po izgledu.",
-      "Experts warn, however, that this cannot be confirmed just by appearance."
-     ],
-     [
-      "Na društvenim mrežama popularan je izraz „feritinsko lice“, ali to nije medicinska dijagnoza.",
-      "On social media the term \"ferritin face\" is popular, but it is not a medical diagnosis."
-     ]
-    ],
-    [
-     [
-      "Tim izrazom ljudi opisuju blijedo lice, tamne podočnjake, suhu kožu i ispucale usne.",
-      "With that term people describe a pale face, dark circles under the eyes, dry skin and chapped lips."
-     ],
-     [
-      "Česti simptomi su i umor, glavobolja, slaba koncentracija i ubrzan rad srca.",
-      "Common symptoms are also tiredness, headache, poor concentration and a fast heartbeat."
-     ],
-     [
-      "Tijelo treba željezo za hemoglobin, koji u krvi prenosi kisik.",
-      "The body needs iron for haemoglobin, which carries oxygen in the blood."
-     ],
-     [
-      "Neki ljudi gube više kose, a nokti im mogu postati krhki.",
-      "Some people lose more hair, and their nails can become brittle."
-     ]
-    ],
-    [
-     [
-      "Slični simptomi mogu imati i druge uzroke, na primjer probleme sa štitnom žlijezdom ili bubrezima.",
-      "Similar symptoms can also have other causes, for example problems with the thyroid gland or kidneys."
-     ],
-     [
-      "Zato su potrebni pregled kod ljekara i analiza krvi, posebno nivoa feritina.",
-      "That is why an examination by a doctor and a blood test are needed, especially of the ferritin level."
-     ],
-     [
-      "Ljekari savjetuju da se željezo ne uzima bez savjeta, jer previše može izazvati mučninu i bolove u stomaku.",
-      "Doctors advise not to take iron without advice, because too much can cause nausea and stomach pains."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "željezo",
-     "iron"
-    ],
-    [
-     "nedostatak",
-     "lack, deficiency"
-    ],
-    [
-     "koža",
-     "skin"
-    ],
-    [
-     "nokat",
-     "nail"
-    ],
-    [
-     "umor",
-     "tiredness"
-    ],
-    [
-     "krv",
-     "blood"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "pregled",
-     "examination, check-up"
-    ]
-   ]
-  },
-  {
-   "id": "261210246",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/stanivukovic-iskljucio-iz-stranke-odbornike-koji-podrzavaju-opoziv-radulovica-njihovo-mjesto-ce-biti-na-bilboardima/261210246",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210246.jpg",
-   "published": "2026-12-10T18:25:00+01:00",
-   "title": [
-    "Stanivuković izbacio iz stranke odbornike u Modriči",
-    "Stanivuković expels councillors in Modriča from the party"
-   ],
-   "body": [
-    [
-     [
-      "Draško Stanivuković, predsjednik Pokreta „Sigurna Srpska“ (PSS), isključio je iz stranke sve koji podržavaju opoziv načelnika Modriče.",
-      "Draško Stanivuković, president of the \"Sigurna Srpska\" Movement (PSS), has expelled from the party everyone who supports the recall of the mayor of Modriča."
-     ],
-     [
-      "Opoziv znači da odbornici žele smijeniti načelnika Jovicu Radulovića prije kraja mandata.",
-      "A recall means that the councillors want to remove mayor Jovica Radulović before the end of his term."
-     ],
-     [
-      "Radulović je u ponedjeljak izgubio većinu u Skupštini opštine Modriča.",
-      "On Monday, Radulović lost his majority in the Modriča Municipal Assembly."
-     ]
-    ],
-    [
-     [
-      "Novu većinu sada vodi SNSD, a podržala su je i dvojica odbornika PSS-a.",
-      "The new majority is now led by SNSD, and two PSS councillors also supported it."
-     ],
-     [
-      "To su Milutin Popović i Mladen Vidović, a uz njih je i Bojana Kurešević, koja je nedavno prešla iz SDS-a u SPS.",
-      "They are Milutin Popović and Mladen Vidović, and with them is Bojana Kurešević, who recently moved from SDS to SPS."
-     ],
-     [
-      "Stanivuković je u video-poruci rekao da njegova stranka neće šutjeti o tome.",
-      "In a video message, Stanivuković said that his party will not stay silent about it."
-     ],
-     [
-      "On kaže da ovi odbornici mijenjaju volju birača i građana.",
-      "He says that these councillors are changing the will of voters and citizens."
-     ]
-    ],
-    [
-     [
-      "Obećao je da će njihova imena biti na bilbordima i pokretnim prikolicama.",
-      "He promised that their names will be on billboards and mobile trailers."
-     ],
-     [
-      "Tako bi svi građani znali šta su uradili.",
-      "That way all citizens would know what they did."
-     ],
-     [
-      "Stanivuković će u nedjelju doći u Modriču i sastati se s Radulovićem.",
-      "Stanivuković will come to Modriča on Sunday and meet Radulović."
-     ],
-     [
-      "Tamo želi okupiti opoziciju protiv inicijative za opoziv.",
-      "There he wants to bring the opposition together against the recall initiative."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "odbornik",
-     "councillor"
-    ],
-    [
-     "opoziv",
-     "recall (removal from office)"
-    ],
-    [
-     "načelnik",
-     "mayor"
-    ],
-    [
-     "većina",
-     "majority"
-    ],
-    [
-     "isključiti",
-     "to expel"
-    ],
-    [
-     "birač",
-     "voter"
-    ],
-    [
-     "stranka",
-     "political party"
-    ]
-   ]
-  },
-  {
-   "id": "261210238",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/eisenkotu-zadrhtao-glas-dok-je-govorio-o-sinu-koji-je-poginuo-u-gazi-najavio-istragu-o-7-oktobru-i-zaokret-u-politici/261210238",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210238.jpg",
-   "published": "2026-12-10T18:14:00+01:00",
-   "title": [
-    "Eisenkot najavio istragu o napadu 7. oktobra",
-    "Eisenkot announces an inquiry into the 7 October attack"
-   ],
-   "body": [
-    [
-     [
-      "Gadi Eisenkot, kandidat za premijera Izraela, u svom govoru u Knessetu najavio je veliku promjenu.",
-      "Gadi Eisenkot, the candidate for prime minister of Israel, announced a big change in his speech in the Knesset."
-     ],
-     [
-      "Njegova vlada će u prvim sedmicama osnovati nezavisnu komisiju koja će istražiti napad Hamasa 7. oktobra 2023. godine.",
-      "In its first weeks, his government will set up an independent commission that will investigate the Hamas attack of 7 October 2023."
-     ],
-     [
-      "Benjamin Netanyahu bio je protiv takve istrage, što je razočaralo mnoge Izraelce.",
-      "Benjamin Netanyahu was against such an inquiry, which disappointed many Israelis."
-     ]
-    ],
-    [
-     [
-      "Eisenkot se obratio i arapskim građanima, koji čine 21% stanovnika Izraela.",
-      "Eisenkot also addressed Arab citizens, who make up 21% of Israel's population."
-     ],
-     [
-      "Obećao je borbu protiv kriminala i nasilja, koji rastu u arapskim zajednicama.",
-      "He promised a fight against crime and violence, which are growing in Arab communities."
-     ],
-     [
-      "Na izborima 27. oktobra arapske stranke osvojile su rekordnih 19 mjesta u parlamentu.",
-      "In the 27 October election, Arab parties won a record 19 seats in parliament."
-     ],
-     [
-      "Avigdor Lieberman trebao bi biti ministar odbrane, a Yair Lapid ministar vanjskih poslova.",
-      "Avigdor Lieberman is expected to be defence minister, and Yair Lapid foreign minister."
-     ]
-    ],
-    [
-     [
-      "Eisenkotu je zadrhtao glas kada je govorio o sinu Galu, koji je poginuo u ratu u Gazi.",
-      "Eisenkot's voice trembled when he spoke about his son Gal, who was killed in the war in Gaza."
-     ],
-     [
-      "Rekao je da niko ne može promijeniti prošlost niti izbrisati bol rata.",
-      "He said that no one can change the past or erase the pain of war."
-     ],
-     [
-      "Ipak, smatra da zemlja može napisati novo poglavlje i graditi bolju zajedničku budućnost.",
-      "Still, he believes the country can write a new chapter and build a better shared future."
-     ],
-     [
-      "Prijateljima u svijetu poručio je da Izrael sude po njegovim djelima.",
-      "He told friends around the world to judge Israel by its actions."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "istraga",
-     "inquiry, investigation"
-    ],
-    [
-     "nezavisan",
-     "independent"
-    ],
-    [
-     "komisija",
-     "commission"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "nasilje",
-     "violence"
-    ],
-    [
-     "poginuti",
-     "to be killed (in war or an accident)"
-    ],
-    [
-     "budućnost",
-     "future"
-    ]
-   ]
-  },
-  {
-   "id": "261210203",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/mladi-iz-zenice-i-tuzle-na-svjetskoj-robotskoj-olimpijadi-u-portoriku/261210203",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210203.jpg",
-   "published": "2026-12-10T18:08:00+01:00",
-   "title": [
-    "Mladi iz Zenice i Tuzle na svjetskom takmičenju robota",
-    "Young people from Zenica and Tuzla at a world robot competition"
-   ],
-   "body": [
-    [
-     [
-      "Pet timova iz Bosne i Hercegovine učestvuje na finalu Svjetske robotske olimpijade (WRO 2026).",
-      "Five teams from Bosnia and Herzegovina are taking part in the final of the World Robot Olympiad (WRO 2026)."
-     ],
-     [
-      "Takmičenje se održava od 8. do 10. decembra u gradu San Juanu u Portoriku.",
-      "The competition is being held from 8 to 10 December in the city of San Juan in Puerto Rico."
-     ],
-     [
-      "Tri tima dolaze iz Zenice, a dva iz Tuzle, i svi su članovi udruženja za STEAM obrazovanje.",
-      "Three teams come from Zenica and two from Tuzla, and all are members of associations for STEAM education."
-     ]
-    ],
-    [
-     [
-      "Organizatori kažu da na takmičenju učestvuje više od 4.000 djece i mladih iz preko 100 zemalja.",
-      "The organisers say that more than 4,000 children and young people from over 100 countries are taking part in the competition."
-     ],
-     [
-      "Očekuje se i više od 10.000 posjetilaca u 3 dana.",
-      "More than 10,000 visitors are also expected over 3 days."
-     ],
-     [
-      "Tema ovogodišnje olimpijade je „Roboti susreću kulturu“.",
-      "The theme of this year's olympiad is \"Robots Meet Culture\"."
-     ],
-     [
-      "Timovi iz Zenice bili su prvi u kategoriji RoboMission na državnom takmičenju.",
-      "The teams from Zenica were first in the RoboMission category at the national competition."
-     ],
-     [
-      "Timovi iz Tuzle osvojili su drugo mjesto u toj kategoriji i prvo mjesto u kategoriji Future Engineers.",
-      "The teams from Tuzla won second place in that category and first place in the Future Engineers category."
-     ]
-    ],
-    [
-     [
-      "U kategoriji RoboMission drugog dana timovi dobijaju potpuno novi zadatak, koji rješavaju bez pomoći trenera.",
-      "In the RoboMission category, on the second day the teams get a completely new task, which they solve without help from their coaches."
-     ],
-     [
-      "Kenan Varda, državni organizator WRO-a, rekao je da timovi imaju iskustvo i da su dobro pripremljeni.",
-      "Kenan Varda, the national WRO organiser, said that the teams have experience and are well prepared."
-     ],
-     [
-      "Glavni sponzori puta bili su Ministarstvo komunikacija i prometa BiH i BH Telecom.",
-      "The main sponsors of the trip were the Ministry of Communications and Transport of BiH and BH Telecom."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "takmičenje",
-     "competition"
-    ],
-    [
-     "tim",
-     "team"
-    ],
-    [
-     "robot",
-     "robot"
-    ],
-    [
-     "učestvovati",
-     "to take part"
-    ],
-    [
-     "zadatak",
-     "task"
-    ],
-    [
-     "posjetilac",
-     "visitor"
-    ],
-    [
-     "obrazovanje",
-     "education"
-    ],
-    [
-     "iskustvo",
-     "experience"
-    ]
-   ]
-  },
-  {
-   "id": "261210245",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/reprezentativac-italije-cuva-dres-iz-zenice-i-sjeca-se-poraza-od-bih-osjecam-se-odgovornim/261210245",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210245.jpg",
-   "published": "2026-12-10T18:00:00+01:00",
-   "title": [
-    "Italijanski reprezentativac čuva dres s utakmice u Zenici",
-    "Italian international keeps his shirt from the match in Zenica"
-   ],
-   "body": [
-    [
-     [
-      "Niccolò Pisilli, vezni igrač Rome i reprezentativac Italije, još čuva dres s utakmice protiv BiH u Zenici.",
-      "Niccolò Pisilli, a Roma midfielder and Italy international, still keeps his shirt from the match against BiH in Zenica."
-     ],
-     [
-      "Italija je u martu izgubila od BiH nakon penala i nije se plasirala na Svjetsko prvenstvo.",
-      "In March Italy lost to BiH after penalties and did not qualify for the World Cup."
-     ],
-     [
-      "Bio je to treći put zaredom da Italija ne igra na Svjetskom prvenstvu.",
-      "It was the third time in a row that Italy does not play at the World Cup."
-     ]
-    ],
-    [
-     [
-      "Pisilli je razgovarao s DAZN-om pred rimski derbi, u kojem Roma u nedjelju igra protiv Lazija.",
-      "Pisilli spoke to DAZN ahead of the Rome derby, in which Roma play Lazio on Sunday."
-     ],
-     [
-      "Kada su mu pokazali dres, rekao je da je to ipak uspomena.",
-      "When they showed him the shirt, he said that it is still a keepsake."
-     ],
-     [
-      "Dodao je da i loše trenutke treba pamtiti, jer kasnije pomažu.",
-      "He added that bad moments should also be remembered, because they help later."
-     ],
-     [
-      "Kada misli na tu večer, prvo osjeti ogromno razočarenje.",
-      "When he thinks of that evening, he first feels huge disappointment."
-     ]
-    ],
-    [
-     [
-      "Pisilli kaže da se osjeća odgovornim, jer je ispadanje neuspjeh za cijeli italijanski nogomet.",
-      "Pisilli says he feels responsible, because the elimination is a failure for all of Italian football."
-     ],
-     [
-      "Ipak, ne misli da je za poraz kriv tadašnji selektor Gennaro Gattuso.",
-      "However, he does not think the then national coach Gennaro Gattuso is to blame for the defeat."
-     ],
-     [
-      "Gattuso je nakon poraza napustio reprezentaciju, a sada je trener Lazija.",
-      "Gattuso left the national team after the defeat, and he is now Lazio's coach."
-     ],
-     [
-      "BiH i Italija ponovo će igrati u martu, u prvom kolu kvalifikacija za Evropsko prvenstvo.",
-      "BiH and Italy will play again in March, in the first round of qualifying for the European Championship."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "dres",
-     "football shirt"
-    ],
-    [
-     "reprezentativac",
-     "national team player"
-    ],
-    [
-     "uspomena",
-     "keepsake, memory"
-    ],
-    [
-     "razočarenje",
-     "disappointment"
-    ],
-    [
-     "odgovoran",
-     "responsible"
-    ],
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "selektor",
-     "national team coach"
-    ]
-   ]
-  },
-  {
-   "id": "261210244",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/od-sokoca-do-balija-istraga-o-novcu-koji-je-republika-srpska-dala-konzulatu-bjelorusije-u-bosni-i-hercegovini/261210244",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210244.jpg",
-   "published": "2026-12-10T17:59:00+01:00",
-   "title": [
-    "Istraga o 3,9 miliona KM za konzulat Bjelorusije",
-    "Investigation into 3.9 million KM for the Belarus consulate"
-   ],
-   "body": [
-    [
-     [
-      "Vlada Republike Srpske dala je 2024. godine 3,9 miliona KM počasnom konzulatu Bjelorusije u BiH.",
-      "In 2024 the Government of Republika Srpska gave 3.9 million KM to the honorary consulate of Belarus in BiH."
-     ],
-     [
-      "Radio Slobodna Evropa piše da se dio tog novca može pratiti od Sokoca do ostrva Bali u Indoneziji.",
-      "Radio Free Europe writes that part of that money can be traced from Sokolac to the island of Bali in Indonesia."
-     ],
-     [
-      "Tužilaštvo BiH potvrdilo je da radi na ovom slučaju, ali nije dalo detalje.",
-      "The Prosecutor's Office of BiH confirmed that it is working on this case, but gave no details."
-     ]
-    ],
-    [
-     [
-      "Firma Lola-Komerc iz Sokoca, koja je registrovana za preradu drveta, dobila je 1,5 miliona KM.",
-      "The company Lola-Komerc from Sokolac, which is registered for wood processing, received 1.5 million KM."
-     ],
-     [
-      "Ta firma je zatim poslala oko 561.000 eura slovačkoj firmi Allison.",
-      "That company then sent about 561,000 euros to the Slovak company Allison."
-     ],
-     [
-      "Oko 314.000 eura otišlo je firmi na Baliju, čija je adresa zapravo jedna praonica veša.",
-      "About 314,000 euros went to a company on Bali whose address is actually a laundromat."
-     ],
-     [
-      "Računi firme iz Sokoca sada su blokirani.",
-      "The accounts of the company from Sokolac are now blocked."
-     ]
-    ],
-    [
-     [
-      "Počasni konzul Nedeljko Elek ranije je rekao da je novac plaćao put pacijenata na transplantaciju u Bjelorusiju.",
-      "Honorary consul Nedeljko Elek said earlier that the money paid for patients' travel to transplants in Belarus."
-     ],
-     [
-      "Prema njegovim riječima, sve je bilo čisto i prošlo je sve kontrole.",
-      "According to him, everything was clean and passed all checks."
-     ],
-     [
-      "Ipak, udruženje bubrežnih pacijenata kaže da pacijenti sami plaćaju put u Bjelorusiju.",
-      "However, the association of kidney patients says that patients pay for the trip to Belarus themselves."
-     ],
-     [
-      "Transparency International kaže da ovaj slučaj pokazuje kako se javni novac troši bez jasnih informacija.",
-      "Transparency International says that this case shows how public money is spent without clear information."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "počasni konzul",
-     "honorary consul"
-    ],
-    [
-     "firma",
-     "company"
-    ],
-    [
-     "račun",
-     "bank account"
-    ],
-    [
-     "blokiran",
-     "blocked"
-    ],
-    [
-     "pacijent",
-     "patient"
-    ],
-    [
-     "javni novac",
-     "public money"
-    ]
-   ]
-  },
-  {
-   "id": "261210237",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/fetahovic-uhapsen-zbog-213-kg-kokaina-tvrdi-da-je-loseg-imovinskog-stanja-odbrana-kaze-da-se-bavi-slikarstvom/261210237",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261210237.jpg",
-   "published": "2026-12-10T17:39:00+01:00",
-   "title": [
-    "Osumnjičeni za 213 kilograma kokaina kaže da se bavi slikarstvom",
-    "Man suspected over 213 kilograms of cocaine says he is a painter"
-   ],
-   "body": [
-    [
-     [
-      "Rifat Fetahović, koji je osumnjičen za šverc 213 kilograma kokaina, u četvrtak se pojavio pred Sudom BiH.",
-      "Rifat Fetahović, who is suspected of smuggling 213 kilograms of cocaine, appeared before the Court of BiH on Thursday."
-     ],
-     [
-      "Sud treba odlučiti da li će on ostati u pritvoru.",
-      "The court has to decide whether he will stay in custody."
-     ],
-     [
-      "Carina je drogu pronašla u pošiljci kafe za njegovu firmu RIFEN na sarajevskom aerodromu.",
-      "Customs found the drugs in a coffee shipment for his company RIFEN at Sarajevo airport."
-     ]
-    ],
-    [
-     [
-      "Fetahović je rekao da je rođen 1982. godine u Sarajevu i da je lošeg imovinskog stanja.",
-      "Fetahović said that he was born in 1982 in Sarajevo and that he is in a poor financial situation."
-     ],
-     [
-      "Ranije je dobio kaznu od 3 godine u Hrvatskoj i 18 godina u Turskoj, oba puta zbog droge.",
-      "He was earlier sentenced to 3 years in Croatia and 18 years in Turkey, both times for drugs."
-     ],
-     [
-      "Tužilac Ćazim Hasanspahić kaže da je on organizovao grupu za međunarodni šverc droge.",
-      "Prosecutor Ćazim Hasanspahić says that he organised a group for international drug smuggling."
-     ],
-     [
-      "Prema tužilaštvu, firma u posljednje 2 godine nije imala posla ni radnika osim samog vlasnika.",
-      "According to the prosecution, in the last 2 years the company had no business and no workers apart from the owner himself."
-     ]
-    ],
-    [
-     [
-      "Advokat Mirsad Crnovršanin rekao je da se Fetahović već godinama bavi slikarstvom i prodaje slike.",
-      "Lawyer Mirsad Crnovršanin said that Fetahović has been painting and selling paintings for years."
-     ],
-     [
-      "On tvrdi da je Fetahović naručio tonu kafe iz Kolumbije i da je htio vratiti pošiljku kada je čuo za drogu.",
-      "He claims that Fetahović ordered a tonne of coffee from Colombia and wanted to send the shipment back when he heard about the drugs."
-     ],
-     [
-      "Odbrana kaže da bi bilo naivno da neko naruči drogu na svoje ime.",
-      "The defence says it would be naive for someone to order drugs in their own name."
-     ],
-     [
-      "Tužilaštvo očekuje detaljan nalaz o drogi iz Frankfurta za 2 sedmice.",
-      "The prosecution expects a detailed report on the drugs from Frankfurt in 2 weeks."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "osumnjičen",
-     "suspected"
-    ],
-    [
-     "kokain",
-     "cocaine"
-    ],
-    [
-     "pritvor",
-     "custody"
-    ],
-    [
-     "carina",
-     "customs"
-    ],
-    [
-     "pošiljka",
-     "shipment"
-    ],
-    [
-     "tužilac",
-     "prosecutor"
-    ],
-    [
-     "odbrana",
-     "defence"
-    ],
-    [
-     "slikarstvo",
-     "painting (art)"
     ]
    ]
   }
