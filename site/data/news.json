@@ -1,18 +1,852 @@
 {
- "updated": "2026-12-14T13:45:00+01:00",
+ "updated": "2026-12-14T18:45:00+01:00",
  "front": [
-  "261214132",
-  "261214130",
-  "261214157",
-  "261214142",
-  "261214156",
-  "261214153",
+  "261214161",
+  "261214268",
+  "261214281",
+  "261214143",
+  "261214257",
+  "261214244",
   "261214020",
-  "261214148",
-  "261214047",
-  "261214049"
+  "261214260",
+  "261214227",
+  "261214215"
  ],
  "articles": [
+  {
+   "id": "261214281",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/senzacionalna-vijest-iz-engleske-manchester-united-prati-amara-memica/261214281",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214281.jpg",
+   "published": "2026-12-14T18:28:00+01:00",
+   "title": [
+    "Manchester United prati bh. reprezentativca Amara Memića",
+    "Manchester United is watching Bosnian international Amar Memić"
+   ],
+   "body": [
+    [
+     [
+      "Engleski mediji pišu da Manchester United prati reprezentativca BiH Amara Memića.",
+      "English media write that Manchester United is watching Bosnia and Herzegovina international Amar Memić."
+     ],
+     [
+      "Memić igra kao desni bek za češki klub Viktoria Plzeň.",
+      "Memić plays as a right-back for the Czech club Viktoria Plzeň."
+     ],
+     [
+      "Prema listu Mirror, skauti Uniteda gledali su ga uživo u Evropskoj ligi.",
+      "According to the paper Mirror, United's scouts watched him live in the Europa League."
+     ]
+    ],
+    [
+     [
+      "Plzeň je u toj utakmici pobijedio Bournemouth rezultatom 3:2.",
+      "Plzeň beat Bournemouth 3–2 in that match."
+     ],
+     [
+      "Memić je igrao do 82. minute.",
+      "Memić played until the 82nd minute."
+     ],
+     [
+      "Mirror piše da bi klub mogao pustiti igrača od 25 godina u januaru za oko 10 miliona funti.",
+      "The Mirror writes that the club could let the 25-year-old player go in January for about 10 million pounds."
+     ],
+     [
+      "Za desnog beka zanima se i Everton.",
+      "Everton is also interested in a right-back."
+     ]
+    ],
+    [
+     [
+      "Memić je u Plzeň došao iz kluba Karvina u januaru 2025. godine.",
+      "Memić came to Plzeň from the club Karvina in January 2025."
+     ],
+     [
+      "Stranica Transfermarkt nedavno je podigla njegovu vrijednost sa 6 na 7 miliona eura.",
+      "The website Transfermarkt recently raised his value from 6 to 7 million euros."
+     ],
+     [
+      "Klubovi zasad nisu potvrdili nikakvu ponudu.",
+      "The clubs have not confirmed any offer so far."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pratiti",
+     "to follow, watch"
+    ],
+    [
+     "reprezentativac",
+     "national team player"
+    ],
+    [
+     "bek",
+     "full-back"
+    ],
+    [
+     "skaut",
+     "scout"
+    ],
+    [
+     "vrijednost",
+     "value"
+    ],
+    [
+     "ponuda",
+     "offer"
+    ],
+    [
+     "funta",
+     "pound (money)"
+    ]
+   ]
+  },
+  {
+   "id": "261214268",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/finansije/objavljeni-detalji-testamenta-warrena-buffetta-supruzi-ostavio-100-miliona-dolara-novac-dobija-i-svaki-uposlenik/261214268",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214268.jpg",
+   "published": "2026-12-14T17:43:00+01:00",
+   "title": [
+    "Buffett supruzi ostavio 100 miliona dolara, novac i uposlenicima",
+    "Buffett left his wife 100 million dollars, money also for employees"
+   ],
+   "body": [
+    [
+     [
+      "Objavljeni su detalji testamenta poznatog američkog investitora Warrena Buffetta.",
+      "Details of the will of the famous American investor Warren Buffett have been published."
+     ],
+     [
+      "Buffett je umro 1. decembra u 96. godini i sahranjen je u malom porodičnom krugu.",
+      "Buffett died on 1 December at the age of 96 and was buried in a small family circle."
+     ],
+     [
+      "Testament je javan i može se pogledati na sudu u gradu Omaha.",
+      "The will is public and can be viewed at the court in the city of Omaha."
+     ]
+    ],
+    [
+     [
+      "Njegova supruga Astrid Menks Buffett dobija 100 miliona dolara i kuću u kojoj je on živio od 1958. godine.",
+      "His wife Astrid Menks Buffett receives 100 million dollars and the house he had lived in since 1958."
+     ],
+     [
+      "Svako od njegovo troje djece dobija po 20 miliona dolara.",
+      "Each of his three children receives 20 million dollars."
+     ],
+     [
+      "Novac dobijaju i uposlenici u sjedištu njegove kompanije Berkshire Hathaway.",
+      "The employees at the headquarters of his company Berkshire Hathaway also receive money."
+     ],
+     [
+      "Njegova asistentica dobija 3 miliona dolara, a svaki od oko 20 uposlenika najmanje 100.000 dolara.",
+      "His assistant receives 3 million dollars, and each of the roughly 20 employees at least 100,000 dollars."
+     ]
+    ],
+    [
+     [
+      "Buffett je ostavio i 20 miliona dolara za fond koji će pomoći 28 ljudi kod troškova liječenja.",
+      "Buffett also left 20 million dollars for a fund that will help 28 people with medical costs."
+     ],
+     [
+      "Većina njih su članovi porodice, ali tu su i neki novinari i prijatelji.",
+      "Most of them are family members, but some journalists and friends are also included."
+     ],
+     [
+      "Testament ne mijenja stari plan da djeca daju dionice kompanije vrijedne skoro 160 milijardi dolara.",
+      "The will does not change the old plan for the children to give away company shares worth nearly 160 billion dollars."
+     ],
+     [
+      "Te dionice trebaju biti poklonjene u narednih 8 godina.",
+      "Those shares are to be donated over the next 8 years."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "testament",
+     "will (legal document)"
+    ],
+    [
+     "supruga",
+     "wife"
+    ],
+    [
+     "uposlenik",
+     "employee"
+    ],
+    [
+     "sjedište",
+     "headquarters"
+    ],
+    [
+     "dionica",
+     "share (stock)"
+    ],
+    [
+     "investitor",
+     "investor"
+    ],
+    [
+     "liječenje",
+     "medical treatment"
+    ]
+   ]
+  },
+  {
+   "id": "261214161",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/sedam-godina-bez-vozova-u-tuzli-zeljeznica-koja-je-prezivjela-agresiju-nije-izdrzala-odluke-nadleznih/261214161",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214161.jpg",
+   "published": "2026-12-14T17:27:00+01:00",
+   "title": [
+    "Tuzla već sedam godina nema putničkih vozova",
+    "Tuzla has had no passenger trains for seven years"
+   ],
+   "body": [
+    [
+     [
+      "Posljednji putnički voz između Tuzle i Doboja vozio je 14. decembra 2019. godine.",
+      "The last passenger train between Tuzla and Doboj ran on 14 December 2019."
+     ],
+     [
+      "Tako je nakon 133 godine prestao putnički saobraćaj željeznicom u ovom gradu.",
+      "This ended passenger rail traffic in the city after 133 years."
+     ],
+     [
+      "Prva pruga do Tuzle otvorena je 1886. godine, a vozovi su išli čak i tokom rata od 1992. do 1995. godine.",
+      "The first railway to Tuzla opened in 1886, and trains ran even during the war from 1992 to 1995."
+     ]
+    ],
+    [
+     [
+      "Željeznice FBiH su liniju Tuzla–Brčko ukinule 2012. godine, jer je imala malo putnika.",
+      "Željeznice FBiH cancelled the Tuzla–Brčko line in 2012 because it had few passengers."
+     ],
+     [
+      "Vozovi su tada bili popunjeni do 6 posto, a održavanje je bilo skupo.",
+      "The trains were then at most 6 percent full, and maintenance was expensive."
+     ],
+     [
+      "Na liniji prema Doboju vozovi su u prosjeku imali samo 12 putnika.",
+      "On the line to Doboj, the trains had on average only 12 passengers."
+     ],
+     [
+      "Ministarstvo saobraćaja Tuzlanskog kantona ove godine je ponudilo da plati dio troškova za nove linije.",
+      "This year the transport ministry of Tuzla Canton offered to pay part of the costs for new lines."
+     ],
+     [
+      "Ipak, do danas nije dogovorena nijedna konkretna linija.",
+      "However, to this day no concrete line has been agreed."
+     ]
+    ],
+    [
+     [
+      "Historičar Semir Hadžimusić rekao je da su problem bili loši termini polazaka, stari vozovi i malo ulaganja.",
+      "Historian Semir Hadžimusić said that the problem was bad departure times, old trains and little investment."
+     ],
+     [
+      "On je dodao da teretni vozovi i dalje voze, a putnici nemaju voz.",
+      "He added that freight trains still run, while passengers have no train."
+     ],
+     [
+      "Novi red vožnje Željeznica FBiH počeo je važiti 13. decembra, ali Tuzla u njemu ponovo nije.",
+      "The new Željeznice FBiH timetable took effect on 13 December, but Tuzla is again not in it."
+     ],
+     [
+      "Zato još niko ne zna kada bi se vozovi mogli vratiti u grad.",
+      "So nobody knows yet when trains could return to the city."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "voz",
+     "train"
+    ],
+    [
+     "pruga",
+     "railway line"
+    ],
+    [
+     "putnik",
+     "passenger"
+    ],
+    [
+     "red vožnje",
+     "timetable"
+    ],
+    [
+     "linija",
+     "line, route"
+    ],
+    [
+     "ukinuti",
+     "to cancel, abolish"
+    ],
+    [
+     "održavanje",
+     "maintenance"
+    ],
+    [
+     "teretni",
+     "freight (adj.)"
+    ]
+   ]
+  },
+  {
+   "id": "261214257",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/firme-u-fbih-suocene-s-nedostatkom-radne-snage-a-na-birou-je-gotovo-250000-ljudi/261214257",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214257.jpg",
+   "published": "2026-12-14T17:25:00+01:00",
+   "title": [
+    "Firmama u FBiH fale radnici, a 250.000 ljudi nema posao",
+    "Companies in FBiH lack workers, while 250,000 people have no job"
+   ],
+   "body": [
+    [
+     [
+      "Firme u Federaciji BiH teško nalaze radnike, iako je na birou gotovo 250.000 ljudi.",
+      "Companies in the Federation of BiH struggle to find workers, although almost 250,000 people are registered as unemployed."
+     ],
+     [
+      "To je rekao Nihad Imširović, predsjednik Udruženja poslodavaca FBiH, na konferenciji o tržištu rada.",
+      "Nihad Imširović, president of the FBiH Employers' Association, said this at a conference on the labour market."
+     ],
+     [
+      "Na konferenciji su bili predstavnici vlade, poslodavaca, sindikata i Međunarodne organizacije rada.",
+      "Representatives of the government, employers, unions and the International Labour Organization were at the conference."
+     ]
+    ],
+    [
+     [
+      "Imširović je rekao da mnogi radnici odlaze u susjedne zemlje zbog boljih plata.",
+      "Imširović said that many workers leave for neighbouring countries because of better wages."
+     ],
+     [
+      "Firme muče i veće cijene goriva i plina, a struja za firme trebala bi poskupiti 30 posto.",
+      "Companies are also troubled by higher fuel and gas prices, and electricity for companies is expected to go up by 30 percent."
+     ],
+     [
+      "Sindikat kaže da je prosječna plata u oktobru pokrivala samo 48,4 posto potrošačke korpe.",
+      "The union says that the average wage in October covered only 48.4 percent of the consumer basket."
+     ],
+     [
+      "Minimalna plata pokrivala je samo 28,6 posto korpe za porodicu od četiri člana.",
+      "The minimum wage covered only 28.6 percent of the basket for a family of four."
+     ]
+    ],
+    [
+     [
+      "Predsjednik sindikata Samir Kurtović rekao je da cilj nije najjeftiniji rad, nego pravedna plata.",
+      "Union president Samir Kurtović said that the goal is not the cheapest labour, but a fair wage."
+     ],
+     [
+      "Premijer FBiH Nermin Nikšić rekao je da vlada razgovara o minimalnoj plati i cijeni struje za firme.",
+      "FBiH Prime Minister Nermin Nikšić said that the government is discussing the minimum wage and the price of electricity for companies."
+     ],
+     [
+      "Poslodavci traže brze reforme početkom 2027. godine.",
+      "Employers are asking for quick reforms at the start of 2027."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "radnik",
+     "worker"
+    ],
+    [
+     "poslodavac",
+     "employer"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "biro",
+     "employment office"
+    ],
+    [
+     "plata",
+     "wage, salary"
+    ],
+    [
+     "potrošačka korpa",
+     "consumer basket"
+    ],
+    [
+     "tržište rada",
+     "labour market"
+    ]
+   ]
+  },
+  {
+   "id": "261214260",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/akademski-kulturni-centar-seljo-obiljezio-77-godina-rada-koncertom-u-nps-vecer-tradicije-emocija-i-humanosti/261214260",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214260.jpg",
+   "published": "2026-12-14T17:23:00+01:00",
+   "title": [
+    "Kulturni centar Seljo proslavio 77 godina koncertom u Sarajevu",
+    "Seljo cultural centre celebrated 77 years with a concert in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Akademski kulturni centar Seljo obilježio je 77 godina rada velikim koncertom.",
+      "The Seljo academic cultural centre marked 77 years of work with a big concert."
+     ],
+     [
+      "Koncert pod nazivom Seljo – čuvar tradicije održan je u Narodnom pozorištu Sarajevo.",
+      "The concert called Seljo – guardian of tradition was held at the National Theatre Sarajevo."
+     ],
+     [
+      "Zanimanje je bilo veće nego što pozorište ima mjesta, pa je sala bila puna.",
+      "Interest was greater than the theatre's capacity, so the hall was full."
+     ]
+    ],
+    [
+     [
+      "Na sceni su nastupili narodni orkestar, folklorne grupe, horovi i orkestar harmonika.",
+      "A folk orchestra, folklore groups, choirs and an accordion orchestra performed on stage."
+     ],
+     [
+      "Svirao je i tamburaški orkestar.",
+      "A tamburica orchestra also played."
+     ],
+     [
+      "Nastupili su i najmlađi članovi i oni koji su u centru već mnogo godina.",
+      "Both the youngest members and those who have been in the centre for many years performed."
+     ],
+     [
+      "U holu pozorišta bila je izložba slika iz likovnog ateljea Selja.",
+      "In the theatre foyer there was an exhibition of paintings from Seljo's art studio."
+     ]
+    ],
+    [
+     [
+      "Koncert je bio posvećen udruženju Obrazovanje gradi BiH, koje pomaže djeci i mladima u školovanju.",
+      "The concert was dedicated to the association Education Builds BiH, which helps children and young people with their education."
+     ],
+     [
+      "Novac od prodaje slika također je otišao tom udruženju.",
+      "The money from selling the paintings also went to that association."
+     ],
+     [
+      "Seljo kaže da želi nastaviti misiju koju je pokrenuo general Jovan Divjak.",
+      "Seljo says it wants to continue the mission that General Jovan Divjak started."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "obilježiti",
+     "to mark (an anniversary)"
+    ],
+    [
+     "pozorište",
+     "theatre"
+    ],
+    [
+     "tradicija",
+     "tradition"
+    ],
+    [
+     "orkestar",
+     "orchestra"
+    ],
+    [
+     "hor",
+     "choir"
+    ],
+    [
+     "izložba",
+     "exhibition"
+    ],
+    [
+     "udruženje",
+     "association"
+    ],
+    [
+     "nastupiti",
+     "to perform"
+    ]
+   ]
+  },
+  {
+   "id": "261214215",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/arheolozi-muzeja-u-visokom-obisli-gradine-iz-metalnog-doba-zatekli-ratne-rovove-i-tragove-ilegalnog-kopanja/261214215",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214215.jpg",
+   "published": "2026-12-14T17:12:00+01:00",
+   "title": [
+    "Arheolozi kod Visokog našli oštećene drevne gradine",
+    "Archaeologists near Visoko found damaged ancient hillforts"
+   ],
+   "body": [
+    [
+     [
+      "Arheolozi Zavičajnog muzeja Visoko obišli su stare gradine u okolini grada.",
+      "Archaeologists from the Visoko Local History Museum visited old hillforts around the town."
+     ],
+     [
+      "Gradine su utvrđena naselja na visokim brdima iz metalnog doba, dakle iz daleke prošlosti.",
+      "Hillforts are fortified settlements on high hills from the Metal Age, that is, from the distant past."
+     ],
+     [
+      "Teren su od juna do septembra istraživali Tarik Silajdžić i Nejla Burko.",
+      "Tarik Silajdžić and Nejla Burko surveyed the area from June to September."
+     ]
+    ],
+    [
+     [
+      "Posljednja velika istraživanja tih lokaliteta bila su krajem 1990-ih godina.",
+      "The last major research of these sites was in the late 1990s."
+     ],
+     [
+      "Arheolozi su pronašli ostatke starih zidina i drugih odbrambenih sistema.",
+      "The archaeologists found remains of old walls and other defence systems."
+     ],
+     [
+      "Ali našli su i rovove iz posljednjeg rata i rupe koje su ljudi kopali s detektorima metala.",
+      "But they also found trenches from the last war and holes that people dug with metal detectors."
+     ],
+     [
+      "Komadi keramike na površini pokazuju da je to oštetilo stare slojeve zemlje.",
+      "Pieces of pottery on the surface show that this damaged the old layers of soil."
+     ]
+    ],
+    [
+     [
+      "Muzej kaže da te lokalitete treba bolje zaštititi i dokumentovati.",
+      "The museum says these sites need to be better protected and documented."
+     ],
+     [
+      "Prikupljeni podaci bit će osnova za nova istraživanja u Visokom.",
+      "The collected data will be the basis for new research in Visoko."
+     ],
+     [
+      "Muzej se nada da će ta istraživanja pomoći da se bolje razumije prahistorija centralne Bosne.",
+      "The museum hopes this research will help to better understand the prehistory of central Bosnia."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "arheolog",
+     "archaeologist"
+    ],
+    [
+     "gradina",
+     "hillfort"
+    ],
+    [
+     "naselje",
+     "settlement"
+    ],
+    [
+     "rov",
+     "trench"
+    ],
+    [
+     "kopati",
+     "to dig"
+    ],
+    [
+     "lokalitet",
+     "(archaeological) site"
+    ],
+    [
+     "zaštititi",
+     "to protect"
+    ],
+    [
+     "prahistorija",
+     "prehistory"
+    ]
+   ]
+  },
+  {
+   "id": "261214244",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/ko-je-zarucnica-nikole-katica-klara-rozic-i-on-dosad-su-cuvali-vezu-dalje-od-ociju-javnosti/261214244",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214244.jpg",
+   "published": "2026-12-14T16:58:00+01:00",
+   "title": [
+    "Nogometaš Nikola Katić se zaručio s Klarom Rozić",
+    "Footballer Nikola Katić got engaged to Klara Rozić"
+   ],
+   "body": [
+    [
+     [
+      "Reprezentativac BiH Nikola Katić objavio je da se zaručio.",
+      "Bosnia and Herzegovina international Nikola Katić announced that he got engaged."
+     ],
+     [
+      "Njegova zaručnica je Klara Rozić, čije ime javnost dosad nije znala.",
+      "His fiancée is Klara Rozić, whose name the public did not know until now."
+     ],
+     [
+      "Par je svoju vezu dugo čuvao dalje od očiju javnosti.",
+      "The couple kept their relationship away from the public eye for a long time."
+     ]
+    ],
+    [
+     [
+      "Katić je fotografije sa zaruka objavio na Instagramu, ali nije označio djevojku.",
+      "Katić posted photos of the engagement on Instagram, but did not tag his girlfriend."
+     ],
+     [
+      "Zato su se mnogi pratioci pitali ko je ona.",
+      "So many followers wondered who she was."
+     ],
+     [
+      "Klara je u komentaru napisala da je pronašla osobu za cijeli život.",
+      "Klara wrote in a comment that she had found the person for her whole life."
+     ]
+    ],
+    [
+     [
+      "Pratioci su paru poslali mnogo čestitki.",
+      "Followers sent the couple many congratulations."
+     ],
+     [
+      "Čestitali su im i poznati sportisti, među njima Haris Tabaković, Tarik Muharemović i Ermedin Demirović.",
+      "Well-known athletes also congratulated them, among them Haris Tabaković, Tarik Muharemović and Ermedin Demirović."
+     ],
+     [
+      "Čestitku je poslala i Amra Džeko.",
+      "Amra Džeko also sent congratulations."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zaručiti se",
+     "to get engaged"
+    ],
+    [
+     "zaručnica",
+     "fiancée"
+    ],
+    [
+     "veza",
+     "relationship"
+    ],
+    [
+     "javnost",
+     "the public"
+    ],
+    [
+     "čestitka",
+     "congratulation"
+    ],
+    [
+     "pratilac",
+     "follower"
+    ]
+   ]
+  },
+  {
+   "id": "261214143",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/nekretnine/hrvatska-prodaje-20-drzavnih-nekretnina-stan-se-moze-kupiti-vec-za-21100-km-najskuplji-kvadrat-u-splitu/261214143",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214143.jpg",
+   "published": "2026-12-14T16:51:00+01:00",
+   "title": [
+    "Hrvatska prodaje 20 državnih stanova i poslovnih prostora",
+    "Croatia is selling 20 state-owned flats and commercial spaces"
+   ],
+   "body": [
+    [
+     [
+      "Hrvatska državna firma Državne nekretnine prodaje 20 nekretnina u 8 gradova.",
+      "The Croatian state company Državne nekretnine is selling 20 properties in 8 cities."
+     ],
+     [
+      "Većina je u lošem stanju, pa se prodaju onakve kakve jesu.",
+      "Most are in poor condition, so they are sold as they are."
+     ],
+     [
+      "Firma kaže da nisu pogodne za izdavanje ni za programe pristupačnog stanovanja.",
+      "The company says they are not suitable for renting out or for affordable housing programmes."
+     ]
+    ],
+    [
+     [
+      "Najjeftiniji je mali stan od 14,7 kvadrata u Dugoj Resi, za 10.800 eura ili oko 21.100 KM.",
+      "The cheapest is a small flat of 14.7 square metres in Duga Resa, for 10,800 euros or about 21,100 KM."
+     ],
+     [
+      "Najskuplji kvadrat je u Splitu, gdje stan od 11,8 kvadrata košta 51.900 eura.",
+      "The most expensive square metre is in Split, where a flat of 11.8 square metres costs 51,900 euros."
+     ],
+     [
+      "To je oko 4.400 eura po kvadratu, skoro šest puta više nego u Dugoj Resi.",
+      "That is about 4,400 euros per square metre, almost six times more than in Duga Resa."
+     ],
+     [
+      "U Zagrebu se prodaje i poslovni prostor u Ilici za 243.000 eura.",
+      "In Zagreb a commercial space in Ilica is also on sale for 243,000 euros."
+     ]
+    ],
+    [
+     [
+      "Ponude mogu dati i građani Evropske unije i nekih drugih zemalja, ako nemaju poreski dug u Hrvatskoj.",
+      "Offers can also be made by citizens of the European Union and some other countries, if they have no tax debt in Croatia."
+     ],
+     [
+      "Kupci moraju uplatiti 10 posto početne cijene kao garanciju.",
+      "Buyers must pay 10 percent of the starting price as a guarantee."
+     ],
+     [
+      "Nekretnine se mogu pogledati od 28. do 30. decembra, a ponude se šalju do 15. januara 2027. godine.",
+      "The properties can be viewed from 28 to 30 December, and offers are sent by 15 January 2027."
+     ],
+     [
+      "Pobijedit će najveća ponuda.",
+      "The highest offer will win."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "nekretnina",
+     "property, real estate"
+    ],
+    [
+     "stan",
+     "flat, apartment"
+    ],
+    [
+     "kvadrat",
+     "square metre"
+    ],
+    [
+     "poslovni prostor",
+     "commercial space"
+    ],
+    [
+     "kupac",
+     "buyer"
+    ],
+    [
+     "porez",
+     "tax"
+    ],
+    [
+     "izdavanje",
+     "renting out"
+    ]
+   ]
+  },
+  {
+   "id": "261214227",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/dodavanje-vise-zacina-u-obroke-moze-imati-koristi-za-srce-istrazivanje-ih-povezalo-s-nizim-krvnim-pritiskom/261214227",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214227.jpg",
+   "published": "2026-12-14T16:01:00+01:00",
+   "title": [
+    "Više začina u hrani moglo bi pomoći krvnom pritisku",
+    "More spices in food could help blood pressure"
+   ],
+   "body": [
+    [
+     [
+      "Jedno istraživanje pokazalo je da više začina u hrani može biti dobro za srce.",
+      "One study showed that more spices in food can be good for the heart."
+     ],
+     [
+      "Istraživanje je 2021. godine objavljeno u američkom naučnom časopisu o ishrani.",
+      "The study was published in 2021 in an American scientific journal on nutrition."
+     ],
+     [
+      "U njemu je učestvovala 71 odrasla osoba od 30 do 75 godina, s većim rizikom od bolesti srca.",
+      "71 adults aged 30 to 75 with a higher risk of heart disease took part in it."
+     ]
+    ],
+    [
+     [
+      "Učesnici su jeli po tri različite vrste hrane, svaku po četiri sedmice.",
+      "The participants ate three different diets, each for four weeks."
+     ],
+     [
+      "Hrana je imala 0,5, 3,3 ili 6,6 grama začina i bilja dnevno.",
+      "The food had 0.5, 3.3 or 6.6 grams of spices and herbs per day."
+     ],
+     [
+      "Kada su jeli najviše začina, imali su malo niži krvni pritisak tokom 24 sata.",
+      "When they ate the most spices, they had slightly lower blood pressure over 24 hours."
+     ],
+     [
+      "Razlika je bila oko 1,9 milimetara gornjeg pritiska.",
+      "The difference was about 1.9 millimetres in the upper pressure."
+     ]
+    ],
+    [
+     [
+      "Začini mogu dati ukus hrani, pa ljudi mogu koristiti manje soli.",
+      "Spices can give food flavour, so people can use less salt."
+     ],
+     [
+      "Previše soli je povezano s visokim krvnim pritiskom.",
+      "Too much salt is linked to high blood pressure."
+     ],
+     [
+      "Stručnjaci ipak kažu da začini ne mogu zamijeniti liječenje.",
+      "Experts say, however, that spices cannot replace treatment."
+     ],
+     [
+      "Promjene su bile male, a istraživanje kratko, pa trebaju nova istraživanja.",
+      "The changes were small and the study was short, so new studies are needed."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "začin",
+     "spice"
+    ],
+    [
+     "krvni pritisak",
+     "blood pressure"
+    ],
+    [
+     "istraživanje",
+     "study, research"
+    ],
+    [
+     "učesnik",
+     "participant"
+    ],
+    [
+     "so",
+     "salt"
+    ],
+    [
+     "bilje",
+     "herbs"
+    ],
+    [
+     "liječenje",
+     "treatment"
+    ]
+   ]
+  },
   {
    "id": "261214153",
    "source": "Klix.ba",
@@ -4916,884 +5750,6 @@
     [
      "kolo",
      "round (of matches)"
-    ]
-   ]
-  },
-  {
-   "id": "261212149",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/vjestak-za-eksplozive-objasnio-razlog-velikog-razaranja-eksplozije-kod-obrenovca/261212149",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212149.jpg",
-   "published": "2026-12-12T17:24:00+01:00",
-   "title": [
-    "Stručnjak objasnio zašto je eksplozija napravila toliku štetu",
-    "Expert explains why the explosion caused so much damage"
-   ],
-   "body": [
-    [
-     [
-      "Bivši policajac i sudski vještak Tomislav Matović objasnio je zašto je eksplozija kod Obrenovca bila tako razorna.",
-      "Former police officer and court expert Tomislav Matović explained why the explosion near Obrenovac was so destructive."
-     ],
-     [
-      "On se bavi uklanjanjem eksploziva, a za portal Danas govorio je o fabrici „Prva iskra“ u Bariču.",
-      "He works on removing explosives, and he spoke to the portal Danas about the \"Prva iskra\" factory in Barič."
-     ]
-    ],
-    [
-     [
-      "Prema njegovim riječima, eksplozija je izgledala kao lančana reakcija.",
-      "According to him, the explosion looked like a chain reaction."
-     ],
-     [
-      "Najviše štete nisu napravili geleri, nego udarni talas.",
-      "Most of the damage was not caused by shrapnel, but by the shock wave."
-     ],
-     [
-      "Talas ide prema van, udari u prepreku, vrati se i napravi vakuum, a vakuum ruši još više.",
-      "The wave goes outwards, hits an obstacle, comes back and creates a vacuum, and the vacuum destroys even more."
-     ],
-     [
-      "Fabrika je proizvodila jake eksplozive, kao što su TNT i oktogen.",
-      "The factory produced strong explosives, such as TNT and HMX."
-     ],
-     [
-      "Takvi eksplozivi ne mogu se aktivirati vatrom ili udarcem, nego im treba detonator.",
-      "Such explosives cannot be set off by fire or a blow; they need a detonator."
-     ],
-     [
-      "Ali kada se aktivira jedan, on može pokrenuti druge, kao domine.",
-      "But when one is set off, it can trigger the others, like dominoes."
-     ]
-    ],
-    [
-     [
-      "Matović nije htio reći šta je izazvalo eksploziju, ali nije isključio ljudsku grešku.",
-      "Matović did not want to say what caused the explosion, but he did not rule out human error."
-     ],
-     [
-      "Rekao je da se takve nesreće često dešavaju noću, kada je pažnja slabija.",
-      "He said that such accidents often happen at night, when attention is weaker."
-     ],
-     [
-      "U eksploziji je poginulo 11 ljudi, a više od 1.600 je povrijeđeno.",
-      "Eleven people were killed in the explosion, and more than 1,600 were injured."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vještak",
-     "expert witness"
-    ],
-    [
-     "eksploziv",
-     "explosive"
-    ],
-    [
-     "šteta",
-     "damage"
-    ],
-    [
-     "talas",
-     "wave"
-    ],
-    [
-     "prepreka",
-     "obstacle"
-    ],
-    [
-     "greška",
-     "error, mistake"
-    ],
-    [
-     "pažnja",
-     "attention"
-    ]
-   ]
-  },
-  {
-   "id": "261212151",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/auto/elektricni/zimi-elektricni-automobili-gube-i-pola-dometa-pomaze-predgrijavanje/261212151",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212151.jpg",
-   "published": "2026-12-12T16:59:00+01:00",
-   "title": [
-    "Električni automobili zimi gube i pola dometa",
-    "Electric cars lose up to half their range in winter"
-   ],
-   "body": [
-    [
-     [
-      "Organizacija Green NCAP testirala je 21 popularni električni automobil na hladnoći.",
-      "The organisation Green NCAP tested 21 popular electric cars in the cold."
-     ],
-     [
-      "Testovi su trajali dvije godine i rađeni su u laboratoriji, na 23 i na minus 7 stepeni.",
-      "The tests lasted two years and were done in a laboratory, at 23 and at minus 7 degrees."
-     ],
-     [
-      "Pokazalo se da neki automobili zimi mogu preći samo pola puta koji pređu ljeti.",
-      "It turned out that some cars can travel only half the distance in winter that they travel in summer."
-     ]
-    ],
-    [
-     [
-      "Mercedes EQE 350+ na toplom prelazi 591 kilometar, a nakon hladne noći samo 253 kilometra.",
-      "The Mercedes EQE 350+ travels 591 kilometres in warm weather, but only 253 kilometres after a cold night."
-     ],
-     [
-      "Tesla Model Y pala je sa 481 na 232 kilometra.",
-      "The Tesla Model Y dropped from 481 to 232 kilometres."
-     ],
-     [
-      "Mnogo pomaže predgrijavanje, odnosno grijanje kabine dok je auto još na punjaču.",
-      "Preheating helps a lot, that is, heating the cabin while the car is still on the charger."
-     ],
-     [
-      "Tako je EQE prešao 394 kilometra, a Model Y 333 kilometra.",
-      "That way the EQE travelled 394 kilometres, and the Model Y 333 kilometres."
-     ],
-     [
-      "Najbolji zimski rezultat imao je Mercedes CLA, sa 484 kilometra uz predgrijavanje.",
-      "The best winter result was achieved by the Mercedes CLA, with 484 kilometres with preheating."
-     ]
-    ],
-    [
-     [
-      "Stručnjaci savjetuju da se kabina grije 15 do 20 minuta prije polaska, dok je auto na struji.",
-      "Experts advise heating the cabin 15 to 20 minutes before departure, while the car is plugged in."
-     ],
-     [
-      "Grijanje sjedišta i volana troši manje struje nego grijanje cijele kabine.",
-      "Heating the seats and steering wheel uses less electricity than heating the whole cabin."
-     ],
-     [
-      "Proizvođači trenutno ne moraju navoditi poseban domet za ljeto i zimu, zato su ovakvi testovi važni kupcima.",
-      "Manufacturers currently do not have to state separate ranges for summer and winter, so tests like these are important for buyers."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "domet",
-     "range"
-    ],
-    [
-     "hladnoća",
-     "cold"
-    ],
-    [
-     "predgrijavanje",
-     "preheating"
-    ],
-    [
-     "punjač",
-     "charger"
-    ],
-    [
-     "sjedište",
-     "seat"
-    ],
-    [
-     "volan",
-     "steering wheel"
-    ],
-    [
-     "proizvođač",
-     "manufacturer"
-    ]
-   ]
-  },
-  {
-   "id": "261212138",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/koliko-mandarina-je-preporucljivo-pojesti-dnevno-i-kakve-posljedice-moze-izazvati-njihov-prekomjeran-unos/261212138",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212138.jpg",
-   "published": "2026-12-12T15:16:00+01:00",
-   "title": [
-    "Koliko mandarina dnevno je dobro pojesti",
-    "How many mandarins a day are good to eat"
-   ],
-   "body": [
-    [
-     [
-      "Mandarine su jedna od najpopularnijih vrsta voća zimi.",
-      "Mandarins are one of the most popular kinds of fruit in winter."
-     ],
-     [
-      "Stručnjaci kažu da su 2 do 4 mandarine dnevno sasvim u redu za odrasle.",
-      "Experts say that 2 to 4 mandarins a day are completely fine for adults."
-     ],
-     [
-      "Ali ako ih ljudi jedu previše i dugo, to može imati posljedice.",
-      "But if people eat too many of them for a long time, it can have consequences."
-     ]
-    ],
-    [
-     [
-      "Jedna srednja mandarina ima oko 45 kalorija, 9 grama šećera i 22 do 24 miligrama vitamina C.",
-      "One medium mandarin has about 45 calories, 9 grams of sugar and 22 to 24 milligrams of vitamin C."
-     ],
-     [
-      "Britanska zdravstvena služba preporučuje najmanje 5 porcija voća i povrća dnevno.",
-      "The British health service recommends at least 5 portions of fruit and vegetables a day."
-     ],
-     [
-      "Dvije mandarine čine jednu porciju, a ostale porcije trebaju biti od drugog voća i povrća.",
-      "Two mandarins make one portion, and the other portions should be from other fruit and vegetables."
-     ],
-     [
-      "Previše vitamina C iz mandarina skoro je nemoguće, jer bi trebalo pojesti oko 90 komada.",
-      "Too much vitamin C from mandarins is almost impossible, because you would have to eat about 90 of them."
-     ],
-     [
-      "Veći problem je šećer, jer 10 mandarina ima oko 90 grama šećera i 450 kalorija.",
-      "A bigger problem is sugar, because 10 mandarins have about 90 grams of sugar and 450 calories."
-     ]
-    ],
-    [
-     [
-      "Ako neko dugo jede previše mandarina, dlanovi i tabani mogu postati žuto-narandžasti.",
-      "If someone eats too many mandarins for a long time, the palms and soles can turn yellow-orange."
-     ],
-     [
-      "To nije opasno i prolazi za nekoliko sedmica kada se jede manje.",
-      "This is not dangerous and goes away in a few weeks when you eat less."
-     ],
-     [
-      "Ljudi s dijabetesom ili bolestima bubrega trebali bi o voću razgovarati s ljekarom.",
-      "People with diabetes or kidney diseases should talk to a doctor about fruit."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "mandarina",
-     "mandarin, tangerine"
-    ],
-    [
-     "voće",
-     "fruit"
-    ],
-    [
-     "povrće",
-     "vegetables"
-    ],
-    [
-     "šećer",
-     "sugar"
-    ],
-    [
-     "porcija",
-     "portion"
-    ],
-    [
-     "posljedica",
-     "consequence"
-    ],
-    [
-     "dlan",
-     "palm (of the hand)"
-    ],
-    [
-     "bubreg",
-     "kidney"
-    ]
-   ]
-  },
-  {
-   "id": "261212105",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/policija-u-srbiji-izasla-s-prvim-zvanicnim-informacijama-u-fabrici-kod-obrenovca-poginulo-najmanje-sedam-osoba/261212105",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212105.jpg",
-   "published": "2026-12-12T13:37:00+01:00",
-   "title": [
-    "Policija: u eksploziji kod Obrenovca poginulo najmanje 7 ljudi",
-    "Police: at least 7 people killed in the explosion near Obrenovac"
-   ],
-   "body": [
-    [
-     [
-      "Policija u Srbiji objavila je prve zvanične informacije o eksploziji u fabrici kod Obrenovca.",
-      "The police in Serbia have published the first official information about the explosion at the factory near Obrenovac."
-     ],
-     [
-      "U fabrici „Prva iskra“ u Bariču jutros je poginulo najmanje 7 osoba.",
-      "At least 7 people were killed this morning at the \"Prva iskra\" factory in Barič."
-     ],
-     [
-      "Fabrika pripada namjenskoj industriji, koja proizvodi oružje i opremu za vojsku.",
-      "The factory belongs to the defence industry, which makes weapons and equipment for the army."
-     ]
-    ],
-    [
-     [
-      "Broj mrtvih saopšten je na sjednici skupštinskog Odbora za odbranu i unutrašnje poslove.",
-      "The number of dead was announced at a session of the parliamentary Committee for Defence and Internal Affairs."
-     ],
-     [
-      "Među poginulima je i jedan pripadnik Sektora za vanredne situacije.",
-      "Among the dead is also a member of the Sector for Emergency Situations."
-     ],
-     [
-      "Oko 1.300 ljudi tražilo je pomoć u bolnicama u Beogradu.",
-      "About 1,300 people sought help in hospitals in Belgrade."
-     ],
-     [
-      "Pomoćnik načelnika beogradske policije rekao je da su to podaci do 11:30, pa se izvinio ako nisu sasvim tačni.",
-      "The assistant chief of the Belgrade police said these were data up to 11:30, so he apologised if they were not completely accurate."
-     ]
-    ],
-    [
-     [
-      "Mile Jelić iz Ministarstva odbrane potvrdio je da je u fabrici tada bilo 7 ljudi.",
-      "Mile Jelić from the Ministry of Defence confirmed that there were 7 people in the factory at the time."
-     ],
-     [
-      "Ivica Dačić, koji vodi Republički štab za vanredne situacije, sazvao je hitnu sjednicu.",
-      "Ivica Dačić, who heads the Republic Staff for Emergency Situations, called an urgent session."
-     ],
-     [
-      "Na njoj će se razgovarati o broju žrtava i novim mjerama za zaštitu stanovnika.",
-      "It will discuss the number of victims and new measures to protect residents."
-     ],
-     [
-      "Crveni krst Srbije već je otvorio račun za pomoć ljudima koji su ostali bez doma.",
-      "The Red Cross of Serbia has already opened an account to help people who were left without a home."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poginuti",
-     "to be killed"
-    ],
-    [
-     "fabrika",
-     "factory"
-    ],
-    [
-     "namjenska industrija",
-     "defence industry"
-    ],
-    [
-     "sjednica",
-     "session, meeting"
-    ],
-    [
-     "vanredna situacija",
-     "emergency"
-    ],
-    [
-     "podatak",
-     "piece of data"
-    ],
-    [
-     "mjera",
-     "measure"
-    ],
-    [
-     "račun",
-     "bank account"
-    ]
-   ]
-  },
-  {
-   "id": "261212095",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/u-bratuncu-pocela-rekonstrukcija-sportske-dvorane-vrijedna-15-miliona-km/261212095",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212095.jpg",
-   "published": "2026-12-12T13:28:00+01:00",
-   "title": [
-    "U Bratuncu počela obnova sportske dvorane za 1,5 miliona KM",
-    "Renovation of a sports hall worth 1.5 million KM begins in Bratunac"
-   ],
-   "body": [
-    [
-     [
-      "U Bratuncu je danas počela rekonstrukcija gradske sportske dvorane.",
-      "Reconstruction of the town sports hall began today in Bratunac."
-     ],
-     [
-      "Radovi bi trebali koštati oko 1,5 miliona KM, javlja agencija SRNA.",
-      "The works should cost about 1.5 million KM, the SRNA agency reports."
-     ],
-     [
-      "Izvođač radova prvo mijenja krov, koji je bio oštećen i prokišnjavao.",
-      "The contractor is first replacing the roof, which was damaged and leaking."
-     ],
-     [
-      "Prije nekoliko mjeseci vjetar je odnio i jedan dio krova.",
-      "A few months ago the wind also blew away one part of the roof."
-     ]
-    ],
-    [
-     [
-      "Načelnik Lazar Prodanović rekao je da će nakon krova biti zamijenjeni svi prozori i vrata.",
-      "Mayor Lazar Prodanović said that after the roof all the windows and doors will be replaced."
-     ],
-     [
-      "Dvorana će dobiti i novu fasadu i toplotne pumpe za grijanje.",
-      "The hall will also get a new facade and heat pumps for heating."
-     ],
-     [
-      "Unutra se planiraju nova ventilacija, rasvjeta, semafor i parket.",
-      "Inside, new ventilation, lighting, a scoreboard and parquet flooring are planned."
-     ],
-     [
-      "Obnovit će se i svlačionice i kupatila.",
-      "The changing rooms and bathrooms will also be renovated."
-     ]
-    ],
-    [
-     [
-      "Radovi bi trebali biti završeni do iduće jeseni, kada počinje nova takmičarska sezona.",
-      "The works should be finished by next autumn, when the new competition season starts."
-     ],
-     [
-      "Tada bi se lokalni klubovi mogli vratiti u dvoranu.",
-      "Then the local clubs could return to the hall."
-     ],
-     [
-      "Sportisti će imati bolje uslove za treninge, a učenici za časove tjelesnog odgoja.",
-      "Athletes will have better conditions for training, and pupils for physical education classes."
-     ],
-     [
-      "U dvorani će se moći održavati i koncerti i drugi događaji.",
-      "Concerts and other events will also be able to take place in the hall."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "dvorana",
-     "hall"
-    ],
-    [
-     "rekonstrukcija",
-     "reconstruction"
-    ],
-    [
-     "krov",
-     "roof"
-    ],
-    [
-     "izvođač radova",
-     "contractor"
-    ],
-    [
-     "načelnik",
-     "mayor"
-    ],
-    [
-     "svlačionica",
-     "changing room"
-    ],
-    [
-     "jesen",
-     "autumn"
-    ],
-    [
-     "uslovi",
-     "conditions"
-    ]
-   ]
-  },
-  {
-   "id": "261212091",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/povrijedeni-u-eksploziji-u-srbiji-opisali-trenutke-udara-kao-bomba-od-200-kvadrata-kuce-nije-ostalo-nista/261212091",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212091.jpg",
-   "published": "2026-12-12T12:46:00+01:00",
-   "title": [
-    "Povrijeđeni iz Bariča opisali trenutke eksplozije",
-    "The injured from Barič described the moments of the explosion"
-   ],
-   "body": [
-    [
-     [
-      "Ljudi povrijeđeni u eksplozijama u fabrici „Prva iskra“ u Bariču ispričali su šta su doživjeli.",
-      "People injured in the explosions at the \"Prva iskra\" factory in Barič told what they had experienced."
-     ],
-     [
-      "S novinarima agencije Reuters razgovarali su ispred jedne bolnice u Beogradu.",
-      "They talked to journalists from the Reuters agency outside a hospital in Belgrade."
-     ],
-     [
-      "Eksplozije su razbile prozore, srušile kuće i raznijele staklo po ulicama.",
-      "The explosions broke windows, destroyed houses and scattered glass across the streets."
-     ]
-    ],
-    [
-     [
-      "Jedna žena rekla je da je spavala kada je počela prva eksplozija.",
-      "One woman said that she was asleep when the first explosion started."
-     ],
-     [
-      "Prvo je mislila da joj neko razbija vrata, a nakon druge eksplozije sakrila se u ćošak.",
-      "At first she thought someone was breaking her door, and after the second explosion she hid in a corner."
-     ],
-     [
-      "Oko nje su padali lampe, prozori i krov.",
-      "Lamps, windows and the roof were falling around her."
-     ],
-     [
-      "Jedan muškarac rekao je da ga je udar bacio oko 10 metara unazad i da su bile 4 eksplozije.",
-      "One man said that the blast threw him about 10 metres backwards and that there were 4 explosions."
-     ],
-     [
-      "Od njegove kuće od 200 kvadrata nije ostalo ništa.",
-      "Nothing was left of his 200-square-metre house."
-     ]
-    ],
-    [
-     [
-      "Jedna osoba čekala je pod ruševinama da je spasioci izvuku, dok su automobili goreli na parkingu.",
-      "One person waited under the rubble for rescuers to pull them out, while cars were burning in the car park."
-     ],
-     [
-      "Ispred bolnice roditelji su čekali vijesti o svojoj djeci.",
-      "Outside the hospital, parents were waiting for news about their children."
-     ],
-     [
-      "Ministarstvo zdravlja kaže da je liječeno više od 1.000 ljudi, a među poginulima je i jedan vatrogasac.",
-      "The Ministry of Health says that more than 1,000 people were treated, and among the dead is also one firefighter."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "eksplozija",
-     "explosion"
-    ],
-    [
-     "doživjeti",
-     "to experience"
-    ],
-    [
-     "razbiti",
-     "to break"
-    ],
-    [
-     "sakriti se",
-     "to hide"
-    ],
-    [
-     "udar",
-     "blast, impact"
-    ],
-    [
-     "ruševine",
-     "rubble, ruins"
-    ],
-    [
-     "spasilac",
-     "rescuer"
-    ],
-    [
-     "vatrogasac",
-     "firefighter"
-    ]
-   ]
-  },
-  {
-   "id": "261212088",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/josipa-lisac-o-35-godina-od-smrti-partnera-karla-metikose-nikada-se-nismo-svadali-briznost-je-bila-ogromna/261212088",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212088.jpg",
-   "published": "2026-12-12T12:43:00+01:00",
-   "title": [
-    "Josipa Lisac sjeća se Karla Metikoša 35 godina nakon njegove smrti",
-    "Josipa Lisac remembers Karlo Metikoš 35 years after his death"
-   ],
-   "body": [
-    [
-     [
-      "Hrvatska pjevačica Josipa Lisac obilježila je 35 godina od smrti svog partnera Karla Metikoša.",
-      "Croatian singer Josipa Lisac marked 35 years since the death of her partner Karlo Metikoš."
-     ],
-     [
-      "Metikoš je umro 10. decembra 1991. godine u 52. godini, nakon srčanog udara.",
-      "Metikoš died on 10 December 1991, at the age of 52, after a heart attack."
-     ],
-     [
-      "Lisac je tim povodom na Instagramu objavila njegovu fotografiju.",
-      "On this occasion Lisac posted his photograph on Instagram."
-     ]
-    ],
-    [
-     [
-      "Njih dvoje upoznali su se 1971. godine u Petrinji i bili su zajedno 20 godina.",
-      "The two of them met in 1971 in Petrinja and were together for 20 years."
-     ],
-     [
-      "Svoju ljubav opjevali su na albumu „Dnevnik jedne ljubavi“ iz 1973. godine.",
-      "They sang about their love on the 1973 album \"Dnevnik jedne ljubavi\" (Diary of a Love)."
-     ],
-     [
-      "Metikoš je bio poznat rok i pop muzičar.",
-      "Metikoš was a well-known rock and pop musician."
-     ],
-     [
-      "Karijeru je počeo u Francuskoj pod imenom Matt Collins i nastupao je širom svijeta.",
-      "He started his career in France under the name Matt Collins and performed all over the world."
-     ]
-    ],
-    [
-     [
-      "Pjevačica je prije dvije godine u jednoj emisiji rekla da se nikada nisu svađali.",
-      "Two years ago, on a TV show, the singer said that they had never argued."
-     ],
-     [
-      "Ispričala je da su jedno o drugom brinuli s velikom pažnjom.",
-      "She said that they took care of each other with great attention."
-     ],
-     [
-      "Nakon njegove smrti prošla je najteži period u životu.",
-      "After his death she went through the hardest period of her life."
-     ],
-     [
-      "Lisac je rekla da nikada nije razmišljala o drugom muškarcu.",
-      "Lisac said that she had never thought about another man."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevačica",
-     "singer (female)"
-    ],
-    [
-     "obilježiti",
-     "to mark"
-    ],
-    [
-     "smrt",
-     "death"
-    ],
-    [
-     "srčani udar",
-     "heart attack"
-    ],
-    [
-     "upoznati se",
-     "to meet"
-    ],
-    [
-     "nastupati",
-     "to perform"
-    ],
-    [
-     "svađati se",
-     "to argue"
-    ],
-    [
-     "brinuti",
-     "to take care"
-    ]
-   ]
-  },
-  {
-   "id": "261212090",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/ministarstvo-zdravstva-srbije-zbrinuto-vise-od-1000-povrijedenih-nakon-eksplozije-hospitalizirana-i-djeca/261212090",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212090.jpg",
-   "published": "2026-12-12T12:32:00+01:00",
-   "title": [
-    "Više od 1.000 povrijeđenih nakon eksplozije, u bolnici i djeca",
-    "More than 1,000 injured after the explosion, children in hospital too"
-   ],
-   "body": [
-    [
-     [
-      "Ministarstvo zdravlja Srbije saopćilo je da su ljekari pregledali više od 1.000 povrijeđenih nakon eksplozije u Bariču.",
-      "Serbia's Ministry of Health announced that doctors examined more than 1,000 injured people after the explosion in Barič."
-     ],
-     [
-      "Eksplozije su se dogodile u fabrici namjenske industrije kod Obrenovca, blizu Beograda.",
-      "The explosions happened at a defence-industry factory near Obrenovac, close to Belgrade."
-     ],
-     [
-      "U bolnici ili pod nadzorom ljekara još su 122 osobe.",
-      "122 people are still in hospital or under doctors' supervision."
-     ]
-    ],
-    [
-     [
-      "Najviše ljudi, njih 575, došlo je u Urgentni centar u Beogradu, a 43 su zadržana na liječenju.",
-      "Most people, 575 of them, came to the Emergency Centre in Belgrade, and 43 were kept for treatment."
-     ],
-     [
-      "U bolnici u Zemunu pregledano je 235 ljudi do 11:00 sati.",
-      "In the hospital in Zemun, 235 people were examined by 11:00."
-     ],
-     [
-      "Povrijeđena su i mnoga djeca.",
-      "Many children were injured too."
-     ],
-     [
-      "U dječijoj klinici u Tiršovoj ulici u bolnici je 26 djece, a jedno dijete je na intenzivnoj njezi.",
-      "At the children's clinic in Tiršova Street, 26 children are in hospital, and one child is in intensive care."
-     ]
-    ],
-    [
-     [
-      "Ministarstvo je nabavilo dodatne vakcine protiv tetanusa, bolesti koja može nastati nakon dubokih rana.",
-      "The ministry obtained additional tetanus vaccines, a disease that can develop after deep wounds."
-     ],
-     [
-      "Institut za transfuziju krvi radi duže kako bi prikupio više krvi.",
-      "The Institute for Blood Transfusion is working longer hours in order to collect more blood."
-     ],
-     [
-      "Ljudi koji su u šoku mogu dobiti i psihološku pomoć preko telefona.",
-      "People who are in shock can also get psychological help by phone."
-     ],
-     [
-      "Iz ministarstva su poručili da će redovno obavještavati javnost o stanju povrijeđenih.",
-      "The ministry said that it would regularly inform the public about the condition of the injured."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "pregledati",
-     "to examine"
-    ],
-    [
-     "liječenje",
-     "treatment"
-    ],
-    [
-     "intenzivna njega",
-     "intensive care"
-    ],
-    [
-     "vakcina",
-     "vaccine"
-    ],
-    [
-     "krv",
-     "blood"
-    ],
-    [
-     "javnost",
-     "the public"
-    ]
-   ]
-  },
-  {
-   "id": "261212069",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/objavljeni-novi-snimci-sa-sonde-hera-na-asteroidu-se-vide-klizista/261212069",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212069.jpg",
-   "published": "2026-12-12T11:51:00+01:00",
-   "title": [
-    "Sonda Hera snimila klizišta na asteroidu",
-    "The Hera probe photographed landslides on an asteroid"
-   ],
-   "body": [
-    [
-     [
-      "Evropska svemirska agencija ESA objavila je nove snimke sa svoje sonde Hera.",
-      "The European Space Agency ESA published new images from its Hera probe."
-     ],
-     [
-      "Na njima se vidi mali asteroid Dimorphos ispred većeg asteroida Didymos.",
-      "They show the small asteroid Dimorphos in front of the larger asteroid Didymos."
-     ],
-     [
-      "Sonda je fotografije napravila 7. decembra, sa udaljenosti od 27 kilometara.",
-      "The probe took the photos on 7 December, from a distance of 27 kilometres."
-     ]
-    ],
-    [
-     [
-      "Dimorphos je širok oko 151 metar, a Didymos oko 730 metara.",
-      "Dimorphos is about 151 metres wide, and Didymos about 730 metres."
-     ],
-     [
-      "Razmak između njih je otprilike 1 kilometar.",
-      "The distance between them is roughly 1 kilometre."
-     ],
-     [
-      "Na snimcima se vide veliki kameni blokovi i klizišta koja idu prema ekvatoru Didymosa.",
-      "The images show large rock blocks and landslides that move towards Didymos's equator."
-     ],
-     [
-      "Didymos se okrene jednom u 2,2 sata, pa naučnici misle da ga ta brza rotacija mijenja.",
-      "Didymos turns once every 2.2 hours, so scientists think that this fast rotation changes it."
-     ]
-    ],
-    [
-     [
-      "Američka letjelica DART udarila je u Dimorphos 2022. godine i promijenila njegovu putanju.",
-      "The American spacecraft DART struck Dimorphos in 2022 and changed its orbit."
-     ],
-     [
-      "Hera je prva ESA-ina misija za odbranu planete od asteroida.",
-      "Hera is ESA's first mission to defend the planet from asteroids."
-     ],
-     [
-      "Ona treba pokazati da se asteroid može sigurno skrenuti udarom.",
-      "It should show that an asteroid can be safely diverted by an impact."
-     ],
-     [
-      "Sonda će se sada približiti asteroidima, a detaljniji snimci očekuju se od iduće sedmice.",
-      "The probe will now move closer to the asteroids, and more detailed images are expected from next week."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sonda",
-     "probe"
-    ],
-    [
-     "svemirski",
-     "space (adj.)"
-    ],
-    [
-     "snimak",
-     "image, recording"
-    ],
-    [
-     "udaljenost",
-     "distance"
-    ],
-    [
-     "klizište",
-     "landslide"
-    ],
-    [
-     "naučnik",
-     "scientist"
-    ],
-    [
-     "putanja",
-     "orbit, path"
-    ],
-    [
-     "odbrana",
-     "defence"
     ]
    ]
   }
