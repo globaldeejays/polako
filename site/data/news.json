@@ -1,18 +1,860 @@
 {
- "updated": "2026-12-15T13:45:00+01:00",
+ "updated": "2026-12-15T18:45:00+01:00",
  "front": [
-  "261215099",
-  "261215098",
-  "261215046",
-  "261215133",
-  "261215105",
-  "261215130",
+  "261215241",
+  "261215249",
+  "261215240",
+  "261215242",
+  "261215233",
+  "261215220",
   "261214020",
-  "261215128",
-  "261215084",
-  "261215082"
+  "261215191",
+  "261215232",
+  "261215192"
  ],
  "articles": [
+  {
+   "id": "261215249",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/godinu-prije-tragedije-u-baricu-inspekcija-nasla-stotine-tona-viska-eksploziva-direktor-tvrdi-da-su-to-svi-znali/261215249",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215249.jpg",
+   "published": "2026-12-15T18:21:00+01:00",
+   "title": [
+    "U fabrici u Bariču godinu ranije bilo previše eksploziva",
+    "Barič factory had too many explosives a year earlier"
+   ],
+   "body": [
+    [
+     [
+      "Inspekcija srbijanskog MUP-a još je krajem 2025. godine našla stotine tona viška eksploziva u fabrici \"Prva iskra\" u Bariču.",
+      "Serbia's Interior Ministry inspection found hundreds of tons of surplus explosives at the \"Prva iskra\" factory in Barič back at the end of 2025."
+     ],
+     [
+      "To je objavila mreža BIRN, koja je istraživala dokumente o fabrici.",
+      "This was published by the BIRN network, which investigated documents about the factory."
+     ],
+     [
+      "Inspektori su tada upozorili da postoji ozbiljna opasnost od eksplozije.",
+      "The inspectors warned at the time that there was a serious danger of an explosion."
+     ]
+    ],
+    [
+     [
+      "Eksploziv je bio u zgradama koje nisu bile odobrene za to, ali i napolju, u kontejnerima i vrećama.",
+      "The explosives were in buildings that were not approved for that, but also outside, in containers and sacks."
+     ],
+     [
+      "U nekim zgradama bilo je više od 100 tona.",
+      "In some buildings there were more than 100 tons."
+     ],
+     [
+      "Inspekcija je naredila da se višak ukloni, ali nije jasno da li je to urađeno.",
+      "The inspection ordered that the surplus be removed, but it is not clear whether that was done."
+     ],
+     [
+      "U eksplozijama 12. decembra poginulo je 14 ljudi, a više od 1.700 je povrijeđeno.",
+      "In the explosions on 12 December, 14 people were killed and more than 1,700 were injured."
+     ]
+    ],
+    [
+     [
+      "Direktor Stanoje Biočanin priznao je da je višak postojao, ali je rekao da ga nije imao gdje staviti.",
+      "Director Stanoje Biočanin admitted that the surplus existed, but said that he had nowhere to put it."
+     ],
+     [
+      "On tvrdi da su to svi znali i da fabrika već 20 godina traži novi prostor za skladište.",
+      "He claims that everyone knew this and that the factory has been asking for new storage space for 20 years."
+     ],
+     [
+      "Predstavnik sindikata rekao je agenciji Reuters da je bilo 480 tona iznad dozvoljene količine.",
+      "A union representative told the Reuters agency that there were 480 tons above the permitted amount."
+     ],
+     [
+      "Uzrok eksplozije još se ne zna, a slučaj istražuje tužilaštvo za organizovani kriminal.",
+      "The cause of the explosion is still unknown, and the prosecutor's office for organised crime is investigating the case."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "eksploziv",
+     "explosive"
+    ],
+    [
+     "višak",
+     "surplus"
+    ],
+    [
+     "inspekcija",
+     "inspection"
+    ],
+    [
+     "fabrika",
+     "factory"
+    ],
+    [
+     "skladište",
+     "storage, warehouse"
+    ],
+    [
+     "opasnost",
+     "danger"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ]
+   ]
+  },
+  {
+   "id": "261215242",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/karic-odgovorila-skaki-i-najavila-prijavu-protiv-njega-zbog-laznog-prijavljivanja/261215242",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215242.jpg",
+   "published": "2026-12-15T18:05:00+01:00",
+   "title": [
+    "Karić najavila prijavu protiv Skake zbog Vidikovca",
+    "Karić announces complaint against Skaka over Vidikovac"
+   ],
+   "body": [
+    [
+     [
+      "Bivša gradonačelnica Sarajeva Benjamina Karić najavila je krivičnu prijavu protiv Abdulaha Skake.",
+      "Former Sarajevo mayor Benjamina Karić has announced a criminal complaint against Abdulah Skaka."
+     ],
+     [
+      "Ona ga optužuje za lažno prijavljivanje, a to je objavila na svom Facebook profilu.",
+      "She accuses him of false reporting, and she announced it on her Facebook profile."
+     ],
+     [
+      "Tako je odgovorila na prijavu koju je Skaka, također bivši gradonačelnik, istog dana podnio protiv nje.",
+      "This is how she responded to the complaint that Skaka, also a former mayor, filed against her the same day."
+     ]
+    ],
+    [
+     [
+      "Skaka je prijavu predao POSKOK-u, tužilaštvu koje se bori protiv korupcije.",
+      "Skaka handed the complaint to POSKOK, a prosecutor's office that fights corruption."
+     ],
+     [
+      "On tvrdi da je zbog objekta Vidikovac na Trebeviću nastala šteta od više miliona.",
+      "He claims that damage of several million was caused because of the Vidikovac building on Trebević."
+     ],
+     [
+      "Prema njegovim riječima, objekat nije otvoren jer se za vrijeme mandata Karić godinama ništa nije radilo.",
+      "According to him, the building was not opened because nothing was done for years during Karić's term."
+     ]
+    ],
+    [
+     [
+      "Karić kaže da su sve njene odluke bile zakonite i da postoje dokumenti o tome.",
+      "Karić says that all her decisions were lawful and that there are documents about this."
+     ],
+     [
+      "Ona je pitala zašto objekat nije otvoren ni dvije godine nakon što je ona otišla.",
+      "She asked why the building has not been opened even two years after she left."
+     ],
+     [
+      "Federalno tužilaštvo obustavilo je u augustu istragu protiv Skake u slučaju Vidikovac.",
+      "The Federal Prosecutor's Office halted the investigation against Skaka in the Vidikovac case in August."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "prijava",
+     "complaint, report"
+    ],
+    [
+     "optuživati",
+     "to accuse"
+    ],
+    [
+     "šteta",
+     "damage"
+    ],
+    [
+     "objekat",
+     "building, facility"
+    ],
+    [
+     "mandat",
+     "term of office"
+    ],
+    [
+     "zakonit",
+     "lawful"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ]
+   ]
+  },
+  {
+   "id": "261215240",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/ukinuta-oslobadajuca-presuda-gradonacelniku-gorazda-ernestu-imamovicu/261215240",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215240.jpg",
+   "published": "2026-12-15T18:00:00+01:00",
+   "title": [
+    "Ukinuta presuda kojom je oslobođen gradonačelnik Goražda",
+    "Verdict acquitting the mayor of Goražde overturned"
+   ],
+   "body": [
+    [
+     [
+      "Kantonalni sud u Goraždu ukinuo je presudu kojom je gradonačelnik Ernest Imamović bio oslobođen.",
+      "The Cantonal Court in Goražde has overturned the verdict by which mayor Ernest Imamović had been acquitted."
+     ],
+     [
+      "To je u utorak objavilo Kantonalno tužilaštvo Bosansko-podrinjskog kantona.",
+      "This was announced on Tuesday by the Cantonal Prosecutor's Office of the Bosnian-Podrinje Canton."
+     ],
+     [
+      "Sud je djelimično prihvatio žalbu tužilaštva na prvostepenu presudu.",
+      "The court partly accepted the prosecution's appeal against the first-instance verdict."
+     ]
+    ],
+    [
+     [
+      "Imamović, koji je član SDP-a, optužen je za zloupotrebu položaja.",
+      "Imamović, who is a member of the SDP, is charged with abuse of office."
+     ],
+     [
+      "Prema optužnici, on je u junu 2023. godine izbjegao konkurenciju u jednoj javnoj nabavci.",
+      "According to the indictment, in June 2023 he avoided competition in a public procurement."
+     ],
+     [
+      "Tužilaštvo tvrdi da je tako pomogao drugoj strani da dobije ugovor.",
+      "The prosecution claims that in this way he helped another party get a contract."
+     ],
+     [
+      "Radilo se o obnovi platoa ispred Gradske dvorane \"Mirsad Hurić\".",
+      "It was about the renovation of the plaza in front of the \"Mirsad Hurić\" City Hall."
+     ]
+    ],
+    [
+     [
+      "Optužnica je podignuta 19. decembra 2025. godine.",
+      "The indictment was filed on 19 December 2025."
+     ],
+     [
+      "Općinski sud u Goraždu oslobodio je Imamovića 17. augusta ove godine.",
+      "The Municipal Court in Goražde acquitted Imamović on 17 August this year."
+     ],
+     [
+      "Taj sud je tada zaključio da nije dokazana njegova krivična odgovornost.",
+      "That court concluded at the time that his criminal responsibility had not been proven."
+     ],
+     [
+      "Sud je rekao i da on nije sebi ni drugima donio nezakonitu korist.",
+      "The court also said that he had not brought unlawful gain to himself or others."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "presuda",
+     "verdict"
+    ],
+    [
+     "sud",
+     "court"
+    ],
+    [
+     "gradonačelnik",
+     "mayor"
+    ],
+    [
+     "optužnica",
+     "indictment"
+    ],
+    [
+     "žalba",
+     "appeal"
+    ],
+    [
+     "nabavka",
+     "procurement"
+    ],
+    [
+     "ugovor",
+     "contract"
+    ],
+    [
+     "osloboditi",
+     "to acquit, to free"
+    ]
+   ]
+  },
+  {
+   "id": "261215241",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/kraj-dugogodisnje-blokade-erdogan-raskrstio-s-ruskim-s-400-i-vraca-se-u-program-f-35-iz-moskve-odmah-stiglo-upozorenje/261215241",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215241.jpg",
+   "published": "2026-12-15T17:54:00+01:00",
+   "title": [
+    "Turska se vraća u program aviona F-35",
+    "Turkey returns to the F-35 jet programme"
+   ],
+   "body": [
+    [
+     [
+      "Američki predsjednik Donald Trump rekao je u utorak da bi Turska uskoro mogla dobiti borbene avione F-35 i F-16.",
+      "US President Donald Trump said on Tuesday that Turkey could soon get F-35 and F-16 fighter jets."
+     ],
+     [
+      "To je izjavio u Miamiju, gdje se sastao s turskim predsjednikom Recepom Tayyipom Erdoganom.",
+      "He said this in Miami, where he met Turkish President Recep Tayyip Erdogan."
+     ],
+     [
+      "Sastanak je održan na marginama samita G20, dan nakon što je Trump najavio dogovor.",
+      "The meeting took place on the sidelines of the G20 summit, a day after Trump announced a deal."
+     ]
+    ],
+    [
+     [
+      "Detalji dogovora nisu objavljeni, pa se ne zna koliko aviona Turska kupuje i kada će ih dobiti.",
+      "Details of the deal have not been published, so it is not known how many jets Turkey is buying and when it will get them."
+     ],
+     [
+      "Glavni problem bio je ruski sistem protivzračne odbrane S-400, koji je Turska kupila 2017. godine.",
+      "The main problem was the Russian S-400 air defence system, which Turkey bought in 2017."
+     ],
+     [
+      "Trump tvrdi da se Turska riješila tog sistema, ali nije rekao ko će ga kupiti.",
+      "Trump claims that Turkey has got rid of that system, but he did not say who will buy it."
+     ],
+     [
+      "Mediji su pisali da bi ga mogla kupiti Indonezija, ali Jakarta je to demantovala.",
+      "The media wrote that Indonesia could buy it, but Jakarta denied this."
+     ],
+     [
+      "Ruski ambasador u Indoneziji rekao je da Turska ne smije prodati sistem bez dozvole Rusije.",
+      "The Russian ambassador in Indonesia said that Turkey must not sell the system without Russia's permission."
+     ]
+    ],
+    [
+     [
+      "Turska je 2019. godine izbačena iz programa F-35, nakon što je stigla prva isporuka sistema S-400.",
+      "Turkey was thrown out of the F-35 programme in 2019, after the first delivery of the S-400 system arrived."
+     ],
+     [
+      "Amerikanci su se bojali da bi Moskva tako mogla saznati tajne novog aviona.",
+      "The Americans feared that Moscow could learn the secrets of the new plane that way."
+     ],
+     [
+      "Erdogan je rekao da pozdravlja napredak i da želi jaču saradnju s NATO saveznikom.",
+      "Erdogan said that he welcomes the progress and wants stronger cooperation with the NATO ally."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "avion",
+     "plane"
+    ],
+    [
+     "borbeni",
+     "combat, fighter (adj.)"
+    ],
+    [
+     "sistem",
+     "system"
+    ],
+    [
+     "odbrana",
+     "defence"
+    ],
+    [
+     "dogovor",
+     "deal, agreement"
+    ],
+    [
+     "isporuka",
+     "delivery"
+    ],
+    [
+     "saveznik",
+     "ally"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ]
+   ]
+  },
+  {
+   "id": "261215232",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/gel-za-ruke-slabo-djeluje-na-norovirus-kljucan-je-sapun/261215232",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215232.jpg",
+   "published": "2026-12-15T17:25:00+01:00",
+   "title": [
+    "Protiv norovirusa pomaže sapun, a ne gel za ruke",
+    "Soap, not hand gel, helps against norovirus"
+   ],
+   "body": [
+    [
+     [
+      "Norovirus se najviše širi u jesen i zimu, a izaziva povraćanje i proljev.",
+      "Norovirus spreads most in autumn and winter, and it causes vomiting and diarrhoea."
+     ],
+     [
+      "Često ga zovu \"stomačna gripa\", iako nema veze s gripom.",
+      "It is often called \"stomach flu\", although it has nothing to do with the flu."
+     ],
+     [
+      "Američka agencija CDC kaže da je to virus koji se vrlo lako prenosi.",
+      "The American agency CDC says that it is a virus that is passed on very easily."
+     ]
+    ],
+    [
+     [
+      "Simptomi se javljaju 12 do 48 sati nakon kontakta, a većina ljudi ozdravi za 1 do 3 dana.",
+      "Symptoms appear 12 to 48 hours after contact, and most people recover within 1 to 3 days."
+     ],
+     [
+      "Najveća opasnost je dehidracija, odnosno gubitak tečnosti iz tijela.",
+      "The biggest danger is dehydration, that is, the loss of fluid from the body."
+     ],
+     [
+      "To je posebno opasno za malu djecu, starije osobe i ljude sa slabim imunitetom.",
+      "This is especially dangerous for small children, older people and people with weak immunity."
+     ],
+     [
+      "Lijek ne postoji, a antibiotici ne pomažu, zato treba piti mnogo tečnosti.",
+      "There is no cure, and antibiotics do not help, so one should drink a lot of fluids."
+     ]
+    ],
+    [
+     [
+      "Stručnjaci savjetuju da se ruke peru sapunom i vodom najmanje 20 sekundi.",
+      "Experts advise washing hands with soap and water for at least 20 seconds."
+     ],
+     [
+      "Gel s alkoholom ne ubija ovaj virus, pa može biti samo dodatak.",
+      "Gel with alcohol does not kill this virus, so it can only be an addition."
+     ],
+     [
+      "Bolesne osobe ne bi trebale pripremati hranu još 48 sati nakon što simptomi prestanu.",
+      "Sick people should not prepare food for another 48 hours after the symptoms stop."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sapun",
+     "soap"
+    ],
+    [
+     "ruka",
+     "hand"
+    ],
+    [
+     "povraćanje",
+     "vomiting"
+    ],
+    [
+     "proljev",
+     "diarrhoea"
+    ],
+    [
+     "tečnost",
+     "fluid, liquid"
+    ],
+    [
+     "lijek",
+     "cure, medicine"
+    ],
+    [
+     "prati",
+     "to wash"
+    ],
+    [
+     "simptom",
+     "symptom"
+    ]
+   ]
+  },
+  {
+   "id": "261215233",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/borilacki-sportovi/dragan-maksimovic-osvojio-svjetsko-zlato-za-bih-a-za-njega-nema-mjesta-medu-deset-najperspektivnijih-u-rs/261215233",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215233.jpg",
+   "published": "2026-12-15T17:24:00+01:00",
+   "title": [
+    "Svjetski prvak iz Modriče nije među najperspektivnijim u RS",
+    "World champion from Modriča not among the most promising in RS"
+   ],
+   "body": [
+    [
+     [
+      "Kik-boks klub Gvardija iz Modriče traži objašnjenje od Ministarstva porodice, omladine i sporta RS.",
+      "The Gvardija kickboxing club from Modriča is asking the RS Ministry of Family, Youth and Sport for an explanation."
+     ],
+     [
+      "Njihov član Dragan Maksimović nije izabran među 10 najperspektivnijih sportista u tom entitetu.",
+      "Their member Dragan Maksimović was not chosen among the 10 most promising athletes in that entity."
+     ],
+     [
+      "Klub kaže da je to nepravedno, jer je Maksimović ove godine postao svjetski prvak.",
+      "The club says that this is unfair, because Maksimović became world champion this year."
+     ]
+    ],
+    [
+     [
+      "Zlato je osvojio u septembru na Svjetskom prvenstvu za kadete i juniore u Italiji.",
+      "He won gold in September at the World Championship for cadets and juniors in Italy."
+     ],
+     [
+      "Borio se u kategoriji do 71 kilogram i nastupao je za reprezentaciju BiH.",
+      "He fought in the up to 71 kilograms category and competed for the BiH national team."
+     ],
+     [
+      "Na prvenstvu je bilo oko 3.000 takmičara iz 72 države.",
+      "There were about 3,000 competitors from 72 countries at the championship."
+     ],
+     [
+      "Ove godine osvojio je i Evropski kup i Balkansko prvenstvo, a sada je prvi na svjetskoj rang-listi.",
+      "This year he also won the European Cup and the Balkan Championship, and he is now first on the world ranking list."
+     ]
+    ],
+    [
+     [
+      "Klub je rekao da ne osporava uspjehe drugih sportista.",
+      "The club said that it does not dispute the successes of other athletes."
+     ],
+     [
+      "Ipak, pita koji su kriteriji odlučili o izboru i šta još sportista mora osvojiti da bi bio priznat.",
+      "Still, it asks which criteria decided the selection and what else an athlete must win to be recognised."
+     ],
+     [
+      "Klub smatra da svi sportisti trebaju imati iste uslove i objektivnu ocjenu.",
+      "The club believes that all athletes should have the same conditions and an objective assessment."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "prvak",
+     "champion"
+    ],
+    [
+     "sportista",
+     "athlete"
+    ],
+    [
+     "zlato",
+     "gold"
+    ],
+    [
+     "prvenstvo",
+     "championship"
+    ],
+    [
+     "takmičar",
+     "competitor"
+    ],
+    [
+     "objašnjenje",
+     "explanation"
+    ],
+    [
+     "kriterij",
+     "criterion"
+    ],
+    [
+     "nepravedan",
+     "unfair"
+    ]
+   ]
+  },
+  {
+   "id": "261215220",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/ahmed-imamovic-odgovorio-dariji-lorenci-flatz-nisi-nadrasla-nase-podjele-samo-si-promijenila-prezime/261215220",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215220.jpg",
+   "published": "2026-12-15T16:56:00+01:00",
+   "title": [
+    "Reditelj Ahmed Imamović odgovorio glumici Dariji Lorenci Flatz",
+    "Director Ahmed Imamović responds to actress Darija Lorenci Flatz"
+   ],
+   "body": [
+    [
+     [
+      "Bosanski reditelj Ahmed Imamović odgovorio je glumici Dariji Lorenci Flatz nakon njenog televizijskog intervjua.",
+      "Bosnian director Ahmed Imamović has responded to actress Darija Lorenci Flatz after her television interview."
+     ],
+     [
+      "Njene riječi o prezimenu izazvale su veliku raspravu u javnosti.",
+      "Her words about her surname caused a big public debate."
+     ],
+     [
+      "Glumica je rođena u Sarajevu kao Darija Saltagić, a na početku rata preselila se u Zagreb.",
+      "The actress was born in Sarajevo as Darija Saltagić, and at the start of the war she moved to Zagreb."
+     ]
+    ],
+    [
+     [
+      "Tamo se udala i nakon razvoda zadržala je muževljevo prezime Lorenci.",
+      "There she married, and after the divorce she kept her husband's surname Lorenci."
+     ],
+     [
+      "U intervjuu je rekla da je željela prezime koje je iznad \"naših podjela\".",
+      "In the interview she said that she wanted a surname that is above \"our divisions\"."
+     ],
+     [
+      "Dodala je da ne želi pripadati nijednoj nacionalnoj ili vjerskoj grupi i da je prije svega čovjek.",
+      "She added that she does not want to belong to any national or religious group and that she is a human being above all."
+     ]
+    ],
+    [
+     [
+      "Imamović je rekao da svako ima pravo izabrati svoje prezime.",
+      "Imamović said that everyone has the right to choose their own surname."
+     ],
+     [
+      "Problem je, prema njegovim riječima, što ona svoj izbor predstavlja kao dokaz veće slobode.",
+      "The problem, according to him, is that she presents her choice as proof of greater freedom."
+     ],
+     [
+      "Podsjetio je na Srebrenicu i rekao da tokom rata nije bilo važno kako se ljudi osjećaju, nego kako ih drugi vide.",
+      "He recalled Srebrenica and said that during the war it did not matter how people felt, but how others saw them."
+     ],
+     [
+      "Svoju poruku završio je rečenicom: \"Nisi nadrasla naše podjele, samo si promijenila prezime.\"",
+      "He ended his message with the sentence: \"You did not outgrow our divisions, you only changed your surname.\""
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "reditelj",
+     "film director"
+    ],
+    [
+     "glumica",
+     "actress"
+    ],
+    [
+     "prezime",
+     "surname"
+    ],
+    [
+     "podjela",
+     "division"
+    ],
+    [
+     "rasprava",
+     "debate"
+    ],
+    [
+     "razvod",
+     "divorce"
+    ],
+    [
+     "izbor",
+     "choice"
+    ],
+    [
+     "sloboda",
+     "freedom"
+    ]
+   ]
+  },
+  {
+   "id": "261215192",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/gastro/tasteatlas-objavio-listu-100-najboljih-kuhinja-svijeta-bosna-i-hercegovina-na-26-mjestu/261215192",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215192.jpg",
+   "published": "2026-12-15T15:30:00+01:00",
+   "title": [
+    "Bosanska kuhinja na 26. mjestu na svijetu",
+    "Bosnian cuisine ranked 26th in the world"
+   ],
+   "body": [
+    [
+     [
+      "Gastronomski vodič TasteAtlas objavio je listu 100 najboljih kuhinja svijeta za 2026. godinu.",
+      "The food guide TasteAtlas has published a list of the 100 best cuisines in the world for 2026."
+     ],
+     [
+      "Kuhinja Bosne i Hercegovine dobila je ocjenu 4,24 i zauzela je 26. mjesto.",
+      "The cuisine of Bosnia and Herzegovina got a score of 4.24 and took 26th place."
+     ],
+     [
+      "Istu ocjenu ima i Belgija, koja je na 25. mjestu.",
+      "Belgium, which is in 25th place, has the same score."
+     ]
+    ],
+    [
+     [
+      "Prvo mjesto osvojila je italijanska kuhinja s ocjenom 4,65, a slijede Grčka i Portugal.",
+      "First place went to Italian cuisine with a score of 4.65, followed by Greece and Portugal."
+     ],
+     [
+      "Najbolje ocijenjeno bosansko jelo su travnički ćevapi.",
+      "The best-rated Bosnian dish is Travnik ćevapi."
+     ],
+     [
+      "Nakon njih dolaze somun, suho meso, livanjski sir i sirnica.",
+      "After them come somun, dried meat, Livno cheese and sirnica."
+     ],
+     [
+      "Među deset najboljih su i burek, sarma, zeljanica i krompiruša.",
+      "Burek, sarma, zeljanica and krompiruša are also among the ten best."
+     ]
+    ],
+    [
+     [
+      "U regiji je najbolje rangirana Hrvatska, koja je na 14. mjestu.",
+      "In the region, the best ranked is Croatia, which is in 14th place."
+     ],
+     [
+      "Srbija je na 21. mjestu, a Crna Gora tek na 81.",
+      "Serbia is in 21st place, and Montenegro only in 81st."
+     ],
+     [
+      "TasteAtlas je na Instagramu pitao pratioce da li se slažu s ovim poretkom.",
+      "TasteAtlas asked its followers on Instagram whether they agree with this ranking."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kuhinja",
+     "cuisine, kitchen"
+    ],
+    [
+     "jelo",
+     "dish"
+    ],
+    [
+     "ocjena",
+     "score, rating"
+    ],
+    [
+     "mjesto",
+     "place"
+    ],
+    [
+     "lista",
+     "list"
+    ],
+    [
+     "vodič",
+     "guide"
+    ],
+    [
+     "sir",
+     "cheese"
+    ]
+   ]
+  },
+  {
+   "id": "261215191",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/dua-lipa-o-djetinjstvu-ljeta-smo-provodili-vozeci-se-iz-pristine-do-mora-u-crnoj-gori/261215191",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215191.jpg",
+   "published": "2026-12-15T15:21:00+01:00",
+   "title": [
+    "Dua Lipa o djetinjstvu i ljetima na moru",
+    "Dua Lipa on her childhood and summers by the sea"
+   ],
+   "body": [
+    [
+     [
+      "Pjevačica Dua Lipa prva je globalna zvijezda na naslovnici magazina Conde Nast Traveller.",
+      "Singer Dua Lipa is the first global star on the cover of Conde Nast Traveller magazine."
+     ],
+     [
+      "U intervjuu za januarsko-februarski broj govorila je o djetinjstvu na Kosovu.",
+      "In an interview for the January-February issue she talked about her childhood in Kosovo."
+     ],
+     [
+      "Rođena je u Londonu, a kada je imala 11 godina, porodica se preselila u Prištinu.",
+      "She was born in London, and when she was 11, the family moved to Pristina."
+     ]
+    ],
+    [
+     [
+      "Ljeti su roditelji vozili djecu iz Prištine do mora u Crnoj Gori ili Albaniji.",
+      "In summer her parents drove the children from Pristina to the sea in Montenegro or Albania."
+     ],
+     [
+      "Tamo su ostajali koliko god su željeli.",
+      "They stayed there as long as they wanted."
+     ],
+     [
+      "Prvi put je putovala sa samo 3 mjeseca, kada je njen otac kao rok muzičar svirao u Turskoj.",
+      "She first travelled at only 3 months old, when her father played in Turkey as a rock musician."
+     ],
+     [
+      "Kaže da je zbog roditelja i danas želi vidjeti što više svijeta.",
+      "She says that because of her parents she still wants to see as much of the world as possible."
+     ]
+    ],
+    [
+     [
+      "Dua Lipa sa porodicom organizuje festival Sunny Hill u Prištini.",
+      "Dua Lipa organises the Sunny Hill festival in Pristina with her family."
+     ],
+     [
+      "Ona se zalaže za slobodu kretanja, jer su građani Kosova do 2024. godine trebali vize za EU.",
+      "She supports freedom of movement, because citizens of Kosovo needed visas for the EU until 2024."
+     ],
+     [
+      "Ove godine udala se za glumca Calluma Turnera na Siciliji, gdje su slavili do jutra.",
+      "This year she married actor Callum Turner in Sicily, where they celebrated until morning."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjevačica",
+     "singer (female)"
+    ],
+    [
+     "djetinjstvo",
+     "childhood"
+    ],
+    [
+     "naslovnica",
+     "cover, front page"
+    ],
+    [
+     "more",
+     "sea"
+    ],
+    [
+     "putovati",
+     "to travel"
+    ],
+    [
+     "kretanje",
+     "movement"
+    ],
+    [
+     "viza",
+     "visa"
+    ]
+   ]
+  },
   {
    "id": "261215046",
    "source": "Klix.ba",
@@ -4916,876 +5758,6 @@
     [
      "napetost",
      "tension"
-    ]
-   ]
-  },
-  {
-   "id": "261213102",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/cameron-diaz-u-novom-netflixovom-filmu-bad-day-kriticari-hvale-glumicu-ali-ne-i-komediju/261213102",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213102.jpg",
-   "published": "2026-12-13T16:20:00+01:00",
-   "title": [
-    "Kritičari hvale Cameron Diaz, ali ne i film \"Bad Day\"",
-    "Critics praise Cameron Diaz, but not the film \"Bad Day\""
-   ],
-   "body": [
-    [
-     [
-      "Na Netflixu je 11. decembra izašao novi film \"Bad Day\" s Cameron Diaz u glavnoj ulozi.",
-      "The new film \"Bad Day\" starring Cameron Diaz came out on Netflix on 11 December."
-     ],
-     [
-      "To je akcijska komedija koju je režirao Jake Szymanski.",
-      "It is an action comedy directed by Jake Szymanski."
-     ],
-     [
-      "Diaz glumi Joy, samohranu majku koja želi stići na nogometnu utakmicu svoje kćerke.",
-      "Diaz plays Joy, a single mother who wants to get to her daughter's football match."
-     ]
-    ],
-    [
-     [
-      "Ali taj dan postaje najgori dan njenog života, jer joj se sve loše dešava.",
-      "But that day becomes the worst day of her life, because everything bad happens to her."
-     ],
-     [
-      "Prvo joj blokiraju račun u banci, a zatim joj odnesu auto, pa sve završi potjerom policije kroz grad.",
-      "First her bank account is blocked, then her car is towed, and it all ends in a police chase through the city."
-     ],
-     [
-      "Kritičari su uglavnom rekli da je glumica dobra, ali da je komedija slaba.",
-      "Critics mostly said that the actress is good, but that the comedy is weak."
-     ],
-     [
-      "Portal JoBlo dao je filmu ocjenu 5 od 10, a Moviefone 68 od 100.",
-      "The JoBlo portal gave the film a score of 5 out of 10, and Moviefone 68 out of 100."
-     ]
-    ],
-    [
-     [
-      "Brian Tallerico s portala RogerEbert.com napisao je da film nije ni loš ni dobar.",
-      "Brian Tallerico of the RogerEbert.com portal wrote that the film is neither bad nor good."
-     ],
-     [
-      "Rekao je i da će ga gledaoci brzo zaboraviti.",
-      "He also said that viewers would quickly forget it."
-     ],
-     [
-      "Ovo je drugi film Cameron Diaz za Netflix otkako se vratila glumi.",
-      "This is Cameron Diaz's second film for Netflix since she returned to acting."
-     ],
-     [
-      "Ni njen prethodni film nije dobio dobre kritike, ali je 7 sedmica bio na listi najgledanijih filmova.",
-      "Her previous film didn't get good reviews either, but it was on the list of most-watched films for 7 weeks."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kritičar",
-     "critic"
-    ],
-    [
-     "hvaliti",
-     "to praise"
-    ],
-    [
-     "glumica",
-     "actress"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "samohrana majka",
-     "single mother"
-    ],
-    [
-     "potjera",
-     "chase"
-    ],
-    [
-     "ocjena",
-     "rating, score"
-    ],
-    [
-     "gledalac",
-     "viewer"
-    ]
-   ]
-  },
-  {
-   "id": "261213094",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/crnogorska-zastupnica-imama-jasavica-je-prijavio-covjek-koji-je-otkrio-spomenik-vojvodi-durisicu-uhapsite-i-mene/261213094",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213094.jpg",
-   "published": "2026-12-13T15:31:00+01:00",
-   "title": [
-    "Crnogorska zastupnica brani uhapšenog imama i traži da i nju uhapse",
-    "Montenegrin MP defends the arrested imam and asks to be arrested too"
-   ],
-   "body": [
-    [
-     [
-      "Zastupnica Bošnjačke stranke u Skupštini Crne Gore Kenana Strujić-Harbić oglasila se na Facebooku.",
-      "Bosniak Party MP in the Parliament of Montenegro Kenana Strujić-Harbić spoke out on Facebook."
-     ],
-     [
-      "Pisala je o hapšenju imama Seada Jasavića, a na kraju je napisala: \"Uhapsite i mene.\"",
-      "She wrote about the arrest of imam Sead Jasavić, and at the end she wrote: \"Arrest me too.\""
-     ],
-     [
-      "Policija je imama uhapsila zbog sumnje na govor mržnje.",
-      "The police arrested the imam on suspicion of hate speech."
-     ]
-    ],
-    [
-     [
-      "Jasavić je na Facebooku objavio tekst o eksplozijama u fabrici \"Prva iskra\" kod Obrenovca u Srbiji.",
-      "Jasavić posted a text on Facebook about the explosions at the \"Prva iskra\" factory near Obrenovac in Serbia."
-     ],
-     [
-      "U tim eksplozijama poginulo je 13 ljudi, a više od 1.700 je tražilo ljekarsku pomoć.",
-      "13 people were killed in those explosions, and more than 1,700 asked for medical help."
-     ],
-     [
-      "Prema neslužbenim informacijama, hapšenje je naredio tužilac u Plavu.",
-      "According to unofficial information, a prosecutor in Plav ordered the arrest."
-     ],
-     [
-      "Strujić-Harbić tvrdi da je imama prijavio Vladislav Dajković, lider stranke Slobodna Crna Gora.",
-      "Strujić-Harbić claims that the imam was reported by Vladislav Dajković, the leader of the Free Montenegro party."
-     ]
-    ],
-    [
-     [
-      "Ona je rekla da imam žali za nevinim žrtvama i da nije slavio njihovu smrt.",
-      "She said that the imam mourns the innocent victims and did not celebrate their deaths."
-     ],
-     [
-      "Također je rekla da je Dajković bio na otkrivanju spomenika četničkom komandantu Pavlu Đurišiću.",
-      "She also said that Dajković was at the unveiling of a monument to Chetnik commander Pavle Đurišić."
-     ],
-     [
-      "Prema njenim riječima, Dajković godinama potiče napetosti među narodima u Crnoj Gori.",
-      "According to her, Dajković has been stirring up tensions between peoples in Montenegro for years."
-     ],
-     [
-      "Zato smatra da je hapšenje imama nepravedno i da pravosuđe nije nezavisno.",
-      "That is why she believes that the imam's arrest is unfair and that the judiciary is not independent."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zastupnica",
-     "MP (female)"
-    ],
-    [
-     "hapšenje",
-     "arrest"
-    ],
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "govor mržnje",
-     "hate speech"
-    ],
-    [
-     "tužilac",
-     "prosecutor"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ],
-    [
-     "spomenik",
-     "monument"
-    ],
-    [
-     "pravosuđe",
-     "judiciary"
-    ]
-   ]
-  },
-  {
-   "id": "261213070",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/mladi-tuzlaci-napravili-pametnu-narukvicu-za-osobe-s-demencijom/261213070",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213070.jpg",
-   "published": "2026-12-13T14:53:00+01:00",
-   "title": [
-    "Mladi Tuzlaci napravili pametnu narukvicu za osobe s demencijom",
-    "Young people from Tuzla made a smart bracelet for people with dementia"
-   ],
-   "body": [
-    [
-     [
-      "Dvojica učenika iz Tuzle, Ahmed Nuri Hasanović i Faris Plavšić, napravili su pametnu narukvicu.",
-      "Two students from Tuzla, Ahmed Nuri Hasanović and Faris Plavšić, made a smart bracelet."
-     ],
-     [
-      "Narukvica se zove The CareWear i pomaže osobama s demencijom, bolešću koja slabi pamćenje.",
-      "The bracelet is called The CareWear and helps people with dementia, an illness that weakens memory."
-     ],
-     [
-      "S njom su osvojili drugo mjesto na međunarodnom takmičenju u Aleksandriji u Egiptu.",
-      "With it they won second place at an international competition in Alexandria in Egypt."
-     ]
-    ],
-    [
-     [
-      "Narukvica mjeri temperaturu tijela, podsjeća osobu da pije tečnost i pomaže joj u svakodnevnim poslovima.",
-      "The bracelet measures body temperature, reminds the person to drink fluids and helps them with everyday tasks."
-     ],
-     [
-      "Takmičenje je trajalo od 12. do 14. novembra, a učestvovalo je 7 zemalja.",
-      "The competition lasted from 12 to 14 November, and 7 countries took part."
-     ],
-     [
-      "Mladi Tuzlaci bili su najmlađi takmičari te godine.",
-      "The young people from Tuzla were the youngest competitors that year."
-     ],
-     [
-      "Na projektu su radili od januara, a često su ostajali u školi i nakon nastave.",
-      "They worked on the project from January, and they often stayed at school after classes too."
-     ]
-    ],
-    [
-     [
-      "Plavšić je rekao da je ideja nastala zbog njegovog djeda, koji ima demenciju.",
-      "Plavšić said that the idea came about because of his grandfather, who has dementia."
-     ],
-     [
-      "Hasanović je rekao da je dijelove bilo teško pronaći na domaćem tržištu.",
-      "Hasanović said that the parts were hard to find on the local market."
-     ],
-     [
-      "Ekipa iz Brazila pozvala ih je na takmičenje u Brazilu u augustu 2027. godine.",
-      "A team from Brazil invited them to a competition in Brazil in August 2027."
-     ],
-     [
-      "Prije toga žele poboljšati narukvicu i dodati joj nove funkcije.",
-      "Before that they want to improve the bracelet and add new functions to it."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "narukvica",
-     "bracelet"
-    ],
-    [
-     "demencija",
-     "dementia"
-    ],
-    [
-     "učenik",
-     "student, pupil"
-    ],
-    [
-     "takmičenje",
-     "competition"
-    ],
-    [
-     "pamćenje",
-     "memory"
-    ],
-    [
-     "djed",
-     "grandfather"
-    ],
-    [
-     "tržište",
-     "market"
-    ],
-    [
-     "poboljšati",
-     "to improve"
-    ]
-   ]
-  },
-  {
-   "id": "261213072",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/dzeko-s-alajbegovicevim-ocem-obradovao-djecake-u-kolnu-pogledajte-radost-kada-su-ga-ugledali/261213072",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213072.jpg",
-   "published": "2026-12-13T13:21:00+01:00",
-   "title": [
-    "Džeko posjetio dječake u školi nogometa u Kelnu",
-    "Džeko visits boys at a football school in Cologne"
-   ],
-   "body": [
-    [
-     [
-      "Edin Džeko posjetio je centar za treninge KM1 Training u njemačkom gradu Kelnu.",
-      "Edin Džeko visited the KM1 Training centre in the German city of Cologne."
-     ],
-     [
-      "S njim je bio Semin Alajbegović, otac reprezentativca BiH Kerima Alajbegovića.",
-      "With him was Semin Alajbegović, father of BiH international Kerim Alajbegović."
-     ],
-     [
-      "Džeko je proveo vrijeme s dječacima koji tamo treniraju, a oni su bili oduševljeni.",
-      "Džeko spent time with the boys who train there, and they were thrilled."
-     ]
-    ],
-    [
-     [
-      "Centar je na Instagramu objavio fotografije i video i napisao da djeca taj trenutak nikada neće zaboraviti.",
-      "The centre posted photos and a video on Instagram and wrote that the children will never forget that moment."
-     ],
-     [
-      "U centru trenira 142 djece, a s njima rade 4 trenera.",
-      "142 children train at the centre, and 4 coaches work with them."
-     ],
-     [
-      "Tamo su ranije trenirali i Kerim i njegov mlađi brat Emre.",
-      "Kerim and his younger brother Emre also trained there earlier."
-     ]
-    ],
-    [
-     [
-      "Džeko ima 40 godina i najbolji je strijelac u historiji reprezentacije BiH.",
-      "Džeko is 40 years old and is the best scorer in the history of the BiH national team."
-     ],
-     [
-      "Od reprezentacije se oprostio početkom oktobra, ali i dalje igra za Schalke.",
-      "He said goodbye to the national team at the start of October, but he still plays for Schalke."
-     ],
-     [
-      "U petak je ušao u igru u posljednjih 15 minuta, a Schalke je pobijedio HSV sa 3:1.",
-      "On Friday he came on for the last 15 minutes, and Schalke beat HSV 3:1."
-     ],
-     [
-      "Kerim Alajbegović igra za Juventus i jedan je od najtraženijih mladih igrača iz BiH.",
-      "Kerim Alajbegović plays for Juventus and is one of the most sought-after young players from BiH."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "posjetiti",
-     "to visit"
-    ],
-    [
-     "dječak",
-     "boy"
-    ],
-    [
-     "trening",
-     "training"
-    ],
-    [
-     "trener",
-     "coach"
-    ],
-    [
-     "oduševljen",
-     "thrilled, delighted"
-    ],
-    [
-     "strijelac",
-     "goal scorer"
-    ],
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "oprostiti se",
-     "to say goodbye"
-    ]
-   ]
-  },
-  {
-   "id": "261213064",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/novi-sef-izraelske-diplomatije-mijenja-ton-ministar-koji-kaze-da-treba-baciti-atomsku-bombu-na-gazu-bit-ce-smijenjen/261213064",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213064.jpg",
-   "published": "2026-12-13T13:20:00+01:00",
-   "title": [
-    "Novi izraelski ministar vanjskih poslova Lapid najavio drugačiji ton",
-    "New Israeli foreign minister Lapid announces a different tone"
-   ],
-   "body": [
-    [
-     [
-      "Yair Lapid, novi ministar vanjskih poslova Izraela, govorio je u nedjelju na svečanosti u Jerusalemu.",
-      "Yair Lapid, Israel's new foreign minister, spoke on Sunday at a ceremony in Jerusalem."
-     ],
-     [
-      "Rekao je da djeca ne smiju umirati u ratovima odraslih, bez obzira na to jesu li Jevreji ili Arapi.",
-      "He said that children must not die in the wars of adults, regardless of whether they are Jews or Arabs."
-     ],
-     [
-      "Dodao je da patnja stanovnika Gaze Izraelu ne donosi sigurnost.",
-      "He added that the suffering of Gaza's residents does not bring Israel security."
-     ]
-    ],
-    [
-     [
-      "Lapid je najavio da će biti smijenjen svaki ministar koji kaže da treba baciti atomsku bombu na Gazu.",
-      "Lapid announced that any minister who says an atomic bomb should be dropped on Gaza will be dismissed."
-     ],
-     [
-      "Isto važi za ministra koji kaže da se djeca mogu izgladnjivati.",
-      "The same applies to a minister who says that children can be starved."
-     ],
-     [
-      "Ministar Amichai Eliyahu je 2023. godine rekao da je atomska bomba jedna od opcija, ali Netanyahu ga tada nije smijenio.",
-      "In 2023 minister Amichai Eliyahu said that an atomic bomb was one of the options, but Netanyahu did not dismiss him at the time."
-     ],
-     [
-      "Lapid je također rekao da je terorista svako ko napada Palestince na Zapadnoj obali.",
-      "Lapid also said that anyone who attacks Palestinians in the West Bank is a terrorist."
-     ]
-    ],
-    [
-     [
-      "Nova vlada Gadija Eisenkota želi vratiti ambasadora u Španiju i ponovo otvoriti ambasadu u Irskoj.",
-      "Gadi Eisenkot's new government wants to return the ambassador to Spain and reopen the embassy in Ireland."
-     ],
-     [
-      "Ipak, Lapid je rekao da palestinska država neće nastati u narednim godinama.",
-      "However, Lapid said that a Palestinian state will not be created in the coming years."
-     ],
-     [
-      "Kao razlog je naveo sigurnost i to da većina u Izraelu nakon 7. oktobra ne podržava tu ideju.",
-      "As the reason he cited security and the fact that after 7 October a majority in Israel does not support the idea."
-     ],
-     [
-      "Predložio je oprezan napredak, korak po korak.",
-      "He proposed cautious progress, step by step."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ministar vanjskih poslova",
-     "foreign minister"
-    ],
-    [
-     "svečanost",
-     "ceremony"
-    ],
-    [
-     "patnja",
-     "suffering"
-    ],
-    [
-     "smijeniti",
-     "to dismiss"
-    ],
-    [
-     "izgladnjivati",
-     "to starve"
-    ],
-    [
-     "ambasada",
-     "embassy"
-    ],
-    [
-     "država",
-     "state"
-    ],
-    [
-     "oprezan",
-     "cautious"
-    ]
-   ]
-  },
-  {
-   "id": "261213068",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/preminula-majka-srebrenice-behija-dzananovic-u-genocidu-je-izgubila-sina-supruga-i-brojne-clanove-porodice/261213068",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213068.jpg",
-   "published": "2026-12-13T13:10:00+01:00",
-   "title": [
-    "Preminula Behija Džananović, jedna od majki Srebrenice",
-    "Behija Džananović, one of the mothers of Srebrenica, has died"
-   ],
-   "body": [
-    [
-     [
-      "Preminula je Behija Džananović, jedna od majki Srebrenice.",
-      "Behija Džananović, one of the mothers of Srebrenica, has died."
-     ],
-     [
-      "Vijest o njenoj smrti objavila je humanitarna organizacija MFS-EMMAUS.",
-      "The news of her death was announced by the humanitarian organisation MFS-EMMAUS."
-     ],
-     [
-      "U ratu i genocidu izgubila je sina, supruga i mnoge članove porodice.",
-      "In the war and the genocide she lost her son, her husband and many members of her family."
-     ]
-    ],
-    [
-     [
-      "Behija je bila dio projekta \"Ljubav za majke Srebrenice\", kojim organizacija pomaže tim ženama.",
-      "Behija was part of the project \"Love for the Mothers of Srebrenica\", through which the organisation helps these women."
-     ],
-     [
-      "Samo nekoliko dana prije smrti dobila je drva za ogrjev za zimu koja dolazi.",
-      "Only a few days before her death she received firewood for the coming winter."
-     ],
-     [
-      "Ipak, nije dočekala da ih iskoristi.",
-      "However, she did not live to use it."
-     ],
-     [
-      "Organizacija kaže da je to bio jedan od njihovih posljednjih susreta s njom.",
-      "The organisation says that this was one of their last meetings with her."
-     ]
-    ],
-    [
-     [
-      "U saopćenju organizacija piše da je Behija otišla tiho, noseći bol i sjećanja na voljene ljude.",
-      "In a statement the organisation writes that Behija left quietly, carrying pain and memories of her loved ones."
-     ],
-     [
-      "Dodali su da će njen osmijeh ostati s njima.",
-      "They added that her smile will stay with them."
-     ],
-     [
-      "Organizacija moli da joj Bog podari džennet i da je spoji s njenim najmilijima.",
-      "The organisation prays that God grants her paradise and reunites her with her dearest ones."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "preminuti",
-     "to pass away"
-    ],
-    [
-     "majka",
-     "mother"
-    ],
-    [
-     "genocid",
-     "genocide"
-    ],
-    [
-     "suprug",
-     "husband"
-    ],
-    [
-     "drva za ogrjev",
-     "firewood"
-    ],
-    [
-     "susret",
-     "meeting"
-    ],
-    [
-     "bol",
-     "pain"
-    ],
-    [
-     "sjećanje",
-     "memory"
-    ]
-   ]
-  },
-  {
-   "id": "261213061",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/papa-lav-imenovao-prve-kardinale-medu-njima-i-zagrebacki-nadbiskup-drazen-kutlesa-rodom-iz-bih/261213061",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213061.jpg",
-   "published": "2026-12-13T12:38:00+01:00",
-   "title": [
-    "Papa Lav imenovao prve kardinale, među njima i Kutleša iz BiH",
-    "Pope Leo names his first cardinals, among them Kutleša from BiH"
-   ],
-   "body": [
-    [
-     [
-      "Papa Lav XIV je u nedjelju nakon molitve Angelus objavio imena svojih prvih kardinala.",
-      "On Sunday after the Angelus prayer, Pope Leo XIV announced the names of his first cardinals."
-     ],
-     [
-      "Među njima je i zagrebački nadbiskup Dražen Kutleša, koji je rođen u Tomislavgradu.",
-      "Among them is the Archbishop of Zagreb, Dražen Kutleša, who was born in Tomislavgrad."
-     ],
-     [
-      "Novi kardinali bit će svečano postavljeni 22. februara.",
-      "The new cardinals will be formally installed on 22 February."
-     ]
-    ],
-    [
-     [
-      "Papa je imenovao 7 kardinala, a svi su mlađi od 80 godina.",
-      "The Pope named 7 cardinals, and all of them are younger than 80."
-     ],
-     [
-      "Zato mogu glasati na konklavi, sastanku na kojem kardinali biraju novog papu.",
-      "That is why they can vote in a conclave, the meeting at which cardinals choose a new pope."
-     ],
-     [
-      "Četiri kardinala dolaze iz Evrope, dva iz Afrike, a jedan iz Sjeverne Amerike.",
-      "Four cardinals come from Europe, two from Africa and one from North America."
-     ],
-     [
-      "Među njima su nadbiskupi Pariza, Westminstera, New Yorka i Addis Abebe.",
-      "Among them are the archbishops of Paris, Westminster, New York and Addis Ababa."
-     ]
-    ],
-    [
-     [
-      "Kutleša je odrastao u selu Prisoje kod Tomislavgrada, a studirao je u Sarajevu.",
-      "Kutleša grew up in the village of Prisoje near Tomislavgrad, and he studied in Sarajevo."
-     ],
-     [
-      "Od 2023. godine vodi Zagrebačku nadbiskupiju i predsjednik je Hrvatske biskupske konferencije.",
-      "Since 2023 he has led the Archdiocese of Zagreb and he is president of the Croatian Bishops' Conference."
-     ],
-     [
-      "On je drugi kardinal rođen u BiH, nakon Vinka Puljića.",
-      "He is the second cardinal born in BiH, after Vinko Puljić."
-     ],
-     [
-      "Očekuje se da papa u maju posjeti Hrvatsku i Sloveniju.",
-      "The Pope is expected to visit Croatia and Slovenia in May."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "papa",
-     "pope"
-    ],
-    [
-     "kardinal",
-     "cardinal"
-    ],
-    [
-     "nadbiskup",
-     "archbishop"
-    ],
-    [
-     "molitva",
-     "prayer"
-    ],
-    [
-     "imenovati",
-     "to appoint, to name"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "odrasti",
-     "to grow up"
-    ],
-    [
-     "selo",
-     "village"
-    ]
-   ]
-  },
-  {
-   "id": "261213063",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/dugo-uzimanje-melatonina-povezano-s-vecim-rizikom-od-zatajenja-srca/261213063",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213063.jpg",
-   "published": "2026-12-13T12:31:00+01:00",
-   "title": [
-    "Dugo uzimanje melatonina povezano s većim rizikom za srce",
-    "Long-term melatonin use linked to a higher risk for the heart"
-   ],
-   "body": [
-    [
-     [
-      "Novo istraživanje pokazuje da odrasli s hroničnom nesanicom imaju veći rizik od zatajenja srca ako dugo uzimaju melatonin.",
-      "New research shows that adults with chronic insomnia have a higher risk of heart failure if they take melatonin for a long time."
-     ],
-     [
-      "Melatonin je hormon koji tijelo samo proizvodi kada padne mrak.",
-      "Melatonin is a hormone that the body produces itself when it gets dark."
-     ],
-     [
-      "Rezultati su predstavljeni na kongresu Američkog udruženja za srce.",
-      "The results were presented at a congress of the American Heart Association."
-     ]
-    ],
-    [
-     [
-      "Naučnici su pregledali podatke o 130.828 odraslih osoba i pratili ih 5 godina.",
-      "Scientists reviewed data on 130,828 adults and followed them for 5 years."
-     ],
-     [
-      "Polovina njih uzimala je melatonin najmanje godinu dana.",
-      "Half of them took melatonin for at least a year."
-     ],
-     [
-      "Zatajenje srca dobilo je 4,6 posto osoba koje su uzimale melatonin, a 2,7 posto ostalih.",
-      "Heart failure was diagnosed in 4.6 percent of people who took melatonin, and in 2.7 percent of the others."
-     ],
-     [
-      "Umrlo je 7,8 posto korisnika melatonina, što je skoro dvostruko više nego u drugoj grupi.",
-      "7.8 percent of melatonin users died, which is almost twice as many as in the other group."
-     ]
-    ],
-    [
-     [
-      "Glavni autor studije rekao je da istraživanje ne dokazuje da melatonin direktno uzrokuje bolest.",
-      "The lead author of the study said that the research does not prove that melatonin directly causes the disease."
-     ],
-     [
-      "Kardiolozi upozoravaju da problem može biti i sama nesanica ili druge bolesti.",
-      "Cardiologists warn that the problem may also be the insomnia itself or other illnesses."
-     ],
-     [
-      "Studija još nije objavljena u stručnom časopisu.",
-      "The study has not yet been published in a scientific journal."
-     ],
-     [
-      "Autori savjetuju da ljudi koji dugo uzimaju melatonin razgovaraju sa svojim ljekarom.",
-      "The authors advise that people who take melatonin for a long time talk to their doctor."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "nesanica",
-     "insomnia"
-    ],
-    [
-     "zatajenje srca",
-     "heart failure"
-    ],
-    [
-     "rizik",
-     "risk"
-    ],
-    [
-     "hormon",
-     "hormone"
-    ],
-    [
-     "istraživanje",
-     "research, study"
-    ],
-    [
-     "dokazati",
-     "to prove"
-    ],
-    [
-     "uzrokovati",
-     "to cause"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ]
-   ]
-  },
-  {
-   "id": "261213058",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/u-crnoj-gori-uhapsen-imam-sead-jasavic-sumnjici-se-za-govor-mrznje-zbog-objave-o-eksploziji-kod-obrenovca/261213058",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261213058.jpg",
-   "published": "2026-12-13T12:10:00+01:00",
-   "title": [
-    "U Plavu uhapšen imam zbog objave o eksploziji kod Obrenovca",
-    "Imam arrested in Plav over a post about the explosion near Obrenovac"
-   ],
-   "body": [
-    [
-     [
-      "Policija u Plavu u Crnoj Gori uhapsila je imama Seada Jasavića.",
-      "Police in Plav in Montenegro have arrested imam Sead Jasavić."
-     ],
-     [
-      "Sumnja se da je počinio teški govor mržnje.",
-      "He is suspected of committing serious hate speech."
-     ],
-     [
-      "To je objavio portal Vijesti, koji se poziva na nekoliko neslužbenih izvora.",
-      "This was reported by the Vijesti portal, which cites several unofficial sources."
-     ]
-    ],
-    [
-     [
-      "Jasavić je uhapšen po nalogu državnog tužioca u Plavu.",
-      "Jasavić was arrested on the order of the state prosecutor in Plav."
-     ],
-     [
-      "Razlog je njegova objava na Facebooku o eksplozijama u fabrici \"Prva iskra\" u Bariču kod Obrenovca.",
-      "The reason is his Facebook post about the explosions at the \"Prva iskra\" factory in Barič near Obrenovac."
-     ],
-     [
-      "Prema pisanju medija, u objavi postoje elementi krivičnog djela.",
-      "According to media reports, the post contains elements of a criminal offence."
-     ]
-    ],
-    [
-     [
-      "Fabrika u Bariču proizvodi za vojnu industriju, a eksplozije su se dogodile u subotu ujutro.",
-      "The factory in Barič produces for the military industry, and the explosions happened on Saturday morning."
-     ],
-     [
-      "U nizu snažnih eksplozija poginulo je 13 ljudi.",
-      "13 people were killed in a series of strong explosions."
-     ],
-     [
-      "Više od 1.700 osoba zatražilo je medicinsku pomoć.",
-      "More than 1,700 people asked for medical help."
-     ],
-     [
-      "Još nije poznato kakve će optužbe imam dobiti i da li je on nešto izjavio.",
-      "It is not yet known what charges the imam will face and whether he has said anything."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "govor mržnje",
-     "hate speech"
-    ],
-    [
-     "objava",
-     "post, announcement"
-    ],
-    [
-     "tužilac",
-     "prosecutor"
-    ],
-    [
-     "nalog",
-     "order, warrant"
-    ],
-    [
-     "krivično djelo",
-     "criminal offence"
-    ],
-    [
-     "eksplozija",
-     "explosion"
-    ],
-    [
-     "fabrika",
-     "factory"
     ]
    ]
   }
