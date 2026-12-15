@@ -1,18 +1,876 @@
 {
- "updated": "2026-12-14T18:45:00+01:00",
+ "updated": "2026-12-15T07:45:00+01:00",
  "front": [
-  "261214161",
-  "261214268",
-  "261214281",
-  "261214143",
-  "261214257",
-  "261214244",
+  "261215004",
+  "261215016",
+  "261215018",
+  "261215024",
+  "261215002",
+  "261215005",
   "261214020",
-  "261214260",
-  "261214227",
-  "261214215"
+  "261214344",
+  "261214322",
+  "261214348"
  ],
  "articles": [
+  {
+   "id": "261215024",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/nurkic-prvi-u-historiji-utah-jazza-s-50-skokova-i-50-asistencija-u-7-utakmica/261215024",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215024.jpg",
+   "published": "2026-12-15T07:30:00+01:00",
+   "title": [
+    "Nurkić napravio rekord u historiji Utah Jazza",
+    "Nurkić set a record in Utah Jazz history"
+   ],
+   "body": [
+    [
+     [
+      "Bh. košarkaš Jusuf Nurkić postao je prvi igrač Utah Jazza s 50 skokova i 50 asistencija u prvih 7 utakmica.",
+      "Bosnian basketball player Jusuf Nurkić became the first Utah Jazz player with 50 rebounds and 50 assists in the first 7 games."
+     ],
+     [
+      "To je objavio njegov klub nakon utakmice protiv Minnesote u Salt Lake Cityju.",
+      "His club announced this after the game against Minnesota in Salt Lake City."
+     ]
+    ],
+    [
+     [
+      "Utah je izgubio rezultatom 115:119.",
+      "Utah lost with a score of 115:119."
+     ],
+     [
+      "Nurkić je imao 2 poena, 9 skokova i 6 asistencija, ali je pogodio samo 1 od 5 šuteva.",
+      "Nurkić had 2 points, 9 rebounds and 6 assists, but made only 1 of 5 shots."
+     ],
+     [
+      "Ove sezone isti učinak u prvih 7 utakmica imali su i LeBron James, Nikola Jokić i Luka Dončić.",
+      "This season LeBron James, Nikola Jokić and Luka Dončić also had the same output in their first 7 games."
+     ],
+     [
+      "Na tom spisku su još Alperen Sengun i Jalen Johnson.",
+      "Also on that list are Alperen Sengun and Jalen Johnson."
+     ]
+    ],
+    [
+     [
+      "Nurkić je sezonu počeo kasno, jer je u pripremama povrijedio stopalo.",
+      "Nurkić started the season late because he injured his foot during preseason."
+     ],
+     [
+      "Prvu utakmicu odigrao je 27. novembra protiv Denvera.",
+      "He played his first game on 27 November against Denver."
+     ],
+     [
+      "Već u drugoj utakmici, protiv Phoenixa, imao je 10 poena i 13 asistencija.",
+      "Already in his second game, against Phoenix, he had 10 points and 13 assists."
+     ],
+     [
+      "Nakon oporavka od povrede igra vrlo dobro i važan je igrač tima.",
+      "After recovering from the injury he is playing very well and is an important player for the team."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarkaš",
+     "basketball player"
+    ],
+    [
+     "skok",
+     "rebound"
+    ],
+    [
+     "asistencija",
+     "assist"
+    ],
+    [
+     "utakmica",
+     "game, match"
+    ],
+    [
+     "izgubiti",
+     "to lose"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "stopalo",
+     "foot"
+    ],
+    [
+     "oporavak",
+     "recovery"
+    ]
+   ]
+  },
+  {
+   "id": "261215016",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/ovo-je-devet-predlozenih-clanova-za-popunjavanje-ustavnopravne-komisije-predstavnickog-doma-parlamenta-bih/261215016",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215016.jpg",
+   "published": "2026-12-15T07:19:00+01:00",
+   "title": [
+    "Parlament BiH danas bira članove važne komisije",
+    "The BiH Parliament elects members of an important committee today"
+   ],
+   "body": [
+    [
+     [
+      "Predstavnički dom Parlamenta BiH danas bi trebao izabrati 9 članova Ustavnopravne komisije.",
+      "The House of Representatives of the BiH Parliament is expected to elect 9 members of the Constitutional-Legal Committee today."
+     ],
+     [
+      "Hitnu sjednicu u 13 sati sazvao je predsjedavajući doma Marinko Čavara.",
+      "The urgent session at 1 p.m. was called by the chair of the house, Marinko Čavara."
+     ]
+    ],
+    [
+     [
+      "SDA i SNSD dobit će po 2 mjesta u komisiji.",
+      "SDA and SNSD will get 2 seats each in the committee."
+     ],
+     [
+      "Po jedno mjesto imat će SDP, SBiH, HDZ BiH, Mješoviti klub i Srpski klub.",
+      "SDP, SBiH, HDZ BiH, the Mixed Club and the Serb Club will have one seat each."
+     ],
+     [
+      "SDA predlaže Harisa Zahiragića i Muamera Zukića, a SNSD Milorada Kojića i Obrena Petrovića.",
+      "SDA proposes Haris Zahiragić and Muamer Zukić, and SNSD Milorad Kojić and Obren Petrović."
+     ],
+     [
+      "Među ostalim kandidatima su Albin Muslić, Amra Švrakić i sam Čavara.",
+      "Among the other candidates are Albin Muslić, Amra Švrakić and Čavara himself."
+     ],
+     [
+      "Na dnevnom redu je i popunjavanje još 7 komisija, na primjer za finansije i budžet.",
+      "Also on the agenda is filling 7 more committees, for example for finance and the budget."
+     ]
+    ],
+    [
+     [
+      "Zakoni ne idu odmah na sjednicu doma, nego prvo prolaze kroz komisije.",
+      "Laws do not go straight to a session of the house, but first pass through committees."
+     ],
+     [
+      "Ustavnopravna komisija provjerava da li je prijedlog u skladu s Ustavom BiH.",
+      "The Constitutional-Legal Committee checks whether a proposal is in line with the BiH Constitution."
+     ],
+     [
+      "Dok komisije nisu popunjene, parlament ne može raditi na zakonima.",
+      "Until the committees are filled, parliament cannot work on laws."
+     ],
+     [
+      "Zato se čeka i budžet institucija BiH.",
+      "That is why the budget of the BiH institutions is also waiting."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "komisija",
+     "committee"
+    ],
+    [
+     "član",
+     "member"
+    ],
+    [
+     "sjednica",
+     "session"
+    ],
+    [
+     "sazvati",
+     "to call (a meeting)"
+    ],
+    [
+     "mjesto",
+     "seat, place"
+    ],
+    [
+     "zakon",
+     "law"
+    ],
+    [
+     "budžet",
+     "budget"
+    ],
+    [
+     "popuniti",
+     "to fill"
+    ]
+   ]
+  },
+  {
+   "id": "261215018",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/skijanje/preminula-ariana-boras-bh-skijasica-i-trostruka-olimpijka/261215018",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215018.jpg",
+   "published": "2026-12-15T07:06:00+01:00",
+   "title": [
+    "Preminula skijašica Ariana Boras, trostruka olimpijka",
+    "Skier Ariana Boras, a three-time Olympian, has died"
+   ],
+   "body": [
+    [
+     [
+      "Bivša bh. skijašica Ariana Boras preminula je u Bormiju u Italiji nakon kratke i teške bolesti.",
+      "Former Bosnian skier Ariana Boras died in Bormio in Italy after a short and serious illness."
+     ],
+     [
+      "Rođena je 15. decembra 1976. godine u Konjicu, pa bi danas napunila 50 godina.",
+      "She was born on 15 December 1976 in Konjic, so she would have turned 50 today."
+     ],
+     [
+      "Vijest su na društvenim mrežama podijelili prijatelji i sugrađani iz Konjica.",
+      "Friends and fellow citizens from Konjic shared the news on social networks."
+     ]
+    ],
+    [
+     [
+      "Boras je nastupila na tri zimske olimpijske igre.",
+      "Boras competed at three Winter Olympic Games."
+     ],
+     [
+      "U Albertvilleu 1992. godine imala je samo 15 godina i skijala je pod zastavom Jugoslavije.",
+      "In Albertville in 1992 she was only 15 and skied under the flag of Yugoslavia."
+     ],
+     [
+      "U Lillehammeru 1994. godine BiH je prvi put nastupila kao nezavisna država, a ona je u slalomu bila 27.",
+      "In Lillehammer in 1994 BiH competed for the first time as an independent state, and she was 27th in the slalom."
+     ],
+     [
+      "Tada je bila najmlađa bh. sportistica u historiji zimskih igara.",
+      "She was then the youngest Bosnian athlete in the history of the Winter Games."
+     ],
+     [
+      "Na igrama u Naganu 1998. godine bila je 39. u superveleslalomu.",
+      "At the Games in Nagano in 1998 she was 39th in the super-G."
+     ]
+    ],
+    [
+     [
+      "Skijati je počela zbog oca, koji je bio instruktor skijanja na Bjelašnici.",
+      "She started skiing because of her father, who was a ski instructor on Bjelašnica."
+     ],
+     [
+      "Zbog rata se nakon 1992. godine nije mogla vratiti kući, pa je trenirala u Sloveniji i Italiji.",
+      "Because of the war she could not return home after 1992, so she trained in Slovenia and Italy."
+     ],
+     [
+      "Bormio je kasnije postao njen dom, a karijeru je završila 2001. godine.",
+      "Bormio later became her home, and she ended her career in 2001."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "skijašica",
+     "skier (female)"
+    ],
+    [
+     "preminuti",
+     "to die, pass away"
+    ],
+    [
+     "bolest",
+     "illness"
+    ],
+    [
+     "nastupiti",
+     "to compete, perform"
+    ],
+    [
+     "zastava",
+     "flag"
+    ],
+    [
+     "nezavisan",
+     "independent"
+    ],
+    [
+     "otac",
+     "father"
+    ],
+    [
+     "karijera",
+     "career"
+    ]
+   ]
+  },
+  {
+   "id": "261215005",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/preminuo-raoni-metuktire-legendarni-brazilski-poglavica-i-globalni-simbol-borbe-za-spas-amazonije/261215005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215005.jpg",
+   "published": "2026-12-15T06:32:00+01:00",
+   "title": [
+    "Preminuo Raoni Metuktire, borac za spas Amazonije",
+    "Raoni Metuktire, a fighter to save the Amazon, has died"
+   ],
+   "body": [
+    [
+     [
+      "Preminuo je Raoni Metuktire, poznati brazilski poglavica i borac za zaštitu Amazonije.",
+      "Raoni Metuktire, a famous Brazilian chief and fighter for the protection of the Amazon, has died."
+     ],
+     [
+      "Smrt su potvrdile brazilske institucije, a u državi su proglašena 3 dana žalosti.",
+      "Brazilian institutions confirmed his death, and 3 days of mourning were declared in the country."
+     ],
+     [
+      "Bio je član naroda Kayapó i za prava svoje zajednice borio se od 1950-ih godina.",
+      "He was a member of the Kayapó people and had fought for the rights of his community since the 1950s."
+     ]
+    ],
+    [
+     [
+      "Svjetski poznat postao je 1989. godine, kada je sa muzičarem Stingom obišao 13 država.",
+      "He became world famous in 1989, when he toured 13 countries with musician Sting."
+     ],
+     [
+      "Tada je upozoravao na uništavanje šuma i skupljao novac za zemlju domorodačkih naroda.",
+      "At that time he warned about the destruction of forests and raised money for the land of Indigenous peoples."
+     ],
+     [
+      "Kasnije se često sastajao sa svjetskim liderima i govorio protiv nelegalnih rudnika i sječe šuma.",
+      "Later he often met world leaders and spoke against illegal mines and the cutting of forests."
+     ],
+     [
+      "Mnogi su ga prepoznavali po pločici u usni i žutoj kruni od perja.",
+      "Many recognised him by the plate in his lip and his yellow crown of feathers."
+     ]
+    ],
+    [
+     [
+      "Bio je oštar kritičar bivšeg predsjednika Jaira Bolsonara, a blizak sadašnjem predsjedniku Luli da Silvi.",
+      "He was a sharp critic of former president Jair Bolsonaro, and close to the current president Lula da Silva."
+     ],
+     [
+      "Prošlog mjeseca Lula ga je posjetio i službeno priznao zemlju na kojoj je Raoni rođen.",
+      "Last month Lula visited him and officially recognised the land where Raoni was born."
+     ],
+     [
+      "Lula je rekao da je njegov glas protiv uništavanja Amazonije potresao svijet.",
+      "Lula said that his voice against the destruction of the Amazon had shaken the world."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "poglavica",
+     "chief (of a tribe)"
+    ],
+    [
+     "zaštita",
+     "protection"
+    ],
+    [
+     "žalost",
+     "mourning"
+    ],
+    [
+     "šuma",
+     "forest"
+    ],
+    [
+     "uništavanje",
+     "destruction"
+    ],
+    [
+     "domorodački",
+     "indigenous"
+    ],
+    [
+     "rudnik",
+     "mine"
+    ],
+    [
+     "kritičar",
+     "critic"
+    ]
+   ]
+  },
+  {
+   "id": "261215004",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/svjetska-elita-na-jednom-mjestu-koga-su-sve-donald-i-melania-trump-docekali-u-mar-a-lagu/261215004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215004.jpg",
+   "published": "2026-12-15T06:15:00+01:00",
+   "title": [
+    "Trump ugostio lidere G20 na večeri u Mar-a-Lagu",
+    "Trump hosted G20 leaders at a dinner in Mar-a-Lago"
+   ],
+   "body": [
+    [
+     [
+      "Donald i Melania Trump u ponedjeljak su na večeri dočekali svjetske lidere u svom klubu Mar-a-Lago na Floridi.",
+      "On Monday Donald and Melania Trump welcomed world leaders at a dinner in their Mar-a-Lago club in Florida."
+     ],
+     [
+      "Večera je bila nakon prvog dana samita G20, koji traje 14. i 15. decembra.",
+      "The dinner came after the first day of the G20 summit, which lasts on 14 and 15 December."
+     ],
+     [
+      "Samit se održava u Trumpovom golf odmaralištu Doral blizu Miamija.",
+      "The summit is being held at Trump's Doral golf resort near Miami."
+     ]
+    ],
+    [
+     [
+      "Na večeri su bili kineski predsjednik Xi Jinping, Emmanuel Macron, Recep Tayyip Erdogan, Narendra Modi i Giorgia Meloni.",
+      "At the dinner were Chinese president Xi Jinping, Emmanuel Macron, Recep Tayyip Erdogan, Narendra Modi and Giorgia Meloni."
+     ],
+     [
+      "Rusiju je predstavljao ministar Sergej Lavrov, jer Vladimir Putin nije došao.",
+      "Russia was represented by minister Sergey Lavrov, because Vladimir Putin did not come."
+     ],
+     [
+      "Došli su i šefovi velikih tehnoloških kompanija, među njima Elon Musk, Sam Altman i Tim Cook.",
+      "The heads of big technology companies also came, among them Elon Musk, Sam Altman and Tim Cook."
+     ],
+     [
+      "Šef Nvidije Jensen Huang u posljednji čas je otkazao dolazak.",
+      "Nvidia's boss Jensen Huang cancelled his attendance at the last minute."
+     ],
+     [
+      "Prije večere lideri i njihovi supružnici snimili su zajedničku fotografiju.",
+      "Before the dinner the leaders and their spouses took a group photo."
+     ]
+    ],
+    [
+     [
+      "Tokom večere pjevao je poznati italijanski tenor Andrea Bocelli.",
+      "During the dinner the famous Italian tenor Andrea Bocelli sang."
+     ],
+     [
+      "Trump i Xi trebali bi sljedećeg dana razgovarati o trgovini, umjetnoj inteligenciji i geopolitici.",
+      "Trump and Xi were expected to talk about trade, artificial intelligence and geopolitics the next day."
+     ],
+     [
+      "Iz Bijele kuće su rekli da ne očekuju velike najave nakon tih razgovora.",
+      "The White House said that they do not expect big announcements after those talks."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "večera",
+     "dinner"
+    ],
+    [
+     "lider",
+     "leader"
+    ],
+    [
+     "samit",
+     "summit"
+    ],
+    [
+     "dočekati",
+     "to welcome"
+    ],
+    [
+     "supružnik",
+     "spouse"
+    ],
+    [
+     "otkazati",
+     "to cancel"
+    ],
+    [
+     "trgovina",
+     "trade"
+    ],
+    [
+     "najava",
+     "announcement"
+    ]
+   ]
+  },
+  {
+   "id": "261215002",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/durakovic-ne-treba-mi-stranka-da-mi-da-poziciju-ili-hljeb-razgovaram-i-sa-sda-i-sa-sdp-om/261215002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261215002.jpg",
+   "published": "2026-12-15T06:06:00+01:00",
+   "title": [
+    "Duraković razgovara sa SDA i SDP-om o ulasku u stranku",
+    "Duraković is talking with SDA and SDP about joining a party"
+   ],
+   "body": [
+    [
+     [
+      "Ćamil Duraković, bivši potpredsjednik Republike Srpske, govorio je u emisiji Intervju na TVSA.",
+      "Ćamil Duraković, former vice president of Republika Srpska, spoke on the show Intervju on TVSA."
+     ],
+     [
+      "Na izborima za potpredsjednika RS-a bio je nezavisni kandidat, ali nije pobijedio.",
+      "He was an independent candidate in the election for vice president of RS, but he did not win."
+     ]
+    ],
+    [
+     [
+      "Duraković je rekao da je razočaran, jer su bošnjački glasovi bili podijeljeni na 3 kandidata.",
+      "Duraković said that he was disappointed, because the Bosniak votes were split between 3 candidates."
+     ],
+     [
+      "On je dobio skoro 8.000 glasova i smatra da zato ne smije napustiti ljude koji mu vjeruju.",
+      "He got almost 8,000 votes and believes that he therefore must not abandon the people who trust him."
+     ],
+     [
+      "Pobjednik je bio kandidat kojeg je podržala SDA, a Duraković mu je čestitao.",
+      "The winner was a candidate supported by SDA, and Duraković congratulated him."
+     ],
+     [
+      "Nakon više od 20 godina u politici, kaže da sam ne može puno uraditi.",
+      "After more than 20 years in politics, he says that he cannot do much on his own."
+     ]
+    ],
+    [
+     [
+      "Zato razgovara sa SDA i SDP-om, iako mu još niko nije dao konkretnu ponudu.",
+      "That is why he is talking with SDA and SDP, although no one has yet made him a concrete offer."
+     ],
+     [
+      "Rekao je da ne vidi ideološku razliku između te dvije stranke.",
+      "He said that he sees no ideological difference between those two parties."
+     ],
+     [
+      "Od stranke ne traži poziciju ni platu, nego prostor da govori svoje stavove.",
+      "He does not ask a party for a position or a salary, but for room to express his views."
+     ],
+     [
+      "Dodao je da u stranku koja traži slijepu poslušnost ne bi ušao.",
+      "He added that he would not join a party that demands blind obedience."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "stranka",
+     "party (political)"
+    ],
+    [
+     "potpredsjednik",
+     "vice president"
+    ],
+    [
+     "izbori",
+     "elections"
+    ],
+    [
+     "glas",
+     "vote"
+    ],
+    [
+     "razočaran",
+     "disappointed"
+    ],
+    [
+     "ponuda",
+     "offer"
+    ],
+    [
+     "stav",
+     "view, position"
+    ],
+    [
+     "razlika",
+     "difference"
+    ]
+   ]
+  },
+  {
+   "id": "261214348",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/gemini-na-iphoneu-dobio-agenta-koji-kupuje-i-zove-firme-umjesto-vas/261214348",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214348.jpg",
+   "published": "2026-12-14T23:10:00+01:00",
+   "title": [
+    "Gemini na iPhoneu dobio agenta koji radi zadatke umjesto korisnika",
+    "Gemini on iPhone got an agent that does tasks for the user"
+   ],
+   "body": [
+    [
+     [
+      "Google je u aplikaciju Gemini za iPhone dodao agenta koji samostalno obavlja zadatke u pozadini.",
+      "Google has added an agent to the Gemini app for iPhone that carries out tasks on its own in the background."
+     ],
+     [
+      "Agent je besplatan, ali je za sada dostupan samo u SAD-u, Kanadi, Australiji i Južnoj Koreji.",
+      "The agent is free, but for now it is available only in the USA, Canada, Australia and South Korea."
+     ]
+    ],
+    [
+     [
+      "Svako jutro on pregleda Gmail i kalendar, napravi listu prioriteta i upozori na sastanke u isto vrijeme.",
+      "Every morning it looks through Gmail and the calendar, makes a list of priorities and warns about meetings at the same time."
+     ],
+     [
+      "Tokom dana javlja važne stvari, na primjer neplaćen račun ili hitan email.",
+      "During the day it reports important things, for example an unpaid bill or an urgent email."
+     ],
+     [
+      "U nekim državama agent može nazvati firme, tražiti ponude i zakazati termine.",
+      "In some countries the agent can call businesses, ask for quotes and book appointments."
+     ],
+     [
+      "Uz dozvolu korisnika može se prijaviti na druge stranice i kupovati preko Google Paya, ali samo u SAD-u.",
+      "With the user's permission it can log in to other sites and buy through Google Pay, but only in the USA."
+     ]
+    ],
+    [
+     [
+      "Prije slanja poruka ili kupovine Gemini uvijek mora pitati korisnika za dozvolu.",
+      "Before sending messages or buying, Gemini must always ask the user for permission."
+     ],
+     [
+      "Posebna ikona pokazuje da li agent sluša, razmišlja, radi ili čeka.",
+      "A special icon shows whether the agent is listening, thinking, working or waiting."
+     ],
+     [
+      "Agent radi i na Androidu, macOS-u, Windowsu i webu.",
+      "The agent also works on Android, macOS, Windows and the web."
+     ],
+     [
+      "Google je najavio da će početkom sljedeće godine stići u još država.",
+      "Google announced that it will reach more countries early next year."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "agent",
+     "agent (AI assistant)"
+    ],
+    [
+     "zadatak",
+     "task"
+    ],
+    [
+     "pozadina",
+     "background"
+    ],
+    [
+     "dostupan",
+     "available"
+    ],
+    [
+     "dozvola",
+     "permission"
+    ],
+    [
+     "zakazati",
+     "to book, schedule"
+    ],
+    [
+     "račun",
+     "bill, invoice"
+    ],
+    [
+     "kupovina",
+     "purchase, shopping"
+    ]
+   ]
+  },
+  {
+   "id": "261214344",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/vise-od-80-umjetnika-iz-20-drzava-je-1993-poslalo-poruke-podrske-sarajevu-radovi-konacno-pred-publikom/261214344",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214344.jpg",
+   "published": "2026-12-14T22:29:00+01:00",
+   "title": [
+    "Pisma podrške opkoljenom Sarajevu iz 1993. konačno na izložbi",
+    "Letters of support to besieged Sarajevo from 1993 finally on display"
+   ],
+   "body": [
+    [
+     [
+      "U Historijskom muzeju BiH u četvrtak, 17. decembra, u 18 sati počinje izložba \"Gens una sumus\".",
+      "An exhibition called \"Gens una sumus\" opens at the Historical Museum of BiH on Thursday, 17 December, at 6 p.m."
+     ],
+     [
+      "Na njoj su radovi koje je više od 80 umjetnika iz preko 20 država 1993. godine poslalo Sarajevu.",
+      "It shows works that more than 80 artists from over 20 countries sent to Sarajevo in 1993."
+     ]
+    ],
+    [
+     [
+      "Projekat je počeo u redakciji časopisa LIBERO u opkoljenom Sarajevu.",
+      "The project started in the newsroom of the magazine LIBERO in besieged Sarajevo."
+     ],
+     [
+      "Ideju je imao Dragomir Križić Križa, koji je pozvao umjetnike da pošalju radove poštom.",
+      "The idea came from Dragomir Križić Križa, who invited artists to send works by post."
+     ],
+     [
+      "Tako su htjeli pokazati podršku građanima Bosne i Hercegovine.",
+      "In this way they wanted to show support for the citizens of Bosnia and Herzegovina."
+     ],
+     [
+      "Takva umjetnost zove se Mail Art, a u njoj je slanje jednako važno kao i sam rad.",
+      "Such art is called Mail Art, and in it the sending is as important as the work itself."
+     ],
+     [
+      "Iako su veze sa svijetom tokom rata bile skoro nemoguće, radovi su različitim putevima stigli u grad.",
+      "Although connections with the world were almost impossible during the war, the works reached the city by various routes."
+     ]
+    ],
+    [
+     [
+      "Radovi nikada nisu bili sređeni u arhivu niti pokazani publici.",
+      "The works were never organised in an archive or shown to the public."
+     ],
+     [
+      "Ovo je zato prvi put da se svi zajedno vide u muzeju.",
+      "This is therefore the first time that they can all be seen together in a museum."
+     ],
+     [
+      "Kustosica izložbe je Rebeka Abdagić, a uz izložbu izlazi i katalog na bosanskom i engleskom jeziku.",
+      "The curator of the exhibition is Rebeka Abdagić, and a catalogue in Bosnian and English comes out with the exhibition."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "izložba",
+     "exhibition"
+    ],
+    [
+     "umjetnik",
+     "artist"
+    ],
+    [
+     "rad",
+     "work (of art)"
+    ],
+    [
+     "podrška",
+     "support"
+    ],
+    [
+     "opkoljen",
+     "besieged"
+    ],
+    [
+     "časopis",
+     "magazine"
+    ],
+    [
+     "pošta",
+     "post, mail"
+    ],
+    [
+     "kustosica",
+     "curator (female)"
+    ]
+   ]
+  },
+  {
+   "id": "261214322",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/hormoni-diktiraju-apetit-kako-prilagoditi-ishranu-svakoj-fazi-menstrualnog-ciklusa/261214322",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261214322.jpg",
+   "published": "2026-12-14T21:07:00+01:00",
+   "title": [
+    "Kako hormoni mijenjaju apetit tokom menstrualnog ciklusa",
+    "How hormones change appetite during the menstrual cycle"
+   ],
+   "body": [
+    [
+     [
+      "Menstrualni ciklus obično traje od 21 do 35 dana, a hormoni u tom vremenu utiču i na apetit.",
+      "The menstrual cycle usually lasts from 21 to 35 days, and during that time hormones also affect appetite."
+     ],
+     [
+      "Istraživanje kanadskog univerziteta Wilfrid Laurier pokazalo je da žene prije menstruacije jedu više.",
+      "Research from the Canadian university Wilfrid Laurier showed that women eat more before menstruation."
+     ]
+    ],
+    [
+     [
+      "U toj fazi žene u prosjeku pojedu 168 kalorija više dnevno, što su otprilike 3 jabuke.",
+      "In that phase women eat on average 168 calories more per day, which is roughly 3 apples."
+     ],
+     [
+      "Estrogen vjerovatno smanjuje apetit, dok ga progesteron povećava.",
+      "Estrogen probably reduces appetite, while progesterone increases it."
+     ],
+     [
+      "U američkoj studiji s 259 žena mnoge su prije menstruacije više željele čokoladu, slatkiše i slanu hranu.",
+      "In an American study with 259 women, many craved chocolate, sweets and salty food more before menstruation."
+     ],
+     [
+      "Tokom menstruacije stručnjaci savjetuju hranu s puno željeza, kao što su zeleno povrće, sočivo i grah.",
+      "During menstruation experts advise food rich in iron, such as green vegetables, lentils and beans."
+     ],
+     [
+      "Prije menstruacije mogu pomoći tamna čokolada, voće, orašasti plodovi i dovoljno vode.",
+      "Before menstruation dark chocolate, fruit, nuts and enough water can help."
+     ]
+    ],
+    [
+     [
+      "Psihologinja Susan Albers kaže da prilagođavanje ishrane ciklusu još nije provjereno u kliničkim studijama.",
+      "Psychologist Susan Albers says that adjusting diet to the cycle has not yet been tested in clinical studies."
+     ],
+     [
+      "Zato je osnovni savjet isti u svakoj fazi.",
+      "That is why the basic advice is the same in every phase."
+     ],
+     [
+      "Najbolja je raznolika ishrana s puno povrća, proteina, vlakana i integralnih žitarica.",
+      "The best is a varied diet with plenty of vegetables, protein, fibre and whole grains."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "apetit",
+     "appetite"
+    ],
+    [
+     "ishrana",
+     "diet, nutrition"
+    ],
+    [
+     "ciklus",
+     "cycle"
+    ],
+    [
+     "faza",
+     "phase"
+    ],
+    [
+     "željezo",
+     "iron"
+    ],
+    [
+     "povrće",
+     "vegetables"
+    ],
+    [
+     "vlakna",
+     "fibre"
+    ],
+    [
+     "savjet",
+     "advice"
+    ]
+   ]
+  },
   {
    "id": "261214281",
    "source": "Klix.ba",
@@ -4916,840 +5774,6 @@
     [
      "bolestan",
      "ill, sick"
-    ]
-   ]
-  },
-  {
-   "id": "261212212",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/noc-emocija-i-humanosti-u-tuzli-peda-jovanovic-odrzao-sjajan-koncert-u-mejdanu/261212212",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212212.jpg",
-   "published": "2026-12-12T23:15:00+01:00",
-   "title": [
-    "Peđa Jovanović održao humanitarni koncert u Tuzli",
-    "Peđa Jovanović holds a charity concert in Tuzla"
-   ],
-   "body": [
-    [
-     [
-      "Pjevač Peđa Jovanović održao je veliki koncert u dvorani Mejdan u Tuzli.",
-      "Singer Peđa Jovanović held a big concert in the Mejdan hall in Tuzla."
-     ],
-     [
-      "Publika je uživala u njegovim poznatim pjesmama, koje je pratio veliki orkestar.",
-      "The audience enjoyed his well-known songs, which were accompanied by a big orchestra."
-     ],
-     [
-      "Kao gosti su nastupili i Slađana Mandić i Mahir Mulalić.",
-      "Slađana Mandić and Mahir Mulalić also performed as guests."
-     ]
-    ],
-    [
-     [
-      "Koncert je bio humanitarni, jer se Jovanović, njegov orkestar i producentska kuća Kamarad odrekli cijele zarade.",
-      "The concert was a charity one, because Jovanović, his orchestra and the production company Kamarad gave up all the earnings."
-     ],
-     [
-      "Novac će dobiti porodice koje su stradale u eksploziji u fabrici „Prva iskra“ u Bariču kod Obrenovca.",
-      "The money will go to families affected by the explosion at the \"Prva iskra\" factory in Barič near Obrenovac."
-     ],
-     [
-      "Dio novca ići će i za obrazovne programe za djecu u Domu za djecu bez roditeljskog staranja u Tuzli.",
-      "Part of the money will also go to educational programmes for children at the Home for Children Without Parental Care in Tuzla."
-     ]
-    ],
-    [
-     [
-      "Jovanović je napisao da ga je tragedija duboko potresla.",
-      "Jovanović wrote that the tragedy had deeply shaken him."
-     ],
-     [
-      "On je izrazio saučešće porodicama žrtava i rekao da misli na njih u ovim teškim danima.",
-      "He expressed condolences to the families of the victims and said that he was thinking of them in these difficult days."
-     ],
-     [
-      "Koncert su organizovale firme Kamarad iz Beograda i Wint Events iz Tuzle, koja je već radila nekoliko događaja u Mejdanu.",
-      "The concert was organised by the companies Kamarad from Belgrade and Wint Events from Tuzla, which has already done several events in Mejdan."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "koncert",
-     "concert"
-    ],
-    [
-     "dvorana",
-     "hall"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "humanitarni",
-     "charity, humanitarian"
-    ],
-    [
-     "zarada",
-     "earnings"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ]
-   ]
-  },
-  {
-   "id": "261212172",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/u-indiji-otkrivena-nova-vrsta-kornjace-stara-66-miliona-godina/261212172",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212172.jpg",
-   "published": "2026-12-12T22:30:00+01:00",
-   "title": [
-    "U Indiji otkrivena kornjača stara 66 miliona godina",
-    "A 66-million-year-old turtle discovered in India"
-   ],
-   "body": [
-    [
-     [
-      "Paleontolozi su opisali novu vrstu kornjače koja je živjela prije oko 66 miliona godina.",
-      "Palaeontologists have described a new species of turtle that lived around 66 million years ago."
-     ],
-     [
-      "Paleontolozi su naučnici koji proučavaju fosile, odnosno ostatke davnih biljaka i životinja.",
-      "Palaeontologists are scientists who study fossils, that is, the remains of ancient plants and animals."
-     ],
-     [
-      "Lobanja kornjače slučajno je pronađena u indijskoj državi Karnataka, između dva sloja stare lave.",
-      "The turtle's skull was found by chance in the Indian state of Karnataka, between two layers of old lava."
-     ]
-    ],
-    [
-     [
-      "Nova vrsta dobila je ime Gokakelys eos, a rezultati su objavljeni u stručnom časopisu.",
-      "The new species was named Gokakelys eos, and the results were published in a scientific journal."
-     ],
-     [
-      "Lobanja je cijela, dobro očuvana i duga oko 6,5 centimetara.",
-      "The skull is complete, well preserved and about 6.5 centimetres long."
-     ],
-     [
-      "Na istom mjestu pronađeni su i dijelovi oklopa, ali ih naučnici još nisu očistili.",
-      "Parts of the shell were also found at the same place, but the scientists have not cleaned them yet."
-     ],
-     [
-      "Ova kornjača savija vrat u stranu, a ne uvlači ga u oklop.",
-      "This turtle bends its neck to the side and does not pull it into its shell."
-     ]
-    ],
-    [
-     [
-      "Fosil je iz vremena kada je asteroid udario u Zemlju i kada su nestali dinosaurusi.",
-      "The fossil is from the time when an asteroid hit the Earth and the dinosaurs disappeared."
-     ],
-     [
-      "Još nije jasno da li je kornjača živjela s dinosaurusima ili nešto kasnije.",
-      "It is not yet clear whether the turtle lived with the dinosaurs or somewhat later."
-     ],
-     [
-      "Naučnici misle da su se kornjače sklonile u jezero koje se sušilo, a uginule su kada je voda nestala.",
-      "Scientists think that the turtles took refuge in a pond that was drying up, and they died when the water disappeared."
-     ],
-     [
-      "Kasnije ih je prekrilo blato, a zatim lava, koja ih je sačuvala do danas.",
-      "Later they were covered by mud and then by lava, which preserved them until today."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kornjača",
-     "turtle"
-    ],
-    [
-     "vrsta",
-     "species, kind"
-    ],
-    [
-     "lobanja",
-     "skull"
-    ],
-    [
-     "naučnik",
-     "scientist"
-    ],
-    [
-     "oklop",
-     "shell"
-    ],
-    [
-     "vrat",
-     "neck"
-    ],
-    [
-     "nestati",
-     "to disappear"
-    ]
-   ]
-  },
-  {
-   "id": "261212183",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/od-srijede-zatopljenje-u-bih-na-sjeveru-bosne-i-do-14-stepeni-topljenje-snijega-na-planinama/261212183",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212183.jpg",
-   "published": "2026-12-12T19:55:00+01:00",
-   "title": [
-    "Od srijede toplije vrijeme, snijeg na planinama će se topiti",
-    "Warmer weather from Wednesday, snow on the mountains will melt"
-   ],
-   "body": [
-    [
-     [
-      "Nakon hladnog početka decembra, u Bosnu i Hercegovinu od srijede, 16. decembra, stiže toplije vrijeme.",
-      "After a cold start to December, warmer weather arrives in Bosnia and Herzegovina from Wednesday, 16 December."
-     ],
-     [
-      "Federalni hidrometeorološki zavod najavljuje sunčanu srijedu s temperaturom od 6 do 12 stepeni.",
-      "The Federal Hydrometeorological Institute forecasts a sunny Wednesday with temperatures from 6 to 12 degrees."
-     ],
-     [
-      "Na sjeveru Bosne moglo bi biti i do 14 stepeni.",
-      "In the north of Bosnia it could be as warm as 14 degrees."
-     ]
-    ],
-    [
-     [
-      "Do tada će ipak biti hladno, a u nedjelju ujutro temperatura će biti od -6 do 1 stepen.",
-      "Until then, though, it will be cold, and on Sunday morning the temperature will be from -6 to 1 degree."
-     ],
-     [
-      "U ponedjeljak i utorak bit će oblačno, s kišom u nižim krajevima i snijegom na planinama.",
-      "On Monday and Tuesday it will be cloudy, with rain in lower areas and snow in the mountains."
-     ],
-     [
-      "Prema prognozama, toplo vrijeme moglo bi trajati do 21. decembra.",
-      "According to the forecasts, the warm weather could last until 21 December."
-     ],
-     [
-      "Tada bi u Banjoj Luci moglo biti oko 15 stepeni, a u Sarajevu oko 10.",
-      "Then it could be around 15 degrees in Banja Luka and around 10 in Sarajevo."
-     ]
-    ],
-    [
-     [
-      "Na Jahorini bi dnevna temperatura od srijede mogla biti od 7 do 9 stepeni.",
-      "On Jahorina the daytime temperature from Wednesday could be from 7 to 9 degrees."
-     ],
-     [
-      "Od 18. do 21. decembra ni noću ne bi trebalo biti minusa, zato se očekuje topljenje snijega.",
-      "From 18 to 21 December there should be no sub-zero temperatures even at night, so the snow is expected to melt."
-     ],
-     [
-      "Prognostičari kažu da bi se hladnije vrijeme s kišom moglo vratiti od 22. decembra.",
-      "Forecasters say that colder weather with rain could return from 22 December."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zatopljenje",
-     "warming, warm spell"
-    ],
-    [
-     "temperatura",
-     "temperature"
-    ],
-    [
-     "stepen",
-     "degree"
-    ],
-    [
-     "oblačno",
-     "cloudy"
-    ],
-    [
-     "kiša",
-     "rain"
-    ],
-    [
-     "snijeg",
-     "snow"
-    ],
-    [
-     "topljenje",
-     "melting"
-    ],
-    [
-     "prognoza",
-     "forecast"
-    ]
-   ]
-  },
-  {
-   "id": "261212174",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/vanredno-obracanje-cupica-sazvao-savjet-za-nacionalnu-sigurnost-i-porucio-da-gradani-zasluzuju-istinu/261212174",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212174.jpg",
-   "published": "2026-12-12T18:24:00+01:00",
-   "title": [
-    "Čupić sazvao Savjet za nacionalnu sigurnost nakon tragedije",
-    "Čupić calls the National Security Council after the tragedy"
-   ],
-   "body": [
-    [
-     [
-      "Vršilac dužnosti predsjednika Srbije Aleksandar Čupić u subotu navečer se vanredno obratio građanima.",
-      "Acting President of Serbia Aleksandar Čupić gave an extraordinary address to citizens on Saturday evening."
-     ],
-     [
-      "Govorio je iz zgrade Narodne skupštine u Beogradu, nakon eksplozija u fabrici kod Obrenovca.",
-      "He spoke from the National Assembly building in Belgrade, after the explosions at the factory near Obrenovac."
-     ],
-     [
-      "Za nedjelju je sazvao hitnu sjednicu Savjeta za nacionalnu sigurnost.",
-      "He called an urgent session of the National Security Council for Sunday."
-     ]
-    ],
-    [
-     [
-      "U eksplozijama u fabrici „Prva iskra“ u Bariču poginulo je 11 ljudi.",
-      "Eleven people were killed in the explosions at the \"Prva iskra\" factory in Barič."
-     ],
-     [
-      "Do 15 sati pomoć u bolnicama tražilo je 1.772 ljudi, a u Beogradu je u bolnici 41 dijete.",
-      "By 3 p.m., 1,772 people had sought help in hospitals, and 41 children are in hospital in Belgrade."
-     ],
-     [
-      "Dvoje teško povrijeđenih prebačeno je na liječenje u Beč.",
-      "Two seriously injured people were taken to Vienna for treatment."
-     ],
-     [
-      "U Srbiji je proglašena žalost od 13. do 15. decembra.",
-      "Mourning has been declared in Serbia from 13 to 15 December."
-     ]
-    ],
-    [
-     [
-      "Čupić je rekao da građani zaslužuju istinu i potpune informacije o sigurnosti.",
-      "Čupić said that citizens deserve the truth and complete information about safety."
-     ],
-     [
-      "Zamolio je ljude da ne šire neprovjerene vijesti i da se ne vraćaju u Barič, jer to još nije sigurno.",
-      "He asked people not to spread unverified news and not to return to Barič, because it is not yet safe."
-     ],
-     [
-      "O uzroku eksplozija nije govorio, a ministar odbrane ne isključuje sabotažu.",
-      "He did not talk about the cause of the explosions, and the defence minister does not rule out sabotage."
-     ],
-     [
-      "Provjerene informacije građani bi trebali dobiti nakon sjednice u nedjelju.",
-      "Citizens should receive verified information after the session on Sunday."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "savjet",
-     "council"
-    ],
-    [
-     "sigurnost",
-     "security, safety"
-    ],
-    [
-     "sjednica",
-     "session"
-    ],
-    [
-     "istina",
-     "truth"
-    ],
-    [
-     "žalost",
-     "mourning"
-    ],
-    [
-     "uzrok",
-     "cause"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ]
-   ]
-  },
-  {
-   "id": "261212171",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/vlada-republike-srpske-proglasila-dva-dana-zalosti-zbog-tragedije-kod-obrenovca/261212171",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212171.jpg",
-   "published": "2026-12-12T18:19:00+01:00",
-   "title": [
-    "Republika Srpska proglasila dva dana žalosti zbog Obrenovca",
-    "Republika Srpska declares two days of mourning over Obrenovac"
-   ],
-   "body": [
-    [
-     [
-      "Vlada Republike Srpske proglasila je dva dana žalosti zbog tragedije kod Obrenovca u Srbiji.",
-      "The Government of Republika Srpska has declared two days of mourning over the tragedy near Obrenovac in Serbia."
-     ],
-     [
-      "Žalost će trajati u nedjelju, 13. decembra, i u ponedjeljak, 14. decembra.",
-      "The mourning will last on Sunday, 13 December, and on Monday, 14 December."
-     ],
-     [
-      "Odluka je donesena na telefonskoj sjednici vlade.",
-      "The decision was made at a government session held by telephone."
-     ]
-    ],
-    [
-     [
-      "U eksplozijama u fabrici „Prva iskra“ u Bariču poginulo je 11 ljudi.",
-      "Eleven people were killed in the explosions at the \"Prva iskra\" factory in Barič."
-     ],
-     [
-      "Do 15 sati 1.772 ljudi tražilo je pomoć u bolnicama u Srbiji.",
-      "By 3 p.m., 1,772 people had sought help in hospitals in Serbia."
-     ],
-     [
-      "Tokom žalosti zastave će biti spuštene na pola koplja, a bit će i minuta šutnje.",
-      "During the mourning, flags will be lowered to half-mast, and there will also be a minute of silence."
-     ],
-     [
-      "Kulturni, školski i sportski događaji moraju se prilagoditi.",
-      "Cultural, school and sports events must be adjusted."
-     ],
-     [
-      "Firme koje ne poštuju zakon mogu platiti kaznu od 800 do 3.000 KM.",
-      "Companies that do not respect the law can pay a fine of 800 to 3,000 KM."
-     ]
-    ],
-    [
-     [
-      "Vlada je saopćila da tako pokazuje solidarnost sa Srbijom i porodicama žrtava.",
-      "The government said that in this way it shows solidarity with Serbia and the families of the victims."
-     ],
-     [
-      "Srbija je proglasila tri dana žalosti, a Crna Gora dva dana.",
-      "Serbia declared three days of mourning, and Montenegro two days."
-     ],
-     [
-      "Uzrok eksplozija još nije poznat.",
-      "The cause of the explosions is not yet known."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "žalost",
-     "mourning"
-    ],
-    [
-     "proglasiti",
-     "to declare"
-    ],
-    [
-     "zastava",
-     "flag"
-    ],
-    [
-     "šutnja",
-     "silence"
-    ],
-    [
-     "kazna",
-     "fine, punishment"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ],
-    [
-     "prilagoditi",
-     "to adjust"
-    ]
-   ]
-  },
-  {
-   "id": "261212169",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/vanredne-mjere-u-srbiji-fabrika-oruzja-krusik-obustavila-rad-nakon-tragedije-u-baricu/261212169",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212169.jpg",
-   "published": "2026-12-12T18:05:00+01:00",
-   "title": [
-    "Fabrika oružja Krušik privremeno zaustavila rad",
-    "Krušik arms factory temporarily halts work"
-   ],
-   "body": [
-    [
-     [
-      "Državna fabrika oružja i municije Krušik iz Valjeva privremeno je prekinula rad.",
-      "The state arms and ammunition factory Krušik from Valjevo has temporarily stopped work."
-     ],
-     [
-      "Odluka je donesena nakon eksplozija u fabrici „Prva iskra“ u Bariču kod Obrenovca.",
-      "The decision was made after the explosions at the \"Prva iskra\" factory in Barič near Obrenovac."
-     ],
-     [
-      "Radnici su na plaćenom odsustvu do 18. decembra.",
-      "The workers are on paid leave until 18 December."
-     ]
-    ],
-    [
-     [
-      "U fabrici ostaju samo oni koji popisuju skladišta i rade na sigurnosti.",
-      "Only those who are taking stock of the warehouses and working on security remain at the factory."
-     ],
-     [
-      "Uprava može odsustvo skratiti ili produžiti.",
-      "The management can shorten or extend the leave."
-     ],
-     [
-      "U Bariču je u subotu oko 03:15 počeo niz eksplozija, a poginulo je 11 ljudi, među njima i jedan vatrogasac.",
-      "A series of explosions began in Barič on Saturday at about 03:15, and 11 people were killed, among them one firefighter."
-     ],
-     [
-      "Prema podacima, 1.772 ljudi tražilo je ljekarsku pomoć.",
-      "According to the data, 1,772 people sought medical help."
-     ]
-    ],
-    [
-     [
-      "Uzrok još nije poznat, a slučaj je preuzelo tužilaštvo za organizovani kriminal.",
-      "The cause is not yet known, and the prosecutor's office for organized crime has taken over the case."
-     ],
-     [
-      "Stručnjaci za zračenje kažu da nema opasnosti od radijacije.",
-      "Radiation experts say there is no danger of radiation."
-     ],
-     [
-      "Krušik postoji od 1939. godine i proizvodi granate, mine i rakete.",
-      "Krušik has existed since 1939 and produces shells, mines and rockets."
-     ],
-     [
-      "I u ovoj fabrici bilo je nesreća u kojima su radnici poginuli, 2014. i 2020. godine.",
-      "This factory has also had accidents in which workers were killed, in 2014 and 2020."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oružje",
-     "weapons, arms"
-    ],
-    [
-     "municija",
-     "ammunition"
-    ],
-    [
-     "odsustvo",
-     "leave, absence"
-    ],
-    [
-     "skladište",
-     "warehouse"
-    ],
-    [
-     "tužilaštvo",
-     "prosecutor's office"
-    ],
-    [
-     "zračenje",
-     "radiation"
-    ],
-    [
-     "nesreća",
-     "accident"
-    ]
-   ]
-  },
-  {
-   "id": "261212160",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/procurili-licni-podaci-pola-miliona-putnika-ryanaira/261212160",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212160.jpg",
-   "published": "2026-12-12T18:02:00+01:00",
-   "title": [
-    "Procurili podaci oko pola miliona putnika Ryanaira",
-    "Data of about half a million Ryanair passengers leaked"
-   ],
-   "body": [
-    [
-     [
-      "Avioprijevoznik Ryanair saopćio je da su procurili lični podaci oko pola miliona putnika.",
-      "The airline Ryanair announced that the personal data of about half a million passengers have leaked."
-     ],
-     [
-      "Problem se desio u sistemu firme Apexx, koja za Ryanair obrađuje plaćanja.",
-      "The problem happened in the system of the company Apexx, which processes payments for Ryanair."
-     ],
-     [
-      "Kompanija kaže da njeni vlastiti sistemi nisu napadnuti.",
-      "The company says that its own systems were not attacked."
-     ]
-    ],
-    [
-     [
-      "Procurila su imena putnika, njihovi kontakti i brojevi rezervacija.",
-      "Passengers' names, their contact details and booking numbers leaked."
-     ],
-     [
-      "Prema Ryanairu, podaci o plaćanju i karticama nisu ugroženi.",
-      "According to Ryanair, payment and card data have not been compromised."
-     ],
-     [
-      "Kompanija sada obavještava putnike kojih se ovo tiče.",
-      "The company is now notifying the passengers who are affected."
-     ],
-     [
-      "Uvela je i mjere da niko ne može mijenjati njihove rezervacije bez dozvole.",
-      "It has also introduced measures so that nobody can change their bookings without permission."
-     ]
-    ],
-    [
-     [
-      "Ryanair je obavijestio i agencije koje štite lične podatke.",
-      "Ryanair has also informed the agencies that protect personal data."
-     ],
-     [
-      "Iz kompanije su rekli da blisko sarađuju s Apexxom kako bi saznali koliko je incident velik.",
-      "The company said that it is working closely with Apexx to find out how big the incident is."
-     ],
-     [
-      "Prema pisanju Guardiana, Apexx neće obrađivati plaćanja za Ryanair dok se problem ne riješi.",
-      "According to the Guardian, Apexx will not process payments for Ryanair until the problem is solved."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "podaci",
-     "data"
-    ],
-    [
-     "procuriti",
-     "to leak"
-    ],
-    [
-     "putnik",
-     "passenger"
-    ],
-    [
-     "plaćanje",
-     "payment"
-    ],
-    [
-     "rezervacija",
-     "booking"
-    ],
-    [
-     "dozvola",
-     "permission"
-    ],
-    [
-     "sarađivati",
-     "to cooperate"
-    ]
-   ]
-  },
-  {
-   "id": "261212165",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/netflixov-hit-ima-i-regionalni-potpis-hrvatica-maja-vrvilo-rezirala-dvije-epizode-serije-trinity/261212165",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212165.jpg",
-   "published": "2026-12-12T17:59:00+01:00",
-   "title": [
-    "Hrvatica Maja Vrvilo režirala dvije epizode Netflixovog hita",
-    "Croatian Maja Vrvilo directed two episodes of a Netflix hit"
-   ],
-   "body": [
-    [
-     [
-      "Rediteljica Maja Vrvilo, koja je rođena i odrasla u Hrvatskoj, režirala je dvije epizode serije „Trinity“.",
-      "Director Maja Vrvilo, who was born and raised in Croatia, directed two episodes of the series \"Trinity\"."
-     ],
-     [
-      "Ovaj triler bio je prošle sedmice najgledanija serija na engleskom jeziku na Netflixu.",
-      "This thriller was the most-watched English-language series on Netflix last week."
-     ],
-     [
-      "Vrvilo je režirala četvrtu i petu epizodu.",
-      "Vrvilo directed the fourth and fifth episodes."
-     ]
-    ],
-    [
-     [
-      "Seriju je napravio Jed Mercurio, autor poznate serije „Bodyguard“.",
-      "The series was created by Jed Mercurio, the author of the well-known series \"Bodyguard\"."
-     ],
-     [
-      "Glavne uloge igraju Gugu Mbatha-Raw i Richard Madden.",
-      "The main roles are played by Gugu Mbatha-Raw and Richard Madden."
-     ],
-     [
-      "Priča prati oficirku mornarice koja otkriva tajni program i zavjeru.",
-      "The story follows a navy officer who discovers a secret programme and a conspiracy."
-     ],
-     [
-      "Od 30. novembra do 6. decembra serija je imala 13,5 miliona pregleda.",
-      "From 30 November to 6 December the series had 13.5 million views."
-     ],
-     [
-      "Bila je među 10 najgledanijih u 90 zemalja, iako su je kritičari loše ocijenili.",
-      "It was among the 10 most watched in 90 countries, although critics rated it poorly."
-     ]
-    ],
-    [
-     [
-      "Vrvilo je 1992. godine završila filmsku montažu u Zagrebu.",
-      "In 1992 Vrvilo graduated in film editing in Zagreb."
-     ],
-     [
-      "Dugo je radila kao montažerka na američkim serijama, a režira od 2015. godine.",
-      "She worked for a long time as an editor on American series, and she has been directing since 2015."
-     ],
-     [
-      "Režirala je i epizode serija „Star Trek: Discovery“, „Picard“ i „Prison Break“.",
-      "She has also directed episodes of the series \"Star Trek: Discovery\", \"Picard\" and \"Prison Break\"."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "rediteljica",
-     "director (female)"
-    ],
-    [
-     "režirati",
-     "to direct"
-    ],
-    [
-     "epizoda",
-     "episode"
-    ],
-    [
-     "najgledaniji",
-     "most watched"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "zavjera",
-     "conspiracy"
-    ],
-    [
-     "montaža",
-     "film editing"
-    ]
-   ]
-  },
-  {
-   "id": "261212163",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/odlicni-muharemovic-i-leeds-uzeli-bod-na-anfieldu-dedic-propustio-potop-ipswicha/261212163",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261212163.jpg",
-   "published": "2026-12-12T17:54:00+01:00",
-   "title": [
-    "Muharemović odličan, Leeds uzeo bod protiv Liverpoola",
-    "Muharemović excellent as Leeds take a point against Liverpool"
-   ],
-   "body": [
-    [
-     [
-      "Leeds je u subotu igrao 0:0 protiv Liverpoola na Anfieldu u Premier ligi.",
-      "Leeds drew 0-0 against Liverpool at Anfield in the Premier League on Saturday."
-     ],
-     [
-      "Bosanskohercegovački reprezentativac Tarik Muharemović bio je jedan od najboljih igrača Leedsa.",
-      "Bosnia and Herzegovina international Tarik Muharemović was one of Leeds' best players."
-     ],
-     [
-      "U 45. minuti spasio je loptu na gol-liniji, a glavom je skoro i zabio gol.",
-      "In the 45th minute he saved the ball on the goal line, and he almost scored a goal with a header."
-     ]
-    ],
-    [
-     [
-      "Liverpool je imao više šansi, ali golman Leedsa Trafford dobro je branio.",
-      "Liverpool had more chances, but Leeds goalkeeper Trafford defended well."
-     ],
-     [
-      "Isak i Gakpo promašili su u drugom poluvremenu.",
-      "Isak and Gakpo missed in the second half."
-     ],
-     [
-      "Newcastle je na gostovanju pobijedio Ipswich 3:0, a sva tri gola pala su u prvih 10 minuta.",
-      "Newcastle beat Ipswich 3-0 away, and all three goals came in the first 10 minutes."
-     ],
-     [
-      "Fernandez Pardo zabio je dva gola, a O'Shea je zabio autogol.",
-      "Fernandez Pardo scored two goals, and O'Shea scored an own goal."
-     ],
-     [
-      "Brentford je u Londonu pobijedio Fulham 2:0.",
-      "Brentford beat Fulham 2-0 in London."
-     ]
-    ],
-    [
-     [
-      "Amar Dedić nije igrao za Ipswich, jer je bio suspendovan.",
-      "Amar Dedić did not play for Ipswich, because he was suspended."
-     ],
-     [
-      "Nakon ovog kola Liverpool je treći sa 26 bodova.",
-      "After this round Liverpool are third with 26 points."
-     ],
-     [
-      "Leeds je šesti sa 24 boda.",
-      "Leeds are sixth with 24 points."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "bod",
-     "point"
-    ],
-    [
-     "šansa",
-     "chance"
-    ],
-    [
-     "golman",
-     "goalkeeper"
-    ],
-    [
-     "promašiti",
-     "to miss"
-    ],
-    [
-     "poluvrijeme",
-     "half (of a match)"
-    ],
-    [
-     "gostovanje",
-     "away game"
-    ],
-    [
-     "kolo",
-     "round (of matches)"
     ]
    ]
   }
