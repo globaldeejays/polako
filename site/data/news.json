@@ -1,18 +1,872 @@
 {
- "updated": "2026-12-17T07:50:00+01:00",
+ "updated": "2026-12-17T13:45:00+01:00",
  "front": [
-  "261217010",
-  "261217001",
-  "261217007",
-  "261217011",
-  "261217005",
-  "261217003",
+  "261217173",
+  "261217169",
+  "261217163",
+  "261217096",
+  "261217147",
+  "261217151",
   "261216238",
-  "261217012",
-  "261216291",
-  "261216307"
+  "261217166",
+  "261217030",
+  "261217093"
  ],
  "articles": [
+  {
+   "id": "261217169",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/najniza-plata-u-rs-u-raste-za-osam-posto-za-srednju-strucnu-spremu-ce-iznositi-1188-km-a-za-visoku-1566-km/261217169",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217169.jpg",
+   "published": "2026-12-17T13:34:00+01:00",
+   "title": [
+    "Najniža plata u RS-u od januara raste za 8 posto",
+    "The minimum wage in RS will rise by 8 percent from January"
+   ],
+   "body": [
+    [
+     [
+      "Premijer Republike Srpske Igor Dodik potvrdio je da najniža plata raste za osam posto od početka nove godine.",
+      "The Prime Minister of Republika Srpska, Igor Dodik, confirmed that the minimum wage will rise by eight percent from the start of the new year."
+     ],
+     [
+      "Dogovor je postignut na sjednici Ekonomsko-socijalnog savjeta RS-a.",
+      "The agreement was reached at a session of the Economic and Social Council of RS."
+     ],
+     [
+      "U tom savjetu zajedno sjede vlada, sindikati i poslodavci.",
+      "The government, trade unions and employers sit together in that council."
+     ]
+    ],
+    [
+     [
+      "Najniža neto plata ove godine iznosi 1.000 KM, a od januara će biti 1.080 KM.",
+      "This year the minimum net wage is 1,000 KM, and from January it will be 1,080 KM."
+     ],
+     [
+      "Iznos zavisi i od škole koju je radnik završio.",
+      "The amount also depends on the school that the worker has finished."
+     ],
+     [
+      "Za četverogodišnju srednju školu plata će biti 1.188 KM, a za fakultet 1.566 KM.",
+      "For a four-year secondary school the wage will be 1,188 KM, and for a university degree 1,566 KM."
+     ],
+     [
+      "Radnici s trogodišnjom srednjom školom dobit će 1.134 KM.",
+      "Workers with a three-year secondary school will get 1,134 KM."
+     ]
+    ],
+    [
+     [
+      "Savez sindikata RS-a tražio je povećanje od 12 do 14 posto.",
+      "The Trade Union Federation of RS asked for an increase of 12 to 14 percent."
+     ],
+     [
+      "Poslodavci su s druge strane predložili samo oko pet posto.",
+      "Employers, on the other hand, proposed only about five percent."
+     ],
+     [
+      "Prethodne dvije godine savjet se nije dogovorio, pa je vlada sama odlučila o plati.",
+      "In the previous two years the council did not agree, so the government decided on the wage on its own."
+     ],
+     [
+      "U Federaciji BiH najniža plata ove godine iznosi 1.027 KM, bez obzira na školu.",
+      "In the Federation of BiH the minimum wage this year is 1,027 KM, regardless of schooling."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "najniža plata",
+     "minimum wage"
+    ],
+    [
+     "povećanje",
+     "increase"
+    ],
+    [
+     "poslodavac",
+     "employer"
+    ],
+    [
+     "radnik",
+     "worker"
+    ],
+    [
+     "iznos",
+     "amount"
+    ],
+    [
+     "dogovor",
+     "agreement"
+    ],
+    [
+     "savjet",
+     "council"
+    ]
+   ]
+  },
+  {
+   "id": "261217166",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/jesse-eisenberg-o-anksioznosti-prilikom-snimanja-filma-the-end-of-the-tour-nisam-mogao-prestati-plakati/261217166",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217166.jpg",
+   "published": "2026-12-17T13:31:00+01:00",
+   "title": [
+    "Jesse Eisenberg je stalno plakao na snimanju filma",
+    "Jesse Eisenberg cried constantly while filming a movie"
+   ],
+   "body": [
+    [
+     [
+      "Američki glumac Jesse Eisenberg godinama otvoreno govori o svojoj anksioznosti, odnosno jakom strahu i nemiru.",
+      "American actor Jesse Eisenberg has spoken openly for years about his anxiety, that is, strong fear and restlessness."
+     ],
+     [
+      "U intervjuu za magazin GQ iz 2024. godine rekao je da mu je snimanje filma \"The End of the Tour\" bilo veoma teško.",
+      "In an interview for GQ magazine from 2024, he said that filming the movie \"The End of the Tour\" was very hard for him."
+     ],
+     [
+      "Rekao je da tokom scena nije mogao prestati plakati.",
+      "He said that he could not stop crying during the scenes."
+     ]
+    ],
+    [
+     [
+      "Film je iz 2015. godine, a govori o novinaru Davidu Lipskyju i piscu Davidu Fosteru Wallaceu.",
+      "The film is from 2015, and it is about journalist David Lipsky and writer David Foster Wallace."
+     ],
+     [
+      "Eisenberg je glumio novinara, a Jason Segel pisca.",
+      "Eisenberg played the journalist, and Jason Segel the writer."
+     ],
+     [
+      "Na kraju mu je reditelj James Ponsoldt morao reći da prestane plakati.",
+      "In the end, director James Ponsoldt had to tell him to stop crying."
+     ],
+     [
+      "Eisenberg se osjećao kao da nije dovoljno dobar, a Segel mu je bio vrlo impozantan.",
+      "Eisenberg felt as if he was not good enough, and Segel was very imposing to him."
+     ]
+    ],
+    [
+     [
+      "Problemi s anksioznošću počeli su mu još u djetinjstvu.",
+      "His problems with anxiety began back in his childhood."
+     ],
+     [
+      "Sa 12 ili 13 godina bio je u posebnoj ustanovi, a kaže da mu je umjetnost spasila život.",
+      "At 12 or 13 he was in a special institution, and he says that art saved his life."
+     ],
+     [
+      "U to vrijeme prestao je ići na terapiju, jer nije znao objasniti šta osjeća.",
+      "At that time he stopped going to therapy, because he did not know how to explain what he felt."
+     ],
+     [
+      "Priznao je da je to vjerovatno bila greška, a nakon snimanja je osjetio olakšanje.",
+      "He admitted that this was probably a mistake, and after the filming he felt relief."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "anksioznost",
+     "anxiety"
+    ],
+    [
+     "snimanje",
+     "filming"
+    ],
+    [
+     "plakati",
+     "to cry"
+    ],
+    [
+     "reditelj",
+     "director"
+    ],
+    [
+     "djetinjstvo",
+     "childhood"
+    ],
+    [
+     "olakšanje",
+     "relief"
+    ]
+   ]
+  },
+  {
+   "id": "261217173",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/kako-je-potrosacka-korpa-u-fbih-rasla-tokom-posljednjih-pet-godina-skuplje-za-nevjerovatnih-1423-km-u-odnosu-na-2021/261217173",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217173.jpg",
+   "published": "2026-12-17T13:29:00+01:00",
+   "title": [
+    "Život u FBiH je za pet godina skuplji 1.423 KM",
+    "Life in FBiH has become 1,423 KM more expensive in five years"
+   ],
+   "body": [
+    [
+     [
+      "Potrošačka korpa za porodicu od četiri člana u Federaciji BiH u novembru je koštala 3.613 KM.",
+      "The consumer basket for a family of four in the Federation of BiH cost 3,613 KM in November."
+     ],
+     [
+      "To je 1.423 KM ili 65 posto više nego u novembru 2021. godine, kada je korpa koštala 2.190 KM.",
+      "That is 1,423 KM or 65 percent more than in November 2021, when the basket cost 2,190 KM."
+     ],
+     [
+      "Podatke je objavio Savez samostalnih sindikata BiH, a koristio je brojeve Federalnog zavoda za statistiku.",
+      "The data was published by the Union of Independent Trade Unions of BiH, and it used figures from the Federal Statistics Office."
+     ]
+    ],
+    [
+     [
+      "Prosječna plata je u istom periodu porasla sa 998 na 1.752 KM, što je rast od skoro 76 posto.",
+      "In the same period, the average salary rose from 998 to 1,752 KM, which is an increase of almost 76 percent."
+     ],
+     [
+      "Plate su tako u postocima rasle brže od cijena, ali razlika u markama je i dalje veća.",
+      "So salaries grew faster than prices in percentages, but the difference in marks is still bigger."
+     ],
+     [
+      "Porodici s jednom prosječnom platom sada nedostaje 1.861 KM do pune korpe.",
+      "A family with one average salary is now short 1,861 KM of a full basket."
+     ],
+     [
+      "Najniža plata od 1.027 KM pokriva samo 28 posto korpe.",
+      "The minimum wage of 1,027 KM covers only 28 percent of the basket."
+     ],
+     [
+      "Najveći skok cijena bio je 2022. godine, kada je korpa poskupjela za skoro 800 KM.",
+      "The biggest price jump was in 2022, when the basket became almost 800 KM more expensive."
+     ]
+    ],
+    [
+     [
+      "Skoro polovina korpe, tačnije 46 posto, odnosi se na hranu.",
+      "Almost half of the basket, 46 percent to be exact, refers to food."
+     ],
+     [
+      "Sindikat prati cijene 86 proizvoda u tri trgovačka centra.",
+      "The union follows the prices of 86 products in three shopping centres."
+     ],
+     [
+      "Slijede troškovi stanovanja, obrazovanja i kulture te odjeće i obuće.",
+      "They are followed by the costs of housing, education and culture, and clothing and footwear."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "potrošačka korpa",
+     "consumer basket"
+    ],
+    [
+     "porodica",
+     "family"
+    ],
+    [
+     "plata",
+     "salary"
+    ],
+    [
+     "prosječan",
+     "average"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "poskupjeti",
+     "to become more expensive"
+    ],
+    [
+     "hrana",
+     "food"
+    ]
+   ]
+  },
+  {
+   "id": "261217163",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/tariku-muharemovicu-cijena-skocila-na-fantasticnih-55-miliona-eura/261217163",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217163.jpg",
+   "published": "2026-12-17T13:04:00+01:00",
+   "title": [
+    "Tarik Muharemović sada vrijedi 55 miliona eura",
+    "Tarik Muharemović is now worth 55 million euros"
+   ],
+   "body": [
+    [
+     [
+      "Bosanskohercegovački reprezentativac Tarik Muharemović dobio je novu, mnogo veću tržišnu vrijednost.",
+      "Bosnian-Herzegovinian national team player Tarik Muharemović has received a new, much higher market value."
+     ],
+     [
+      "Prema stranici Transfermarkt, štoper Leedsa sada vrijedi 55 miliona eura, a ranije je vrijedio 40 miliona.",
+      "According to the Transfermarkt website, the Leeds centre-back is now worth 55 million euros, and earlier he was worth 40 million."
+     ],
+     [
+      "Tako je još jasnije postao najskuplji igrač reprezentacije BiH.",
+      "So he has become even more clearly the most expensive player in the BiH national team."
+     ]
+    ],
+    [
+     [
+      "Muharemović ima 23 godine i u Leeds je stigao u julu iz italijanskog Sassuola.",
+      "Muharemović is 23 years old and came to Leeds in July from the Italian club Sassuolo."
+     ],
+     [
+      "Potpisao je ugovor na pet godina i od tada je igrao svaku minutu u svih 15 utakmica prvenstva.",
+      "He signed a five-year contract and since then has played every minute in all 15 league matches."
+     ],
+     [
+      "Magazin The Athletic stavio ga je na peto mjesto liste 50 najboljih igrača Premier lige.",
+      "The Athletic magazine put him in fifth place on a list of the 50 best Premier League players."
+     ],
+     [
+      "Prije nešto više od godinu dana vrijedio je najviše pet miliona eura.",
+      "A little more than a year ago he was worth five million euros at most."
+     ]
+    ],
+    [
+     [
+      "Na drugom mjestu liste najskupljih reprezentativaca su Amar Dedić i Kerim Alajbegović, sa po 32 miliona eura.",
+      "In second place on the list of the most expensive national team players are Amar Dedić and Kerim Alajbegović, with 32 million euros each."
+     ],
+     [
+      "Dedić igra za Newcastle, a njegova vrijednost je porasla sa 30 na 32 miliona.",
+      "Dedić plays for Newcastle, and his value rose from 30 to 32 million."
+     ],
+     [
+      "Slijede Ermedin Demirović sa 22 i Esmir Bajraktarević sa 13 miliona eura.",
+      "They are followed by Ermedin Demirović with 22 and Esmir Bajraktarević with 13 million euros."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vrijednost",
+     "value"
+    ],
+    [
+     "vrijediti",
+     "to be worth"
+    ],
+    [
+     "štoper",
+     "centre-back"
+    ],
+    [
+     "reprezentativac",
+     "national team player"
+    ],
+    [
+     "ugovor",
+     "contract"
+    ],
+    [
+     "utakmica",
+     "match"
+    ],
+    [
+     "najskuplji",
+     "most expensive"
+    ]
+   ]
+  },
+  {
+   "id": "261217151",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/putovanja/jablanicko-jezero-i-ove-zime-gotovo-bez-vode-kroz-isuseno-dno-vijuga-neretva/261217151",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217151.jpg",
+   "published": "2026-12-17T12:55:00+01:00",
+   "title": [
+    "Jablaničko jezero je i ove zime skoro bez vode",
+    "Jablanica Lake is almost without water again this winter"
+   ],
+   "body": [
+    [
+     [
+      "Jablaničko jezero ovih dana je skoro potpuno prazno, kao i svake godine prije zime.",
+      "These days Jablanica Lake is almost completely empty, as it is every year before winter."
+     ],
+     [
+      "Snimak dronom portala Klix.ba pokazuje da je od jezera ostalo samo blatnjavo dno.",
+      "Drone footage by the Klix.ba portal shows that only a muddy bottom is left of the lake."
+     ],
+     [
+      "Kroz to dno sada teče rijeka Neretva.",
+      "The Neretva River now flows through that bottom."
+     ]
+    ],
+    [
+     [
+      "Umjesto duboke vode vide se pijesak i šljunak, a voda je ostala samo u nekoliko plitkih bara.",
+      "Instead of deep water, sand and gravel can be seen, and water has stayed only in a few shallow ponds."
+     ],
+     [
+      "Na snimku se vidi i most preko jezera.",
+      "The bridge over the lake can also be seen in the footage."
+     ],
+     [
+      "Neretva teče uskim koritom između obala koje su ranije bile pod vodom.",
+      "The Neretva flows in a narrow riverbed between banks that were previously under water."
+     ],
+     [
+      "Na brdima iznad se još vidi trag do kojeg je nekada dolazila voda.",
+      "On the hills above, the line up to which the water once reached can still be seen."
+     ]
+    ],
+    [
+     [
+      "Jablaničko jezero je vještačko jezero, a nastalo je 1953. godine, kada je izgrađena brana hidroelektrane Jablanica.",
+      "Jablanica Lake is an artificial lake, and it was created in 1953, when the dam of the Jablanica hydroelectric power plant was built."
+     ],
+     [
+      "Iz Elektroprivrede BiH kažu da namjerno ostavljaju prazan prostor u jezeru.",
+      "Elektroprivreda BiH says that it deliberately leaves empty space in the lake."
+     ],
+     [
+      "Tako jezero može primiti mnogo vode kada pada jaka kiša, a to smanjuje opasnost od poplava.",
+      "That way the lake can take in a lot of water when heavy rain falls, and that reduces the danger of floods."
+     ],
+     [
+      "Kada počnu kiše i otopi se snijeg, jezero se ponovo puni.",
+      "When the rains start and the snow melts, the lake fills up again."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "jezero",
+     "lake"
+    ],
+    [
+     "dno",
+     "bottom"
+    ],
+    [
+     "rijeka",
+     "river"
+    ],
+    [
+     "brana",
+     "dam"
+    ],
+    [
+     "hidroelektrana",
+     "hydroelectric power plant"
+    ],
+    [
+     "poplava",
+     "flood"
+    ],
+    [
+     "vještački",
+     "artificial"
+    ],
+    [
+     "plitak",
+     "shallow"
+    ]
+   ]
+  },
+  {
+   "id": "261217147",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/konakovic-ramic-je-glasao-za-igora-dodika-i-to-nakon-sto-je-on-rekao-da-nastavlja-politiku-92/261217147",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217147.jpg",
+   "published": "2026-12-17T12:28:00+01:00",
+   "title": [
+    "Konaković kritikuje Ramića zbog glasa za Igora Dodika",
+    "Konaković criticises Ramić over his vote for Igor Dodik"
+   ],
+   "body": [
+    [
+     [
+      "Lider stranke Narod i pravda Elmedin Konaković kritikovao je Edina Ramića iz SDA.",
+      "The leader of the People and Justice party, Elmedin Konaković, criticised Edin Ramić of the SDA."
+     ],
+     [
+      "Ramić se spominje kao mogući novi predsjedavajući Vijeća ministara BiH.",
+      "Ramić is mentioned as a possible new chairman of the Council of Ministers of BiH."
+     ],
+     [
+      "Konaković je to rekao u video poruci na Facebooku.",
+      "Konaković said this in a video message on Facebook."
+     ]
+    ],
+    [
+     [
+      "On tvrdi da je Ramić u skupštini RS-a glasao za Igora Dodika kao novog premijera RS-a.",
+      "He claims that Ramić voted in the RS assembly for Igor Dodik as the new prime minister of RS."
+     ],
+     [
+      "Prema Konakoviću, Dodik je prije toga najavio nastavak \"politike '92.\" i borbu protiv OHR-a.",
+      "According to Konaković, Dodik had before that announced a continuation of the \"policy of '92\" and a fight against the OHR."
+     ],
+     [
+      "Konaković kaže da Dodik nije ništa rekao o položaju Bošnjaka u RS-u.",
+      "Konaković says that Dodik said nothing about the position of Bosniaks in RS."
+     ],
+     [
+      "Dodao je da Ramićev glas nije bio važan, jer je SNSD imao dovoljno glasova i bez njega.",
+      "He added that Ramić's vote was not important, because the SNSD had enough votes even without him."
+     ],
+     [
+      "Igor Dodik je izabran 15. decembra, a za njega je glasalo 54 od 70 prisutnih poslanika.",
+      "Igor Dodik was elected on 15 December, and 54 of the 70 members present voted for him."
+     ]
+    ],
+    [
+     [
+      "Konaković smatra da SDA mora ispuniti lične uslove Milorada Dodika prije pregovora.",
+      "Konaković believes that the SDA must fulfil Milorad Dodik's personal conditions before negotiations."
+     ],
+     [
+      "Rekao je i da nova koalicija nema potpisan sporazum sa SNSD-om, kakav je imala Trojka.",
+      "He also said that the new coalition does not have a signed agreement with the SNSD, like the one the Troika had."
+     ],
+     [
+      "Predsjednik SDA Bakir Izetbegović prošle sedmice je Igora Dodika nazvao \"vrlo dobrim kadrom\".",
+      "SDA President Bakir Izetbegović called Igor Dodik \"a very good cadre\" last week."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "lider",
+     "leader"
+    ],
+    [
+     "glasati",
+     "to vote"
+    ],
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "poslanik",
+     "member of parliament"
+    ],
+    [
+     "sporazum",
+     "agreement"
+    ],
+    [
+     "koalicija",
+     "coalition"
+    ],
+    [
+     "pregovori",
+     "negotiations"
+    ]
+   ]
+  },
+  {
+   "id": "261217096",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/udruzenje-poslodavaca-trazi-od-vlade-fbih-da-trgovine-rade-2-januara-radnici-uputili-ostru-reakciju/261217096",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217096.jpg",
+   "published": "2026-12-17T11:43:00+01:00",
+   "title": [
+    "Poslodavci žele da trgovine rade 2. januara, sindikat je protiv",
+    "Employers want shops to open on 2 January, the union is against it"
+   ],
+   "body": [
+    [
+     [
+      "Udruženje poslodavaca FBiH traži od Vlade FBiH da trgovine rade 2. januara 2027. godine od 7 do 16 sati.",
+      "The Employers' Association of FBiH is asking the Government of FBiH to let shops open on 2 January 2027 from 7 am to 4 pm."
+     ],
+     [
+      "Sindikat radnika trgovine oštro se protivi tome.",
+      "The shop workers' union strongly opposes this."
+     ],
+     [
+      "Sindikat kaže da poslodavci trebaju bolje planirati posao, a ne uzimati radnicima praznike.",
+      "The union says that employers should plan their business better, and not take holidays away from workers."
+     ]
+    ],
+    [
+     [
+      "Zakon zabranjuje rad trgovina na praznik, a i nedjelja je neradni dan.",
+      "The law forbids shops to work on a holiday, and Sunday is also a non-working day."
+     ],
+     [
+      "Prvi i drugi januar su petak i subota, a treći januar je nedjelja, pa bi trgovine bile zatvorene tri dana zaredom.",
+      "The first and second of January are a Friday and a Saturday, and the third of January is a Sunday, so shops would be closed for three days in a row."
+     ],
+     [
+      "Poslodavci kažu da bi to bio problem za svježu hranu, kao što su mlijeko, meso i povrće.",
+      "Employers say that this would be a problem for fresh food, such as milk, meat and vegetables."
+     ],
+     [
+      "Prema njima, u ponedjeljak bi police mogle biti skoro prazne.",
+      "According to them, the shelves could be almost empty on Monday."
+     ],
+     [
+      "Radnici koji bi radili 2. januara dobili bi veću dnevnicu.",
+      "Workers who worked on 2 January would get a higher daily wage."
+     ]
+    ],
+    [
+     [
+      "Sindikat je rekao da praznici nisu nepredvidiva situacija, jer je kalendar poznat unaprijed.",
+      "The union said that holidays are not an unpredictable situation, because the calendar is known in advance."
+     ],
+     [
+      "Dodao je da poslodavci već drugu godinu zaredom traže izuzetak od zakona.",
+      "It added that employers are asking for an exception to the law for the second year in a row."
+     ],
+     [
+      "Sindikat zato traži da se zakon poštuje i očekuje isto od Vlade FBiH.",
+      "The union therefore asks for the law to be respected and expects the same from the Government of FBiH."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "trgovina",
+     "shop"
+    ],
+    [
+     "praznik",
+     "holiday"
+    ],
+    [
+     "poslodavac",
+     "employer"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "zakon",
+     "law"
+    ],
+    [
+     "zaredom",
+     "in a row"
+    ],
+    [
+     "izuzetak",
+     "exception"
+    ],
+    [
+     "svjež",
+     "fresh"
+    ]
+   ]
+  },
+  {
+   "id": "261217093",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/gastro/travnicki-cevapi-medu-100-najboljih-jela-zauzeli-su-19-mjesto-liste-tasteatlasa/261217093",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217093.jpg",
+   "published": "2026-12-17T10:47:00+01:00",
+   "title": [
+    "Travnički ćevapi su među 100 najboljih jela svijeta",
+    "Travnik ćevapi are among the 100 best dishes in the world"
+   ],
+   "body": [
+    [
+     [
+      "Travnički ćevapi su na 19. mjestu liste 100 najboljih jela svijeta koju je objavio gastronomski vodič TasteAtlas.",
+      "Travnik ćevapi are in 19th place on the list of the 100 best dishes in the world published by the food guide TasteAtlas."
+     ],
+     [
+      "To je jedino jelo iz BiH na listi, a ima prosječnu ocjenu 4,44.",
+      "It is the only dish from BiH on the list, and it has an average rating of 4.44."
+     ],
+     [
+      "Lista je napravljena na osnovu više od 540.000 ocjena za 11.315 jela.",
+      "The list was made on the basis of more than 540,000 ratings for 11,315 dishes."
+     ]
+    ],
+    [
+     [
+      "Prvo mjesto zauzeo je turski beyti kebab, a drugo napolitanska pizza iz Italije.",
+      "First place went to the Turkish beyti kebab, and second to Neapolitan pizza from Italy."
+     ],
+     [
+      "Treći je japanski suši chutoro nigiri.",
+      "Third is the Japanese sushi chutoro nigiri."
+     ],
+     [
+      "Među prvih deset jela čak je šest italijanskih.",
+      "Among the top ten dishes, as many as six are Italian."
+     ],
+     [
+      "Na listi nema jela iz Hrvatske, Srbije, Crne Gore, Slovenije i Sjeverne Makedonije.",
+      "There are no dishes from Croatia, Serbia, Montenegro, Slovenia and North Macedonia on the list."
+     ]
+    ],
+    [
+     [
+      "Travnički ćevapi prave se od govedine, teletine i janjetine, uz so, biber i malo sode bikarbone.",
+      "Travnik ćevapi are made from beef, veal and lamb, with salt, pepper and a little baking soda."
+     ],
+     [
+      "Dok se peku, meso se maže supom od kostiju.",
+      "While they are grilling, the meat is brushed with a soup made from bones."
+     ],
+     [
+      "U toj supi se umače i lepinja u kojoj se ćevapi služe.",
+      "The flatbread in which the ćevapi are served is also dipped in that soup."
+     ],
+     [
+      "TasteAtlas je istih dana objavio i listu najboljih kuhinja svijeta, a bosanskohercegovačka kuhinja je na 26. mjestu.",
+      "In the same days TasteAtlas also published a list of the best cuisines in the world, and Bosnian-Herzegovinian cuisine is in 26th place."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "jelo",
+     "dish"
+    ],
+    [
+     "lista",
+     "list"
+    ],
+    [
+     "ocjena",
+     "rating"
+    ],
+    [
+     "mjesto",
+     "place"
+    ],
+    [
+     "meso",
+     "meat"
+    ],
+    [
+     "lepinja",
+     "flatbread"
+    ],
+    [
+     "kuhinja",
+     "cuisine"
+    ],
+    [
+     "peći",
+     "to grill, to bake"
+    ]
+   ]
+  },
+  {
+   "id": "261217030",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/zasto-je-setnja-najbolji-hobi-za-smanjenje-stresa/261217030",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217030.jpg",
+   "published": "2026-12-17T08:23:00+01:00",
+   "title": [
+    "Terapeuti kažu da je šetnja najbolji hobi protiv stresa",
+    "Therapists say walking is the best hobby against stress"
+   ],
+   "body": [
+    [
+     [
+      "Američki magazin Real Simple pitao je terapeute koji hobi najviše pomaže protiv stresa.",
+      "The American magazine Real Simple asked therapists which hobby helps most against stress."
+     ],
+     [
+      "Najčešći odgovor bila je šetnja na otvorenom.",
+      "The most common answer was walking outdoors."
+     ],
+     [
+      "Ona spaja dvije stvari koje same smanjuju stres: boravak napolju i hodanje.",
+      "It combines two things that reduce stress on their own: being outside and walking."
+     ]
+    ],
+    [
+     [
+      "Terapeutkinja Chloë Bean kaže da priroda daje odmor umornom mozgu, a hodanje pomaže da se izbaci energija stresa.",
+      "Therapist Chloë Bean says that nature gives a rest to a tired brain, and walking helps to release the energy of stress."
+     ],
+     [
+      "Savjetnica Myisha Jackson objašnjava da tijelo na suncu stvara vitamin D.",
+      "Counsellor Myisha Jackson explains that the body makes vitamin D in the sun."
+     ],
+     [
+      "Taj vitamin je potreban za serotonin, tvar koja je povezana sa smirenošću.",
+      "That vitamin is needed for serotonin, a substance that is linked to calmness."
+     ],
+     [
+      "Šetnja ne traži opremu, članarinu ni posebnu kondiciju.",
+      "Walking does not require equipment, a membership fee or special fitness."
+     ],
+     [
+      "Bean preporučuje 20 do 30 minuta nekoliko puta sedmično, ali kaže da pomaže i šetnja od pet minuta.",
+      "Bean recommends 20 to 30 minutes a few times a week, but says that even a five-minute walk helps."
+     ]
+    ],
+    [
+     [
+      "Prema terapeutima, šetnja vani je bolja od trake za trčanje, jer donosi svjetlost i svjež zrak.",
+      "According to the therapists, walking outside is better than a treadmill, because it brings light and fresh air."
+     ],
+     [
+      "Jackson savjetuje da šetamo i kada nismo pod stresom.",
+      "Jackson advises that we walk even when we are not under stress."
+     ],
+     [
+      "Ona kaže da tako tijelo nauči kako izgleda mir i lakše se vrati u to stanje.",
+      "She says that this way the body learns what calm looks like and returns to that state more easily."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "šetnja",
+     "walk"
+    ],
+    [
+     "hodanje",
+     "walking"
+    ],
+    [
+     "stres",
+     "stress"
+    ],
+    [
+     "terapeut",
+     "therapist"
+    ],
+    [
+     "mozak",
+     "brain"
+    ],
+    [
+     "sunce",
+     "sun"
+    ],
+    [
+     "preporučivati",
+     "to recommend"
+    ]
+   ]
+  },
   {
    "id": "261217011",
    "source": "Klix.ba",
@@ -4856,872 +5710,6 @@
     [
      "rok",
      "deadline"
-    ]
-   ]
-  },
-  {
-   "id": "261215105",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/zlatan-begic-uzdrmao-odnos-df-a-sa-sda-zestoko-kritikovao-edina-ramica-porucio-da-bi-razvod-bio-bolan/261215105",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215105.jpg",
-   "published": "2026-12-15T11:48:00+01:00",
-   "title": [
-    "Zlatan Begić kritikovao Edina Ramića i upozorio SDA",
-    "Zlatan Begić criticised Edin Ramić and warned SDA"
-   ],
-   "body": [
-    [
-     [
-      "Zlatan Begić, poslanik DF-a u Predstavničkom domu Parlamenta BiH, oštro je kritikovao Edina Ramića iz SDA.",
-      "Zlatan Begić, a DF member of the House of Representatives of the BiH Parliament, sharply criticised Edin Ramić from SDA."
-     ],
-     [
-      "Ramić je kandidat za predsjedavajućeg Vijeća ministara BiH.",
-      "Ramić is a candidate for chair of the BiH Council of Ministers."
-     ],
-     [
-      "Begić je o tome govorio u jutarnjem programu BHRT-a.",
-      "Begić spoke about this on BHRT's morning programme."
-     ]
-    ],
-    [
-     [
-      "Na sjednici doma glasao je protiv novog kolegija, jer se DF-u ne sviđaju predloženi kandidati.",
-      "At the session of the house he voted against the new collegium, because DF does not like the proposed candidates."
-     ],
-     [
-      "Rekao je da će DF biti u koaliciji na državnom nivou, ali da neće podržati svaki prijedlog.",
-      "He said that DF will be in the coalition at state level, but that it will not support every proposal."
-     ],
-     [
-      "Prema Begiću, Ramić je nepristojno komentarisao kako DF glasa.",
-      "According to Begić, Ramić made rude comments about how DF votes."
-     ],
-     [
-      "Dodao je da Ramić nije bio prisutan tokom političkih kriza u prethodne 4 godine.",
-      "He added that Ramić was not present during the political crises of the previous 4 years."
-     ]
-    ],
-    [
-     [
-      "Begić misli da Ramić želi razlaz SDA i DF-a i koaliciju SDA sa SDP-om.",
-      "Begić thinks that Ramić wants a split between SDA and DF and a coalition of SDA with SDP."
-     ],
-     [
-      "Zato je poručio članovima SDA da bi takav „razvod“ bio dug i bolan.",
-      "That is why he told SDA members that such a 'divorce' would be long and painful."
-     ],
-     [
-      "Rekao je i da bi radije glasao za Sanju Vulić nego za Elmedina Konakovića.",
-      "He also said that he would rather vote for Sanja Vulić than for Elmedin Konaković."
-     ],
-     [
-      "U članku nema odgovora Ramića ni SDA.",
-      "The article contains no response from Ramić or SDA."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poslanik",
-     "member of parliament"
-    ],
-    [
-     "kritikovati",
-     "to criticise"
-    ],
-    [
-     "koalicija",
-     "coalition"
-    ],
-    [
-     "prijedlog",
-     "proposal"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "razvod",
-     "divorce"
-    ],
-    [
-     "bolan",
-     "painful"
-    ]
-   ]
-  },
-  {
-   "id": "261215084",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/zasto-je-nar-preporucljivo-voce-za-zdravo-starenje-bogat-polifenolima-koji-pomazu-srcu-i-krvnim-zilama/261215084",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215084.jpg",
-   "published": "2026-12-15T11:05:00+01:00",
-   "title": [
-    "Zašto stručnjaci preporučuju nar za zdravo starenje",
-    "Why experts recommend pomegranate for healthy ageing"
-   ],
-   "body": [
-    [
-     [
-      "Borovnice često zovu superhranom, ali stručnjaci za zdravlje preporučuju i nar.",
-      "Blueberries are often called a superfood, but health experts also recommend pomegranate."
-     ],
-     [
-      "Klix.ba o tome piše prema tekstu američkog magazina Real Simple.",
-      "Klix.ba writes about this based on an article from the American magazine Real Simple."
-     ],
-     [
-      "Nar je bogat polifenolima, supstancama koje pomažu srcu i krvnim žilama.",
-      "Pomegranate is rich in polyphenols, substances that help the heart and blood vessels."
-     ]
-    ],
-    [
-     [
-      "Doktorica Rubaina Dang kaže da crvena boja u sjemenkama može smanjiti oštećenja na zidovima krvnih žila.",
-      "Doctor Rubaina Dang says that the red pigment in the seeds can reduce damage to the walls of blood vessels."
-     ],
-     [
-      "Prema njoj, sok od nara može pomoći i kod visokog krvnog pritiska.",
-      "According to her, pomegranate juice can also help with high blood pressure."
-     ],
-     [
-      "Ipak, sok ima mnogo šećera, pa ga treba piti umjereno.",
-      "However, the juice has a lot of sugar, so it should be drunk in moderation."
-     ],
-     [
-      "Pola šolje sjemenki ima oko 3,5 grama vlakana, koja pomažu probavi.",
-      "Half a cup of seeds has about 3.5 grams of fibre, which helps digestion."
-     ]
-    ],
-    [
-     [
-      "Nutricionistica Melanie Murphy Richter preporučuje pola šolje sjemenki 3 do 5 puta sedmično.",
-      "Nutritionist Melanie Murphy Richter recommends half a cup of seeds 3 to 5 times a week."
-     ],
-     [
-      "Sjemenke se mogu dodati u jogurt ili salatu, a van sezone se mogu kupiti smrznute.",
-      "The seeds can be added to yoghurt or salad, and out of season they can be bought frozen."
-     ],
-     [
-      "Ona ipak kaže da nijedno voće nije jasno zdravije od drugog.",
-      "She nevertheless says that no fruit is clearly healthier than another."
-     ],
-     [
-      "Za dug život najvažnije je jesti raznovrsnu hranu.",
-      "For a long life, the most important thing is to eat a varied diet."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "nar",
-     "pomegranate"
-    ],
-    [
-     "voće",
-     "fruit"
-    ],
-    [
-     "sjemenka",
-     "seed"
-    ],
-    [
-     "sok",
-     "juice"
-    ],
-    [
-     "krvni pritisak",
-     "blood pressure"
-    ],
-    [
-     "vlakna",
-     "fibre"
-    ],
-    [
-     "šećer",
-     "sugar"
-    ],
-    [
-     "starenje",
-     "ageing"
-    ]
-   ]
-  },
-  {
-   "id": "261215082",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/spacex-ce-20-decembra-ponovo-pokusati-uhvatiti-obje-faze-starshipa-i-ispisati-historiju/261215082",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215082.jpg",
-   "published": "2026-12-15T10:45:00+01:00",
-   "title": [
-    "SpaceX 20. decembra ponovo testira raketu Starship",
-    "SpaceX tests the Starship rocket again on 20 December"
-   ],
-   "body": [
-    [
-     [
-      "Kompanija SpaceX planira 20. decembra 16. probni let svoje rakete Starship.",
-      "SpaceX plans the 16th test flight of its Starship rocket on 20 December."
-     ],
-     [
-      "Raketa bi trebala poletjeti iz baze Starbase u Teksasu, ali let još mora dobiti odobrenje.",
-      "The rocket is due to take off from the Starbase site in Texas, but the flight still has to get approval."
-     ],
-     [
-      "Lansiranje bi moglo početi u 22 sata po sarajevskom vremenu.",
-      "The launch could begin at 10 p.m. Sarajevo time."
-     ]
-    ],
-    [
-     [
-      "SpaceX želi da toranj za lansiranje uhvati oba dijela rakete nakon leta.",
-      "SpaceX wants the launch tower to catch both parts of the rocket after the flight."
-     ],
-     [
-      "To bi bio prvi put da se cijeli sistem vrati nakon leta u orbitu.",
-      "It would be the first time that the whole system comes back after a flight to orbit."
-     ],
-     [
-      "Na prethodnom letu u novembru toranj je prvi put uhvatio gornji dio, Starship.",
-      "On the previous flight in November, the tower caught the upper part, Starship, for the first time."
-     ],
-     [
-      "Donji dio, Super Heavy, nije imao dovoljno goriva, pa je završio u moru.",
-      "The lower part, Super Heavy, did not have enough fuel, so it ended up in the sea."
-     ]
-    ],
-    [
-     [
-      "Inženjeri su zato povećali rezerve goriva i poboljšali toplotni štit broda.",
-      "So the engineers increased the fuel reserves and improved the ship's heat shield."
-     ],
-     [
-      "Starship nosi 24 nova satelita Starlink V3, a 3 od njih imaju kamere.",
-      "Starship carries 24 new Starlink V3 satellites, and 3 of them have cameras."
-     ],
-     [
-      "Kamere će snimati toplotni štit i slati snimke kontroli leta.",
-      "The cameras will film the heat shield and send the footage to flight control."
-     ],
-     [
-      "Ako let ne bude moguć 20. decembra, rezervni datumi su 21. i 22. decembar.",
-      "If the flight is not possible on 20 December, the backup dates are 21 and 22 December."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "raketa",
-     "rocket"
-    ],
-    [
-     "let",
-     "flight"
-    ],
-    [
-     "lansiranje",
-     "launch"
-    ],
-    [
-     "toranj",
-     "tower"
-    ],
-    [
-     "gorivo",
-     "fuel"
-    ],
-    [
-     "satelit",
-     "satellite"
-    ],
-    [
-     "štit",
-     "shield"
-    ],
-    [
-     "odobrenje",
-     "approval"
-    ]
-   ]
-  },
-  {
-   "id": "261215024",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/nurkic-prvi-u-historiji-utah-jazza-s-50-skokova-i-50-asistencija-u-7-utakmica/261215024",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215024.jpg",
-   "published": "2026-12-15T07:30:00+01:00",
-   "title": [
-    "Nurkić napravio rekord u historiji Utah Jazza",
-    "Nurkić set a record in Utah Jazz history"
-   ],
-   "body": [
-    [
-     [
-      "Bh. košarkaš Jusuf Nurkić postao je prvi igrač Utah Jazza s 50 skokova i 50 asistencija u prvih 7 utakmica.",
-      "Bosnian basketball player Jusuf Nurkić became the first Utah Jazz player with 50 rebounds and 50 assists in the first 7 games."
-     ],
-     [
-      "To je objavio njegov klub nakon utakmice protiv Minnesote u Salt Lake Cityju.",
-      "His club announced this after the game against Minnesota in Salt Lake City."
-     ]
-    ],
-    [
-     [
-      "Utah je izgubio rezultatom 115:119.",
-      "Utah lost with a score of 115:119."
-     ],
-     [
-      "Nurkić je imao 2 poena, 9 skokova i 6 asistencija, ali je pogodio samo 1 od 5 šuteva.",
-      "Nurkić had 2 points, 9 rebounds and 6 assists, but made only 1 of 5 shots."
-     ],
-     [
-      "Ove sezone isti učinak u prvih 7 utakmica imali su i LeBron James, Nikola Jokić i Luka Dončić.",
-      "This season LeBron James, Nikola Jokić and Luka Dončić also had the same output in their first 7 games."
-     ],
-     [
-      "Na tom spisku su još Alperen Sengun i Jalen Johnson.",
-      "Also on that list are Alperen Sengun and Jalen Johnson."
-     ]
-    ],
-    [
-     [
-      "Nurkić je sezonu počeo kasno, jer je u pripremama povrijedio stopalo.",
-      "Nurkić started the season late because he injured his foot during preseason."
-     ],
-     [
-      "Prvu utakmicu odigrao je 27. novembra protiv Denvera.",
-      "He played his first game on 27 November against Denver."
-     ],
-     [
-      "Već u drugoj utakmici, protiv Phoenixa, imao je 10 poena i 13 asistencija.",
-      "Already in his second game, against Phoenix, he had 10 points and 13 assists."
-     ],
-     [
-      "Nakon oporavka od povrede igra vrlo dobro i važan je igrač tima.",
-      "After recovering from the injury he is playing very well and is an important player for the team."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "košarkaš",
-     "basketball player"
-    ],
-    [
-     "skok",
-     "rebound"
-    ],
-    [
-     "asistencija",
-     "assist"
-    ],
-    [
-     "utakmica",
-     "game, match"
-    ],
-    [
-     "izgubiti",
-     "to lose"
-    ],
-    [
-     "povreda",
-     "injury"
-    ],
-    [
-     "stopalo",
-     "foot"
-    ],
-    [
-     "oporavak",
-     "recovery"
-    ]
-   ]
-  },
-  {
-   "id": "261215016",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/ovo-je-devet-predlozenih-clanova-za-popunjavanje-ustavnopravne-komisije-predstavnickog-doma-parlamenta-bih/261215016",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215016.jpg",
-   "published": "2026-12-15T07:19:00+01:00",
-   "title": [
-    "Parlament BiH danas bira članove važne komisije",
-    "The BiH Parliament elects members of an important committee today"
-   ],
-   "body": [
-    [
-     [
-      "Predstavnički dom Parlamenta BiH danas bi trebao izabrati 9 članova Ustavnopravne komisije.",
-      "The House of Representatives of the BiH Parliament is expected to elect 9 members of the Constitutional-Legal Committee today."
-     ],
-     [
-      "Hitnu sjednicu u 13 sati sazvao je predsjedavajući doma Marinko Čavara.",
-      "The urgent session at 1 p.m. was called by the chair of the house, Marinko Čavara."
-     ]
-    ],
-    [
-     [
-      "SDA i SNSD dobit će po 2 mjesta u komisiji.",
-      "SDA and SNSD will get 2 seats each in the committee."
-     ],
-     [
-      "Po jedno mjesto imat će SDP, SBiH, HDZ BiH, Mješoviti klub i Srpski klub.",
-      "SDP, SBiH, HDZ BiH, the Mixed Club and the Serb Club will have one seat each."
-     ],
-     [
-      "SDA predlaže Harisa Zahiragića i Muamera Zukića, a SNSD Milorada Kojića i Obrena Petrovića.",
-      "SDA proposes Haris Zahiragić and Muamer Zukić, and SNSD Milorad Kojić and Obren Petrović."
-     ],
-     [
-      "Među ostalim kandidatima su Albin Muslić, Amra Švrakić i sam Čavara.",
-      "Among the other candidates are Albin Muslić, Amra Švrakić and Čavara himself."
-     ],
-     [
-      "Na dnevnom redu je i popunjavanje još 7 komisija, na primjer za finansije i budžet.",
-      "Also on the agenda is filling 7 more committees, for example for finance and the budget."
-     ]
-    ],
-    [
-     [
-      "Zakoni ne idu odmah na sjednicu doma, nego prvo prolaze kroz komisije.",
-      "Laws do not go straight to a session of the house, but first pass through committees."
-     ],
-     [
-      "Ustavnopravna komisija provjerava da li je prijedlog u skladu s Ustavom BiH.",
-      "The Constitutional-Legal Committee checks whether a proposal is in line with the BiH Constitution."
-     ],
-     [
-      "Dok komisije nisu popunjene, parlament ne može raditi na zakonima.",
-      "Until the committees are filled, parliament cannot work on laws."
-     ],
-     [
-      "Zato se čeka i budžet institucija BiH.",
-      "That is why the budget of the BiH institutions is also waiting."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "komisija",
-     "committee"
-    ],
-    [
-     "član",
-     "member"
-    ],
-    [
-     "sjednica",
-     "session"
-    ],
-    [
-     "sazvati",
-     "to call (a meeting)"
-    ],
-    [
-     "mjesto",
-     "seat, place"
-    ],
-    [
-     "zakon",
-     "law"
-    ],
-    [
-     "budžet",
-     "budget"
-    ],
-    [
-     "popuniti",
-     "to fill"
-    ]
-   ]
-  },
-  {
-   "id": "261215018",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/skijanje/preminula-ariana-boras-bh-skijasica-i-trostruka-olimpijka/261215018",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215018.jpg",
-   "published": "2026-12-15T07:06:00+01:00",
-   "title": [
-    "Preminula skijašica Ariana Boras, trostruka olimpijka",
-    "Skier Ariana Boras, a three-time Olympian, has died"
-   ],
-   "body": [
-    [
-     [
-      "Bivša bh. skijašica Ariana Boras preminula je u Bormiju u Italiji nakon kratke i teške bolesti.",
-      "Former Bosnian skier Ariana Boras died in Bormio in Italy after a short and serious illness."
-     ],
-     [
-      "Rođena je 15. decembra 1976. godine u Konjicu, pa bi danas napunila 50 godina.",
-      "She was born on 15 December 1976 in Konjic, so she would have turned 50 today."
-     ],
-     [
-      "Vijest su na društvenim mrežama podijelili prijatelji i sugrađani iz Konjica.",
-      "Friends and fellow citizens from Konjic shared the news on social networks."
-     ]
-    ],
-    [
-     [
-      "Boras je nastupila na tri zimske olimpijske igre.",
-      "Boras competed at three Winter Olympic Games."
-     ],
-     [
-      "U Albertvilleu 1992. godine imala je samo 15 godina i skijala je pod zastavom Jugoslavije.",
-      "In Albertville in 1992 she was only 15 and skied under the flag of Yugoslavia."
-     ],
-     [
-      "U Lillehammeru 1994. godine BiH je prvi put nastupila kao nezavisna država, a ona je u slalomu bila 27.",
-      "In Lillehammer in 1994 BiH competed for the first time as an independent state, and she was 27th in the slalom."
-     ],
-     [
-      "Tada je bila najmlađa bh. sportistica u historiji zimskih igara.",
-      "She was then the youngest Bosnian athlete in the history of the Winter Games."
-     ],
-     [
-      "Na igrama u Naganu 1998. godine bila je 39. u superveleslalomu.",
-      "At the Games in Nagano in 1998 she was 39th in the super-G."
-     ]
-    ],
-    [
-     [
-      "Skijati je počela zbog oca, koji je bio instruktor skijanja na Bjelašnici.",
-      "She started skiing because of her father, who was a ski instructor on Bjelašnica."
-     ],
-     [
-      "Zbog rata se nakon 1992. godine nije mogla vratiti kući, pa je trenirala u Sloveniji i Italiji.",
-      "Because of the war she could not return home after 1992, so she trained in Slovenia and Italy."
-     ],
-     [
-      "Bormio je kasnije postao njen dom, a karijeru je završila 2001. godine.",
-      "Bormio later became her home, and she ended her career in 2001."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "skijašica",
-     "skier (female)"
-    ],
-    [
-     "preminuti",
-     "to die, pass away"
-    ],
-    [
-     "bolest",
-     "illness"
-    ],
-    [
-     "nastupiti",
-     "to compete, perform"
-    ],
-    [
-     "zastava",
-     "flag"
-    ],
-    [
-     "nezavisan",
-     "independent"
-    ],
-    [
-     "otac",
-     "father"
-    ],
-    [
-     "karijera",
-     "career"
-    ]
-   ]
-  },
-  {
-   "id": "261215005",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/preminuo-raoni-metuktire-legendarni-brazilski-poglavica-i-globalni-simbol-borbe-za-spas-amazonije/261215005",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215005.jpg",
-   "published": "2026-12-15T06:32:00+01:00",
-   "title": [
-    "Preminuo Raoni Metuktire, borac za spas Amazonije",
-    "Raoni Metuktire, a fighter to save the Amazon, has died"
-   ],
-   "body": [
-    [
-     [
-      "Preminuo je Raoni Metuktire, poznati brazilski poglavica i borac za zaštitu Amazonije.",
-      "Raoni Metuktire, a famous Brazilian chief and fighter for the protection of the Amazon, has died."
-     ],
-     [
-      "Smrt su potvrdile brazilske institucije, a u državi su proglašena 3 dana žalosti.",
-      "Brazilian institutions confirmed his death, and 3 days of mourning were declared in the country."
-     ],
-     [
-      "Bio je član naroda Kayapó i za prava svoje zajednice borio se od 1950-ih godina.",
-      "He was a member of the Kayapó people and had fought for the rights of his community since the 1950s."
-     ]
-    ],
-    [
-     [
-      "Svjetski poznat postao je 1989. godine, kada je sa muzičarem Stingom obišao 13 država.",
-      "He became world famous in 1989, when he toured 13 countries with musician Sting."
-     ],
-     [
-      "Tada je upozoravao na uništavanje šuma i skupljao novac za zemlju domorodačkih naroda.",
-      "At that time he warned about the destruction of forests and raised money for the land of Indigenous peoples."
-     ],
-     [
-      "Kasnije se često sastajao sa svjetskim liderima i govorio protiv nelegalnih rudnika i sječe šuma.",
-      "Later he often met world leaders and spoke against illegal mines and the cutting of forests."
-     ],
-     [
-      "Mnogi su ga prepoznavali po pločici u usni i žutoj kruni od perja.",
-      "Many recognised him by the plate in his lip and his yellow crown of feathers."
-     ]
-    ],
-    [
-     [
-      "Bio je oštar kritičar bivšeg predsjednika Jaira Bolsonara, a blizak sadašnjem predsjedniku Luli da Silvi.",
-      "He was a sharp critic of former president Jair Bolsonaro, and close to the current president Lula da Silva."
-     ],
-     [
-      "Prošlog mjeseca Lula ga je posjetio i službeno priznao zemlju na kojoj je Raoni rođen.",
-      "Last month Lula visited him and officially recognised the land where Raoni was born."
-     ],
-     [
-      "Lula je rekao da je njegov glas protiv uništavanja Amazonije potresao svijet.",
-      "Lula said that his voice against the destruction of the Amazon had shaken the world."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poglavica",
-     "chief (of a tribe)"
-    ],
-    [
-     "zaštita",
-     "protection"
-    ],
-    [
-     "žalost",
-     "mourning"
-    ],
-    [
-     "šuma",
-     "forest"
-    ],
-    [
-     "uništavanje",
-     "destruction"
-    ],
-    [
-     "domorodački",
-     "indigenous"
-    ],
-    [
-     "rudnik",
-     "mine"
-    ],
-    [
-     "kritičar",
-     "critic"
-    ]
-   ]
-  },
-  {
-   "id": "261215004",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/svjetska-elita-na-jednom-mjestu-koga-su-sve-donald-i-melania-trump-docekali-u-mar-a-lagu/261215004",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215004.jpg",
-   "published": "2026-12-15T06:15:00+01:00",
-   "title": [
-    "Trump ugostio lidere G20 na večeri u Mar-a-Lagu",
-    "Trump hosted G20 leaders at a dinner in Mar-a-Lago"
-   ],
-   "body": [
-    [
-     [
-      "Donald i Melania Trump u ponedjeljak su na večeri dočekali svjetske lidere u svom klubu Mar-a-Lago na Floridi.",
-      "On Monday Donald and Melania Trump welcomed world leaders at a dinner in their Mar-a-Lago club in Florida."
-     ],
-     [
-      "Večera je bila nakon prvog dana samita G20, koji traje 14. i 15. decembra.",
-      "The dinner came after the first day of the G20 summit, which lasts on 14 and 15 December."
-     ],
-     [
-      "Samit se održava u Trumpovom golf odmaralištu Doral blizu Miamija.",
-      "The summit is being held at Trump's Doral golf resort near Miami."
-     ]
-    ],
-    [
-     [
-      "Na večeri su bili kineski predsjednik Xi Jinping, Emmanuel Macron, Recep Tayyip Erdogan, Narendra Modi i Giorgia Meloni.",
-      "At the dinner were Chinese president Xi Jinping, Emmanuel Macron, Recep Tayyip Erdogan, Narendra Modi and Giorgia Meloni."
-     ],
-     [
-      "Rusiju je predstavljao ministar Sergej Lavrov, jer Vladimir Putin nije došao.",
-      "Russia was represented by minister Sergey Lavrov, because Vladimir Putin did not come."
-     ],
-     [
-      "Došli su i šefovi velikih tehnoloških kompanija, među njima Elon Musk, Sam Altman i Tim Cook.",
-      "The heads of big technology companies also came, among them Elon Musk, Sam Altman and Tim Cook."
-     ],
-     [
-      "Šef Nvidije Jensen Huang u posljednji čas je otkazao dolazak.",
-      "Nvidia's boss Jensen Huang cancelled his attendance at the last minute."
-     ],
-     [
-      "Prije večere lideri i njihovi supružnici snimili su zajedničku fotografiju.",
-      "Before the dinner the leaders and their spouses took a group photo."
-     ]
-    ],
-    [
-     [
-      "Tokom večere pjevao je poznati italijanski tenor Andrea Bocelli.",
-      "During the dinner the famous Italian tenor Andrea Bocelli sang."
-     ],
-     [
-      "Trump i Xi trebali bi sljedećeg dana razgovarati o trgovini, umjetnoj inteligenciji i geopolitici.",
-      "Trump and Xi were expected to talk about trade, artificial intelligence and geopolitics the next day."
-     ],
-     [
-      "Iz Bijele kuće su rekli da ne očekuju velike najave nakon tih razgovora.",
-      "The White House said that they do not expect big announcements after those talks."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "večera",
-     "dinner"
-    ],
-    [
-     "lider",
-     "leader"
-    ],
-    [
-     "samit",
-     "summit"
-    ],
-    [
-     "dočekati",
-     "to welcome"
-    ],
-    [
-     "supružnik",
-     "spouse"
-    ],
-    [
-     "otkazati",
-     "to cancel"
-    ],
-    [
-     "trgovina",
-     "trade"
-    ],
-    [
-     "najava",
-     "announcement"
-    ]
-   ]
-  },
-  {
-   "id": "261215002",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/durakovic-ne-treba-mi-stranka-da-mi-da-poziciju-ili-hljeb-razgovaram-i-sa-sda-i-sa-sdp-om/261215002",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215002.jpg",
-   "published": "2026-12-15T06:06:00+01:00",
-   "title": [
-    "Duraković razgovara sa SDA i SDP-om o ulasku u stranku",
-    "Duraković is talking with SDA and SDP about joining a party"
-   ],
-   "body": [
-    [
-     [
-      "Ćamil Duraković, bivši potpredsjednik Republike Srpske, govorio je u emisiji Intervju na TVSA.",
-      "Ćamil Duraković, former vice president of Republika Srpska, spoke on the show Intervju on TVSA."
-     ],
-     [
-      "Na izborima za potpredsjednika RS-a bio je nezavisni kandidat, ali nije pobijedio.",
-      "He was an independent candidate in the election for vice president of RS, but he did not win."
-     ]
-    ],
-    [
-     [
-      "Duraković je rekao da je razočaran, jer su bošnjački glasovi bili podijeljeni na 3 kandidata.",
-      "Duraković said that he was disappointed, because the Bosniak votes were split between 3 candidates."
-     ],
-     [
-      "On je dobio skoro 8.000 glasova i smatra da zato ne smije napustiti ljude koji mu vjeruju.",
-      "He got almost 8,000 votes and believes that he therefore must not abandon the people who trust him."
-     ],
-     [
-      "Pobjednik je bio kandidat kojeg je podržala SDA, a Duraković mu je čestitao.",
-      "The winner was a candidate supported by SDA, and Duraković congratulated him."
-     ],
-     [
-      "Nakon više od 20 godina u politici, kaže da sam ne može puno uraditi.",
-      "After more than 20 years in politics, he says that he cannot do much on his own."
-     ]
-    ],
-    [
-     [
-      "Zato razgovara sa SDA i SDP-om, iako mu još niko nije dao konkretnu ponudu.",
-      "That is why he is talking with SDA and SDP, although no one has yet made him a concrete offer."
-     ],
-     [
-      "Rekao je da ne vidi ideološku razliku između te dvije stranke.",
-      "He said that he sees no ideological difference between those two parties."
-     ],
-     [
-      "Od stranke ne traži poziciju ni platu, nego prostor da govori svoje stavove.",
-      "He does not ask a party for a position or a salary, but for room to express his views."
-     ],
-     [
-      "Dodao je da u stranku koja traži slijepu poslušnost ne bi ušao.",
-      "He added that he would not join a party that demands blind obedience."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "stranka",
-     "party (political)"
-    ],
-    [
-     "potpredsjednik",
-     "vice president"
-    ],
-    [
-     "izbori",
-     "elections"
-    ],
-    [
-     "glas",
-     "vote"
-    ],
-    [
-     "razočaran",
-     "disappointed"
-    ],
-    [
-     "ponuda",
-     "offer"
-    ],
-    [
-     "stav",
-     "view, position"
-    ],
-    [
-     "razlika",
-     "difference"
     ]
    ]
   }
