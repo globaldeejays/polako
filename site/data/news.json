@@ -1,18 +1,872 @@
 {
- "updated": "2026-12-16T18:45:00+01:00",
+ "updated": "2026-12-17T07:50:00+01:00",
  "front": [
-  "261216259",
-  "261216234",
-  "261216226",
-  "261216250",
-  "261216249",
-  "261216239",
+  "261217010",
+  "261217001",
+  "261217007",
+  "261217011",
+  "261217005",
+  "261217003",
   "261216238",
-  "261216240",
-  "261216111",
-  "261216228"
+  "261217012",
+  "261216291",
+  "261216307"
  ],
  "articles": [
+  {
+   "id": "261217011",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/generalstab-ukrajine-pogodili-smo-fabriku-baruta-u-rusiji-koja-proizvodi-dijelove-za-iskander-i-kinzal/261217011",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217011.jpg",
+   "published": "2026-12-17T07:32:00+01:00",
+   "title": [
+    "Ukrajina pogodila veliku rusku fabriku baruta u Permu",
+    "Ukraine hits a large Russian gunpowder factory in Perm"
+   ],
+   "body": [
+    [
+     [
+      "Generalštab Ukrajine saopćio je da je u noći na srijedu napadnuta fabrika baruta u ruskom gradu Permu.",
+      "Ukraine's General Staff announced that a gunpowder factory in the Russian city of Perm was attacked on the night before Wednesday."
+     ],
+     [
+      "Fabrika je udaljena oko 1.500 kilometara od granice s Ukrajinom.",
+      "The factory is about 1,500 kilometres away from the border with Ukraine."
+     ],
+     [
+      "Nakon napada iznad nje su se vidjeli dim i vatra.",
+      "After the attack, smoke and fire could be seen above it."
+     ]
+    ],
+    [
+     [
+      "Prema Ukrajini, to je jedan od najvećih ruskih proizvođača baruta i eksploziva.",
+      "According to Ukraine, it is one of the largest Russian producers of gunpowder and explosives."
+     ],
+     [
+      "Fabrika pravi dijelove za više od 100 sistema oružja, među njima i za rakete Iskander i Kinžal.",
+      "The factory makes parts for more than 100 weapons systems, among them for the Iskander and Kinzhal missiles."
+     ],
+     [
+      "Ukrajinska kompanija Fire Point kaže da je na fabriku ispaljeno 7 njenih raketa.",
+      "The Ukrainian company Fire Point says that 7 of its missiles were fired at the factory."
+     ],
+     [
+      "Ruski guverner Dmitrij Mahonjin potvrdio je da je napadnut jedan industrijski objekat, ali nije rekao koji.",
+      "The Russian governor Dmitry Makhonin confirmed that an industrial facility was attacked, but he did not say which one."
+     ],
+     [
+      "On je rekao da je jedan radnik poginuo, a sedam ih je povrijeđeno.",
+      "He said that one worker was killed and seven were injured."
+     ]
+    ],
+    [
+     [
+      "Kolika je šteta, za sada nije poznato.",
+      "How big the damage is is not yet known."
+     ],
+     [
+      "Ukrajina želi uništiti rakete već tamo gdje se proizvode, jer ih teško obara u zraku.",
+      "Ukraine wants to destroy the missiles right where they are produced, because it has trouble shooting them down in the air."
+     ],
+     [
+      "Nedostaju joj, naime, američki presretači za sistem Patriot.",
+      "It lacks, namely, American interceptors for the Patriot system."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "barut",
+     "gunpowder"
+    ],
+    [
+     "fabrika",
+     "factory"
+    ],
+    [
+     "raketa",
+     "missile, rocket"
+    ],
+    [
+     "eksploziv",
+     "explosive"
+    ],
+    [
+     "granica",
+     "border"
+    ],
+    [
+     "šteta",
+     "damage"
+    ],
+    [
+     "poginuti",
+     "to be killed"
+    ],
+    [
+     "oružje",
+     "weapons"
+    ]
+   ]
+  },
+  {
+   "id": "261217003",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/ministar-odbrane-srbije-saslusan-zbog-eksplozija-u-baricu-tuzilastvo-potvrdilo-da-mu-je-oduzet-telefon-on-negira/261217003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217003.jpg",
+   "published": "2026-12-17T07:23:00+01:00",
+   "title": [
+    "Ministar odbrane Srbije saslušan zbog eksplozija u Bariču",
+    "Serbia's defence minister questioned over the explosions in Barič"
+   ],
+   "body": [
+    [
+     [
+      "Ministar odbrane Srbije Bratislav Gašić saslušan je zbog eksplozija u fabrici \"Prva iskra\" u Bariču.",
+      "Serbia's defence minister, Bratislav Gašić, was questioned over the explosions in the \"Prva iskra\" factory in Barič."
+     ],
+     [
+      "Gašić je ministar u tehničkom mandatu, a saslušanje je bilo u policiji u Beogradu.",
+      "Gašić is a minister in a caretaker mandate, and the questioning took place at the police in Belgrade."
+     ],
+     [
+      "To je zatražilo tužilaštvo za organizovani kriminal, koje vodi istragu.",
+      "This was requested by the prosecutor's office for organised crime, which is leading the investigation."
+     ]
+    ],
+    [
+     [
+      "Eksplozije su se dogodile u noći s petka na subotu.",
+      "The explosions happened on the night from Friday to Saturday."
+     ],
+     [
+      "Poginulo je najmanje 14 ljudi, a povrijeđeno je njih 1.727.",
+      "At least 14 people were killed, and 1,727 were injured."
+     ],
+     [
+      "Tužilaštvo je potvrdilo da je Gašiću oduzet mobilni telefon, kako bi ga stručnjaci pregledali.",
+      "The prosecutor's office confirmed that Gašić's mobile phone was taken away so that experts could examine it."
+     ],
+     [
+      "Gašić je, međutim, za agenciju Tanjug rekao da mu telefon nije oduzet.",
+      "Gašić, however, told the Tanjug agency that his phone was not taken away."
+     ]
+    ],
+    [
+     [
+      "On je rekao da je izjavu dao kao građanin i da je ispričao ono što zna.",
+      "He said that he gave a statement as a citizen and that he told what he knows."
+     ],
+     [
+      "Dodao je da građani i porodice žrtava zaslužuju znati šta se dogodilo.",
+      "He added that citizens and the families of the victims deserve to know what happened."
+     ],
+     [
+      "Dan ranije u policiji je razgovarao i direktor fabrike Stanoje Biočanin.",
+      "A day earlier, the factory director Stanoje Biočanin also talked to the police."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ministar",
+     "minister"
+    ],
+    [
+     "odbrana",
+     "defence"
+    ],
+    [
+     "saslušati",
+     "to question, to hear"
+    ],
+    [
+     "eksplozija",
+     "explosion"
+    ],
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "oduzeti",
+     "to take away, confiscate"
+    ],
+    [
+     "izjava",
+     "statement"
+    ],
+    [
+     "porodica",
+     "family"
+    ]
+   ]
+  },
+  {
+   "id": "261217012",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/bruno-mars-se-prisjetio-utjecaja-oca-na-njegovu-muziku-iza-svega-sto-ste-vidjeli-da-radim-stoji-on/261217012",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217012.jpg",
+   "published": "2026-12-17T07:07:00+01:00",
+   "title": [
+    "Bruno Mars govori o ocu koji je oblikovao njegovu muziku",
+    "Bruno Mars talks about the father who shaped his music"
+   ],
+   "body": [
+    [
+     [
+      "Pjevač Bruno Mars govorio je u razgovoru za Apple Music o svom ocu Peteru Hernandezu.",
+      "The singer Bruno Mars talked about his father Peter Hernandez in an interview for Apple Music."
+     ],
+     [
+      "Njegov otac je umro 10. novembra, u 74. godini.",
+      "His father died on 10 November, at the age of 74."
+     ],
+     [
+      "Mars ima 41 godinu i kaže da ga je otac oblikovao kao muzičara.",
+      "Mars is 41 years old and says that his father shaped him as a musician."
+     ]
+    ],
+    [
+     [
+      "Otac ga je naučio svirati udaraljke i zavolio je latinoameričku muziku zbog njega.",
+      "His father taught him to play percussion, and he came to love Latin American music because of him."
+     ],
+     [
+      "Mars je rekao da je otac iza svega što ljudi vide da on radi, čak i iza njegovog stila oblačenja.",
+      "Mars said that his father is behind everything people see him do, even behind his style of dressing."
+     ],
+     [
+      "Nedavno je prekinuo koncert u Los Angelesu kako bi odao počast ocu, koji je bio u publici.",
+      "Recently he stopped a concert in Los Angeles to pay tribute to his father, who was in the audience."
+     ],
+     [
+      "Otac je tada nosio bijelo odijelo sa šljokicama i štap.",
+      "His father was wearing a white suit with sequins and a cane at the time."
+     ]
+    ],
+    [
+     [
+      "Mars je rekao da je otac bio jako ponosan na njega.",
+      "Mars said that his father was very proud of him."
+     ],
+     [
+      "Nada se da će jednog dana detaljno ispričati njegovu priču.",
+      "He hopes that one day he will tell his story in detail."
+     ],
+     [
+      "Marsova majka umrla je iznenada 2013. godine.",
+      "Mars's mother died suddenly in 2013."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "otac",
+     "father"
+    ],
+    [
+     "pjevač",
+     "singer"
+    ],
+    [
+     "oblikovati",
+     "to shape"
+    ],
+    [
+     "udaraljke",
+     "percussion"
+    ],
+    [
+     "koncert",
+     "concert"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "ponosan",
+     "proud"
+    ],
+    [
+     "odijelo",
+     "suit"
+    ]
+   ]
+  },
+  {
+   "id": "261217007",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/nova-vlada-u-izraelu-rusi-pojedine-netanyahuove-poteze-najavljuje-vise-pomoci-gazi-ali-se-napadi-nastavljaju/261217007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217007.jpg",
+   "published": "2026-12-17T07:06:00+01:00",
+   "title": [
+    "Nova izraelska vlada mijenja neke Netanyahuove odluke",
+    "The new Israeli government changes some of Netanyahu's decisions"
+   ],
+   "body": [
+    [
+     [
+      "Novi izraelski ministar vanjskih poslova Yair Lapid najavio je da će Izrael ponovo otvoriti ambasadu u Irskoj.",
+      "The new Israeli foreign minister, Yair Lapid, announced that Israel will reopen its embassy in Ireland."
+     ],
+     [
+      "Izrael će vratiti i svog ambasadora u Španiju.",
+      "Israel will also return its ambassador to Spain."
+     ],
+     [
+      "Vlada Benjamina Netanyahua ih je povukla nakon kritika zbog rata u Gazi.",
+      "Benjamin Netanyahu's government had withdrawn them after criticism over the war in Gaza."
+     ]
+    ],
+    [
+     [
+      "Vlada Gadija Eisenkota radi tek oko sedmicu dana, ali je već donijela nekoliko važnih odluka.",
+      "Gadi Eisenkot's government has been working for only about a week, but it has already made several important decisions."
+     ],
+     [
+      "Pokrenula je istragu o propustima prije napada 7. oktobra 2023. i poništila veći dio Netanyahuove reforme sudstva.",
+      "It launched an inquiry into the failures before the attack of 7 October 2023 and cancelled most of Netanyahu's judicial reform."
+     ],
+     [
+      "Lapid je rekao da bi Izrael mogao pustiti više pomoći u Gazu, jer djeca ne smiju umirati u ratovima odraslih.",
+      "Lapid said that Israel could let more aid into Gaza, because children must not die in the wars of adults."
+     ],
+     [
+      "Ipak, napadi se nastavljaju, a vlasti u Gazi kažu da je ubijeno više od 30 Palestinaca.",
+      "However, the attacks continue, and the authorities in Gaza say that more than 30 Palestinians have been killed."
+     ]
+    ],
+    [
+     [
+      "Egipat, Jordan i šest drugih zemalja osudili su ove napade.",
+      "Egypt, Jordan and six other countries condemned these attacks."
+     ],
+     [
+      "Egipatski ministar je rekao da Kairo očekuje konkretne korake, a ne samo riječi.",
+      "The Egyptian minister said that Cairo expects concrete steps, not just words."
+     ],
+     [
+      "Eisenkot vodi manjinsku vladu, a Netanyahu kao lider opozicije već radi na njenom rušenju.",
+      "Eisenkot leads a minority government, and Netanyahu, as opposition leader, is already working to bring it down."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ambasada",
+     "embassy"
+    ],
+    [
+     "ambasador",
+     "ambassador"
+    ],
+    [
+     "istraga",
+     "investigation, inquiry"
+    ],
+    [
+     "pomoć",
+     "aid, help"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "osuditi",
+     "to condemn"
+    ],
+    [
+     "opozicija",
+     "opposition"
+    ],
+    [
+     "manjinski",
+     "minority (adj.)"
+    ]
+   ]
+  },
+  {
+   "id": "261217010",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/iran-najavio-novu-fazu-upravljanja-plovidbom-cetiri-tankera-gore-u-hormuskom-moreuzu/261217010",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217010.jpg",
+   "published": "2026-12-17T07:03:00+01:00",
+   "title": [
+    "Iran tvrdi da u Hormuškom moreuzu gore četiri tankera",
+    "Iran says four tankers are burning in the Strait of Hormuz"
+   ],
+   "body": [
+    [
+     [
+      "Mornarica iranske Revolucionarne garde objavila je u srijedu da u Hormuškom moreuzu gore četiri tankera za naftu.",
+      "The navy of Iran's Revolutionary Guard announced on Wednesday that four oil tankers are burning in the Strait of Hormuz."
+     ],
+     [
+      "Iran je istovremeno najavio \"novu fazu\" kontrole plovidbe kroz moreuz.",
+      "At the same time, Iran announced a \"new phase\" of control over shipping through the strait."
+     ],
+     [
+      "Prema Gardi, dva tankera su eksplodirala dok su pretakala naftu, a dva su udarila u mine.",
+      "According to the Guard, two tankers exploded while they were transferring oil, and two hit mines."
+     ],
+     [
+      "Agencija Reuters je rekla da ove tvrdnje ne može provjeriti.",
+      "The Reuters agency said that it cannot check these claims."
+     ]
+    ],
+    [
+     [
+      "Iste noći dronovi su napali dva tankera blizu iračke luke Basra, a jedan od njih se zapalio.",
+      "The same night, drones attacked two tankers near the Iraqi port of Basra, and one of them caught fire."
+     ],
+     [
+      "Posade oba broda su evakuisane.",
+      "The crews of both ships were evacuated."
+     ],
+     [
+      "Dronovi su pogodili i tri tankera kod Fudžejre u Ujedinjenim Arapskim Emiratima, gdje je povrijeđen jedan mornar.",
+      "Drones also hit three tankers near Fujairah in the United Arab Emirates, where one sailor was injured."
+     ],
+     [
+      "Cijena nafte Brent porasla je u četvrtak ujutro na 88,03 dolara po barelu.",
+      "The price of Brent oil rose on Thursday morning to 88.03 dollars per barrel."
+     ]
+    ],
+    [
+     [
+      "Rat je počeo u februaru, kada su SAD i Izrael napali Iran.",
+      "The war began in February, when the USA and Israel attacked Iran."
+     ],
+     [
+      "Od tada Iran upozorava brodove da ne prolaze kroz moreuz bez njegove dozvole.",
+      "Since then, Iran has been warning ships not to pass through the strait without its permission."
+     ],
+     [
+      "Zato je jedan od najvažnijih puteva za naftu u svijetu praktično blokiran.",
+      "That is why one of the most important oil routes in the world is practically blocked."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "tanker",
+     "tanker (ship)"
+    ],
+    [
+     "nafta",
+     "oil"
+    ],
+    [
+     "moreuz",
+     "strait"
+    ],
+    [
+     "mina",
+     "mine (explosive)"
+    ],
+    [
+     "plovidba",
+     "shipping, navigation"
+    ],
+    [
+     "posada",
+     "crew"
+    ],
+    [
+     "luka",
+     "port"
+    ],
+    [
+     "dozvola",
+     "permission"
+    ]
+   ]
+  },
+  {
+   "id": "261217005",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/americki-operater-upozorava-da-bi-ljeti-mogao-iskljuciti-data-centre-kako-bi-domacinstva-postedio-redukcija-struje/261217005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217005.jpg",
+   "published": "2026-12-17T06:52:00+01:00",
+   "title": [
+    "U SAD-u bi ljeti mogli isključiti data centre",
+    "Data centres in the USA could be switched off in summer"
+   ],
+   "body": [
+    [
+     [
+      "Najveći operater električne mreže u SAD-u, PJM, upozorio je da bi sljedećeg ljeta mogao isključiti data centre.",
+      "The largest electricity grid operator in the USA, PJM, warned that it could switch off data centres next summer."
+     ],
+     [
+      "Tako bi pokušao spriječiti nestanke struje u domaćinstvima u području oko Washingtona.",
+      "In that way it would try to prevent power cuts in households in the area around Washington."
+     ],
+     [
+      "PJM snabdijeva strujom oko 65 miliona ljudi, a data centri troše sve više energije.",
+      "PJM supplies about 65 million people with electricity, and data centres use more and more energy."
+     ]
+    ],
+    [
+     [
+      "Redukcije bi mogle pogoditi dijelove Marylanda, sjevernu Virginiju i sam Washington.",
+      "Power cuts could hit parts of Maryland, northern Virginia and Washington itself."
+     ],
+     [
+      "Sjeverna Virginija je najveće tržište data centara na svijetu, a u blizini nema dovoljno elektrana.",
+      "Northern Virginia is the largest data centre market in the world, and there are not enough power plants nearby."
+     ],
+     [
+      "Prije isključenja PJM bi kupio struju za hitne slučajeve i zamolio velike potrošače da smanje potrošnju.",
+      "Before a shutdown, PJM would buy emergency electricity and ask large consumers to reduce their consumption."
+     ],
+     [
+      "Kada ostanu bez struje, data centri obično koriste generatore na dizel.",
+      "When they lose power, data centres usually use diesel generators."
+     ]
+    ],
+    [
+     [
+      "Dave Souder iz PJM-a rekao je da su nove elektrane i dalekovodi jedino trajno rješenje.",
+      "Dave Souder from PJM said that new power plants and power lines are the only lasting solution."
+     ],
+     [
+      "PJM već ima pravo da isključi velike potrošače u hitnim slučajevima, ali ga još nije koristio.",
+      "PJM already has the right to switch off large consumers in emergencies, but it has not used it yet."
+     ],
+     [
+      "Direktor David Mills upozorio je da bi bez pomoći vlade situacija bila vrlo neizvjesna.",
+      "Director David Mills warned that without the government's help the situation would be very uncertain."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "struja",
+     "electricity"
+    ],
+    [
+     "mreža",
+     "grid, network"
+    ],
+    [
+     "isključiti",
+     "to switch off"
+    ],
+    [
+     "domaćinstvo",
+     "household"
+    ],
+    [
+     "elektrana",
+     "power plant"
+    ],
+    [
+     "potrošnja",
+     "consumption"
+    ],
+    [
+     "potrošač",
+     "consumer"
+    ],
+    [
+     "rješenje",
+     "solution"
+    ]
+   ]
+  },
+  {
+   "id": "261217001",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/trump-ulozio-veto-na-zakon-o-objavi-dosjea-jeffreyja-epsteina-kongres-najavljuje-odgovor/261217001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217001.jpg",
+   "published": "2026-12-17T06:20:00+01:00",
+   "title": [
+    "Trump stavio veto na zakon o dosjeima Epsteina",
+    "Trump vetoes the law on the Epstein files"
+   ],
+   "body": [
+    [
+     [
+      "Američki predsjednik Donald Trump uložio je u srijedu veto na zakon o dokumentima o Jeffreyju Epsteinu.",
+      "US President Donald Trump vetoed the law on documents about Jeffrey Epstein on Wednesday."
+     ],
+     [
+      "Zakon bi obavezao njegovu administraciju da objavi još dokumenata o tom slučaju.",
+      "The law would oblige his administration to publish more documents about that case."
+     ],
+     [
+      "Trump je Kongresu napisao da je zakon protiv ustava.",
+      "Trump wrote to Congress that the law is against the constitution."
+     ]
+    ],
+    [
+     [
+      "On tvrdi da je Ministarstvo pravde već objavilo sve što može, a da ne povrijedi privatnost žrtava.",
+      "He claims that the Justice Department has already published everything it can without harming the privacy of the victims."
+     ],
+     [
+      "Senat je ovaj mjesec usvojio zakon bez ijednog glasa protiv, a Predstavnički dom gotovo jednoglasno.",
+      "This month the Senate passed the law without a single vote against, and the House of Representatives almost unanimously."
+     ],
+     [
+      "Zakon bi dao žrtvama i članovima Kongresa pravo da tuže službenike koji ne poštuju obaveze.",
+      "The law would give victims and members of Congress the right to sue officials who do not respect their obligations."
+     ],
+     [
+      "Kongres sada može glasati da veto poništi, i tada bi zakon ipak stupio na snagu.",
+      "Congress can now vote to cancel the veto, and then the law would take effect after all."
+     ]
+    ],
+    [
+     [
+      "Demokrata Chuck Schumer rekao je da je to jedan od najjadnijih veta u historiji.",
+      "Democrat Chuck Schumer said that it is one of the most pathetic vetoes in history."
+     ],
+     [
+      "Republikanka Nancy Mace izjavila je da veto neće opstati.",
+      "Republican Nancy Mace stated that the veto will not survive."
+     ],
+     [
+      "Trumpovo ime se pojavljuje u ranije objavljenim dokumentima, ali on nije optužen ni za kakvo krivično djelo.",
+      "Trump's name appears in previously published documents, but he has not been charged with any crime."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "veto",
+     "veto"
+    ],
+    [
+     "zakon",
+     "law"
+    ],
+    [
+     "dosje",
+     "file, dossier"
+    ],
+    [
+     "ustav",
+     "constitution"
+    ],
+    [
+     "žrtva",
+     "victim"
+    ],
+    [
+     "privatnost",
+     "privacy"
+    ],
+    [
+     "tužiti",
+     "to sue"
+    ],
+    [
+     "glasati",
+     "to vote"
+    ]
+   ]
+  },
+  {
+   "id": "261216307",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/i-u-njemackoj-vole-skodu-vec-18-godina-zaredom-je-najuspjesniji-uvozni-brend/261216307",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261216307.jpg",
+   "published": "2026-12-16T22:20:00+01:00",
+   "title": [
+    "Škoda je 18 godina zaredom najprodavaniji uvozni brend u Njemačkoj",
+    "Škoda is the best-selling imported brand in Germany for the 18th year in a row"
+   ],
+   "body": [
+    [
+     [
+      "Češka Škoda je već 18 godina zaredom najuspješniji uvozni brend automobila u Njemačkoj.",
+      "The Czech Škoda has been the most successful imported car brand in Germany for 18 years in a row."
+     ],
+     [
+      "Do kraja novembra u Njemačkoj je registrovano 223.736 novih Škodinih vozila.",
+      "By the end of November, 223,736 new Škoda vehicles had been registered in Germany."
+     ],
+     [
+      "Šef Škode u Njemačkoj Frank Barwasser očekuje da će ih do kraja godine biti oko 240.000.",
+      "The head of Škoda in Germany, Frank Barwasser, expects that there will be about 240,000 by the end of the year."
+     ]
+    ],
+    [
+     [
+      "Škoda ima 8,6 posto tržišta i četvrta je među svim brendovima u zemlji.",
+      "Škoda has 8.6 percent of the market and is fourth among all brands in the country."
+     ],
+     [
+      "Više od 200.000 automobila godišnje prodala je u Njemačkoj samo četiri puta.",
+      "It has sold more than 200,000 cars a year in Germany only four times."
+     ],
+     [
+      "Ove godine tu granicu je prešla već u oktobru.",
+      "This year it passed that mark as early as October."
+     ],
+     [
+      "Najviše je porasla prodaja električnih automobila, i to za 49 posto.",
+      "Sales of electric cars rose the most, by 49 percent."
+     ]
+    ],
+    [
+     [
+      "Zato je Škoda sada drugi najveći brend električnih automobila u Njemačkoj.",
+      "That is why Škoda is now the second largest brand of electric cars in Germany."
+     ],
+     [
+      "Kupci mogu birati između 11 modela, od malih automobila do velikih SUV vozila.",
+      "Buyers can choose between 11 models, from small cars to large SUVs."
+     ],
+     [
+      "Nova Octavia je prvi Škodin model s potpunim hibridnim pogonom.",
+      "The new Octavia is Škoda's first model with a full hybrid drive."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "automobil",
+     "car"
+    ],
+    [
+     "uvozni",
+     "imported"
+    ],
+    [
+     "brend",
+     "brand"
+    ],
+    [
+     "prodaja",
+     "sales"
+    ],
+    [
+     "tržište",
+     "market"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "kupac",
+     "buyer"
+    ],
+    [
+     "električni",
+     "electric"
+    ]
+   ]
+  },
+  {
+   "id": "261216291",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/caj-uz-odredene-namirnice-moze-smanjiti-apsorpciju-zeljeza-obratite-paznju-na-ovu-naviku/261216291",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261216291.jpg",
+   "published": "2026-12-16T20:53:00+01:00",
+   "title": [
+    "Čaj poslije jela može smanjiti unos željeza",
+    "Tea after a meal can reduce iron intake"
+   ],
+   "body": [
+    [
+     [
+      "Mnogi ljudi piju čaj odmah poslije jela, jer misle da pomaže probavi.",
+      "Many people drink tea right after a meal, because they think it helps digestion."
+     ],
+     [
+      "Međutim, crni i zeleni čaj mogu smanjiti koliko željeza tijelo uzme iz hrane.",
+      "However, black and green tea can reduce how much iron the body takes from food."
+     ],
+     [
+      "Za to su odgovorni polifenoli, posebno tanini, koji se u probavi vežu za željezo.",
+      "Polyphenols are responsible for this, especially tannins, which bind to iron during digestion."
+     ]
+    ],
+    [
+     [
+      "To je važno kada jedemo hranu bogatu željezom, kao što su crveno meso, špinat, blitva i grah.",
+      "This is important when we eat food rich in iron, such as red meat, spinach, chard and beans."
+     ],
+     [
+      "Najviše bi trebale paziti žene, posebno one koje imaju jake menstruacije.",
+      "Women should be the most careful, especially those who have heavy periods."
+     ],
+     [
+      "Ako tijelo dugo nema dovoljno željeza, može doći do anemije.",
+      "If the body does not have enough iron for a long time, anaemia can develop."
+     ],
+     [
+      "Znaci su umor, slabost i blijeda koža.",
+      "The signs are tiredness, weakness and pale skin."
+     ]
+    ],
+    [
+     [
+      "Nije jasno koliko mlijeko u čaju mijenja ovaj efekat.",
+      "It is not clear how much milk in tea changes this effect."
+     ],
+     [
+      "Stručnjaci savjetuju da poslije jela sačekamo najmanje sat prije nego što popijemo čaj.",
+      "Experts advise that we wait at least an hour after a meal before we drink tea."
+     ],
+     [
+      "Čaj zato ne treba izbaciti, ali je važno kada ga pijemo.",
+      "So tea does not need to be cut out, but it is important when we drink it."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "čaj",
+     "tea"
+    ],
+    [
+     "željezo",
+     "iron"
+    ],
+    [
+     "probava",
+     "digestion"
+    ],
+    [
+     "hrana",
+     "food"
+    ],
+    [
+     "umor",
+     "tiredness"
+    ],
+    [
+     "slabost",
+     "weakness"
+    ],
+    [
+     "savjetovati",
+     "to advise"
+    ],
+    [
+     "sačekati",
+     "to wait"
+    ]
+   ]
+  },
   {
    "id": "261216259",
    "source": "Klix.ba",
@@ -4868,852 +5722,6 @@
     [
      "razlika",
      "difference"
-    ]
-   ]
-  },
-  {
-   "id": "261214348",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/gemini-na-iphoneu-dobio-agenta-koji-kupuje-i-zove-firme-umjesto-vas/261214348",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214348.jpg",
-   "published": "2026-12-14T23:10:00+01:00",
-   "title": [
-    "Gemini na iPhoneu dobio agenta koji radi zadatke umjesto korisnika",
-    "Gemini on iPhone got an agent that does tasks for the user"
-   ],
-   "body": [
-    [
-     [
-      "Google je u aplikaciju Gemini za iPhone dodao agenta koji samostalno obavlja zadatke u pozadini.",
-      "Google has added an agent to the Gemini app for iPhone that carries out tasks on its own in the background."
-     ],
-     [
-      "Agent je besplatan, ali je za sada dostupan samo u SAD-u, Kanadi, Australiji i Južnoj Koreji.",
-      "The agent is free, but for now it is available only in the USA, Canada, Australia and South Korea."
-     ]
-    ],
-    [
-     [
-      "Svako jutro on pregleda Gmail i kalendar, napravi listu prioriteta i upozori na sastanke u isto vrijeme.",
-      "Every morning it looks through Gmail and the calendar, makes a list of priorities and warns about meetings at the same time."
-     ],
-     [
-      "Tokom dana javlja važne stvari, na primjer neplaćen račun ili hitan email.",
-      "During the day it reports important things, for example an unpaid bill or an urgent email."
-     ],
-     [
-      "U nekim državama agent može nazvati firme, tražiti ponude i zakazati termine.",
-      "In some countries the agent can call businesses, ask for quotes and book appointments."
-     ],
-     [
-      "Uz dozvolu korisnika može se prijaviti na druge stranice i kupovati preko Google Paya, ali samo u SAD-u.",
-      "With the user's permission it can log in to other sites and buy through Google Pay, but only in the USA."
-     ]
-    ],
-    [
-     [
-      "Prije slanja poruka ili kupovine Gemini uvijek mora pitati korisnika za dozvolu.",
-      "Before sending messages or buying, Gemini must always ask the user for permission."
-     ],
-     [
-      "Posebna ikona pokazuje da li agent sluša, razmišlja, radi ili čeka.",
-      "A special icon shows whether the agent is listening, thinking, working or waiting."
-     ],
-     [
-      "Agent radi i na Androidu, macOS-u, Windowsu i webu.",
-      "The agent also works on Android, macOS, Windows and the web."
-     ],
-     [
-      "Google je najavio da će početkom sljedeće godine stići u još država.",
-      "Google announced that it will reach more countries early next year."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "agent",
-     "agent (AI assistant)"
-    ],
-    [
-     "zadatak",
-     "task"
-    ],
-    [
-     "pozadina",
-     "background"
-    ],
-    [
-     "dostupan",
-     "available"
-    ],
-    [
-     "dozvola",
-     "permission"
-    ],
-    [
-     "zakazati",
-     "to book, schedule"
-    ],
-    [
-     "račun",
-     "bill, invoice"
-    ],
-    [
-     "kupovina",
-     "purchase, shopping"
-    ]
-   ]
-  },
-  {
-   "id": "261214344",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/kultura/vise-od-80-umjetnika-iz-20-drzava-je-1993-poslalo-poruke-podrske-sarajevu-radovi-konacno-pred-publikom/261214344",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214344.jpg",
-   "published": "2026-12-14T22:29:00+01:00",
-   "title": [
-    "Pisma podrške opkoljenom Sarajevu iz 1993. konačno na izložbi",
-    "Letters of support to besieged Sarajevo from 1993 finally on display"
-   ],
-   "body": [
-    [
-     [
-      "U Historijskom muzeju BiH u četvrtak, 17. decembra, u 18 sati počinje izložba \"Gens una sumus\".",
-      "An exhibition called \"Gens una sumus\" opens at the Historical Museum of BiH on Thursday, 17 December, at 6 p.m."
-     ],
-     [
-      "Na njoj su radovi koje je više od 80 umjetnika iz preko 20 država 1993. godine poslalo Sarajevu.",
-      "It shows works that more than 80 artists from over 20 countries sent to Sarajevo in 1993."
-     ]
-    ],
-    [
-     [
-      "Projekat je počeo u redakciji časopisa LIBERO u opkoljenom Sarajevu.",
-      "The project started in the newsroom of the magazine LIBERO in besieged Sarajevo."
-     ],
-     [
-      "Ideju je imao Dragomir Križić Križa, koji je pozvao umjetnike da pošalju radove poštom.",
-      "The idea came from Dragomir Križić Križa, who invited artists to send works by post."
-     ],
-     [
-      "Tako su htjeli pokazati podršku građanima Bosne i Hercegovine.",
-      "In this way they wanted to show support for the citizens of Bosnia and Herzegovina."
-     ],
-     [
-      "Takva umjetnost zove se Mail Art, a u njoj je slanje jednako važno kao i sam rad.",
-      "Such art is called Mail Art, and in it the sending is as important as the work itself."
-     ],
-     [
-      "Iako su veze sa svijetom tokom rata bile skoro nemoguće, radovi su različitim putevima stigli u grad.",
-      "Although connections with the world were almost impossible during the war, the works reached the city by various routes."
-     ]
-    ],
-    [
-     [
-      "Radovi nikada nisu bili sređeni u arhivu niti pokazani publici.",
-      "The works were never organised in an archive or shown to the public."
-     ],
-     [
-      "Ovo je zato prvi put da se svi zajedno vide u muzeju.",
-      "This is therefore the first time that they can all be seen together in a museum."
-     ],
-     [
-      "Kustosica izložbe je Rebeka Abdagić, a uz izložbu izlazi i katalog na bosanskom i engleskom jeziku.",
-      "The curator of the exhibition is Rebeka Abdagić, and a catalogue in Bosnian and English comes out with the exhibition."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "izložba",
-     "exhibition"
-    ],
-    [
-     "umjetnik",
-     "artist"
-    ],
-    [
-     "rad",
-     "work (of art)"
-    ],
-    [
-     "podrška",
-     "support"
-    ],
-    [
-     "opkoljen",
-     "besieged"
-    ],
-    [
-     "časopis",
-     "magazine"
-    ],
-    [
-     "pošta",
-     "post, mail"
-    ],
-    [
-     "kustosica",
-     "curator (female)"
-    ]
-   ]
-  },
-  {
-   "id": "261214322",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/hormoni-diktiraju-apetit-kako-prilagoditi-ishranu-svakoj-fazi-menstrualnog-ciklusa/261214322",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214322.jpg",
-   "published": "2026-12-14T21:07:00+01:00",
-   "title": [
-    "Kako hormoni mijenjaju apetit tokom menstrualnog ciklusa",
-    "How hormones change appetite during the menstrual cycle"
-   ],
-   "body": [
-    [
-     [
-      "Menstrualni ciklus obično traje od 21 do 35 dana, a hormoni u tom vremenu utiču i na apetit.",
-      "The menstrual cycle usually lasts from 21 to 35 days, and during that time hormones also affect appetite."
-     ],
-     [
-      "Istraživanje kanadskog univerziteta Wilfrid Laurier pokazalo je da žene prije menstruacije jedu više.",
-      "Research from the Canadian university Wilfrid Laurier showed that women eat more before menstruation."
-     ]
-    ],
-    [
-     [
-      "U toj fazi žene u prosjeku pojedu 168 kalorija više dnevno, što su otprilike 3 jabuke.",
-      "In that phase women eat on average 168 calories more per day, which is roughly 3 apples."
-     ],
-     [
-      "Estrogen vjerovatno smanjuje apetit, dok ga progesteron povećava.",
-      "Estrogen probably reduces appetite, while progesterone increases it."
-     ],
-     [
-      "U američkoj studiji s 259 žena mnoge su prije menstruacije više željele čokoladu, slatkiše i slanu hranu.",
-      "In an American study with 259 women, many craved chocolate, sweets and salty food more before menstruation."
-     ],
-     [
-      "Tokom menstruacije stručnjaci savjetuju hranu s puno željeza, kao što su zeleno povrće, sočivo i grah.",
-      "During menstruation experts advise food rich in iron, such as green vegetables, lentils and beans."
-     ],
-     [
-      "Prije menstruacije mogu pomoći tamna čokolada, voće, orašasti plodovi i dovoljno vode.",
-      "Before menstruation dark chocolate, fruit, nuts and enough water can help."
-     ]
-    ],
-    [
-     [
-      "Psihologinja Susan Albers kaže da prilagođavanje ishrane ciklusu još nije provjereno u kliničkim studijama.",
-      "Psychologist Susan Albers says that adjusting diet to the cycle has not yet been tested in clinical studies."
-     ],
-     [
-      "Zato je osnovni savjet isti u svakoj fazi.",
-      "That is why the basic advice is the same in every phase."
-     ],
-     [
-      "Najbolja je raznolika ishrana s puno povrća, proteina, vlakana i integralnih žitarica.",
-      "The best is a varied diet with plenty of vegetables, protein, fibre and whole grains."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "apetit",
-     "appetite"
-    ],
-    [
-     "ishrana",
-     "diet, nutrition"
-    ],
-    [
-     "ciklus",
-     "cycle"
-    ],
-    [
-     "faza",
-     "phase"
-    ],
-    [
-     "željezo",
-     "iron"
-    ],
-    [
-     "povrće",
-     "vegetables"
-    ],
-    [
-     "vlakna",
-     "fibre"
-    ],
-    [
-     "savjet",
-     "advice"
-    ]
-   ]
-  },
-  {
-   "id": "261214281",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/senzacionalna-vijest-iz-engleske-manchester-united-prati-amara-memica/261214281",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214281.jpg",
-   "published": "2026-12-14T18:28:00+01:00",
-   "title": [
-    "Manchester United prati bh. reprezentativca Amara Memića",
-    "Manchester United is watching Bosnian international Amar Memić"
-   ],
-   "body": [
-    [
-     [
-      "Engleski mediji pišu da Manchester United prati reprezentativca BiH Amara Memića.",
-      "English media write that Manchester United is watching Bosnia and Herzegovina international Amar Memić."
-     ],
-     [
-      "Memić igra kao desni bek za češki klub Viktoria Plzeň.",
-      "Memić plays as a right-back for the Czech club Viktoria Plzeň."
-     ],
-     [
-      "Prema listu Mirror, skauti Uniteda gledali su ga uživo u Evropskoj ligi.",
-      "According to the paper Mirror, United's scouts watched him live in the Europa League."
-     ]
-    ],
-    [
-     [
-      "Plzeň je u toj utakmici pobijedio Bournemouth rezultatom 3:2.",
-      "Plzeň beat Bournemouth 3–2 in that match."
-     ],
-     [
-      "Memić je igrao do 82. minute.",
-      "Memić played until the 82nd minute."
-     ],
-     [
-      "Mirror piše da bi klub mogao pustiti igrača od 25 godina u januaru za oko 10 miliona funti.",
-      "The Mirror writes that the club could let the 25-year-old player go in January for about 10 million pounds."
-     ],
-     [
-      "Za desnog beka zanima se i Everton.",
-      "Everton is also interested in a right-back."
-     ]
-    ],
-    [
-     [
-      "Memić je u Plzeň došao iz kluba Karvina u januaru 2025. godine.",
-      "Memić came to Plzeň from the club Karvina in January 2025."
-     ],
-     [
-      "Stranica Transfermarkt nedavno je podigla njegovu vrijednost sa 6 na 7 miliona eura.",
-      "The website Transfermarkt recently raised his value from 6 to 7 million euros."
-     ],
-     [
-      "Klubovi zasad nisu potvrdili nikakvu ponudu.",
-      "The clubs have not confirmed any offer so far."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pratiti",
-     "to follow, watch"
-    ],
-    [
-     "reprezentativac",
-     "national team player"
-    ],
-    [
-     "bek",
-     "full-back"
-    ],
-    [
-     "skaut",
-     "scout"
-    ],
-    [
-     "vrijednost",
-     "value"
-    ],
-    [
-     "ponuda",
-     "offer"
-    ],
-    [
-     "funta",
-     "pound (money)"
-    ]
-   ]
-  },
-  {
-   "id": "261214268",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/finansije/objavljeni-detalji-testamenta-warrena-buffetta-supruzi-ostavio-100-miliona-dolara-novac-dobija-i-svaki-uposlenik/261214268",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214268.jpg",
-   "published": "2026-12-14T17:43:00+01:00",
-   "title": [
-    "Buffett supruzi ostavio 100 miliona dolara, novac i uposlenicima",
-    "Buffett left his wife 100 million dollars, money also for employees"
-   ],
-   "body": [
-    [
-     [
-      "Objavljeni su detalji testamenta poznatog američkog investitora Warrena Buffetta.",
-      "Details of the will of the famous American investor Warren Buffett have been published."
-     ],
-     [
-      "Buffett je umro 1. decembra u 96. godini i sahranjen je u malom porodičnom krugu.",
-      "Buffett died on 1 December at the age of 96 and was buried in a small family circle."
-     ],
-     [
-      "Testament je javan i može se pogledati na sudu u gradu Omaha.",
-      "The will is public and can be viewed at the court in the city of Omaha."
-     ]
-    ],
-    [
-     [
-      "Njegova supruga Astrid Menks Buffett dobija 100 miliona dolara i kuću u kojoj je on živio od 1958. godine.",
-      "His wife Astrid Menks Buffett receives 100 million dollars and the house he had lived in since 1958."
-     ],
-     [
-      "Svako od njegovo troje djece dobija po 20 miliona dolara.",
-      "Each of his three children receives 20 million dollars."
-     ],
-     [
-      "Novac dobijaju i uposlenici u sjedištu njegove kompanije Berkshire Hathaway.",
-      "The employees at the headquarters of his company Berkshire Hathaway also receive money."
-     ],
-     [
-      "Njegova asistentica dobija 3 miliona dolara, a svaki od oko 20 uposlenika najmanje 100.000 dolara.",
-      "His assistant receives 3 million dollars, and each of the roughly 20 employees at least 100,000 dollars."
-     ]
-    ],
-    [
-     [
-      "Buffett je ostavio i 20 miliona dolara za fond koji će pomoći 28 ljudi kod troškova liječenja.",
-      "Buffett also left 20 million dollars for a fund that will help 28 people with medical costs."
-     ],
-     [
-      "Većina njih su članovi porodice, ali tu su i neki novinari i prijatelji.",
-      "Most of them are family members, but some journalists and friends are also included."
-     ],
-     [
-      "Testament ne mijenja stari plan da djeca daju dionice kompanije vrijedne skoro 160 milijardi dolara.",
-      "The will does not change the old plan for the children to give away company shares worth nearly 160 billion dollars."
-     ],
-     [
-      "Te dionice trebaju biti poklonjene u narednih 8 godina.",
-      "Those shares are to be donated over the next 8 years."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "testament",
-     "will (legal document)"
-    ],
-    [
-     "supruga",
-     "wife"
-    ],
-    [
-     "uposlenik",
-     "employee"
-    ],
-    [
-     "sjedište",
-     "headquarters"
-    ],
-    [
-     "dionica",
-     "share (stock)"
-    ],
-    [
-     "investitor",
-     "investor"
-    ],
-    [
-     "liječenje",
-     "medical treatment"
-    ]
-   ]
-  },
-  {
-   "id": "261214161",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/sedam-godina-bez-vozova-u-tuzli-zeljeznica-koja-je-prezivjela-agresiju-nije-izdrzala-odluke-nadleznih/261214161",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214161.jpg",
-   "published": "2026-12-14T17:27:00+01:00",
-   "title": [
-    "Tuzla već sedam godina nema putničkih vozova",
-    "Tuzla has had no passenger trains for seven years"
-   ],
-   "body": [
-    [
-     [
-      "Posljednji putnički voz između Tuzle i Doboja vozio je 14. decembra 2019. godine.",
-      "The last passenger train between Tuzla and Doboj ran on 14 December 2019."
-     ],
-     [
-      "Tako je nakon 133 godine prestao putnički saobraćaj željeznicom u ovom gradu.",
-      "This ended passenger rail traffic in the city after 133 years."
-     ],
-     [
-      "Prva pruga do Tuzle otvorena je 1886. godine, a vozovi su išli čak i tokom rata od 1992. do 1995. godine.",
-      "The first railway to Tuzla opened in 1886, and trains ran even during the war from 1992 to 1995."
-     ]
-    ],
-    [
-     [
-      "Željeznice FBiH su liniju Tuzla–Brčko ukinule 2012. godine, jer je imala malo putnika.",
-      "Željeznice FBiH cancelled the Tuzla–Brčko line in 2012 because it had few passengers."
-     ],
-     [
-      "Vozovi su tada bili popunjeni do 6 posto, a održavanje je bilo skupo.",
-      "The trains were then at most 6 percent full, and maintenance was expensive."
-     ],
-     [
-      "Na liniji prema Doboju vozovi su u prosjeku imali samo 12 putnika.",
-      "On the line to Doboj, the trains had on average only 12 passengers."
-     ],
-     [
-      "Ministarstvo saobraćaja Tuzlanskog kantona ove godine je ponudilo da plati dio troškova za nove linije.",
-      "This year the transport ministry of Tuzla Canton offered to pay part of the costs for new lines."
-     ],
-     [
-      "Ipak, do danas nije dogovorena nijedna konkretna linija.",
-      "However, to this day no concrete line has been agreed."
-     ]
-    ],
-    [
-     [
-      "Historičar Semir Hadžimusić rekao je da su problem bili loši termini polazaka, stari vozovi i malo ulaganja.",
-      "Historian Semir Hadžimusić said that the problem was bad departure times, old trains and little investment."
-     ],
-     [
-      "On je dodao da teretni vozovi i dalje voze, a putnici nemaju voz.",
-      "He added that freight trains still run, while passengers have no train."
-     ],
-     [
-      "Novi red vožnje Željeznica FBiH počeo je važiti 13. decembra, ali Tuzla u njemu ponovo nije.",
-      "The new Željeznice FBiH timetable took effect on 13 December, but Tuzla is again not in it."
-     ],
-     [
-      "Zato još niko ne zna kada bi se vozovi mogli vratiti u grad.",
-      "So nobody knows yet when trains could return to the city."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "voz",
-     "train"
-    ],
-    [
-     "pruga",
-     "railway line"
-    ],
-    [
-     "putnik",
-     "passenger"
-    ],
-    [
-     "red vožnje",
-     "timetable"
-    ],
-    [
-     "linija",
-     "line, route"
-    ],
-    [
-     "ukinuti",
-     "to cancel, abolish"
-    ],
-    [
-     "održavanje",
-     "maintenance"
-    ],
-    [
-     "teretni",
-     "freight (adj.)"
-    ]
-   ]
-  },
-  {
-   "id": "261214257",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/firme-u-fbih-suocene-s-nedostatkom-radne-snage-a-na-birou-je-gotovo-250000-ljudi/261214257",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214257.jpg",
-   "published": "2026-12-14T17:25:00+01:00",
-   "title": [
-    "Firmama u FBiH fale radnici, a 250.000 ljudi nema posao",
-    "Companies in FBiH lack workers, while 250,000 people have no job"
-   ],
-   "body": [
-    [
-     [
-      "Firme u Federaciji BiH teško nalaze radnike, iako je na birou gotovo 250.000 ljudi.",
-      "Companies in the Federation of BiH struggle to find workers, although almost 250,000 people are registered as unemployed."
-     ],
-     [
-      "To je rekao Nihad Imširović, predsjednik Udruženja poslodavaca FBiH, na konferenciji o tržištu rada.",
-      "Nihad Imširović, president of the FBiH Employers' Association, said this at a conference on the labour market."
-     ],
-     [
-      "Na konferenciji su bili predstavnici vlade, poslodavaca, sindikata i Međunarodne organizacije rada.",
-      "Representatives of the government, employers, unions and the International Labour Organization were at the conference."
-     ]
-    ],
-    [
-     [
-      "Imširović je rekao da mnogi radnici odlaze u susjedne zemlje zbog boljih plata.",
-      "Imširović said that many workers leave for neighbouring countries because of better wages."
-     ],
-     [
-      "Firme muče i veće cijene goriva i plina, a struja za firme trebala bi poskupiti 30 posto.",
-      "Companies are also troubled by higher fuel and gas prices, and electricity for companies is expected to go up by 30 percent."
-     ],
-     [
-      "Sindikat kaže da je prosječna plata u oktobru pokrivala samo 48,4 posto potrošačke korpe.",
-      "The union says that the average wage in October covered only 48.4 percent of the consumer basket."
-     ],
-     [
-      "Minimalna plata pokrivala je samo 28,6 posto korpe za porodicu od četiri člana.",
-      "The minimum wage covered only 28.6 percent of the basket for a family of four."
-     ]
-    ],
-    [
-     [
-      "Predsjednik sindikata Samir Kurtović rekao je da cilj nije najjeftiniji rad, nego pravedna plata.",
-      "Union president Samir Kurtović said that the goal is not the cheapest labour, but a fair wage."
-     ],
-     [
-      "Premijer FBiH Nermin Nikšić rekao je da vlada razgovara o minimalnoj plati i cijeni struje za firme.",
-      "FBiH Prime Minister Nermin Nikšić said that the government is discussing the minimum wage and the price of electricity for companies."
-     ],
-     [
-      "Poslodavci traže brze reforme početkom 2027. godine.",
-      "Employers are asking for quick reforms at the start of 2027."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "radnik",
-     "worker"
-    ],
-    [
-     "poslodavac",
-     "employer"
-    ],
-    [
-     "sindikat",
-     "trade union"
-    ],
-    [
-     "biro",
-     "employment office"
-    ],
-    [
-     "plata",
-     "wage, salary"
-    ],
-    [
-     "potrošačka korpa",
-     "consumer basket"
-    ],
-    [
-     "tržište rada",
-     "labour market"
-    ]
-   ]
-  },
-  {
-   "id": "261214260",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/kultura/akademski-kulturni-centar-seljo-obiljezio-77-godina-rada-koncertom-u-nps-vecer-tradicije-emocija-i-humanosti/261214260",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214260.jpg",
-   "published": "2026-12-14T17:23:00+01:00",
-   "title": [
-    "Kulturni centar Seljo proslavio 77 godina koncertom u Sarajevu",
-    "Seljo cultural centre celebrated 77 years with a concert in Sarajevo"
-   ],
-   "body": [
-    [
-     [
-      "Akademski kulturni centar Seljo obilježio je 77 godina rada velikim koncertom.",
-      "The Seljo academic cultural centre marked 77 years of work with a big concert."
-     ],
-     [
-      "Koncert pod nazivom Seljo – čuvar tradicije održan je u Narodnom pozorištu Sarajevo.",
-      "The concert called Seljo – guardian of tradition was held at the National Theatre Sarajevo."
-     ],
-     [
-      "Zanimanje je bilo veće nego što pozorište ima mjesta, pa je sala bila puna.",
-      "Interest was greater than the theatre's capacity, so the hall was full."
-     ]
-    ],
-    [
-     [
-      "Na sceni su nastupili narodni orkestar, folklorne grupe, horovi i orkestar harmonika.",
-      "A folk orchestra, folklore groups, choirs and an accordion orchestra performed on stage."
-     ],
-     [
-      "Svirao je i tamburaški orkestar.",
-      "A tamburica orchestra also played."
-     ],
-     [
-      "Nastupili su i najmlađi članovi i oni koji su u centru već mnogo godina.",
-      "Both the youngest members and those who have been in the centre for many years performed."
-     ],
-     [
-      "U holu pozorišta bila je izložba slika iz likovnog ateljea Selja.",
-      "In the theatre foyer there was an exhibition of paintings from Seljo's art studio."
-     ]
-    ],
-    [
-     [
-      "Koncert je bio posvećen udruženju Obrazovanje gradi BiH, koje pomaže djeci i mladima u školovanju.",
-      "The concert was dedicated to the association Education Builds BiH, which helps children and young people with their education."
-     ],
-     [
-      "Novac od prodaje slika također je otišao tom udruženju.",
-      "The money from selling the paintings also went to that association."
-     ],
-     [
-      "Seljo kaže da želi nastaviti misiju koju je pokrenuo general Jovan Divjak.",
-      "Seljo says it wants to continue the mission that General Jovan Divjak started."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "obilježiti",
-     "to mark (an anniversary)"
-    ],
-    [
-     "pozorište",
-     "theatre"
-    ],
-    [
-     "tradicija",
-     "tradition"
-    ],
-    [
-     "orkestar",
-     "orchestra"
-    ],
-    [
-     "hor",
-     "choir"
-    ],
-    [
-     "izložba",
-     "exhibition"
-    ],
-    [
-     "udruženje",
-     "association"
-    ],
-    [
-     "nastupiti",
-     "to perform"
-    ]
-   ]
-  },
-  {
-   "id": "261214215",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/arheolozi-muzeja-u-visokom-obisli-gradine-iz-metalnog-doba-zatekli-ratne-rovove-i-tragove-ilegalnog-kopanja/261214215",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261214215.jpg",
-   "published": "2026-12-14T17:12:00+01:00",
-   "title": [
-    "Arheolozi kod Visokog našli oštećene drevne gradine",
-    "Archaeologists near Visoko found damaged ancient hillforts"
-   ],
-   "body": [
-    [
-     [
-      "Arheolozi Zavičajnog muzeja Visoko obišli su stare gradine u okolini grada.",
-      "Archaeologists from the Visoko Local History Museum visited old hillforts around the town."
-     ],
-     [
-      "Gradine su utvrđena naselja na visokim brdima iz metalnog doba, dakle iz daleke prošlosti.",
-      "Hillforts are fortified settlements on high hills from the Metal Age, that is, from the distant past."
-     ],
-     [
-      "Teren su od juna do septembra istraživali Tarik Silajdžić i Nejla Burko.",
-      "Tarik Silajdžić and Nejla Burko surveyed the area from June to September."
-     ]
-    ],
-    [
-     [
-      "Posljednja velika istraživanja tih lokaliteta bila su krajem 1990-ih godina.",
-      "The last major research of these sites was in the late 1990s."
-     ],
-     [
-      "Arheolozi su pronašli ostatke starih zidina i drugih odbrambenih sistema.",
-      "The archaeologists found remains of old walls and other defence systems."
-     ],
-     [
-      "Ali našli su i rovove iz posljednjeg rata i rupe koje su ljudi kopali s detektorima metala.",
-      "But they also found trenches from the last war and holes that people dug with metal detectors."
-     ],
-     [
-      "Komadi keramike na površini pokazuju da je to oštetilo stare slojeve zemlje.",
-      "Pieces of pottery on the surface show that this damaged the old layers of soil."
-     ]
-    ],
-    [
-     [
-      "Muzej kaže da te lokalitete treba bolje zaštititi i dokumentovati.",
-      "The museum says these sites need to be better protected and documented."
-     ],
-     [
-      "Prikupljeni podaci bit će osnova za nova istraživanja u Visokom.",
-      "The collected data will be the basis for new research in Visoko."
-     ],
-     [
-      "Muzej se nada da će ta istraživanja pomoći da se bolje razumije prahistorija centralne Bosne.",
-      "The museum hopes this research will help to better understand the prehistory of central Bosnia."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "arheolog",
-     "archaeologist"
-    ],
-    [
-     "gradina",
-     "hillfort"
-    ],
-    [
-     "naselje",
-     "settlement"
-    ],
-    [
-     "rov",
-     "trench"
-    ],
-    [
-     "kopati",
-     "to dig"
-    ],
-    [
-     "lokalitet",
-     "(archaeological) site"
-    ],
-    [
-     "zaštititi",
-     "to protect"
-    ],
-    [
-     "prahistorija",
-     "prehistory"
     ]
    ]
   }
