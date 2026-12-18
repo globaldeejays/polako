@@ -1,18 +1,950 @@
 {
- "updated": "2026-12-17T18:50:00+01:00",
+ "updated": "2026-12-18T07:50:00+01:00",
  "front": [
-  "261217253",
-  "261217252",
-  "261217274",
-  "261217277",
-  "261217248",
-  "261217255",
-  "261216238",
-  "261217267",
-  "261217232",
-  "261217148"
+  "261218006",
+  "261218021",
+  "261218001",
+  "261218002",
+  "261217294",
+  "261218003",
+  "261218015",
+  "261217322",
+  "261218014",
+  "261217285"
  ],
  "articles": [
+  {
+   "id": "261218021",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/na-autoputu-prema-banjoj-luci-poginuo-vozac-kamiona-srbijanskih-registarskih-tablica/261218021",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218021.jpg",
+   "published": "2026-12-18T07:36:00+01:00",
+   "title": [
+    "Vozač kamiona poginuo na autoputu kod Banje Luke",
+    "Truck driver killed on the motorway near Banja Luka"
+   ],
+   "body": [
+    [
+     [
+      "Vozač kamiona s prikolicom poginuo je jutros na autoputu \"9. januar\" kod Banje Luke.",
+      "The driver of a truck with a trailer was killed this morning on the \"9 January\" motorway near Banja Luka."
+     ],
+     [
+      "Kamion je imao registarske tablice Srbije i sletio je s ceste kod Mahovljanske petlje.",
+      "The truck had Serbian licence plates and went off the road near the Mahovljani interchange."
+     ],
+     [
+      "Nesreću je za Klix.ba potvrdio MUP Republike Srpske.",
+      "The Republika Srpska Interior Ministry confirmed the accident to Klix.ba."
+     ]
+    ],
+    [
+     [
+      "Saobraćaj od Laktaša prema Banjoj Luci je zatvoren nakon petlje Laktaši.",
+      "Traffic from Laktaši towards Banja Luka is closed after the Laktaši interchange."
+     ],
+     [
+      "Policija skreće vozila i vodi ih s autoputa u Laktašima.",
+      "The police are diverting vehicles and leading them off the motorway at Laktaši."
+     ],
+     [
+      "Vozači koji idu od Doboja prema Banjoj Luci moraju izaći s autoputa u Laktašima.",
+      "Drivers who are travelling from Doboj towards Banja Luka must leave the motorway at Laktaši."
+     ],
+     [
+      "Na terenu trebaju slušati upute policije.",
+      "On the spot they should follow the instructions of the police."
+     ]
+    ],
+    [
+     [
+      "Policija još radi uviđaj, a to znači da istražuje mjesto nesreće.",
+      "The police are still carrying out an on-site investigation, which means they are examining the accident site."
+     ],
+     [
+      "Uzrok nesreće još nije poznat.",
+      "The cause of the accident is not yet known."
+     ],
+     [
+      "Ime i godine vozača policija nije objavila.",
+      "The police have not published the driver's name and age."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kamion",
+     "truck"
+    ],
+    [
+     "prikolica",
+     "trailer"
+    ],
+    [
+     "autoput",
+     "motorway"
+    ],
+    [
+     "poginuti",
+     "to be killed"
+    ],
+    [
+     "saobraćaj",
+     "traffic"
+    ],
+    [
+     "uviđaj",
+     "on-site investigation"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ]
+   ]
+  },
+  {
+   "id": "261218014",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/zaboravljeni-dio-zenskog-tijela-koji-je-nauka-otpisala-mogao-bi-biti-mnogo-vazniji-nego-sto-se-mislilo/261218014",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218014.jpg",
+   "published": "2026-12-18T07:32:00+01:00",
+   "title": [
+    "Zaboravljeni dio ženskog tijela mogao bi biti važan",
+    "A forgotten part of the female body could be important"
+   ],
+   "body": [
+    [
+     [
+      "Naučnici sa univerziteta Duke u SAD-u istraživali su mali dio ženskog tijela koji se zove rete ovarii.",
+      "Scientists from Duke University in the US have studied a small part of the female body called the rete ovarii."
+     ],
+     [
+      "To je mreža sitnih cjevčica pored jajnika.",
+      "It is a network of tiny tubes next to the ovary."
+     ],
+     [
+      "Prvi ga je opisao njemački anatom Wilhelm Waldeyer 1870. godine.",
+      "The German anatomist Wilhelm Waldeyer first described it in 1870."
+     ]
+    ],
+    [
+     [
+      "Kasnije je nestao iz novih udžbenika, jer su mnogi mislili da nema nikakvu funkciju.",
+      "Later it disappeared from new textbooks, because many thought it had no function at all."
+     ],
+     [
+      "Istraživanje je urađeno na miševima, a rezultati su objavljeni u časopisu eLife.",
+      "The research was done on mice, and the results were published in the journal eLife."
+     ],
+     [
+      "Naučnici su otkrili da ova struktura ima 3 dijela koji ostaju i kod odraslih životinja.",
+      "The scientists discovered that this structure has 3 parts that remain in adult animals too."
+     ],
+     [
+      "Jedan dio proizvodi proteine koji bi mogli biti važni za rad jajnika.",
+      "One part produces proteins that could be important for how the ovary works."
+     ]
+    ],
+    [
+     [
+      "Doktorica Helen O'Neill rekla je da bi struktura mogla primati signale iz tijela i slati ih jajniku.",
+      "Doctor Helen O'Neill said that the structure could receive signals from the body and send them to the ovary."
+     ],
+     [
+      "Ipak, upozorila je da još nije poznato da li se isto dešava kod žena.",
+      "However, she warned that it is not yet known whether the same happens in women."
+     ],
+     [
+      "Doktorica Shirin Lakhani rekla je da je to područje slabo istraženo, pa je ovo uzbudljivo otkriće.",
+      "Doctor Shirin Lakhani said that this area is poorly researched, so this is an exciting discovery."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "tijelo",
+     "body"
+    ],
+    [
+     "jajnik",
+     "ovary"
+    ],
+    [
+     "naučnik",
+     "scientist"
+    ],
+    [
+     "udžbenik",
+     "textbook"
+    ],
+    [
+     "istraživanje",
+     "research"
+    ],
+    [
+     "miš",
+     "mouse"
+    ],
+    [
+     "otkriće",
+     "discovery"
+    ]
+   ]
+  },
+  {
+   "id": "261218015",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/magla-otezava-saobracaj-na-putevima-u-bih-niske-temperature-povecavaju-rizik/261218015",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218015.jpg",
+   "published": "2026-12-18T07:15:00+01:00",
+   "title": [
+    "Gusta magla i poledica otežavaju vožnju u BiH",
+    "Thick fog and black ice make driving difficult in BiH"
+   ],
+   "body": [
+    [
+     [
+      "Magla jutros otežava saobraćaj na mnogim putevima u Bosni i Hercegovini.",
+      "Fog is making traffic difficult on many roads in Bosnia and Herzegovina this morning."
+     ],
+     [
+      "Tokom noći i jutra na nekim mjestima bila je vrlo gusta, javlja BIHAMK.",
+      "During the night and the morning it was very thick in some places, BIHAMK reports."
+     ],
+     [
+      "Zbog niskih temperatura postoji i opasnost od poledice, a to je tanak led na cesti.",
+      "Because of low temperatures there is also a danger of black ice, which is a thin layer of ice on the road."
+     ]
+    ],
+    [
+     [
+      "Posebno su opasne ceste koje su mokre ili vlažne.",
+      "Roads that are wet or damp are especially dangerous."
+     ],
+     [
+      "BIHAMK poručuje da sama zimska oprema nije garancija sigurne vožnje.",
+      "BIHAMK says that winter equipment alone is not a guarantee of safe driving."
+     ],
+     [
+      "Vozači trebaju smanjiti brzinu, držati razmak i upaliti odgovarajuća svjetla.",
+      "Drivers should reduce their speed, keep their distance and turn on the right lights."
+     ]
+    ],
+    [
+     [
+      "Na nekoliko dionica radovi usporavaju saobraćaj, na primjer na autoputu kod Zenice i Tarčina.",
+      "On several sections works are slowing traffic, for example on the motorway near Zenica and Tarčin."
+     ],
+     [
+      "Na putu od Srbljana do Bosanske Krupe zbog oštećenog mosta ne smiju prolaziti vozila teža od 20 tona.",
+      "On the road from Srbljani to Bosanska Krupa vehicles heavier than 20 tonnes may not pass because of a damaged bridge."
+     ],
+     [
+      "Na mnogim dionicama saobraćaj ide samo jednom trakom.",
+      "On many sections traffic runs in only one lane."
+     ],
+     [
+      "Na graničnim prelazima putnička vozila ne čekaju duže od 30 minuta.",
+      "At border crossings passenger vehicles do not wait longer than 30 minutes."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "magla",
+     "fog"
+    ],
+    [
+     "poledica",
+     "black ice"
+    ],
+    [
+     "vožnja",
+     "driving"
+    ],
+    [
+     "brzina",
+     "speed"
+    ],
+    [
+     "razmak",
+     "distance, gap"
+    ],
+    [
+     "dionica",
+     "road section"
+    ],
+    [
+     "traka",
+     "lane"
+    ]
+   ]
+  },
+  {
+   "id": "261218006",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/burna-noc-na-kosovu-zbog-hapsenja-ramusa-haradinaja-njegove-pristalice-zapalile-policijsku-stanicu/261218006",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218006.jpg",
+   "published": "2026-12-18T06:54:00+01:00",
+   "title": [
+    "Neredi u Prištini nakon hapšenja Ramuša Haradinaja",
+    "Riots in Pristina after the arrest of Ramush Haradinaj"
+   ],
+   "body": [
+    [
+     [
+      "Pristalice bivšeg premijera Kosova Ramuša Haradinaja u četvrtak navečer napale su policijsku stanicu u Prištini.",
+      "Supporters of former Kosovo prime minister Ramush Haradinaj attacked a police station in Pristina on Thursday evening."
+     ],
+     [
+      "Haradinaj je bio zadržan u toj stanici nakon incidenta u skupštini.",
+      "Haradinaj was being held at that station after an incident in the assembly."
+     ],
+     [
+      "Tokom rasprave o budžetu udario je šamar zastupniku vladajuće stranke Salihu Zybi.",
+      "During a debate on the budget he slapped Salih Zyba, an MP of the ruling party."
+     ]
+    ],
+    [
+     [
+      "Protest je počeo u 17 sati na glavnom trgu, a zatim su ljudi otišli do stanice.",
+      "The protest began at 17:00 on the main square, and then people went to the station."
+     ],
+     [
+      "Neki su bacali vatromet, tvrde predmete i Molotovljeve koktele na policiju i zgradu.",
+      "Some threw fireworks, hard objects and Molotov cocktails at the police and the building."
+     ],
+     [
+      "Policija je odgovorila biber-sprejom, palicama i suzavcem.",
+      "The police responded with pepper spray, batons and tear gas."
+     ],
+     [
+      "Prema policiji, povrijeđeno je 5 policajaca, a agencija AFP javlja o 15 povrijeđenih demonstranata.",
+      "According to the police, 5 officers were injured, and the agency AFP reports 15 injured demonstrators."
+     ],
+     [
+      "Na stanici su razbijeni prozori, a snimci pokazuju vatru i dim u zgradi.",
+      "Windows were broken at the station, and footage shows fire and smoke in the building."
+     ]
+    ],
+    [
+     [
+      "Sud u Prištini pustio je Haradinaja iste noći, iako je tužilaštvo tražilo zadržavanje do 48 sati.",
+      "The court in Pristina released Haradinaj the same night, although the prosecution had asked for detention of up to 48 hours."
+     ],
+     [
+      "Mjesec dana ne smije prilaziti Zybi bliže od 5 metara u skupštini.",
+      "For a month he must not come closer than 5 metres to Zyba in the assembly."
+     ],
+     [
+      "Opozicija je rekla da je hapšenje bilo pretjerano i političko.",
+      "The opposition said that the arrest was excessive and political."
+     ],
+     [
+      "Nakon puštanja Haradinaj je došao među pristalice, a protest je završio oko 23 sata.",
+      "After his release Haradinaj came among his supporters, and the protest ended around 23:00."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pristalica",
+     "supporter"
+    ],
+    [
+     "hapšenje",
+     "arrest"
+    ],
+    [
+     "skupština",
+     "assembly"
+    ],
+    [
+     "šamar",
+     "slap"
+    ],
+    [
+     "suzavac",
+     "tear gas"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "tužilaštvo",
+     "prosecution"
+    ]
+   ]
+  },
+  {
+   "id": "261218003",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/kanada-cyber-napadi-mogu-privremeno-odsjeci-gradove-gradanima-receno-sta-trebaju-spremiti/261218003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218003.jpg",
+   "published": "2026-12-18T06:31:00+01:00",
+   "title": [
+    "Kanada savjetuje građane da se pripreme za cyber napade",
+    "Canada advises citizens to prepare for cyber attacks"
+   ],
+   "body": [
+    [
+     [
+      "Kanadski premijer Mark Carney rekao je da cyber napadi mogu privremeno odsjeći gradove.",
+      "Canadian prime minister Mark Carney said that cyber attacks could temporarily cut off cities."
+     ],
+     [
+      "To je izjavio u četvrtak u Ottawi, tokom razgovora s premijerom Singapura Lawrenceom Wongom.",
+      "He said that on Thursday in Ottawa, during talks with the prime minister of Singapore, Lawrence Wong."
+     ],
+     [
+      "Prema njegovim riječima, opasnost raste i zbog umjetne inteligencije.",
+      "According to him, the danger is also growing because of artificial intelligence."
+     ]
+    ],
+    [
+     [
+      "Vlada je ove sedmice savjetovala građane da kod kuće imaju gotovinu, papirne mape i kopije važnih dokumenata.",
+      "This week the government advised citizens to have cash, paper maps and copies of important documents at home."
+     ],
+     [
+      "Porodice bi se trebale dogovoriti gdje će se naći ako ne rade telefoni i internet.",
+      "Families should agree where they will meet if phones and the internet do not work."
+     ],
+     [
+      "Na pitanje koliko gotovine treba imati, Carney je odgovorio da je dovoljan skroman iznos.",
+      "Asked how much cash one should have, Carney answered that a modest amount is enough."
+     ],
+     [
+      "Vlada upozorava da jedan problem može pogoditi banke, struju, saobraćaj i zdravstvo.",
+      "The government warns that one problem can affect banks, electricity, transport and healthcare."
+     ]
+    ],
+    [
+     [
+      "Carney je rekao da ovo nije upozorenje na napad koji dolazi odmah.",
+      "Carney said that this is not a warning of an attack that is coming immediately."
+     ],
+     [
+      "Ipak, broj cyber napada je, kako tvrdi, 10 puta veći nego prije nekoliko mjeseci.",
+      "Still, the number of cyber attacks is, as he claims, 10 times higher than a few months ago."
+     ],
+     [
+      "Na samitu G20 predložio je novo međunarodno tijelo za sigurnost tehnologije.",
+      "At the G20 summit he proposed a new international body for technology security."
+     ],
+     [
+      "Zemlje G20 nisu podržale njegov prijedlog.",
+      "The G20 countries did not support his proposal."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "gotovina",
+     "cash"
+    ],
+    [
+     "dokument",
+     "document"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "opasnost",
+     "danger"
+    ],
+    [
+     "prijedlog",
+     "proposal"
+    ]
+   ]
+  },
+  {
+   "id": "261218001",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/ukrajinci-napali-krimski-most-tokom-noci-centralni-luk-pogoden-sa-sest-projektila/261218001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218001.jpg",
+   "published": "2026-12-18T06:27:00+01:00",
+   "title": [
+    "Krimski most ponovo napadnut tokom noći",
+    "Crimean Bridge attacked again during the night"
+   ],
+   "body": [
+    [
+     [
+      "Krimski most, koji povezuje Rusiju i okupirani Krim, napadnut je u noći na petak.",
+      "The Crimean Bridge, which connects Russia and occupied Crimea, was attacked in the night before Friday."
+     ],
+     [
+      "O tome je pisao Telegram kanal \"Krimski vjetar\", koji prati događaje na poluostrvu.",
+      "The Telegram channel \"Crimean Wind\", which follows events on the peninsula, wrote about it."
+     ],
+     [
+      "Ni Kijev ni Moskva napad još nisu potvrdili.",
+      "Neither Kyiv nor Moscow has confirmed the attack yet."
+     ]
+    ],
+    [
+     [
+      "Oko ponoći ljudi su javili eksplozije kod Kerčkog moreuza.",
+      "Around midnight people reported explosions near the Kerch Strait."
+     ],
+     [
+      "Kanal je u 3:38 napisao da je luk željezničkog mosta pogođen 5 ili 6 puta, ali da još stoji.",
+      "At 3:38 the channel wrote that the arch of the railway bridge had been hit 5 or 6 times, but that it was still standing."
+     ],
+     [
+      "Prema Kyiv Postu, most su pogodile ukrajinske rakete Neptun.",
+      "According to the Kyiv Post, the bridge was hit by Ukrainian Neptune missiles."
+     ],
+     [
+      "Nakon toga su javljene i eksplozije u Feodosiji, oko 90 kilometara od mosta.",
+      "After that, explosions were also reported in Feodosia, about 90 kilometres from the bridge."
+     ]
+    ],
+    [
+     [
+      "Rusija je izgradila most nakon što je 2014. godine pripojila Krim.",
+      "Russia built the bridge after it annexed Crimea in 2014."
+     ],
+     [
+      "Sredinom novembra 3 napada za jednu sedmicu uništila su jedan od glavnih lukova.",
+      "In mid-November, 3 attacks in one week destroyed one of the main arches."
+     ],
+     [
+      "Od tada auta ne mogu preći most, a vozovi voze manje nego prije.",
+      "Since then cars cannot cross the bridge, and trains run less than before."
+     ],
+     [
+      "Krajem novembra Zelenski je, prema Kyiv Postu, naredio da se most potpuno uništi.",
+      "At the end of November, according to the Kyiv Post, Zelensky ordered that the bridge be completely destroyed."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "most",
+     "bridge"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "luk",
+     "arch"
+    ],
+    [
+     "poluostrvo",
+     "peninsula"
+    ],
+    [
+     "pogoditi",
+     "to hit"
+    ],
+    [
+     "raketa",
+     "missile"
+    ],
+    [
+     "uništiti",
+     "to destroy"
+    ]
+   ]
+  },
+  {
+   "id": "261218002",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/i-jutros-zagaden-zrak-u-sarajevu-ali-manje-nego-sinoc-najgore-na-otoci-i-saraj-polju/261218002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218002.jpg",
+   "published": "2026-12-18T06:23:00+01:00",
+   "title": [
+    "Zrak u Sarajevu i jutros zagađen, ali bolji nego sinoć",
+    "Air in Sarajevo polluted again this morning, but better than last night"
+   ],
+   "body": [
+    [
+     [
+      "Zrak u Sarajevu jutros je ponovo zagađen, ali manje nego sinoć.",
+      "The air in Sarajevo is polluted again this morning, but less than last night."
+     ],
+     [
+      "Najgore je bilo na Otoci, u Saraj Polju i u Hadžićima.",
+      "It was worst at Otoka, in Saraj Polje and in Hadžići."
+     ],
+     [
+      "Podatke je u 6 sati objavio Federalni hidrometeorološki zavod.",
+      "The Federal Hydrometeorological Institute published the data at 6 o'clock."
+     ]
+    ],
+    [
+     [
+      "U Saraj Polju vrijednost sitnih čestica PM10 bila je 89, a PM2.5 bila je 88 mikrograma.",
+      "In Saraj Polje the value of fine PM10 particles was 89, and PM2.5 was 88 micrograms."
+     ],
+     [
+      "Na Vijećnici, u Ilijašu i na Ilidži zrak je bio umjereno zagađen.",
+      "At the City Hall, in Ilijaš and in Ilidža the air was moderately polluted."
+     ],
+     [
+      "Dobar zrak imali su Ivan Sedlo i Vogošća.",
+      "Ivan Sedlo and Vogošća had good air."
+     ],
+     [
+      "Jučer u 18 sati prosjek za PM2.5 bio je 145, a jutros je pao na 67.",
+      "Yesterday at 18:00 the average for PM2.5 was 145, and this morning it fell to 67."
+     ]
+    ],
+    [
+     [
+      "Službenu ocjenu kvaliteta zraka daje Zavod za javno zdravstvo kantona prema prosjeku u 8 sati.",
+      "The Institute for Public Health of the canton gives the official air quality rating based on the average at 8 o'clock."
+     ],
+     [
+      "U BiH se danas očekuje oblačno vrijeme, a u Hercegovini i zapadnoj Bosni kiša.",
+      "Cloudy weather is expected in BiH today, and rain in Herzegovina and western Bosnia."
+     ],
+     [
+      "Dnevna temperatura bit će od 7 do 13 stepeni.",
+      "The daytime temperature will be from 7 to 13 degrees."
+     ],
+     [
+      "U Sarajevu se očekuje oko 10 stepeni i moguća slaba kiša.",
+      "About 10 degrees and possible light rain are expected in Sarajevo."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zrak",
+     "air"
+    ],
+    [
+     "zagađen",
+     "polluted"
+    ],
+    [
+     "čestica",
+     "particle"
+    ],
+    [
+     "vrijednost",
+     "value"
+    ],
+    [
+     "prosjek",
+     "average"
+    ],
+    [
+     "umjereno",
+     "moderately"
+    ],
+    [
+     "oblačno",
+     "cloudy"
+    ]
+   ]
+  },
+  {
+   "id": "261217294",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/zna-se-ko-je-najbitniji-saveznik-sad-a-turska-i-saudijska-arabija-ce-dobit-slabije-avione-f-35-od-izraela/261217294",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217294.jpg",
+   "published": "2026-12-18T06:16:00+01:00",
+   "title": [
+    "Turska i Saudijska Arabija dobit će slabije avione F-35",
+    "Turkey and Saudi Arabia will get weaker F-35 planes"
+   ],
+   "body": [
+    [
+     [
+      "Avioni F-35 koje SAD prodaje Saudijskoj Arabiji i Turskoj bit će slabiji od izraelskih.",
+      "The F-35 planes that the US is selling to Saudi Arabia and Turkey will be weaker than the Israeli ones."
+     ],
+     [
+      "To piše izraelski list Israel Hayom u analizi novinara Aharona Lapidota.",
+      "The Israeli newspaper Israel Hayom writes this in an analysis by journalist Aharon Lapidot."
+     ],
+     [
+      "Te zemlje neće dobiti najnovije rakete ni najbolje sisteme za elektronsko ratovanje.",
+      "Those countries will not get the newest missiles or the best systems for electronic warfare."
+     ]
+    ],
+    [
+     [
+      "Izraelski F-35 ima svoje računare, komunikacije i oružje, pa je jedinstven u svijetu.",
+      "The Israeli F-35 has its own computers, communications and weapons, so it is unique in the world."
+     ],
+     [
+      "SAD će kontrolisati održavanje i nove verzije softvera za saudijske i turske avione.",
+      "The US will control maintenance and new software versions for the Saudi and Turkish planes."
+     ],
+     [
+      "Saudijska Arabija planira kupiti do 48 aviona, a posao je vrijedan do 24,3 milijarde dolara.",
+      "Saudi Arabia plans to buy up to 48 planes, and the deal is worth up to 24.3 billion dollars."
+     ],
+     [
+      "Turska bi mogla kupiti između 40 i 100 aviona, ali pregovori još traju.",
+      "Turkey could buy between 40 and 100 planes, but negotiations are still going on."
+     ]
+    ],
+    [
+     [
+      "Turska je izbačena iz programa 2019. godine jer je kupila ruski sistem S-400.",
+      "Turkey was thrown out of the programme in 2019 because it bought the Russian S-400 system."
+     ],
+     [
+      "Lapidot upozorava da bi ti avioni mogli prikupljati podatke o izraelskoj protivzračnoj odbrani.",
+      "Lapidot warns that those planes could collect data about Israeli air defence."
+     ],
+     [
+      "On predlaže da Izrael kupi još aviona i uloži u nove sisteme za otkrivanje.",
+      "He proposes that Israel buy more planes and invest in new detection systems."
+     ],
+     [
+      "Izrael je do sada bio jedina zemlja u regiji s takvim avionima.",
+      "Until now Israel was the only country in the region with such planes."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "avion",
+     "plane"
+    ],
+    [
+     "saveznik",
+     "ally"
+    ],
+    [
+     "oružje",
+     "weapon"
+    ],
+    [
+     "održavanje",
+     "maintenance"
+    ],
+    [
+     "pregovori",
+     "negotiations"
+    ],
+    [
+     "odbrana",
+     "defence"
+    ],
+    [
+     "uložiti",
+     "to invest"
+    ]
+   ]
+  },
+  {
+   "id": "261217322",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/mcconaughey-se-vraca-romanticnim-komedijama-glumit-ce-predsjednika-sad-a-koji-krije-ljubav-s-rosamund-pike/261217322",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217322.jpg",
+   "published": "2026-12-17T22:42:00+01:00",
+   "title": [
+    "McConaughey i Rosamund Pike u novoj romantičnoj komediji",
+    "McConaughey and Rosamund Pike in a new romantic comedy"
+   ],
+   "body": [
+    [
+     [
+      "Netflix je kupio romantičnu komediju \"Affairs of State\" s Matthewom McConaugheyjem i Rosamund Pike.",
+      "Netflix has bought the romantic comedy \"Affairs of State\" with Matthew McConaughey and Rosamund Pike."
+     ],
+     [
+      "McConaughey će glumiti američkog predsjednika, a Pike novu britansku premijerku.",
+      "McConaughey will play the American president, and Pike the new British prime minister."
+     ],
+     [
+      "Njih dvoje su nekada bili u vezi, ali to niko ne zna.",
+      "The two of them were once in a relationship, but nobody knows it."
+     ]
+    ],
+    [
+     [
+      "Prema portalu Deadline, film je ponuđen studijima pred Dan zahvalnosti i dobio je nekoliko ponuda.",
+      "According to the Deadline portal, the film was offered to studios before Thanksgiving and received several offers."
+     ],
+     [
+      "Režirat će ga Emma Holly Jones, a scenarij je napisao Pat Cunnane.",
+      "Emma Holly Jones will direct it, and Pat Cunnane wrote the script."
+     ],
+     [
+      "Cunnane je šest godina radio u Bijeloj kući dok je predsjednik bio Barack Obama.",
+      "Cunnane worked in the White House for six years while Barack Obama was president."
+     ],
+     [
+      "Producent je i kompanija Working Title, koja je snimila filmove \"Notting Hill\" i \"Love Actually\".",
+      "The producer is also the company Working Title, which made the films \"Notting Hill\" and \"Love Actually\"."
+     ]
+    ],
+    [
+     [
+      "Ovo je prva romantična komedija za McConaugheyja nakon skoro 20 godina.",
+      "This is McConaughey's first romantic comedy in almost 20 years."
+     ],
+     [
+      "Početkom 2000-ih bio je jedna od zvijezda tog žanra.",
+      "In the early 2000s he was one of the stars of that genre."
+     ],
+     [
+      "Pike je s kompanijom Working Title već snimila film \"Ponos i predrasude\" 2005. godine.",
+      "Pike already made the film \"Pride & Prejudice\" with Working Title in 2005."
+     ],
+     [
+      "Datum premijere još nije poznat.",
+      "The premiere date is not yet known."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "komedija",
+     "comedy"
+    ],
+    [
+     "glumiti",
+     "to act, to play"
+    ],
+    [
+     "predsjednik",
+     "president"
+    ],
+    [
+     "veza",
+     "relationship"
+    ],
+    [
+     "ponuda",
+     "offer"
+    ],
+    [
+     "scenarij",
+     "script"
+    ],
+    [
+     "žanr",
+     "genre"
+    ]
+   ]
+  },
+  {
+   "id": "261217285",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/savjeti/koji-automobili-su-najpouzdaniji-i-najjeftiniji-za-odrzavanje-na-duze-staze/261217285",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261217285.jpg",
+   "published": "2026-12-17T20:09:00+01:00",
+   "title": [
+    "Koji su automobili najpouzdaniji i najjeftiniji za održavanje",
+    "Which cars are the most reliable and cheapest to maintain"
+   ],
+   "body": [
+    [
+     [
+      "Klix.ba je pogledao koji automobili su najpouzdaniji i najjeftiniji za održavanje kroz 10 godina.",
+      "Klix.ba looked at which cars are the most reliable and cheapest to maintain over 10 years."
+     ],
+     [
+      "Tekst se zasniva na izvještajima organizacija OCU, TÜV i njemačkog auto-kluba ADAC.",
+      "The text is based on reports by the organisations OCU, TÜV and the German automobile club ADAC."
+     ],
+     [
+      "Računica uključuje vožnju od 150.000 do 180.000 kilometara, servise i kvarove.",
+      "The calculation includes driving of 150,000 to 180,000 kilometres, services and breakdowns."
+     ]
+    ],
+    [
+     [
+      "Japanski brendovi kao Toyota, Suzuki, Mazda, Honda i Lexus imaju relativno malo ozbiljnih kvarova.",
+      "Japanese brands such as Toyota, Suzuki, Mazda, Honda and Lexus have relatively few serious breakdowns."
+     ],
+     [
+      "Toyota Corolla Hybrid opisana je kao najbolji izbor, jer je pouzdana i troši malo goriva.",
+      "The Toyota Corolla Hybrid is described as the best choice, because it is reliable and uses little fuel."
+     ],
+     [
+      "Suzuki Swift je jeftin za održavanje, a dijelove je lako naći.",
+      "The Suzuki Swift is cheap to maintain, and parts are easy to find."
+     ],
+     [
+      "Od skupljih automobila preporučuje se BMW serije 3, ali su dijelovi i servis skuplji.",
+      "Among more expensive cars the BMW 3 Series is recommended, but the parts and servicing are more expensive."
+     ],
+     [
+      "Električni modeli Tesla Model Y i BYD Atto 3 imaju više od 60% manje pokretnih dijelova.",
+      "The electric models Tesla Model Y and BYD Atto 3 have more than 60% fewer moving parts."
+     ]
+    ],
+    [
+     [
+      "Glavni zaključak je da je pouzdanost važnija od cijene automobila.",
+      "The main conclusion is that reliability is more important than the price of the car."
+     ],
+     [
+      "Auto koji je nekoliko hiljada eura jeftiniji može na kraju koštati više zbog čestih kvarova.",
+      "A car that is a few thousand euros cheaper can cost more in the end because of frequent breakdowns."
+     ],
+     [
+      "Kupci bi zato trebali gledati i potrošnju goriva, redovne servise i cijenu dijelova.",
+      "Buyers should therefore also look at fuel consumption, regular servicing and the price of parts."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pouzdan",
+     "reliable"
+    ],
+    [
+     "održavanje",
+     "maintenance"
+    ],
+    [
+     "kvar",
+     "breakdown"
+    ],
+    [
+     "gorivo",
+     "fuel"
+    ],
+    [
+     "dio",
+     "part"
+    ],
+    [
+     "izbor",
+     "choice"
+    ],
+    [
+     "zaključak",
+     "conclusion"
+    ]
+   ]
+  },
   {
    "id": "261217277",
    "source": "Klix.ba",
@@ -4770,958 +5702,6 @@
     [
      "uređaj",
      "device"
-    ]
-   ]
-  },
-  {
-   "id": "261215263",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/u-bih-danas-ne-moze-uci-oko-150-cisterni-goriva-zbog-problema-s-markiranjem-moguca-nestasica/261215263",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215263.jpg",
-   "published": "2026-12-16T06:32:00+01:00",
-   "title": [
-    "Oko 150 cisterni goriva danas ne može ući u BiH",
-    "About 150 fuel tankers cannot enter BiH today"
-   ],
-   "body": [
-    [
-     [
-      "Oko 150 cisterni s gorivom danas ne može ući u Bosnu i Hercegovinu, a moguća je i nestašica goriva.",
-      "About 150 fuel tankers cannot enter Bosnia and Herzegovina today, and a fuel shortage is also possible."
-     ],
-     [
-      "Problem je nastao zbog markiranja goriva, odnosno posebnog označavanja koje služi za kontrolu tržišta.",
-      "The problem arose because of fuel marking, that is, special labelling that is used to control the market."
-     ],
-     [
-      "Teškoće su počele već prvog dana probnog markiranja.",
-      "The difficulties began on the very first day of trial marking."
-     ]
-    ],
-    [
-     [
-      "Velike kompanije koje snabdijevaju BiH odbile su narudžbe domaćih firmi jer ugovori o markiranju nisu potpisani.",
-      "Large companies that supply BiH refused orders from domestic firms because the marking contracts have not been signed."
-     ],
-     [
-      "One smatraju da je markiranje opasno za zdravlje ljudi i za snabdijevanje zemlje naftom.",
-      "They believe that marking is dangerous for people's health and for the country's oil supply."
-     ],
-     [
-      "Jedan od najvećih dobavljača u Pločama od jučer ne prima narudžbe.",
-      "One of the largest suppliers in Ploče has not been accepting orders since yesterday."
-     ],
-     [
-      "Udruženje naftaša zatražilo je sastanak s konzorcijem i ministarstvima kako bi upozorilo na nestašicu.",
-      "The oil traders' association asked for a meeting with the consortium and the ministries in order to warn of a shortage."
-     ]
-    ],
-    [
-     [
-      "Privredna komora Republike Srpske podržala je uvoznike koji traže da se obavezno markiranje odgodi.",
-      "The Chamber of Commerce of Republika Srpska backed the importers who are asking for mandatory marking to be postponed."
-     ],
-     [
-      "Iz komore kažu da nisu protiv markiranja, jer ono može spriječiti ilegalnu trgovinu gorivom.",
-      "The chamber says it is not against marking, because it can prevent illegal fuel trade."
-     ],
-     [
-      "Ipak, traže jasna i sigurna pravila za otvaranje cisterni, opremu i obučene radnike.",
-      "However, it is asking for clear and safe rules for opening tankers, equipment and trained workers."
-     ],
-     [
-      "Prije pune primjene sistem bi trebalo testirati u još jednom probnom periodu.",
-      "Before full implementation the system should be tested in one more trial period."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "cisterna",
-     "tanker (truck)"
-    ],
-    [
-     "gorivo",
-     "fuel"
-    ],
-    [
-     "nestašica",
-     "shortage"
-    ],
-    [
-     "markiranje",
-     "marking"
-    ],
-    [
-     "narudžba",
-     "order"
-    ],
-    [
-     "dobavljač",
-     "supplier"
-    ],
-    [
-     "uvoznik",
-     "importer"
-    ],
-    [
-     "odgoditi",
-     "to postpone"
-    ]
-   ]
-  },
-  {
-   "id": "261216001",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/trump-smatra-da-zelenski-ne-zeli-dogovor-o-kraju-rata-a-da-putin-zeli/261216001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216001.jpg",
-   "published": "2026-12-16T06:24:00+01:00",
-   "title": [
-    "Trump: Putin želi dogovor o kraju rata, a Zelenski ne",
-    "Trump: Putin wants a deal to end the war, but Zelensky does not"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump rekao je da mu instinkt govori da Zelenski ne želi dogovor o kraju rata.",
-      "US President Donald Trump said that his instinct tells him that Zelensky does not want a deal to end the war."
-     ],
-     [
-      "Istovremeno vjeruje da ruski predsjednik Vladimir Putin želi dogovor.",
-      "At the same time he believes that Russian President Vladimir Putin wants a deal."
-     ],
-     [
-      "To je izjavio u utorak na konferenciji za novinare na Floridi nakon samita G20.",
-      "He said this on Tuesday at a press conference in Florida after the G20 summit."
-     ]
-    ],
-    [
-     [
-      "Trump je dodao da možda griješi, ali da jednostavno ne vjeruje Zelenskom.",
-      "Trump added that he may be wrong, but that he simply does not believe Zelensky."
-     ],
-     [
-      "Rekao je i da bi Zelenski trebao otići s vlasti ako je to spreman učiniti za mir.",
-      "He also said that Zelensky should leave power if he is ready to do that for peace."
-     ],
-     [
-      "SAD nije pozvao Zelenskog na samit, a Putin je u ponedjeljak govorio putem video veze.",
-      "The US did not invite Zelensky to the summit, and Putin spoke by video link on Monday."
-     ]
-    ],
-    [
-     [
-      "Evropski lideri su na samitu osudili Putina i rekli da on može odmah zaustaviti borbe.",
-      "European leaders at the summit condemned Putin and said that he can stop the fighting immediately."
-     ],
-     [
-      "Njemački kancelar Friedrich Merz pitao je ruskog ministra Sergeja Lavrova koliko vojnika Rusija želi žrtvovati.",
-      "German Chancellor Friedrich Merz asked Russian minister Sergey Lavrov how many soldiers Russia wants to sacrifice."
-     ],
-     [
-      "Završna deklaracija samita ne spominje Ukrajinu ni rat.",
-      "The summit's final declaration does not mention Ukraine or the war."
-     ],
-     [
-      "Francuski predsjednik Emmanuel Macron izrazio je žaljenje zbog toga i rekao da će Zelenskog obavijestiti u Parizu.",
-      "French President Emmanuel Macron expressed regret about this and said that he would brief Zelensky in Paris."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "dogovor",
-     "deal, agreement"
-    ],
-    [
-     "instinkt",
-     "instinct"
-    ],
-    [
-     "griješiti",
-     "to be wrong"
-    ],
-    [
-     "vlast",
-     "power, government"
-    ],
-    [
-     "samit",
-     "summit"
-    ],
-    [
-     "žrtvovati",
-     "to sacrifice"
-    ],
-    [
-     "deklaracija",
-     "declaration"
-    ],
-    [
-     "žaljenje",
-     "regret"
-    ]
-   ]
-  },
-  {
-   "id": "261215273",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/kina-napravila-korak-naprijed-prema-vjestackom-suncu-fuzijski-reaktor-radio-rekordnih-pet-i-po-sati/261215273",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215273.jpg",
-   "published": "2026-12-16T00:03:00+01:00",
-   "title": [
-    "Kineski fuzijski reaktor radio rekordnih pet i po sati",
-    "Chinese fusion reactor ran for a record five and a half hours"
-   ],
-   "body": [
-    [
-     [
-      "Kineska kompanija Energy Singularity iz Šangaja kaže da je njen fuzijski reaktor postavio novi rekord.",
-      "The Chinese company Energy Singularity from Shanghai says that its fusion reactor has set a new record."
-     ],
-     [
-      "Reaktor HH70 je u petak, 11. decembra, držao plazmu 19.835 sekundi, odnosno oko pet i po sati.",
-      "On Friday, 11 December, the HH70 reactor held plasma for 19,835 seconds, or about five and a half hours."
-     ],
-     [
-      "Plazma je vrlo vruć plin u kojem se spajaju atomi i oslobađa energija.",
-      "Plasma is a very hot gas in which atoms fuse and energy is released."
-     ]
-    ],
-    [
-     [
-      "Stari rekord postavio je japanski reaktor 2003. godine, a novi je duži za 861 sekundu.",
-      "The old record was set by a Japanese reactor in 2003, and the new one is longer by 861 seconds."
-     ],
-     [
-      "Samo tri dana ranije HH70 je radio nešto više od tri sata.",
-      "Only three days earlier HH70 had run for a little over three hours."
-     ],
-     [
-      "Kompanija tvrdi da je to prvi reaktor koji je u potpunosti napravljen od visokotemperaturnih supravodiča.",
-      "The company claims that this is the first reactor built entirely from high-temperature superconductors."
-     ],
-     [
-      "Sistem umjetne inteligencije prati plazmu i sam mijenja postavke rada.",
-      "An artificial intelligence system monitors the plasma and changes the operating settings itself."
-     ]
-    ],
-    [
-     [
-      "Tokom eksperimenta reaktor nije proizveo struju niti je dao više energije nego što je potrošio.",
-      "During the experiment the reactor did not produce electricity, nor did it give more energy than it used."
-     ],
-     [
-      "Svi podaci dolaze od kompanije, a nezavisni stručnjaci ih još nisu provjerili.",
-      "All the data comes from the company, and independent experts have not yet checked it."
-     ],
-     [
-      "Ako se rezultat potvrdi, to bi značilo da se plazma može satima držati pod kontrolom.",
-      "If the result is confirmed, it would mean that plasma can be kept under control for hours."
-     ],
-     [
-      "Fuzija je proces koji pokreće Sunce i daje energiju bez emisije CO2.",
-      "Fusion is the process that powers the Sun and gives energy without CO2 emissions."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "reaktor",
-     "reactor"
-    ],
-    [
-     "fuzija",
-     "fusion"
-    ],
-    [
-     "rekord",
-     "record"
-    ],
-    [
-     "plazma",
-     "plasma"
-    ],
-    [
-     "supravodič",
-     "superconductor"
-    ],
-    [
-     "struja",
-     "electricity"
-    ],
-    [
-     "nezavisan",
-     "independent"
-    ],
-    [
-     "potvrditi",
-     "to confirm"
-    ]
-   ]
-  },
-  {
-   "id": "261215289",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/robert-downey-jr-dobio-zvijezdu-na-stazi-slavnih-na-svecanosti-ga-podrzale-i-kolege-iz-marvela/261215289",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215289.jpg",
-   "published": "2026-12-15T22:21:00+01:00",
-   "title": [
-    "Robert Downey Jr. dobio zvijezdu na Stazi slavnih",
-    "Robert Downey Jr. received a star on the Walk of Fame"
-   ],
-   "body": [
-    [
-     [
-      "Američki glumac Robert Downey Jr. dobio je zvijezdu na Stazi slavnih u Los Angelesu.",
-      "American actor Robert Downey Jr. received a star on the Walk of Fame in Los Angeles."
-     ],
-     [
-      "Na svečanosti su ga podržale kolege iz Marvela Chris Evans, Chris Hemsworth i Pedro Pascal.",
-      "At the ceremony he was supported by his Marvel colleagues Chris Evans, Chris Hemsworth and Pedro Pascal."
-     ],
-     [
-      "U publici je bila i njegova supruga, producentica Susan Downey.",
-      "His wife, producer Susan Downey, was also in the audience."
-     ]
-    ],
-    [
-     [
-      "Glumica Jodie Foster rekla je da se poznaju decenijama, jer su oboje počeli kao djeca glumci.",
-      "Actress Jodie Foster said that they have known each other for decades, because they both started as child actors."
-     ],
-     [
-      "Reditelj Jon Favreau, koji je snimio prva dva filma \"Iron Man\", ispričao je da ga Downey često spontano zove.",
-      "Director Jon Favreau, who made the first two \"Iron Man\" films, said that Downey often calls him spontaneously."
-     ],
-     [
-      "Downey je u govoru zahvalio Hollywoodu što ljudima poput njega daje mjesto koje mogu zvati domom.",
-      "In his speech Downey thanked Hollywood for giving people like him a place they can call home."
-     ]
-    ],
-    [
-     [
-      "Za ulogu Charlieja Chaplina 1992. godine osvojio je nagradu BAFTA i bio nominovan za Oscara.",
-      "For the role of Charlie Chaplin in 1992 he won a BAFTA award and was nominated for an Oscar."
-     ],
-     [
-      "Tonyja Starka je u 11 godina igrao u deset Marvelovih filmova.",
-      "He played Tony Stark in ten Marvel films over 11 years."
-     ],
-     [
-      "Oscara je kasnije osvojio za film \"Oppenheimer\", a ima i tri Zlatna globusa.",
-      "He later won an Oscar for the film \"Oppenheimer\", and he also has three Golden Globes."
-     ],
-     [
-      "Sada se vraća u Marvel kao glavni negativac u filmu \"Avengers: Doomsday\", koji u petak stiže u američka kina.",
-      "Now he returns to Marvel as the main villain in the film \"Avengers: Doomsday\", which arrives in American cinemas on Friday."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "svečanost",
-     "ceremony"
-    ],
-    [
-     "kolega",
-     "colleague"
-    ],
-    [
-     "reditelj",
-     "director"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "nagrada",
-     "award"
-    ],
-    [
-     "negativac",
-     "villain"
-    ],
-    [
-     "kino",
-     "cinema"
-    ]
-   ]
-  },
-  {
-   "id": "261215249",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/godinu-prije-tragedije-u-baricu-inspekcija-nasla-stotine-tona-viska-eksploziva-direktor-tvrdi-da-su-to-svi-znali/261215249",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215249.jpg",
-   "published": "2026-12-15T18:21:00+01:00",
-   "title": [
-    "U fabrici u Bariču godinu ranije bilo previše eksploziva",
-    "Barič factory had too many explosives a year earlier"
-   ],
-   "body": [
-    [
-     [
-      "Inspekcija srbijanskog MUP-a još je krajem 2025. godine našla stotine tona viška eksploziva u fabrici \"Prva iskra\" u Bariču.",
-      "Serbia's Interior Ministry inspection found hundreds of tons of surplus explosives at the \"Prva iskra\" factory in Barič back at the end of 2025."
-     ],
-     [
-      "To je objavila mreža BIRN, koja je istraživala dokumente o fabrici.",
-      "This was published by the BIRN network, which investigated documents about the factory."
-     ],
-     [
-      "Inspektori su tada upozorili da postoji ozbiljna opasnost od eksplozije.",
-      "The inspectors warned at the time that there was a serious danger of an explosion."
-     ]
-    ],
-    [
-     [
-      "Eksploziv je bio u zgradama koje nisu bile odobrene za to, ali i napolju, u kontejnerima i vrećama.",
-      "The explosives were in buildings that were not approved for that, but also outside, in containers and sacks."
-     ],
-     [
-      "U nekim zgradama bilo je više od 100 tona.",
-      "In some buildings there were more than 100 tons."
-     ],
-     [
-      "Inspekcija je naredila da se višak ukloni, ali nije jasno da li je to urađeno.",
-      "The inspection ordered that the surplus be removed, but it is not clear whether that was done."
-     ],
-     [
-      "U eksplozijama 12. decembra poginulo je 14 ljudi, a više od 1.700 je povrijeđeno.",
-      "In the explosions on 12 December, 14 people were killed and more than 1,700 were injured."
-     ]
-    ],
-    [
-     [
-      "Direktor Stanoje Biočanin priznao je da je višak postojao, ali je rekao da ga nije imao gdje staviti.",
-      "Director Stanoje Biočanin admitted that the surplus existed, but said that he had nowhere to put it."
-     ],
-     [
-      "On tvrdi da su to svi znali i da fabrika već 20 godina traži novi prostor za skladište.",
-      "He claims that everyone knew this and that the factory has been asking for new storage space for 20 years."
-     ],
-     [
-      "Predstavnik sindikata rekao je agenciji Reuters da je bilo 480 tona iznad dozvoljene količine.",
-      "A union representative told the Reuters agency that there were 480 tons above the permitted amount."
-     ],
-     [
-      "Uzrok eksplozije još se ne zna, a slučaj istražuje tužilaštvo za organizovani kriminal.",
-      "The cause of the explosion is still unknown, and the prosecutor's office for organised crime is investigating the case."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "eksploziv",
-     "explosive"
-    ],
-    [
-     "višak",
-     "surplus"
-    ],
-    [
-     "inspekcija",
-     "inspection"
-    ],
-    [
-     "fabrika",
-     "factory"
-    ],
-    [
-     "skladište",
-     "storage, warehouse"
-    ],
-    [
-     "opasnost",
-     "danger"
-    ],
-    [
-     "sindikat",
-     "trade union"
-    ],
-    [
-     "uzrok",
-     "cause"
-    ]
-   ]
-  },
-  {
-   "id": "261215242",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/karic-odgovorila-skaki-i-najavila-prijavu-protiv-njega-zbog-laznog-prijavljivanja/261215242",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215242.jpg",
-   "published": "2026-12-15T18:05:00+01:00",
-   "title": [
-    "Karić najavila prijavu protiv Skake zbog Vidikovca",
-    "Karić announces complaint against Skaka over Vidikovac"
-   ],
-   "body": [
-    [
-     [
-      "Bivša gradonačelnica Sarajeva Benjamina Karić najavila je krivičnu prijavu protiv Abdulaha Skake.",
-      "Former Sarajevo mayor Benjamina Karić has announced a criminal complaint against Abdulah Skaka."
-     ],
-     [
-      "Ona ga optužuje za lažno prijavljivanje, a to je objavila na svom Facebook profilu.",
-      "She accuses him of false reporting, and she announced it on her Facebook profile."
-     ],
-     [
-      "Tako je odgovorila na prijavu koju je Skaka, također bivši gradonačelnik, istog dana podnio protiv nje.",
-      "This is how she responded to the complaint that Skaka, also a former mayor, filed against her the same day."
-     ]
-    ],
-    [
-     [
-      "Skaka je prijavu predao POSKOK-u, tužilaštvu koje se bori protiv korupcije.",
-      "Skaka handed the complaint to POSKOK, a prosecutor's office that fights corruption."
-     ],
-     [
-      "On tvrdi da je zbog objekta Vidikovac na Trebeviću nastala šteta od više miliona.",
-      "He claims that damage of several million was caused because of the Vidikovac building on Trebević."
-     ],
-     [
-      "Prema njegovim riječima, objekat nije otvoren jer se za vrijeme mandata Karić godinama ništa nije radilo.",
-      "According to him, the building was not opened because nothing was done for years during Karić's term."
-     ]
-    ],
-    [
-     [
-      "Karić kaže da su sve njene odluke bile zakonite i da postoje dokumenti o tome.",
-      "Karić says that all her decisions were lawful and that there are documents about this."
-     ],
-     [
-      "Ona je pitala zašto objekat nije otvoren ni dvije godine nakon što je ona otišla.",
-      "She asked why the building has not been opened even two years after she left."
-     ],
-     [
-      "Federalno tužilaštvo obustavilo je u augustu istragu protiv Skake u slučaju Vidikovac.",
-      "The Federal Prosecutor's Office halted the investigation against Skaka in the Vidikovac case in August."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "prijava",
-     "complaint, report"
-    ],
-    [
-     "optuživati",
-     "to accuse"
-    ],
-    [
-     "šteta",
-     "damage"
-    ],
-    [
-     "objekat",
-     "building, facility"
-    ],
-    [
-     "mandat",
-     "term of office"
-    ],
-    [
-     "zakonit",
-     "lawful"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ]
-   ]
-  },
-  {
-   "id": "261215240",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/ukinuta-oslobadajuca-presuda-gradonacelniku-gorazda-ernestu-imamovicu/261215240",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215240.jpg",
-   "published": "2026-12-15T18:00:00+01:00",
-   "title": [
-    "Ukinuta presuda kojom je oslobođen gradonačelnik Goražda",
-    "Verdict acquitting the mayor of Goražde overturned"
-   ],
-   "body": [
-    [
-     [
-      "Kantonalni sud u Goraždu ukinuo je presudu kojom je gradonačelnik Ernest Imamović bio oslobođen.",
-      "The Cantonal Court in Goražde has overturned the verdict by which mayor Ernest Imamović had been acquitted."
-     ],
-     [
-      "To je u utorak objavilo Kantonalno tužilaštvo Bosansko-podrinjskog kantona.",
-      "This was announced on Tuesday by the Cantonal Prosecutor's Office of the Bosnian-Podrinje Canton."
-     ],
-     [
-      "Sud je djelimično prihvatio žalbu tužilaštva na prvostepenu presudu.",
-      "The court partly accepted the prosecution's appeal against the first-instance verdict."
-     ]
-    ],
-    [
-     [
-      "Imamović, koji je član SDP-a, optužen je za zloupotrebu položaja.",
-      "Imamović, who is a member of the SDP, is charged with abuse of office."
-     ],
-     [
-      "Prema optužnici, on je u junu 2023. godine izbjegao konkurenciju u jednoj javnoj nabavci.",
-      "According to the indictment, in June 2023 he avoided competition in a public procurement."
-     ],
-     [
-      "Tužilaštvo tvrdi da je tako pomogao drugoj strani da dobije ugovor.",
-      "The prosecution claims that in this way he helped another party get a contract."
-     ],
-     [
-      "Radilo se o obnovi platoa ispred Gradske dvorane \"Mirsad Hurić\".",
-      "It was about the renovation of the plaza in front of the \"Mirsad Hurić\" City Hall."
-     ]
-    ],
-    [
-     [
-      "Optužnica je podignuta 19. decembra 2025. godine.",
-      "The indictment was filed on 19 December 2025."
-     ],
-     [
-      "Općinski sud u Goraždu oslobodio je Imamovića 17. augusta ove godine.",
-      "The Municipal Court in Goražde acquitted Imamović on 17 August this year."
-     ],
-     [
-      "Taj sud je tada zaključio da nije dokazana njegova krivična odgovornost.",
-      "That court concluded at the time that his criminal responsibility had not been proven."
-     ],
-     [
-      "Sud je rekao i da on nije sebi ni drugima donio nezakonitu korist.",
-      "The court also said that he had not brought unlawful gain to himself or others."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "presuda",
-     "verdict"
-    ],
-    [
-     "sud",
-     "court"
-    ],
-    [
-     "gradonačelnik",
-     "mayor"
-    ],
-    [
-     "optužnica",
-     "indictment"
-    ],
-    [
-     "žalba",
-     "appeal"
-    ],
-    [
-     "nabavka",
-     "procurement"
-    ],
-    [
-     "ugovor",
-     "contract"
-    ],
-    [
-     "osloboditi",
-     "to acquit, to free"
-    ]
-   ]
-  },
-  {
-   "id": "261215241",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/kraj-dugogodisnje-blokade-erdogan-raskrstio-s-ruskim-s-400-i-vraca-se-u-program-f-35-iz-moskve-odmah-stiglo-upozorenje/261215241",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215241.jpg",
-   "published": "2026-12-15T17:54:00+01:00",
-   "title": [
-    "Turska se vraća u program aviona F-35",
-    "Turkey returns to the F-35 jet programme"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump rekao je u utorak da bi Turska uskoro mogla dobiti borbene avione F-35 i F-16.",
-      "US President Donald Trump said on Tuesday that Turkey could soon get F-35 and F-16 fighter jets."
-     ],
-     [
-      "To je izjavio u Miamiju, gdje se sastao s turskim predsjednikom Recepom Tayyipom Erdoganom.",
-      "He said this in Miami, where he met Turkish President Recep Tayyip Erdogan."
-     ],
-     [
-      "Sastanak je održan na marginama samita G20, dan nakon što je Trump najavio dogovor.",
-      "The meeting took place on the sidelines of the G20 summit, a day after Trump announced a deal."
-     ]
-    ],
-    [
-     [
-      "Detalji dogovora nisu objavljeni, pa se ne zna koliko aviona Turska kupuje i kada će ih dobiti.",
-      "Details of the deal have not been published, so it is not known how many jets Turkey is buying and when it will get them."
-     ],
-     [
-      "Glavni problem bio je ruski sistem protivzračne odbrane S-400, koji je Turska kupila 2017. godine.",
-      "The main problem was the Russian S-400 air defence system, which Turkey bought in 2017."
-     ],
-     [
-      "Trump tvrdi da se Turska riješila tog sistema, ali nije rekao ko će ga kupiti.",
-      "Trump claims that Turkey has got rid of that system, but he did not say who will buy it."
-     ],
-     [
-      "Mediji su pisali da bi ga mogla kupiti Indonezija, ali Jakarta je to demantovala.",
-      "The media wrote that Indonesia could buy it, but Jakarta denied this."
-     ],
-     [
-      "Ruski ambasador u Indoneziji rekao je da Turska ne smije prodati sistem bez dozvole Rusije.",
-      "The Russian ambassador in Indonesia said that Turkey must not sell the system without Russia's permission."
-     ]
-    ],
-    [
-     [
-      "Turska je 2019. godine izbačena iz programa F-35, nakon što je stigla prva isporuka sistema S-400.",
-      "Turkey was thrown out of the F-35 programme in 2019, after the first delivery of the S-400 system arrived."
-     ],
-     [
-      "Amerikanci su se bojali da bi Moskva tako mogla saznati tajne novog aviona.",
-      "The Americans feared that Moscow could learn the secrets of the new plane that way."
-     ],
-     [
-      "Erdogan je rekao da pozdravlja napredak i da želi jaču saradnju s NATO saveznikom.",
-      "Erdogan said that he welcomes the progress and wants stronger cooperation with the NATO ally."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "avion",
-     "plane"
-    ],
-    [
-     "borbeni",
-     "combat, fighter (adj.)"
-    ],
-    [
-     "sistem",
-     "system"
-    ],
-    [
-     "odbrana",
-     "defence"
-    ],
-    [
-     "dogovor",
-     "deal, agreement"
-    ],
-    [
-     "isporuka",
-     "delivery"
-    ],
-    [
-     "saveznik",
-     "ally"
-    ],
-    [
-     "saradnja",
-     "cooperation"
-    ]
-   ]
-  },
-  {
-   "id": "261215232",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/gel-za-ruke-slabo-djeluje-na-norovirus-kljucan-je-sapun/261215232",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215232.jpg",
-   "published": "2026-12-15T17:25:00+01:00",
-   "title": [
-    "Protiv norovirusa pomaže sapun, a ne gel za ruke",
-    "Soap, not hand gel, helps against norovirus"
-   ],
-   "body": [
-    [
-     [
-      "Norovirus se najviše širi u jesen i zimu, a izaziva povraćanje i proljev.",
-      "Norovirus spreads most in autumn and winter, and it causes vomiting and diarrhoea."
-     ],
-     [
-      "Često ga zovu \"stomačna gripa\", iako nema veze s gripom.",
-      "It is often called \"stomach flu\", although it has nothing to do with the flu."
-     ],
-     [
-      "Američka agencija CDC kaže da je to virus koji se vrlo lako prenosi.",
-      "The American agency CDC says that it is a virus that is passed on very easily."
-     ]
-    ],
-    [
-     [
-      "Simptomi se javljaju 12 do 48 sati nakon kontakta, a većina ljudi ozdravi za 1 do 3 dana.",
-      "Symptoms appear 12 to 48 hours after contact, and most people recover within 1 to 3 days."
-     ],
-     [
-      "Najveća opasnost je dehidracija, odnosno gubitak tečnosti iz tijela.",
-      "The biggest danger is dehydration, that is, the loss of fluid from the body."
-     ],
-     [
-      "To je posebno opasno za malu djecu, starije osobe i ljude sa slabim imunitetom.",
-      "This is especially dangerous for small children, older people and people with weak immunity."
-     ],
-     [
-      "Lijek ne postoji, a antibiotici ne pomažu, zato treba piti mnogo tečnosti.",
-      "There is no cure, and antibiotics do not help, so one should drink a lot of fluids."
-     ]
-    ],
-    [
-     [
-      "Stručnjaci savjetuju da se ruke peru sapunom i vodom najmanje 20 sekundi.",
-      "Experts advise washing hands with soap and water for at least 20 seconds."
-     ],
-     [
-      "Gel s alkoholom ne ubija ovaj virus, pa može biti samo dodatak.",
-      "Gel with alcohol does not kill this virus, so it can only be an addition."
-     ],
-     [
-      "Bolesne osobe ne bi trebale pripremati hranu još 48 sati nakon što simptomi prestanu.",
-      "Sick people should not prepare food for another 48 hours after the symptoms stop."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sapun",
-     "soap"
-    ],
-    [
-     "ruka",
-     "hand"
-    ],
-    [
-     "povraćanje",
-     "vomiting"
-    ],
-    [
-     "proljev",
-     "diarrhoea"
-    ],
-    [
-     "tečnost",
-     "fluid, liquid"
-    ],
-    [
-     "lijek",
-     "cure, medicine"
-    ],
-    [
-     "prati",
-     "to wash"
-    ],
-    [
-     "simptom",
-     "symptom"
-    ]
-   ]
-  },
-  {
-   "id": "261215233",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/borilacki-sportovi/dragan-maksimovic-osvojio-svjetsko-zlato-za-bih-a-za-njega-nema-mjesta-medu-deset-najperspektivnijih-u-rs/261215233",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261215233.jpg",
-   "published": "2026-12-15T17:24:00+01:00",
-   "title": [
-    "Svjetski prvak iz Modriče nije među najperspektivnijim u RS",
-    "World champion from Modriča not among the most promising in RS"
-   ],
-   "body": [
-    [
-     [
-      "Kik-boks klub Gvardija iz Modriče traži objašnjenje od Ministarstva porodice, omladine i sporta RS.",
-      "The Gvardija kickboxing club from Modriča is asking the RS Ministry of Family, Youth and Sport for an explanation."
-     ],
-     [
-      "Njihov član Dragan Maksimović nije izabran među 10 najperspektivnijih sportista u tom entitetu.",
-      "Their member Dragan Maksimović was not chosen among the 10 most promising athletes in that entity."
-     ],
-     [
-      "Klub kaže da je to nepravedno, jer je Maksimović ove godine postao svjetski prvak.",
-      "The club says that this is unfair, because Maksimović became world champion this year."
-     ]
-    ],
-    [
-     [
-      "Zlato je osvojio u septembru na Svjetskom prvenstvu za kadete i juniore u Italiji.",
-      "He won gold in September at the World Championship for cadets and juniors in Italy."
-     ],
-     [
-      "Borio se u kategoriji do 71 kilogram i nastupao je za reprezentaciju BiH.",
-      "He fought in the up to 71 kilograms category and competed for the BiH national team."
-     ],
-     [
-      "Na prvenstvu je bilo oko 3.000 takmičara iz 72 države.",
-      "There were about 3,000 competitors from 72 countries at the championship."
-     ],
-     [
-      "Ove godine osvojio je i Evropski kup i Balkansko prvenstvo, a sada je prvi na svjetskoj rang-listi.",
-      "This year he also won the European Cup and the Balkan Championship, and he is now first on the world ranking list."
-     ]
-    ],
-    [
-     [
-      "Klub je rekao da ne osporava uspjehe drugih sportista.",
-      "The club said that it does not dispute the successes of other athletes."
-     ],
-     [
-      "Ipak, pita koji su kriteriji odlučili o izboru i šta još sportista mora osvojiti da bi bio priznat.",
-      "Still, it asks which criteria decided the selection and what else an athlete must win to be recognised."
-     ],
-     [
-      "Klub smatra da svi sportisti trebaju imati iste uslove i objektivnu ocjenu.",
-      "The club believes that all athletes should have the same conditions and an objective assessment."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "prvak",
-     "champion"
-    ],
-    [
-     "sportista",
-     "athlete"
-    ],
-    [
-     "zlato",
-     "gold"
-    ],
-    [
-     "prvenstvo",
-     "championship"
-    ],
-    [
-     "takmičar",
-     "competitor"
-    ],
-    [
-     "objašnjenje",
-     "explanation"
-    ],
-    [
-     "kriterij",
-     "criterion"
-    ],
-    [
-     "nepravedan",
-     "unfair"
     ]
    ]
   }
