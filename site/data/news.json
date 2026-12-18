@@ -1,18 +1,852 @@
 {
- "updated": "2026-12-18T13:43:00+01:00",
+ "updated": "2026-12-18T18:50:00+01:00",
  "front": [
-  "261218124",
-  "261218161",
-  "261218132",
-  "261218160",
-  "261218138",
-  "261218135",
+  "261218248",
+  "261218263",
+  "261218196",
+  "261218264",
+  "261218233",
+  "261218244",
   "261218015",
-  "261218150",
-  "261218059",
-  "261218139"
+  "261218245",
+  "261218215",
+  "261218225"
  ],
  "articles": [
+  {
+   "id": "261218264",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/finansije/upozorenje-iz-porezne-uprave-fbih-ozbiljno-upitan-rok-za-novu-fiskalizaciju-do-augusta-2027/261218264",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218264.jpg",
+   "published": "2026-12-18T18:25:00+01:00",
+   "title": [
+    "Porezna uprava: Nova fiskalizacija možda neće početi na vrijeme",
+    "Tax Administration: New fiscalisation may not start on time"
+   ],
+   "body": [
+    [
+     [
+      "Porezna uprava FBiH upozorava da je upitan rok za početak nove fiskalizacije.",
+      "The FBiH Tax Administration warns that the deadline for the start of the new fiscalisation is in doubt."
+     ],
+     [
+      "Fiskalizacija je sistem kojim država prati račune i prodaju u trgovinama.",
+      "Fiscalisation is a system the state uses to track receipts and sales in shops."
+     ],
+     [
+      "Prema zakonu, novi sistem bi trebao početi najkasnije 12. augusta 2027. godine.",
+      "According to the law, the new system should start by 12 August 2027 at the latest."
+     ]
+    ],
+    [
+     [
+      "Problem je što još nije donesen nijedan podzakonski akt, a ni tender za novi sistem nije raspisan.",
+      "The problem is that not a single bylaw has been adopted yet, and the tender for the new system has not been announced either."
+     ],
+     [
+      "Zakon je dao 180 dana za te akte, a taj rok je istekao u augustu 2026. godine.",
+      "The law gave 180 days for these acts, and that deadline expired in August 2026."
+     ],
+     [
+      "Akte treba donijeti federalni ministar finansija.",
+      "The federal finance minister needs to adopt the acts."
+     ],
+     [
+      "Porezna uprava je u budžetu za 2026. godinu dobila 49,5 miliona KM više za ovaj projekat.",
+      "The Tax Administration received 49.5 million KM more in the 2026 budget for this project."
+     ]
+    ],
+    [
+     [
+      "Iz Porezne uprave kažu da nisu učestvovali u pisanju zakona.",
+      "The Tax Administration says it did not take part in writing the law."
+     ],
+     [
+      "Priznali su i da nemaju dovoljno radnika i tehničkih kapaciteta, pa im pomažu vanjski stručnjaci.",
+      "They also admitted that they do not have enough workers and technical capacity, so outside experts are helping them."
+     ],
+     [
+      "Ne znaju kada bi moglo početi testiranje sistema.",
+      "They do not know when testing of the system could start."
+     ],
+     [
+      "Postojeće fiskalne kase mogu se koristiti najkasnije do 2031. godine.",
+      "The existing fiscal cash registers can be used until 2031 at the latest."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "porezna uprava",
+     "tax administration"
+    ],
+    [
+     "rok",
+     "deadline"
+    ],
+    [
+     "zakon",
+     "law"
+    ],
+    [
+     "račun",
+     "receipt, bill"
+    ],
+    [
+     "tender",
+     "tender"
+    ],
+    [
+     "budžet",
+     "budget"
+    ],
+    [
+     "kasa",
+     "cash register"
+    ]
+   ]
+  },
+  {
+   "id": "261218196",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/priznanje-iz-pariza-turskoj-smo-dali-lazno-obecanje-o-clanstvu-u-eu-da-se-pokaze-kako-evropa-nije-krscanski-klub/261218196",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218196.jpg",
+   "published": "2026-12-18T18:22:00+01:00",
+   "title": [
+    "Bivši francuski ministar: Turskoj smo dali lažno obećanje",
+    "Former French minister: We gave Turkey a false promise"
+   ],
+   "body": [
+    [
+     [
+      "Bivši francuski ministar vanjskih poslova Hubert Védrine rekao je da Turska nikada nije imala realne šanse za članstvo u EU.",
+      "Former French foreign minister Hubert Védrine said that Turkey never had a realistic chance of EU membership."
+     ],
+     [
+      "Prema njegovim riječima, obećanje o članstvu bilo je politička greška.",
+      "In his words, the promise of membership was a political mistake."
+     ],
+     [
+      "Védrine je bio ministar od 1997. do 2002. godine.",
+      "Védrine was a minister from 1997 to 2002."
+     ]
+    ],
+    [
+     [
+      "Turska je dobila status kandidata na samitu u Helsinkiju u decembru 1999. godine.",
+      "Turkey received candidate status at the summit in Helsinki in December 1999."
+     ],
+     [
+      "Pregovori o članstvu počeli su 2005. godine, ali su danas zamrznuti.",
+      "Membership talks started in 2005, but today they are frozen."
+     ],
+     [
+      "Védrine kaže da su pregovori počeli zbog izbora u Njemačkoj.",
+      "Védrine says the talks started because of elections in Germany."
+     ],
+     [
+      "Njemački socijaldemokrati htjeli su, kako kaže, pokazati da Evropa nije kršćanski klub.",
+      "The German Social Democrats wanted, as he says, to show that Europe is not a Christian club."
+     ]
+    ],
+    [
+     [
+      "On smatra da to nije imalo smisla, jer Turska sebe opisuje kao sekularnu državu.",
+      "He thinks this made no sense, because Turkey describes itself as a secular state."
+     ],
+     [
+      "Rekao je i da sporazum o članstvu ne bi potvrdilo svih 27 država članica.",
+      "He also said that a membership agreement would not have been ratified by all 27 member states."
+     ],
+     [
+      "Védrine smatra da bi EU trebala otvoreno priznati grešku i početi ispočetka.",
+      "Védrine believes the EU should openly admit the mistake and start again."
+     ],
+     [
+      "Ne podržava da se pregovori s Turskom nastave još 20 godina.",
+      "He does not support continuing the talks with Turkey for another 20 years."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "obećanje",
+     "promise"
+    ],
+    [
+     "članstvo",
+     "membership"
+    ],
+    [
+     "greška",
+     "mistake"
+    ],
+    [
+     "pregovori",
+     "negotiations, talks"
+    ],
+    [
+     "zamrznut",
+     "frozen"
+    ],
+    [
+     "priznati",
+     "to admit"
+    ],
+    [
+     "država članica",
+     "member state"
+    ]
+   ]
+  },
+  {
+   "id": "261218233",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/tarik-muharemovic-opet-izabrao-aleksandru-prijovic-a-jalu-brata-nazvao-bosanskim-goat-om/261218233",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218233.jpg",
+   "published": "2026-12-18T18:21:00+01:00",
+   "title": [
+    "Tarik Muharemović otkrio koju muziku najviše sluša",
+    "Tarik Muharemović reveals what music he listens to most"
+   ],
+   "body": [
+    [
+     [
+      "Bh. reprezentativac Tarik Muharemović otkrio je koje muzičare najviše sluša.",
+      "BiH national team player Tarik Muharemović revealed which musicians he listens to most."
+     ],
+     [
+      "Izabrao je srpsku pjevačicu Aleksandru Prijović, Jalu Brata i Drakea.",
+      "He chose Serbian singer Aleksandra Prijović, Jala Brat and Drake."
+     ],
+     [
+      "To je rekao u videu na Instagramu koji je objavio njegov klub Leeds United.",
+      "He said this in a video on Instagram published by his club Leeds United."
+     ]
+    ],
+    [
+     [
+      "U toj seriji videa igrači Leedsa govore o svojim omiljenim muzičarima.",
+      "In this series of videos, Leeds players talk about their favourite musicians."
+     ],
+     [
+      "Muharemović je Jalu Brata nazvao bosanskim GOAT-om, odnosno najboljim svih vremena.",
+      "Muharemović called Jala Brat the Bosnian GOAT, that is, the greatest of all time."
+     ],
+     [
+      "Njegov saigrač Anton Stach početkom decembra je rekao da Muharemović na dan utakmice pušta jednu pjesmu Prijović i do 10 puta.",
+      "His teammate Anton Stach said at the beginning of December that on match day Muharemović plays one Prijović song up to 10 times."
+     ]
+    ],
+    [
+     [
+      "Prijović je ranije počela pratiti Muharemovića i Kerima Alajbegovića na Instagramu.",
+      "Prijović earlier started following Muharemović and Kerim Alajbegović on Instagram."
+     ],
+     [
+      "To se desilo nakon što su njih dvojica proslavila pobjedu reprezentacije uz njenu pjesmu.",
+      "That happened after the two of them celebrated a national team win to her song."
+     ],
+     [
+      "Muharemović ove sezone igra vrlo dobro za Leeds.",
+      "Muharemović is playing very well for Leeds this season."
+     ],
+     [
+      "Zbog toga ga prate i neki od najvećih evropskih klubova.",
+      "Because of that, some of the biggest European clubs are also watching him."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "reprezentativac",
+     "national team player"
+    ],
+    [
+     "pjevačica",
+     "singer (female)"
+    ],
+    [
+     "omiljen",
+     "favourite"
+    ],
+    [
+     "saigrač",
+     "teammate"
+    ],
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "pobjeda",
+     "victory, win"
+    ],
+    [
+     "pratiti",
+     "to follow, to watch"
+    ]
+   ]
+  },
+  {
+   "id": "261218263",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/od-terena-do-auto-mafije-bivsi-nogometas-na-celu-bande-koja-je-krala-vozila-u-hrvatskoj-i-prebacivala-ih-u-bih/261218263",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218263.jpg",
+   "published": "2026-12-18T18:19:00+01:00",
+   "title": [
+    "Bivši nogometaš optužen da je vodio bandu kradljivaca automobila",
+    "Former footballer charged with leading a gang of car thieves"
+   ],
+   "body": [
+    [
+     [
+      "Hrvatski USKOK podigao je optužnicu protiv osam muškaraca koji su krali automobile u Hrvatskoj.",
+      "Croatia's USKOK has filed an indictment against eight men who stole cars in Croatia."
+     ],
+     [
+      "Prema optužnici, ukrali su najmanje 34 automobila vrijedna više od 466.000 eura.",
+      "According to the indictment, they stole at least 34 cars worth more than 466,000 euros."
+     ],
+     [
+      "Vozila su zatim prebacivali u Bosnu i Hercegovinu i Srbiju.",
+      "They then moved the vehicles to Bosnia and Herzegovina and Serbia."
+     ]
+    ],
+    [
+     [
+      "Prvi dio krađa trajao je od jula 2020. do marta 2021. godine, kada su ukrali 21 vozilo.",
+      "The first part of the thefts lasted from July 2020 to March 2021, when they stole 21 vehicles."
+     ],
+     [
+      "Članovi grupe tražili su po Zagrebu i Dalmaciji automobile koje su kupci naručili.",
+      "Members of the group searched Zagreb and Dalmatia for cars that buyers had ordered."
+     ],
+     [
+      "Na ukradena vozila stavljali su tablice s drugih automobila, a druga vozila su provjeravala ima li policije na putu.",
+      "They put plates from other cars on the stolen vehicles, while other vehicles checked whether there was police on the road."
+     ],
+     [
+      "Od decembra 2024. do decembra 2025. godine ukrali su još najmanje 13 vozila.",
+      "From December 2024 to December 2025 they stole at least 13 more vehicles."
+     ]
+    ],
+    [
+     [
+      "Najmlađi optuženi rođen je 2002, a najstariji 1972. godine.",
+      "The youngest defendant was born in 2002 and the oldest in 1972."
+     ],
+     [
+      "USKOK nije objavio njihova imena, ali portal Index piše da je vođa grupe Dario Šušak.",
+      "USKOK did not publish their names, but the Index portal writes that the leader of the group is Dario Šušak."
+     ],
+     [
+      "Šušak je bivši nogometaš kluba Croatia Sesvete, a uhapšen je u decembru 2025. godine.",
+      "Šušak is a former player of the club Croatia Sesvete, and he was arrested in December 2025."
+     ],
+     [
+      "Ranije je već bio osuđen u aferi Offside.",
+      "He had already been convicted earlier in the Offside affair."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "optužnica",
+     "indictment"
+    ],
+    [
+     "krasti",
+     "to steal"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "banda",
+     "gang"
+    ],
+    [
+     "kupac",
+     "buyer"
+    ],
+    [
+     "tablica",
+     "licence plate"
+    ],
+    [
+     "vođa",
+     "leader"
+    ]
+   ]
+  },
+  {
+   "id": "261218244",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/silvia-tuya-pocela-raditi-u-manchester-unitedu-pochettino-objasnio-njen-zadatak/261218244",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218244.jpg",
+   "published": "2026-12-18T17:11:00+01:00",
+   "title": [
+    "Silvia Tuya prva je žena u stručnom štabu Uniteda",
+    "Silvia Tuya is the first woman in United's coaching staff"
+   ],
+   "body": [
+    [
+     [
+      "Španjolka Silvia Tuya Viñas počela je raditi u stručnom štabu Manchester Uniteda.",
+      "Spaniard Silvia Tuya Viñas has started working in Manchester United's coaching staff."
+     ],
+     [
+      "Prema podacima kluba, ona je prva žena u historiji štaba prvog muškog tima.",
+      "According to the club, she is the first woman in the history of the men's first-team staff."
+     ],
+     [
+      "Trener Mauricio Pochettino potvrdio je to u petak na konferenciji za medije.",
+      "Coach Mauricio Pochettino confirmed this on Friday at a press conference."
+     ]
+    ],
+    [
+     [
+      "Tuya je stručnjakinja za sprečavanje povreda i ima doktorat iz sportskih nauka.",
+      "Tuya is an expert in injury prevention and has a PhD in sports science."
+     ],
+     [
+      "Povrede su jedan od najvećih problema Uniteda otkako je Pochettino došao.",
+      "Injuries have been one of United's biggest problems since Pochettino arrived."
+     ],
+     [
+      "On je rekao da je klub imao povrijeđene igrače na svakoj od prvih 5 utakmica pod njegovim vodstvom.",
+      "He said the club had injured players in each of the first 5 matches under his leadership."
+     ],
+     [
+      "Zato su napravili plan, a Tuya će praviti individualne i grupne programe treninga.",
+      "That is why they made a plan, and Tuya will create individual and group training programmes."
+     ]
+    ],
+    [
+     [
+      "Pochettino je rekao da cilj nije samo umoriti igrače, nego im pomoći da svaki dan napreduju.",
+      "Pochettino said the goal is not just to tire the players out, but to help them improve every day."
+     ],
+     [
+      "Tuya s njim radi od oktobra 2024. godine, kada je on vodio reprezentaciju SAD-a.",
+      "Tuya has worked with him since October 2024, when he was in charge of the US national team."
+     ],
+     [
+      "U Manchester je došla u novembru, ali je zbog vize tek sada mogla početi raditi.",
+      "She came to Manchester in November, but because of her visa she could only start working now."
+     ],
+     [
+      "United u nedjelju igra protiv Arsenala u gostima.",
+      "United play away against Arsenal on Sunday."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "stručni štab",
+     "coaching staff"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "spriječiti",
+     "to prevent"
+    ],
+    [
+     "stručnjakinja",
+     "expert (female)"
+    ],
+    [
+     "doktorat",
+     "doctorate, PhD"
+    ],
+    [
+     "viza",
+     "visa"
+    ],
+    [
+     "napredovati",
+     "to progress, to improve"
+    ]
+   ]
+  },
+  {
+   "id": "261218248",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/zlocinac-drasko-krndija-prebacen-u-banju-luku-na-izdrzavanje-kazne-od-20-godina-zatvora/261218248",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218248.jpg",
+   "published": "2026-12-18T16:50:00+01:00",
+   "title": [
+    "Draško Krndija prebačen u zatvor u Banjoj Luci",
+    "Draško Krndija transferred to prison in Banja Luka"
+   ],
+   "body": [
+    [
+     [
+      "Ratni zločinac Draško Krndija u petak je prebačen u Banju Luku, gdje će izdržavati kaznu od 20 godina zatvora.",
+      "War criminal Draško Krndija was transferred to Banja Luka on Friday, where he will serve a 20-year prison sentence."
+     ],
+     [
+      "Pripadnici SIPA-e uhapsili su ga dan ranije u selu Dera kod Prijedora.",
+      "SIPA officers arrested him a day earlier in the village of Dera near Prijedor."
+     ],
+     [
+      "Krndija je godinama bio u bijegu.",
+      "Krndija had been on the run for years."
+     ]
+    ],
+    [
+     [
+      "Okružni sud u Banjoj Luci osudio ga je 2005. godine za ubistvo šest bošnjačkih civila u Prijedoru 1994. godine.",
+      "The District Court in Banja Luka convicted him in 2005 of killing six Bosniak civilians in Prijedor in 1994."
+     ],
+     [
+      "Vrhovni sud Republike Srpske potvrdio je presudu u aprilu 2006. godine, ali Krndija nije bio na izricanju presude.",
+      "The Supreme Court of Republika Srpska upheld the verdict in April 2006, but Krndija was not present when it was announced."
+     ],
+     [
+      "Sud BiH prvo mu je odredio pritvor od mjesec dana, jer je postojala opasnost od bijega.",
+      "The Court of BiH first ordered one month of detention for him, because there was a risk that he would flee."
+     ],
+     [
+      "Nakon toga je Tužilaštvo BiH predložilo da se pritvor ukine, a sud je to uradio istog dana.",
+      "After that, the BiH Prosecutor's Office proposed ending the detention, and the court did so the same day."
+     ]
+    ],
+    [
+     [
+      "Tužilac Izet Odobašić rekao je da tužilaštvo odustaje od pritvora ako Krndija bude predat policiji Republike Srpske.",
+      "Prosecutor Izet Odobašić said the prosecution would drop the detention if Krndija was handed over to the Republika Srpska police."
+     ],
+     [
+      "Kaznu će izdržavati u zatvoru Tunjice, koji je zatvorenog tipa.",
+      "He will serve his sentence in Tunjice prison, which is a closed-type prison."
+     ],
+     [
+      "Pred Sudom BiH Krndija je optužen i za zločine protiv čovječnosti.",
+      "Before the Court of BiH, Krndija is also charged with crimes against humanity."
+     ],
+     [
+      "Tužilaštvo ga tereti da je učestvovao u zločinu na Korićanskim stijenama 1992. godine, kada je ubijeno oko 200 civila iz Prijedora.",
+      "The prosecution accuses him of taking part in the crime at Korićanske stijene in 1992, when about 200 civilians from Prijedor were killed."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zločinac",
+     "criminal"
+    ],
+    [
+     "kazna",
+     "sentence, punishment"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "presuda",
+     "verdict"
+    ],
+    [
+     "pritvor",
+     "detention"
+    ],
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "bijeg",
+     "escape, flight"
+    ]
+   ]
+  },
+  {
+   "id": "261218245",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/drama-zbog-nove-netflixove-serije-traze-otkazivanje-jer-podsjeca-na-tragediju-u-kojoj-je-poginulo-16-ljudi/261218245",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218245.jpg",
+   "published": "2026-12-18T16:37:00+01:00",
+   "title": [
+    "Peticija traži da Netflix otkaže novu seriju o hokeju",
+    "Petition asks Netflix to cancel new hockey series"
+   ],
+   "body": [
+    [
+     [
+      "Na stranici change.org pokrenuta je peticija koja traži da Netflix otkaže seriju The Sticks.",
+      "A petition has been launched on change.org asking Netflix to cancel the series The Sticks."
+     ],
+     [
+      "Kritičari kažu da serija podsjeća na tragediju iz 2018. godine u Kanadi, u kojoj je poginulo 16 ljudi.",
+      "Critics say the series resembles a tragedy from 2018 in Canada, in which 16 people died."
+     ],
+     [
+      "Premijera je planirana za 4. februar.",
+      "The premiere is planned for 4 February."
+     ]
+    ],
+    [
+     [
+      "Serija ima 8 epizoda i prati srednjoškolski hokejaški tim iz malog grada u Minnesoti.",
+      "The series has 8 episodes and follows a high school hockey team from a small town in Minnesota."
+     ],
+     [
+      "U priči jedna udovica preuzima tim nakon što je umrlo nekoliko igrača.",
+      "In the story, a widow takes over the team after several players have died."
+     ],
+     [
+      "Glavnu ulogu igra Michelle Monaghan, a trejler je objavljen 15. decembra.",
+      "Michelle Monaghan plays the lead role, and the trailer was released on 15 December."
+     ],
+     [
+      "Seriju je napravila kompanija 21 Laps, koja je napravila i Stranger Things.",
+      "The series was made by the company 21 Laps, which also made Stranger Things."
+     ]
+    ],
+    [
+     [
+      "U aprilu 2018. godine autobus juniorskog tima Humboldt Broncos sudario se s kamionom.",
+      "In April 2018, the bus of the junior team Humboldt Broncos collided with a truck."
+     ],
+     [
+      "Scott Thomas, čiji je sin Evan poginuo u nesreći, rekao je da serija uopće ne prikazuje ono što im se desilo.",
+      "Scott Thomas, whose son Evan died in the crash, said that the series does not show what happened to them at all."
+     ],
+     [
+      "Netflix je odgovorio da je serija izmišljena i da nije inspirisana stvarnim događajem.",
+      "Netflix replied that the series is fictional and not inspired by a real event."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "peticija",
+     "petition"
+    ],
+    [
+     "otkazati",
+     "to cancel"
+    ],
+    [
+     "serija",
+     "series"
+    ],
+    [
+     "poginuti",
+     "to be killed, to die (in an accident)"
+    ],
+    [
+     "udovica",
+     "widow"
+    ],
+    [
+     "nesreća",
+     "accident"
+    ],
+    [
+     "izmišljen",
+     "fictional, made up"
+    ]
+   ]
+  },
+  {
+   "id": "261218215",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/secer-i-meso-s-rostilja-ostecuju-kolagen-u-kozi-cime-ih-zamijeniti/261218215",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218215.jpg",
+   "published": "2026-12-18T16:24:00+01:00",
+   "title": [
+    "Šećer i meso s roštilja mogu oštetiti kožu",
+    "Sugar and grilled meat can damage the skin"
+   ],
+   "body": [
+    [
+     [
+      "Kolagen daje koži čvrstoću i elastičnost, ali ga s godinama ima sve manje.",
+      "Collagen gives the skin firmness and elasticity, but there is less and less of it with age."
+     ],
+     [
+      "Istraživanja pokazuju da hrana s mnogo šećera i hrana pečena na visokoj temperaturi mogu ubrzati taj proces.",
+      "Research shows that food with a lot of sugar and food cooked at high temperatures can speed up this process."
+     ],
+     [
+      "S druge strane, vitamin C pomaže tijelu da stvara novi kolagen.",
+      "On the other hand, vitamin C helps the body make new collagen."
+     ]
+    ],
+    [
+     [
+      "Šećer se veže za kolagen i stvara spojeve koje tijelo teško popravlja.",
+      "Sugar binds to collagen and creates compounds that the body has trouble repairing."
+     ],
+     [
+      "Naučnici iz New Yorka izmjerili su te spojeve u 549 vrsta hrane.",
+      "Scientists from New York measured these compounds in 549 kinds of food."
+     ],
+     [
+      "Pečenje na roštilju, prženje i pečenje u rerni povećali su ih od 10 do 100 puta.",
+      "Grilling, frying and roasting in the oven increased them from 10 to 100 times."
+     ],
+     [
+      "Studija s 3.267 žena pokazala je da žene koje piju 8 ili više pića sedmično imaju više bora.",
+      "A study with 3,267 women showed that women who have 8 or more drinks a week have more wrinkles."
+     ]
+    ],
+    [
+     [
+      "Umjesto slatkiša, stručnjaci savjetuju svježe voće, a umjesto bijelog brašna integralne žitarice.",
+      "Instead of sweets, experts advise fresh fruit, and instead of white flour, whole grains."
+     ],
+     [
+      "Meso je bolje kuhati, dinstati ili pripremati na pari.",
+      "It is better to boil, stew or steam meat."
+     ],
+     [
+      "Vitamina C ima mnogo u paprikama, kiviju, jagodama, brokuli i kupusu.",
+      "There is a lot of vitamin C in peppers, kiwi, strawberries, broccoli and cabbage."
+     ],
+     [
+      "Najbolje ih je jesti svježe, jer toplota uništava vitamin C.",
+      "It is best to eat them fresh, because heat destroys vitamin C."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "koža",
+     "skin"
+    ],
+    [
+     "šećer",
+     "sugar"
+    ],
+    [
+     "roštilj",
+     "grill, barbecue"
+    ],
+    [
+     "bora",
+     "wrinkle"
+    ],
+    [
+     "voće",
+     "fruit"
+    ],
+    [
+     "toplota",
+     "heat"
+    ],
+    [
+     "oštetiti",
+     "to damage"
+    ]
+   ]
+  },
+  {
+   "id": "261218225",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/gastro/cevapi-burek-i-jabukovaca-sarajevo-medu-100-najboljih-gastronomskih-destinacija-na-svijetu/261218225",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218225.jpg",
+   "published": "2026-12-18T15:37:00+01:00",
+   "title": [
+    "Sarajevo među 100 najboljih gradova za hranu na svijetu",
+    "Sarajevo among the 100 best food cities in the world"
+   ],
+   "body": [
+    [
+     [
+      "Vodič TasteAtlas u petak je objavio listu 100 najboljih gradova za hranu na svijetu.",
+      "The TasteAtlas guide on Friday published a list of the 100 best food cities in the world."
+     ],
+     [
+      "Sarajevo je na 69. mjestu s prosječnom ocjenom 4,12.",
+      "Sarajevo is in 69th place with an average rating of 4.12."
+     ],
+     [
+      "To je jedini grad iz bivše Jugoslavije na listi.",
+      "It is the only city from the former Yugoslavia on the list."
+     ]
+    ],
+    [
+     [
+      "U Sarajevu TasteAtlas preporučuje ćevape, burek i jabukovaču, a spominje i Sarajevsku pivaru.",
+      "In Sarajevo, TasteAtlas recommends ćevapi, burek and apple brandy, and it also mentions the Sarajevo Brewery."
+     ],
+     [
+      "Od restorana preporučuje ćevabdžinice Nune i Željo te aščinicu Hadžibajrić.",
+      "Among restaurants, it recommends the ćevapi shops Nune and Željo and the Hadžibajrić eatery."
+     ],
+     [
+      "Istu ocjenu kao Sarajevo imaju i London, Los Angeles i kineski grad Chengdu.",
+      "London, Los Angeles and the Chinese city of Chengdu have the same rating as Sarajevo."
+     ],
+     [
+      "Na prvom mjestu je Tokio s ocjenom 4,66, a slijede Pariz i Istanbul.",
+      "In first place is Tokyo with a rating of 4.66, followed by Paris and Istanbul."
+     ]
+    ],
+    [
+     [
+      "Italija ima najviše gradova na listi, čak 13.",
+      "Italy has the most cities on the list, as many as 13."
+     ],
+     [
+      "Među njima su Rim, Napulj, Bologna, Firenca i Venecija.",
+      "Among them are Rome, Naples, Bologna, Florence and Venice."
+     ],
+     [
+      "Od gradova u regiji Solun je na 31. mjestu, Atina na 36., a Budimpešta na 41. mjestu.",
+      "Of the cities in the region, Thessaloniki is in 31st place, Athens in 36th and Budapest in 41st."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "lista",
+     "list"
+    ],
+    [
+     "ocjena",
+     "rating, grade"
+    ],
+    [
+     "prosječan",
+     "average"
+    ],
+    [
+     "preporučiti",
+     "to recommend"
+    ],
+    [
+     "mjesto",
+     "place"
+    ],
+    [
+     "jabukovača",
+     "apple brandy"
+    ],
+    [
+     "bivši",
+     "former"
+    ]
+   ]
+  },
   {
    "id": "261218161",
    "source": "Klix.ba",
@@ -4828,852 +5662,6 @@
     [
      "pristupačan",
      "affordable"
-    ]
-   ]
-  },
-  {
-   "id": "261216238",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/magla-ponovo-pravi-probleme-u-sarajevu-otkazani-letovi-za-zagreb-i-dubai-kasni-let-iz-beograda/261216238",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216238.jpg",
-   "published": "2026-12-16T17:09:00+01:00",
-   "title": [
-    "Magla u Sarajevu: otkazani letovi za Zagreb i Dubai",
-    "Fog in Sarajevo: flights to Zagreb and Dubai cancelled"
-   ],
-   "body": [
-    [
-     [
-      "Magla je u srijedu ponovo napravila probleme na Međunarodnom aerodromu Sarajevo.",
-      "On Wednesday, fog again caused problems at Sarajevo International Airport."
-     ],
-     [
-      "Zbog slabe vidljivosti otkazana su 3 leta, a neki letovi kasne više od 3 sata.",
-      "Because of poor visibility, 3 flights were cancelled, and some flights are more than 3 hours late."
-     ],
-     [
-      "Federalni hidrometeorološki zavod ujutro je izdao upozorenje na maglu za područje Sarajeva.",
-      "In the morning, the Federal Hydrometeorological Institute issued a fog warning for the Sarajevo area."
-     ]
-    ],
-    [
-     [
-      "Otkazan je let Croatia Airlinesa iz Zagreba, koji je trebao sletjeti u 15:40, kao i povratni let za Zagreb.",
-      "The Croatia Airlines flight from Zagreb, which was supposed to land at 15:40, was cancelled, as was the return flight to Zagreb."
-     ],
-     [
-      "Otkazan je i let flydubaija za Dubai, koji je trebao poletjeti u 14:40.",
-      "The flydubai flight to Dubai, which was supposed to take off at 14:40, was also cancelled."
-     ],
-     [
-      "Avion Air Serbije iz Beograda trebao je sletjeti u 14:25, ali se sada očekuje u 17:50.",
-      "The Air Serbia plane from Belgrade was supposed to land at 14:25, but it is now expected at 17:50."
-     ],
-     [
-      "Let iz Dubaija ide preko Beograda i trebao bi stići u 17:00.",
-      "The flight from Dubai is going via Belgrade and should arrive at 17:00."
-     ]
-    ],
-    [
-     [
-      "Dnevni letovi za Beč, Frankfurt, Istanbul i Džedu ipak su bili na vrijeme.",
-      "The daytime flights to Vienna, Frankfurt, Istanbul and Jeddah were nevertheless on time."
-     ],
-     [
-      "Za večernje letove za Köln i Istanbul zasad nema promjena.",
-      "For the evening flights to Cologne and Istanbul there are no changes so far."
-     ],
-     [
-      "Putnici bi trebali provjeriti status leta na stranici aerodroma ili kod svoje aviokompanije.",
-      "Passengers should check the flight status on the airport's website or with their airline."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "magla",
-     "fog"
-    ],
-    [
-     "vidljivost",
-     "visibility"
-    ],
-    [
-     "let",
-     "flight"
-    ],
-    [
-     "otkazati",
-     "to cancel"
-    ],
-    [
-     "kasniti",
-     "to be late"
-    ],
-    [
-     "sletjeti",
-     "to land"
-    ],
-    [
-     "upozorenje",
-     "warning"
-    ],
-    [
-     "putnik",
-     "passenger"
-    ]
-   ]
-  },
-  {
-   "id": "261216240",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/jennifer-lopez-zakazala-drugi-koncert-u-areni-zagreb-nastupa-i-13-jula/261216240",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216240.jpg",
-   "published": "2026-12-16T17:07:00+01:00",
-   "title": [
-    "Jennifer Lopez će imati i drugi koncert u Zagrebu",
-    "Jennifer Lopez will also have a second concert in Zagreb"
-   ],
-   "body": [
-    [
-     [
-      "Američka pjevačica Jennifer Lopez održat će i drugi koncert u Areni Zagreb.",
-      "The American singer Jennifer Lopez will also hold a second concert in Arena Zagreb."
-     ],
-     [
-      "Nastupit će u utorak, 13. jula 2027. godine, 6 dana nakon prvog koncerta.",
-      "She will perform on Tuesday, 13 July 2027, 6 days after the first concert."
-     ],
-     [
-      "Prvi koncert, 7. jula, već je rasprodan, iako je do njega ostalo skoro 7 mjeseci.",
-      "The first concert, on 7 July, is already sold out, although there are almost 7 months left until it."
-     ]
-    ],
-    [
-     [
-      "Organizator Star produkcija saopćio je da je drugi koncert dodan zbog ogromnog interesa.",
-      "The organiser Star produkcija announced that the second concert was added because of huge interest."
-     ],
-     [
-      "Rekli su da su dugo tražili novi datum i da su s menadžmentom pregovarali 7 dana.",
-      "They said that they had looked for a new date for a long time and negotiated with the management for 7 days."
-     ],
-     [
-      "Oba koncerta su dio evropske turneje koja se zove Space Angel.",
-      "Both concerts are part of a European tour called Space Angel."
-     ]
-    ],
-    [
-     [
-      "Prodaja ulaznica za drugi koncert počinje u petak, 18. decembra, u 10:00.",
-      "Ticket sales for the second concert begin on Friday, 18 December, at 10:00."
-     ],
-     [
-      "Cijene će biti iste kao za prvi koncert.",
-      "The prices will be the same as for the first concert."
-     ],
-     [
-      "Organizator savjetuje da se ulaznice kupuju samo preko Eventima, kako ljudi ne bi kupili lažne karte.",
-      "The organiser advises that tickets be bought only through Eventim, so that people do not buy fake tickets."
-     ],
-     [
-      "Bit će to prvi nastup Jennifer Lopez u Hrvatskoj.",
-      "It will be Jennifer Lopez's first performance in Croatia."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevačica",
-     "singer (female)"
-    ],
-    [
-     "koncert",
-     "concert"
-    ],
-    [
-     "nastupiti",
-     "to perform"
-    ],
-    [
-     "rasprodan",
-     "sold out"
-    ],
-    [
-     "ulaznica",
-     "ticket"
-    ],
-    [
-     "turneja",
-     "tour"
-    ],
-    [
-     "prodaja",
-     "sale"
-    ],
-    [
-     "lažan",
-     "fake"
-    ]
-   ]
-  },
-  {
-   "id": "261216239",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/nogometni-savez-bih-moze-dobiti-cak-25-miliona-dolara-moraju-ispuniti-fifa-ine-uvjete/261216239",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216239.jpg",
-   "published": "2026-12-16T17:05:00+01:00",
-   "title": [
-    "Nogometni savez BiH mogao bi dobiti 25 miliona dolara",
-    "The Football Association of BiH could get 25 million dollars"
-   ],
-   "body": [
-    [
-     [
-      "Nogometni savez BiH mogao bi od FIFA-e dobiti do 25 miliona dolara za period od 2027. do 2030. godine.",
-      "The Football Association of BiH could get up to 25 million dollars from FIFA for the period from 2027 to 2030."
-     ],
-     [
-      "Vijeće FIFA-e je u srijedu u Dohi usvojilo pravila za 2 programa pomoći.",
-      "On Wednesday in Doha, the FIFA Council adopted the rules for 2 aid programmes."
-     ],
-     [
-      "Novac će dobiti svih 211 članica FIFA-e.",
-      "All 211 FIFA members will get the money."
-     ]
-    ],
-    [
-     [
-      "Iz prvog programa svaki savez dobija 10 miliona dolara, a iz drugog još 15 miliona.",
-      "From the first programme each association gets 10 million dollars, and from the second another 15 million."
-     ],
-     [
-      "Predsjednik FIFA-e Gianni Infantino rekao je da su savezi ranije dobijali 1,25 miliona dolara godišnje.",
-      "FIFA President Gianni Infantino said that associations used to get 1.25 million dollars per year."
-     ],
-     [
-      "Ali novac nije siguran, jer savezi moraju ispuniti stroge uvjete.",
-      "But the money is not certain, because the associations must meet strict conditions."
-     ],
-     [
-      "Prednost imaju ženski nogomet i izgradnja stadiona i terena.",
-      "Priority goes to women's football and the building of stadiums and pitches."
-     ]
-    ],
-    [
-     [
-      "FIFA je odobrila i 250 miliona dolara za klubove koji nisu igrali na Svjetskom klupskom prvenstvu.",
-      "FIFA also approved 250 million dollars for clubs that did not play at the Club World Cup."
-     ],
-     [
-      "Evropa će dobiti 125 miliona, a novac bi trebao stići početkom 2027. godine.",
-      "Europe will get 125 million, and the money should arrive at the beginning of 2027."
-     ],
-     [
-      "Još nije poznato da li će ga dobiti i klubovi iz BiH.",
-      "It is not yet known whether clubs from BiH will get it too."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "savez",
-     "association"
-    ],
-    [
-     "dolar",
-     "dollar"
-    ],
-    [
-     "program",
-     "programme"
-    ],
-    [
-     "članica",
-     "member"
-    ],
-    [
-     "uvjet",
-     "condition"
-    ],
-    [
-     "strog",
-     "strict"
-    ],
-    [
-     "prednost",
-     "priority, advantage"
-    ],
-    [
-     "odobriti",
-     "to approve"
-    ]
-   ]
-  },
-  {
-   "id": "261216234",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/izrael-granatom-pogodio-un-ovu-bazu-u-siriji-ubijena-dva-mirovnjaka-a-najmanje-15-ranjeno/261216234",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216234.jpg",
-   "published": "2026-12-16T16:41:00+01:00",
-   "title": [
-    "Izraelska granata pogodila bazu UN-a u Siriji",
-    "An Israeli shell hit a UN base in Syria"
-   ],
-   "body": [
-    [
-     [
-      "U srijedu su poginula 2 mirovnjaka UN-a iz Nepala kada je izraelska granata pogodila njihov položaj u Siriji.",
-      "On Wednesday, 2 UN peacekeepers from Nepal were killed when an Israeli shell hit their position in Syria."
-     ],
-     [
-      "Baza se nalazi blizu planine Hermon, na području koje Izrael drži od kraja 2024. godine.",
-      "The base is near Mount Hermon, in an area that Israel has held since the end of 2024."
-     ],
-     [
-      "Mirovnjaci su vojnici koji čuvaju mir između dvije strane.",
-      "Peacekeepers are soldiers who keep the peace between two sides."
-     ]
-    ],
-    [
-     [
-      "Ranjeno je još 15 mirovnjaka, a 4 su teško povrijeđena.",
-      "Another 15 peacekeepers were wounded, and 4 are seriously injured."
-     ],
-     [
-      "Odvezeni su u bolnicu na sjeveru Izraela.",
-      "They were taken to a hospital in the north of Israel."
-     ],
-     [
-      "Izraelska vojska je saopćila da je granata ispaljena tokom akcije u južnoj Siriji i da bazu nije pogodila namjerno.",
-      "The Israeli army said that the shell was fired during an operation in southern Syria and that it did not hit the base on purpose."
-     ],
-     [
-      "Vojska je izrazila žaljenje i obećala brzu istragu.",
-      "The army expressed regret and promised a quick investigation."
-     ]
-    ],
-    [
-     [
-      "Nesreća se dogodila prije glasanja u Vijeću sigurnosti UN-a o produženju misije.",
-      "The incident happened before a vote in the UN Security Council on extending the mission."
-     ],
-     [
-      "Generalni sekretar António Guterres predložio je da misija traje još 6 mjeseci.",
-      "Secretary-General António Guterres proposed that the mission last 6 more months."
-     ],
-     [
-      "On je ranije rekao da je prisustvo izraelske vojske u toj zoni kršenje suvereniteta Sirije.",
-      "He said earlier that the presence of the Israeli army in that zone is a violation of Syria's sovereignty."
-     ],
-     [
-      "Sirija traži da se izraelski vojnici povuku.",
-      "Syria is demanding that the Israeli soldiers withdraw."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "granata",
-     "shell"
-    ],
-    [
-     "mirovnjak",
-     "peacekeeper"
-    ],
-    [
-     "položaj",
-     "position"
-    ],
-    [
-     "ranjen",
-     "wounded"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "žaljenje",
-     "regret"
-    ],
-    [
-     "misija",
-     "mission"
-    ],
-    [
-     "povući se",
-     "to withdraw"
-    ]
-   ]
-  },
-  {
-   "id": "261216092",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/ina-i-petrol-odbili-markiranje-goriva-u-plocama-cisterne-ne-stizu-u-bih-drzava-danas-vec-izgubila-pet-miliona-km-ugrozeni-i-rudnici/261216092",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216092.jpg",
-   "published": "2026-12-16T13:21:00+01:00",
-   "title": [
-    "Ina i Petrol odbili markiranje, gorivo ne stiže u BiH",
-    "Ina and Petrol refused marking, fuel is not reaching BiH"
-   ],
-   "body": [
-    [
-     [
-      "Probno markiranje goriva trebalo je danas početi u luci Ploče u Hrvatskoj, ali se to nije desilo.",
-      "Trial fuel marking was supposed to start today in the port of Ploče in Croatia, but it did not happen."
-     ],
-     [
-      "Kompanije Ina i Petrol odbile su označiti gorivo na propisani način, a Optima i AGS nisu imale robe.",
-      "The companies Ina and Petrol refused to mark the fuel in the prescribed way, and Optima and AGS had no goods."
-     ],
-     [
-      "Zato danas i sutra nijedna cisterna iz Ploča neće krenuti prema BiH.",
-      "That is why no tanker will leave Ploče for BiH today or tomorrow."
-     ]
-    ],
-    [
-     [
-      "Danas oko 150 cisterni s gorivom nije moglo ući u Bosnu i Hercegovinu.",
-      "Today about 150 fuel tankers could not enter Bosnia and Herzegovina."
-     ],
-     [
-      "Prema naslovu Klixa, država je samo danas izgubila 5 miliona KM.",
-      "According to Klix's headline, the state lost 5 million KM today alone."
-     ],
-     [
-      "Rudnici uglja navodno nemaju rezerve goriva i mogli bi stati za nekoliko dana.",
-      "Coal mines reportedly have no fuel reserves and could stop within a few days."
-     ],
-     [
-      "Brod kompanije Optima stiže sutra, ali će istovar trajati 2 dana.",
-      "An Optima ship arrives tomorrow, but unloading will take 2 days."
-     ]
-    ],
-    [
-     [
-      "Pravila o markiranju donijelo je Vijeće ministara, a gorivo se mora označiti na granici prije carine.",
-      "The marking rules were adopted by the Council of Ministers, and fuel must be marked at the border before customs."
-     ],
-     [
-      "U jednom dokumentu piše da konzorcij nema opremu i da bi radnici marker dodavali ručno.",
-      "One document says that the consortium has no equipment and that workers would add the marker by hand."
-     ],
-     [
-      "To je opasno, jer pare goriva mogu izazvati požar.",
-      "That is dangerous, because fuel vapours can cause a fire."
-     ],
-     [
-      "Udruženje naftaša kaže da snabdijevanje gorivom nije bilo u pitanju ni za vrijeme pandemije ni rata u Ukrajini.",
-      "The oil traders' association says that fuel supply was not in question even during the pandemic or the war in Ukraine."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "gorivo",
-     "fuel"
-    ],
-    [
-     "cisterna",
-     "tanker"
-    ],
-    [
-     "markiranje",
-     "marking"
-    ],
-    [
-     "luka",
-     "port"
-    ],
-    [
-     "rudnik",
-     "mine"
-    ],
-    [
-     "rezerva",
-     "reserve"
-    ],
-    [
-     "granica",
-     "border"
-    ],
-    [
-     "požar",
-     "fire"
-    ]
-   ]
-  },
-  {
-   "id": "261216136",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/roditelji-djecaka-oboljelih-od-disenove-misicne-distrofije-pred-vladom-fbih-njihova-bolest-ne-stoji-a-terapije-nema/261216136",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216136.jpg",
-   "published": "2026-12-16T13:19:00+01:00",
-   "title": [
-    "Roditelji bolesnih dječaka protestovali pred Vladom FBiH",
-    "Parents of sick boys protested in front of the FBiH Government"
-   ],
-   "body": [
-    [
-     [
-      "Roditelji dječaka koji boluju od Duchenneove mišićne distrofije danas su mirno protestovali pred Vladom FBiH u Sarajevu.",
-      "Parents of boys who suffer from Duchenne muscular dystrophy protested peacefully today in front of the FBiH Government in Sarajevo."
-     ],
-     [
-      "To je rijetka nasljedna bolest od koje mišići postepeno slabe.",
-      "It is a rare hereditary disease in which the muscles gradually weaken."
-     ],
-     [
-      "Roditelji traže novac za lijek givinostat, koji im je, kako kažu, obećan u julu.",
-      "The parents are asking for money for the drug givinostat, which, as they say, was promised to them in July."
-     ]
-    ],
-    [
-     [
-      "Na transparentima je pisalo: \"Bolest ne čeka, zašto čeka Vlada?\"",
-      "The banners read: \"The disease does not wait, why is the Government waiting?\""
-     ],
-     [
-      "Lijek je potreban za 15 dječaka, a terapija za godinu dana košta 10 miliona KM.",
-      "The drug is needed for 15 boys, and therapy for one year costs 10 million KM."
-     ],
-     [
-      "Mustafa Handžić iz udruženja rekao je da je premijer Nikšić 22. jula obećao da će Federacija platiti terapiju.",
-      "Mustafa Handžić from the association said that Prime Minister Nikšić promised on 22 July that the Federation would pay for the therapy."
-     ],
-     [
-      "Kasnije je Zavod zdravstvenog osiguranja rekao da nema novca.",
-      "Later the Health Insurance Institute said it had no money."
-     ]
-    ],
-    [
-     [
-      "Handžić je podsjetio da je ovogodišnji budžet rekordnih 8,9 milijardi KM.",
-      "Handžić recalled that this year's budget is a record 8.9 billion KM."
-     ],
-     [
-      "Amela Mušić iz Cazina ima dva bolesna sina, a stariji jedva samostalno hoda.",
-      "Amela Mušić from Cazin has two sick sons, and the older one can barely walk on his own."
-     ],
-     [
-      "Ona je rekla da bi lijek mogao sačuvati hodanje još 2 ili 3 godine.",
-      "She said that the drug could preserve walking for another 2 or 3 years."
-     ],
-     [
-      "Roditelji kažu da neće odustati dok lijek ne bude odobren.",
-      "The parents say they will not give up until the drug is approved."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "roditelj",
-     "parent"
-    ],
-    [
-     "dječak",
-     "boy"
-    ],
-    [
-     "bolest",
-     "disease"
-    ],
-    [
-     "lijek",
-     "medicine, drug"
-    ],
-    [
-     "obećati",
-     "to promise"
-    ],
-    [
-     "mišić",
-     "muscle"
-    ],
-    [
-     "budžet",
-     "budget"
-    ],
-    [
-     "odustati",
-     "to give up"
-    ]
-   ]
-  },
-  {
-   "id": "261216132",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/erdogan-na-trumpov-prijedlog-ponio-suvenir-sa-samita-g20-pokupio-tablu-turske-koja-je-stajala-ispred-njega/261216132",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216132.jpg",
-   "published": "2026-12-16T13:06:00+01:00",
-   "title": [
-    "Erdogan sa samita G20 ponio tablu s imenom Turske",
-    "Erdogan took the Turkey nameplate from the G20 summit"
-   ],
-   "body": [
-    [
-     [
-      "Turski predsjednik Recep Tayyip Erdogan ponio je kući suvenir sa samita G20 kod Miamija.",
-      "Turkish President Recep Tayyip Erdogan took a souvenir home from the G20 summit near Miami."
-     ],
-     [
-      "Uzeo je staklenu tablu s imenom Turske koja je stajala ispred njega.",
-      "He took the glass plate with Turkey's name that stood in front of him."
-     ],
-     [
-      "To je uradio nakon prijedloga američkog predsjednika Donalda Trumpa.",
-      "He did this after a suggestion by US President Donald Trump."
-     ]
-    ],
-    [
-     [
-      "Samit je trajao 2 dana, 14. i 15. decembra, u Trumpovom golf naselju Doral.",
-      "The summit lasted 2 days, 14 and 15 December, at Trump's Doral golf resort."
-     ],
-     [
-      "Na posljednjoj sjednici Trump je rekao da su table skupe i da organizatori ne znaju šta će s njima.",
-      "At the last session Trump said the plates were expensive and that the organisers did not know what to do with them."
-     ],
-     [
-      "Zato je predložio da ih lideri ponesu kući kao poklon.",
-      "That is why he suggested that the leaders take them home as a gift."
-     ],
-     [
-      "Na snimku se vidi kako Erdogan uzima plavu tablu i daje je saradniku.",
-      "The video shows Erdogan picking up the blue plate and giving it to an aide."
-     ]
-    ],
-    [
-     [
-      "Nije poznato da li su i drugi lideri uzeli svoje table.",
-      "It is not known whether other leaders also took their plates."
-     ],
-     [
-      "Erdogan je i ranije voljeo uzimati male turske zastave sa skupova, na primjer 2009. godine u Pittsburghu.",
-      "Erdogan liked taking small Turkish flags from meetings before, for example in 2009 in Pittsburgh."
-     ],
-     [
-      "U Miamiju se sastao i s Trumpom, a očekivalo se da razgovaraju o avionima F-35.",
-      "In Miami he also met Trump, and they were expected to talk about F-35 planes."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "samit",
-     "summit"
-    ],
-    [
-     "tabla",
-     "plate, sign"
-    ],
-    [
-     "suvenir",
-     "souvenir"
-    ],
-    [
-     "poklon",
-     "gift"
-    ],
-    [
-     "prijedlog",
-     "suggestion"
-    ],
-    [
-     "lider",
-     "leader"
-    ],
-    [
-     "zastava",
-     "flag"
-    ]
-   ]
-  },
-  {
-   "id": "261216143",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/u-sad-u-otkriven-prvi-novi-kopneni-sisar-nakon-88-godina/261216143",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216143.jpg",
-   "published": "2026-12-16T13:03:00+01:00",
-   "title": [
-    "U SAD-u otkrivena nova vrsta rovke nakon 88 godina",
-    "A new species of shrew discovered in the US after 88 years"
-   ],
-   "body": [
-    [
-     [
-      "Naučnici s Univerziteta Colorado Boulder opisali su novu vrstu rovke, malog sisara sličnog mišu.",
-      "Scientists from the University of Colorado Boulder have described a new species of shrew, a small mammal similar to a mouse."
-     ],
-     [
-      "To je prvi novi kopneni sisar u SAD-u nakon 1938. godine.",
-      "It is the first new land mammal in the US since 1938."
-     ],
-     [
-      "Studija je objavljena 14. decembra u časopisu Journal of Mammalogy.",
-      "The study was published on 14 December in the Journal of Mammalogy."
-     ]
-    ],
-    [
-     [
-      "Rovka živi samo u planinama San Juan u Coloradu, na visini od oko 2.300 do 2.600 metara.",
-      "The shrew lives only in the San Juan Mountains in Colorado, at an altitude of about 2,300 to 2,600 metres."
-     ],
-     [
-      "Duga je oko 7,6 centimetara i teži manje od 5 grama.",
-      "It is about 7.6 centimetres long and weighs less than 5 grams."
-     ],
-     [
-      "Profesorica Christy McCain primijetila je neobičnu lobanju još 2012. godine.",
-      "Professor Christy McCain noticed an unusual skull back in 2012."
-     ],
-     [
-      "Tim se vratio 2024. godine i nakon analize gena potvrdio da je to nova vrsta.",
-      "The team returned in 2024 and after a gene analysis confirmed that it is a new species."
-     ]
-    ],
-    [
-     [
-      "Do sada je pronađeno samo 9 životinja, pa je ova vrsta vjerovatno rijetka.",
-      "So far only 9 animals have been found, so this species is probably rare."
-     ],
-     [
-      "Njeno stanište ugrožavaju više temperature, ispaša stoke i šumski požari.",
-      "Its habitat is threatened by higher temperatures, livestock grazing and forest fires."
-     ],
-     [
-      "McCain planira nova istraživanja kako bi saznala koliko ovih rovki ima.",
-      "McCain is planning new research in order to find out how many of these shrews there are."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vrsta",
-     "species"
-    ],
-    [
-     "sisar",
-     "mammal"
-    ],
-    [
-     "naučnik",
-     "scientist"
-    ],
-    [
-     "lobanja",
-     "skull"
-    ],
-    [
-     "stanište",
-     "habitat"
-    ],
-    [
-     "rijedak",
-     "rare"
-    ],
-    [
-     "istraživanje",
-     "research"
-    ]
-   ]
-  },
-  {
-   "id": "261216080",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/politicka-trgovina-snsd-pogurao-sdp-ovog-armina-hamzica-u-vijecu-naroda-a-onda-duratovic-glasao-za-dodikovu-vladu/261216080",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216080.jpg",
-   "published": "2026-12-16T12:50:00+01:00",
-   "title": [
-    "SDP-ov poslanik glasao za vladu Igora Dodika",
-    "An SDP MP voted for Igor Dodik's government"
-   ],
-   "body": [
-    [
-     [
-      "Mirsad Duratović iz SDP-a glasao je za novu Vladu Republike Srpske koju vodi Igor Dodik.",
-      "Mirsad Duratović from the SDP voted for the new Government of Republika Srpska led by Igor Dodik."
-     ],
-     [
-      "Četiri dana ranije, 11. decembra, SDP-ov Armin Hamzić izabran je za predsjednika Bošnjačkog kluba u Vijeću naroda RS-a.",
-      "Four days earlier, on 11 December, the SDP's Armin Hamzić was elected president of the Bosniak Club in the RS Council of Peoples."
-     ],
-     [
-      "Za njega su glasali i delegati SNSD-a, pa neki govore o političkoj trgovini.",
-      "SNSD delegates also voted for him, so some are talking about political trading."
-     ]
-    ],
-    [
-     [
-      "Duratović je poslanik Koalicije za državu, u kojoj su SDA, SDP, SBB, NES, PDA i BH Zeleni.",
-      "Duratović is an MP of the Coalition for the State, which includes SDA, SDP, SBB, NES, PDA and BH Zeleni."
-     ],
-     [
-      "Za vladu je glasao i Amir Hurtić iz BH Zelenih, a Edin Ramić iz SDA bio je suzdržan.",
-      "Amir Hurtić from BH Zeleni also voted for the government, and Edin Ramić from SDA abstained."
-     ],
-     [
-      "Dodik je izabran za premijera s 54 glasa, a vladu je podržalo 53 poslanika.",
-      "Dodik was elected prime minister with 54 votes, and 53 MPs supported the government."
-     ],
-     [
-      "Glasovi koalicije zato nisu bili presudni.",
-      "The coalition's votes were therefore not decisive."
-     ]
-    ],
-    [
-     [
-      "Duratović je ranije rekao da mu je Dodik obećao više novca za povratnike i civilne žrtve rata.",
-      "Duratović said earlier that Dodik had promised him more money for returnees and civilian victims of war."
-     ],
-     [
-      "Gradska organizacija SDP-a u Banjoj Luci ogradila se od izbora Hamzića.",
-      "The SDP city organisation in Banja Luka distanced itself from Hamzić's election."
-     ],
-     [
-      "Oni kažu da to nije bio dogovor stranaka, nego lični dogovor, i traže oštre mjere.",
-      "They say it was not a deal between the parties but a personal deal, and they are asking for tough measures."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poslanik",
-     "member of parliament"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "koalicija",
-     "coalition"
-    ],
-    [
-     "suzdržan",
-     "abstaining"
-    ],
-    [
-     "dogovor",
-     "agreement, deal"
-    ],
-    [
-     "povratnik",
-     "returnee"
     ]
    ]
   }
