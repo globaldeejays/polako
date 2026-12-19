@@ -1,18 +1,782 @@
 {
- "updated": "2026-12-19T13:50:00+01:00",
+ "updated": "2026-12-19T18:50:00+01:00",
  "front": [
-  "261219060",
-  "261219066",
-  "261219054",
-  "261219076",
-  "261219072",
-  "261219074",
+  "261219131",
+  "261219130",
+  "261219081",
+  "261219125",
+  "261219094",
+  "261219121",
   "261219055",
-  "261219063",
+  "261219129",
   "261219008",
-  "261219035"
+  "261219101"
  ],
  "articles": [
+  {
+   "id": "261219129",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/avengers-doomsday-oborio-rekord-prvog-dana-prikazivanja-sa-180-miliona-dolara-zarade/261219129",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219129.jpg",
+   "published": "2026-12-19T18:39:00+01:00",
+   "title": [
+    "Film Avengers: Doomsday oborio rekord prvog dana",
+    "The film Avengers: Doomsday broke the first-day record"
+   ],
+   "body": [
+    [
+     [
+      "Novi film \"Avengers: Doomsday\" zaradio je prvog dana u SAD-u i Kanadi 180 miliona dolara.",
+      "The new film \"Avengers: Doomsday\" earned 180 million dollars on its first day in the US and Canada."
+     ],
+     [
+      "To je najveća zarada prvog dana u historiji kina.",
+      "That is the biggest first-day earnings in cinema history."
+     ],
+     [
+      "Film su režirali braća Anthony i Joe Russo, a to je peti film o Osvetnicima.",
+      "The film was directed by brothers Anthony and Joe Russo, and it is the fifth Avengers film."
+     ]
+    ],
+    [
+     [
+      "Projekcije u četvrtak donijele su 75 miliona dolara, a petak još 105 miliona.",
+      "Thursday screenings brought in 75 million dollars, and Friday another 105 million."
+     ],
+     [
+      "Prethodni rekord imao je film \"Spider-Man: Brand New Day\" sa 169,8 miliona dolara.",
+      "The previous record was held by the film \"Spider-Man: Brand New Day\" with 169.8 million dollars."
+     ],
+     [
+      "Stručnjaci očekuju da bi film za prvi vikend mogao zaraditi i do 377 miliona dolara.",
+      "Experts expect that the film could earn as much as 377 million dollars in its first weekend."
+     ],
+     [
+      "U cijelom svijetu film je već zaradio 533 miliona dolara, a snimanje i reklama koštali su više od 550 miliona.",
+      "Worldwide the film has already earned 533 million dollars, and filming and advertising cost more than 550 million."
+     ]
+    ],
+    [
+     [
+      "Ipak, kritičari nisu oduševljeni, jer na stranici Rotten Tomatoes film ima samo 39 posto.",
+      "Still, critics are not thrilled, because the film has only 39 percent on the Rotten Tomatoes site."
+     ],
+     [
+      "To je najslabija ocjena za neki Marvelov film, ali publici se film više sviđa.",
+      "That is the weakest rating for any Marvel film, but audiences like the film more."
+     ],
+     [
+      "Na drugom mjestu je film \"Dune: Part Three\", koji je u petak zaradio 40 miliona dolara.",
+      "In second place is the film \"Dune: Part Three\", which earned 40 million dollars on Friday."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "film",
+     "film"
+    ],
+    [
+     "zaraditi",
+     "to earn"
+    ],
+    [
+     "rekord",
+     "record"
+    ],
+    [
+     "projekcija",
+     "screening"
+    ],
+    [
+     "kritičar",
+     "critic"
+    ],
+    [
+     "ocjena",
+     "rating, grade"
+    ],
+    [
+     "publika",
+     "audience"
+    ]
+   ]
+  },
+  {
+   "id": "261219125",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/finansije/croatia-airlines-zavrsava-2026-godinu-s-gubitkom-od-100-miliona-eura-sve-teze-poslovanje/261219125",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219125.jpg",
+   "published": "2026-12-19T18:21:00+01:00",
+   "title": [
+    "Croatia Airlines bi ove godine mogao izgubiti 100 miliona eura",
+    "Croatia Airlines could lose 100 million euros this year"
+   ],
+   "body": [
+    [
+     [
+      "Hrvatska aviokompanija Croatia Airlines imala je u prvih 9 mjeseci 2026. godine gubitak od 64,7 miliona eura.",
+      "The Croatian airline Croatia Airlines had a loss of 64.7 million euros in the first 9 months of 2026."
+     ],
+     [
+      "To je više nego tri puta veći gubitak nego prošle godine.",
+      "That is a loss more than three times larger than last year."
+     ],
+     [
+      "Portal tportal procjenjuje da bi gubitak za cijelu godinu mogao biti oko 100 miliona eura.",
+      "The portal tportal estimates that the loss for the whole year could be about 100 million euros."
+     ]
+    ],
+    [
+     [
+      "Kompanija je od januara do septembra prevezla više od 1,65 miliona putnika, što je 7 posto više nego lani.",
+      "From January to September the company carried more than 1.65 million passengers, which is 7 percent more than last year."
+     ],
+     [
+      "Prihodi su porasli na 221,2 miliona eura, ali troškovi su porasli još više, na 292,6 miliona eura.",
+      "Revenue rose to 221.2 million euros, but costs rose even more, to 292.6 million euros."
+     ],
+     [
+      "Uprava kaže da su glavni razlozi skuplje gorivo zbog rata na Bliskom istoku, nova flota i jači američki dolar.",
+      "The management says the main reasons are more expensive fuel because of the war in the Middle East, the new fleet and a stronger US dollar."
+     ],
+     [
+      "Samo gorivo je koštalo 20,7 miliona eura više nego prije.",
+      "Fuel alone cost 20.7 million euros more than before."
+     ]
+    ],
+    [
+     [
+      "Država ima oko 98 posto kompanije i u nju je za oko 20 godina uložila skoro pola milijarde eura.",
+      "The state owns about 98 percent of the company and has put almost half a billion euros into it over about 20 years."
+     ],
+     [
+      "Pravila Evropske unije ograničavaju direktnu pomoć države kompanijama.",
+      "European Union rules limit direct state aid to companies."
+     ],
+     [
+      "Vlada zato razmišlja da aviokompaniju i 6 aerodroma spoji u jednu zajedničku kompaniju.",
+      "So the government is thinking about joining the airline and 6 airports into one shared company."
+     ],
+     [
+      "Izvor blizak vladi rekao je da je ta ideja tek na početku.",
+      "A source close to the government said that this idea is only at the beginning."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "aviokompanija",
+     "airline"
+    ],
+    [
+     "gubitak",
+     "loss"
+    ],
+    [
+     "putnik",
+     "passenger"
+    ],
+    [
+     "prihod",
+     "revenue, income"
+    ],
+    [
+     "trošak",
+     "cost"
+    ],
+    [
+     "gorivo",
+     "fuel"
+    ],
+    [
+     "država",
+     "state"
+    ],
+    [
+     "aerodrom",
+     "airport"
+    ]
+   ]
+  },
+  {
+   "id": "261219094",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/modailjepota/sabrina-tabakovic-pokazala-zimski-outfit-na-alpama-nosila-cizme-koje-su-i-ove-sezone-apsolutni-hit/261219094",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219094.jpg",
+   "published": "2026-12-19T18:20:00+01:00",
+   "title": [
+    "Sabrina Tabaković pokazala zimsku odjeću s Alpa",
+    "Sabrina Tabaković showed her winter clothes from the Alps"
+   ],
+   "body": [
+    [
+     [
+      "Sabrina Tabaković, supruga bh. reprezentativca Harisa Tabakovića, objavila je fotografije s Alpa na Instagramu.",
+      "Sabrina Tabaković, the wife of Bosnian national player Haris Tabaković, posted photos from the Alps on Instagram."
+     ],
+     [
+      "Na većini fotografija sjedi u kabini žičare, a iza nje se vide jezero, snijeg i planinski vrhovi.",
+      "In most photos she is sitting in a cable car cabin, and behind her you can see a lake, snow and mountain peaks."
+     ],
+     [
+      "Na jednoj fotografiji pozira i sa suprugom Harisom.",
+      "In one photo she also poses with her husband Haris."
+     ]
+    ],
+    [
+     [
+      "Nosila je bež džemper sa skandinavskim uzorkom, široke bijele pantalone i dugi šal boje karamele.",
+      "She wore a beige sweater with a Nordic pattern, wide white trousers and a long caramel-coloured scarf."
+     ],
+     [
+      "Uz to je imala sportske sunčane naočale i veliku crnu torbu poznate modne marke.",
+      "With that she had sporty sunglasses and a big black bag from a famous fashion brand."
+     ],
+     [
+      "Najviše pažnje privukle su njene čizme marke Moon Boot, srebrne boje i s debelim đonom.",
+      "Her Moon Boot boots, silver in colour and with a thick sole, attracted the most attention."
+     ],
+     [
+      "Takve čizme koštaju između 145 i 195 eura, zavisno od prodavnice.",
+      "Such boots cost between 145 and 195 euros, depending on the shop."
+     ]
+    ],
+    [
+     [
+      "Marka Moon Boot nastala je 1969. godine, a ideju je dobila od opreme astronauta koji su išli na Mjesec.",
+      "The Moon Boot brand was founded in 1969, and it got the idea from the gear of astronauts who went to the Moon."
+     ],
+     [
+      "Dugo su se te čizme nosile uglavnom na skijalištima.",
+      "For a long time these boots were worn mostly at ski resorts."
+     ],
+     [
+      "Danas se često nose i u gradu, a modni časopisi kažu da su i ove zime veliki hit.",
+      "Today they are often worn in the city too, and fashion magazines say they are a big hit this winter as well."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "supruga",
+     "wife"
+    ],
+    [
+     "fotografija",
+     "photo"
+    ],
+    [
+     "čizme",
+     "boots"
+    ],
+    [
+     "šal",
+     "scarf"
+    ],
+    [
+     "torba",
+     "bag"
+    ],
+    [
+     "marka",
+     "brand"
+    ],
+    [
+     "skijalište",
+     "ski resort"
+    ]
+   ]
+  },
+  {
+   "id": "261219131",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/vinko-puljic-pitao-sam-holbrookea-kako-je-mogao-napraviti-ovako-nakaradnu-drzavu-borili-smo-se-da-rat-ne-bude-prikazan-kao-vjerski/261219131",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219131.jpg",
+   "published": "2026-12-19T18:09:00+01:00",
+   "title": [
+    "Kardinal Vinko Puljić govorio o ratu i Dejtonu",
+    "Cardinal Vinko Puljić spoke about the war and Dayton"
+   ],
+   "body": [
+    [
+     [
+      "Kardinal Vinko Puljić, bivši nadbiskup Vrhbosne, gostovao je u podcastu Inkubator.",
+      "Cardinal Vinko Puljić, the former Archbishop of Vrhbosna, was a guest on the Inkubator podcast."
+     ],
+     [
+      "Govorio je o ratu u Bosni i Hercegovini i o vremenu nakon Dejtonskog sporazuma.",
+      "He talked about the war in Bosnia and Herzegovina and about the time after the Dayton Agreement."
+     ],
+     [
+      "Rekao je da je nakon potpisivanja sporazuma sreo Richarda Holbrookea u Tuzli.",
+      "He said that after the agreement was signed he met Richard Holbrooke in Tuzla."
+     ],
+     [
+      "Pitao ga je kako je mogao napraviti tako nakaradnu državu, a Holbrooke mu je odgovorio da je u pravu, ali da oni imaju moć.",
+      "He asked him how he could have made such a deformed state, and Holbrooke answered that he was right, but that they had the power."
+     ]
+    ],
+    [
+     [
+      "Puljić se sjeća da u ratnom Sarajevu nije bilo vode, struje ni grijanja, a ljudi su jeli uglavnom rižu.",
+      "Puljić remembers that in wartime Sarajevo there was no water, electricity or heating, and people ate mostly rice."
+     ],
+     [
+      "Sa svojim sekretarom je noću izlazio iz grada preko Igmana da obiđe župe.",
+      "With his secretary he left the city at night across Igman to visit parishes."
+     ],
+     [
+      "Papa Ivan Pavao II htio je doći u Sarajevo 1994. godine, ali posjeta je otkazana zbog sigurnosti.",
+      "Pope John Paul II wanted to come to Sarajevo in 1994, but the visit was cancelled because of security."
+     ],
+     [
+      "Papa je na kraju posjetio grad 1997. godine.",
+      "The Pope finally visited the city in 1997."
+     ]
+    ],
+    [
+     [
+      "Tokom rata Puljić je s islamskim, jevrejskim i pravoslavnim vjerskim vođama počeo zajednički dijalog.",
+      "During the war Puljić started a joint dialogue with Islamic, Jewish and Orthodox religious leaders."
+     ],
+     [
+      "Iz toga je nastalo Međureligijsko vijeće, koje i danas postoji.",
+      "The Interreligious Council came out of this, and it still exists today."
+     ],
+     [
+      "Kardinal je rekao da rat nije bio vjerski nego politički i da nema mira bez istine i pravde.",
+      "The cardinal said that the war was not religious but political and that there is no peace without truth and justice."
+     ],
+     [
+      "Danas živi u domu Caritasa u Lugu jer je htio otići iz zagađenog Sarajeva.",
+      "Today he lives in the Caritas home in Lug because he wanted to leave polluted Sarajevo."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kardinal",
+     "cardinal"
+    ],
+    [
+     "rat",
+     "war"
+    ],
+    [
+     "sporazum",
+     "agreement"
+    ],
+    [
+     "država",
+     "state"
+    ],
+    [
+     "vjerski",
+     "religious"
+    ],
+    [
+     "istina",
+     "truth"
+    ],
+    [
+     "pravda",
+     "justice"
+    ],
+    [
+     "posjeta",
+     "visit"
+    ]
+   ]
+  },
+  {
+   "id": "261219130",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/muharemovic-slavio-s-leedsom-i-skocio-na-cetvrto-mjesto-jakirovicev-hull-namucio-city/261219130",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219130.jpg",
+   "published": "2026-12-19T18:01:00+01:00",
+   "title": [
+    "Leeds s Muharemovićem pobijedio i došao na četvrto mjesto",
+    "Leeds with Muharemović won and moved up to fourth place"
+   ],
+   "body": [
+    [
+     [
+      "Leeds United je u subotu na Elland Roadu pobijedio Fulham rezultatom 3:0.",
+      "Leeds United beat Fulham 3-0 at Elland Road on Saturday."
+     ],
+     [
+      "Bosanskohercegovački reprezentativac Tarik Muharemović igrao je cijelu utakmicu i dobro je vodio odbranu.",
+      "Bosnia and Herzegovina international Tarik Muharemović played the whole match and led the defence well."
+     ],
+     [
+      "Leeds je ovom pobjedom došao na četvrto mjesto u Premier ligi.",
+      "With this win Leeds moved up to fourth place in the Premier League."
+     ]
+    ],
+    [
+     [
+      "Domaći tim je bio bolji, ali prvi gol je pao tek u 78. minuti.",
+      "The home team was better, but the first goal only came in the 78th minute."
+     ],
+     [
+      "Golman Fulhama Leno odbranio je penal, ali je Calvert-Lewin u drugom pokušaju zabio za 1:0.",
+      "Fulham goalkeeper Leno saved a penalty, but Calvert-Lewin scored on the second try for 1-0."
+     ],
+     [
+      "James je u 86. minuti povisio na 2:0, a Calvert-Lewin je u nadoknadi postavio konačan rezultat.",
+      "James made it 2-0 in the 86th minute, and Calvert-Lewin set the final score in stoppage time."
+     ],
+     [
+      "Leeds sada ima 7 pobjeda i 27 bodova.",
+      "Leeds now has 7 wins and 27 points."
+     ]
+    ],
+    [
+     [
+      "U isto vrijeme Manchester City je kod kuće pobijedio Hull City sa 2:1.",
+      "At the same time Manchester City beat Hull City 2-1 at home."
+     ],
+     [
+      "Hull vodi bosanskohercegovački trener Sergej Jakirović, a njegov tim je dugo mučio domaćina.",
+      "Hull is coached by Bosnian coach Sergej Jakirović, and his team troubled the hosts for a long time."
+     ],
+     [
+      "Oba gola za City zabio je Erling Haaland, a Ansah je za Hull smanjio u 86. minuti.",
+      "Erling Haaland scored both goals for City, and Ansah pulled one back for Hull in the 86th minute."
+     ],
+     [
+      "Bournemouth i Coventry igrali su 1:1, a Coventry je izjednačio tek u 89. minuti.",
+      "Bournemouth and Coventry drew 1-1, and Coventry equalised only in the 89th minute."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "utakmica",
+     "match"
+    ],
+    [
+     "pobijediti",
+     "to win, to beat"
+    ],
+    [
+     "odbrana",
+     "defence"
+    ],
+    [
+     "golman",
+     "goalkeeper"
+    ],
+    [
+     "penal",
+     "penalty"
+    ],
+    [
+     "bod",
+     "point"
+    ],
+    [
+     "trener",
+     "coach"
+    ],
+    [
+     "izjednačiti",
+     "to equalise"
+    ]
+   ]
+  },
+  {
+   "id": "261219081",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/mracna-strana-industrije-vrijedne-milijarde-otpad-od-tekile-unistava-rijeke-u-meksiku-uginule-tone-riba/261219081",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219081.jpg",
+   "published": "2026-12-19T17:50:00+01:00",
+   "title": [
+    "Otpad od tekile ubio tone ribe u Meksiku",
+    "Tequila waste killed tons of fish in Mexico"
+   ],
+   "body": [
+    [
+     [
+      "Početkom novembra oko 20 miliona litara otpada od proizvodnje tekile izlilo se iz jednog postrojenja u Meksiku.",
+      "At the beginning of November about 20 million litres of waste from tequila production spilled from a plant in Mexico."
+     ],
+     [
+      "Postrojenje kompanije Tratadora nalazi se u mjestu Ayotlán, u državi Jalisco.",
+      "The plant of the company Tratadora is in the town of Ayotlán, in the state of Jalisco."
+     ],
+     [
+      "Otpad je završio u jezeru, a nakon nekoliko dana počela je uginuti riba.",
+      "The waste ended up in a lake, and after a few days the fish began to die."
+     ]
+    ],
+    [
+     [
+      "Ribar Jesús Solis rekao je da je uginulo skoro 100 tona ribe.",
+      "Fisherman Jesús Solis said that almost 100 tons of fish died."
+     ],
+     [
+      "Jezero se ne može ponovo napuniti ribom dok se ne očisti, zato ribari godinama neće imati zaradu.",
+      "The lake cannot be restocked with fish until it is cleaned, so fishermen will have no income for years."
+     ],
+     [
+      "Kod proizvodnje jednog litra tekile nastane 10 do 15 litara tog otpada, koji se zove vinasa.",
+      "Producing one litre of tequila creates 10 to 15 litres of this waste, which is called vinasse."
+     ],
+     [
+      "Ako se ne preradi, vinasa uništava zemlju i ubija život u vodi.",
+      "If it is not treated, vinasse destroys the soil and kills life in the water."
+     ]
+    ],
+    [
+     [
+      "Penzioner i aktivista José Luis Arroyo godinama je upozoravao vlasti na ovo postrojenje.",
+      "Pensioner and activist José Luis Arroyo warned the authorities about this plant for years."
+     ],
+     [
+      "Građani su u 10 godina podnijeli više od 65 prijava, a četiri su bile protiv ove kompanije.",
+      "Citizens filed more than 65 complaints in 10 years, and four were against this company."
+     ],
+     [
+      "Tratadora tvrdi da je to bila nesreća i da je otpad brzo zaustavljen.",
+      "Tratadora claims that it was an accident and that the waste was quickly stopped."
+     ],
+     [
+      "Kompanija ipak priznaje da se neprerađena vinasa u toj regiji često nezakonito baca u prirodu.",
+      "The company still admits that untreated vinasse is often illegally dumped into nature in that region."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "otpad",
+     "waste"
+    ],
+    [
+     "proizvodnja",
+     "production"
+    ],
+    [
+     "riba",
+     "fish"
+    ],
+    [
+     "uginuti",
+     "to die (of animals)"
+    ],
+    [
+     "jezero",
+     "lake"
+    ],
+    [
+     "ribar",
+     "fisherman"
+    ],
+    [
+     "prijava",
+     "complaint, report"
+    ],
+    [
+     "nesreća",
+     "accident"
+    ]
+   ]
+  },
+  {
+   "id": "261219121",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/hiljade-ljudi-na-ulicama-pristine-protiv-odredbi-o-istospolnim-brakovima-nema-naroda-bez-porodice/261219121",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219121.jpg",
+   "published": "2026-12-19T17:25:00+01:00",
+   "title": [
+    "Hiljade ljudi u Prištini protestovale protiv novog zakonika",
+    "Thousands of people in Priština protested against a new code"
+   ],
+   "body": [
+    [
+     [
+      "Hiljade ljudi protestovale su u subotu u Prištini protiv nacrta Građanskog zakonika Kosova.",
+      "Thousands of people protested in Priština on Saturday against the draft Civil Code of Kosovo."
+     ],
+     [
+      "Okupili su se na Trgu Zahir Pajaziti, a zatim su išli do zgrada vlade i skupštine.",
+      "They gathered on Zahir Pajaziti Square and then walked to the government and assembly buildings."
+     ],
+     [
+      "Nacrt zakonika u sadašnjem obliku omogućava da se priznaju istospolni brakovi.",
+      "The draft code in its current form allows same-sex marriages to be recognised."
+     ]
+    ],
+    [
+     [
+      "Demonstranti traže da se te odredbe izbace prije nego što se zakonik usvoji.",
+      "The demonstrators are asking for these provisions to be removed before the code is adopted."
+     ],
+     [
+      "Na transparentima su pisale poruke kao što je \"Nema naroda bez porodice\".",
+      "Banners carried messages such as \"There is no nation without family\"."
+     ],
+     [
+      "Advokat Asdren Bytyqi govorio je u ime demonstranata.",
+      "Lawyer Asdren Bytyqi spoke on behalf of the demonstrators."
+     ],
+     [
+      "Rekao je da su učestvovali u javnim konsultacijama, ali da je odbijeno više od 98 posto njihovih komentara.",
+      "He said they took part in public consultations, but that more than 98 percent of their comments were rejected."
+     ]
+    ],
+    [
+     [
+      "Protiv nacrta su i Islamska zajednica Kosova i dva poslanika jedne turske stranke.",
+      "The Islamic Community of Kosovo and two MPs from a Turkish party are also against the draft."
+     ],
+     [
+      "Poslanici opozicije rekli su da neće glasati za zakonik.",
+      "Opposition MPs said they will not vote for the code."
+     ],
+     [
+      "Vlada je nacrt usvojila 4. decembra, a sličan prijedlog nije prošao u skupštini 2022. godine.",
+      "The government adopted the draft on 4 December, and a similar proposal did not pass in the assembly in 2022."
+     ],
+     [
+      "Poslanici bi o zakoniku trebali glasati do kraja 2026. godine.",
+      "MPs are supposed to vote on the code by the end of 2026."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "protest",
+     "protest"
+    ],
+    [
+     "nacrt",
+     "draft"
+    ],
+    [
+     "zakonik",
+     "code (of law)"
+    ],
+    [
+     "brak",
+     "marriage"
+    ],
+    [
+     "porodica",
+     "family"
+    ],
+    [
+     "skupština",
+     "assembly, parliament"
+    ],
+    [
+     "poslanik",
+     "member of parliament"
+    ],
+    [
+     "glasati",
+     "to vote"
+    ]
+   ]
+  },
+  {
+   "id": "261219101",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/putovanja/zive-jaslice-u-postojnskoj-jami-podzemni-bozicni-performans-u-sloveniji-privuce-do-23000-posjetilaca/261219101",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219101.jpg",
+   "published": "2026-12-19T15:54:00+01:00",
+   "title": [
+    "Božićna predstava duboko pod zemljom u Sloveniji",
+    "A Christmas show deep underground in Slovenia"
+   ],
+   "body": [
+    [
+     [
+      "U Postojnskoj jami u Sloveniji i ove godine će se održati žive jaslice.",
+      "Live nativity scenes will be held again this year in Postojna Cave in Slovenia."
+     ],
+     [
+      "Glumci i muzičari u pećini prikazuju rođenje Isusa, s anđelima, pastirima, Marijom i Josipom.",
+      "Actors and musicians in the cave show the birth of Jesus, with angels, shepherds, Mary and Joseph."
+     ],
+     [
+      "Predstava se može pogledati od 25. do 30. decembra, nekoliko puta dnevno od 13:30.",
+      "The show can be seen from 25 to 30 December, several times a day from 13:30."
+     ]
+    ],
+    [
+     [
+      "Pećina je duga 24 kilometra i jedna je od najvećih u Evropi.",
+      "The cave is 24 kilometres long and is one of the largest in Europe."
+     ],
+     [
+      "Predstava traje 90 minuta, a posjetioci prvi dio puta voze vozom, dok zadnjih 1,5 kilometara pješače.",
+      "The show lasts 90 minutes, and visitors ride a train for the first part of the route, while they walk the last 1.5 kilometres."
+     ],
+     [
+      "Na putu ima 18 biblijskih scena s pjevačima, muzičarima i plesačima.",
+      "Along the way there are 18 biblical scenes with singers, musicians and dancers."
+     ],
+     [
+      "Karta za odrasle košta od 38 do 45 eura, a u pećini je cijele godine oko 10 stepeni.",
+      "An adult ticket costs from 38 to 45 euros, and in the cave it is about 10 degrees all year."
+     ]
+    ],
+    [
+     [
+      "Tradicija postoji od 1989. godine, a jaslice nisu održane samo 1997. i 2020. godine.",
+      "The tradition has existed since 1989, and the nativity was not held only in 1997 and 2020."
+     ],
+     [
+      "Režiser Marjan Batagelj rekao je da se svake godine skoro sve mijenja, osim mjesta scena.",
+      "Director Marjan Batagelj said that almost everything changes every year, except the places of the scenes."
+     ],
+     [
+      "Prema slovenskoj agenciji STA, predstavu za 6 dana pogleda 22 do 23 hiljade ljudi.",
+      "According to the Slovenian agency STA, 22 to 23 thousand people see the show in 6 days."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pećina",
+     "cave"
+    ],
+    [
+     "jaslice",
+     "nativity scene"
+    ],
+    [
+     "predstava",
+     "show, performance"
+    ],
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "posjetilac",
+     "visitor"
+    ],
+    [
+     "karta",
+     "ticket"
+    ],
+    [
+     "tradicija",
+     "tradition"
+    ]
+   ]
+  },
   {
    "id": "261219072",
    "source": "Klix.ba",
@@ -4874,758 +5638,6 @@
     [
      "utakmica",
      "match"
-    ]
-   ]
-  },
-  {
-   "id": "261217248",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/dramaticno-upozorenje-hillary-clinton-izraelu-prijeti-gradanski-rat-sve-podsjeca-na-1995-godinu/261217248",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217248.jpg",
-   "published": "2026-12-17T16:48:00+01:00",
-   "title": [
-    "Hillary Clinton upozorava da Izraelu prijeti građanski rat",
-    "Hillary Clinton warns that Israel faces a civil war"
-   ],
-   "body": [
-    [
-     [
-      "Bivša američka državna sekretarka Hillary Clinton upozorila je da bi u Izraelu mogao početi građanski rat.",
-      "Former US Secretary of State Hillary Clinton warned that a civil war could start in Israel."
-     ],
-     [
-      "To bi se moglo desiti ako vlast ne zaustavi nasilne doseljenike na Zapadnoj obali.",
-      "This could happen if the authorities do not stop violent settlers in the West Bank."
-     ],
-     [
-      "Ona je to rekla u podcastu koji je objavljen u srijedu.",
-      "She said this in a podcast that was published on Wednesday."
-     ]
-    ],
-    [
-     [
-      "Clinton tvrdi da Benjamin Netanyahu vojsci nikada nije naredio da djeluje protiv doseljenika.",
-      "Clinton claims that Benjamin Netanyahu never ordered the army to act against the settlers."
-     ],
-     [
-      "Prema njenim riječima, vojska bi takvo naređenje izvršila.",
-      "According to her words, the army would carry out such an order."
-     ],
-     [
-      "Ona misli da država mora koristiti policiju i vojsku protiv najnasilnijih doseljenika.",
-      "She thinks that the state must use the police and the army against the most violent settlers."
-     ],
-     [
-      "Netanyahuove govore uporedila je s atmosferom prije ubistva premijera Yitzhaka Rabina 1995. godine.",
-      "She compared Netanyahu's speeches with the atmosphere before the murder of Prime Minister Yitzhak Rabin in 1995."
-     ]
-    ],
-    [
-     [
-      "Izrael sada ima novu vladu koju vodi Gadi Eisenkot.",
-      "Israel now has a new government led by Gadi Eisenkot."
-     ],
-     [
-      "Clinton je pohvalila Eisenkota, ali očekuje da će Netanyahu pokušati srušiti njegovu koaliciju.",
-      "Clinton praised Eisenkot, but she expects that Netanyahu will try to bring down his coalition."
-     ],
-     [
-      "Podržala je i Trumpov plan od 20 tačaka za Gazu, čiji je prvi korak razoružanje Hamasa.",
-      "She also supported Trump's 20-point plan for Gaza, whose first step is disarming Hamas."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "upozoriti",
-     "to warn"
-    ],
-    [
-     "građanski rat",
-     "civil war"
-    ],
-    [
-     "doseljenik",
-     "settler"
-    ],
-    [
-     "nasilan",
-     "violent"
-    ],
-    [
-     "vojska",
-     "army"
-    ],
-    [
-     "ubistvo",
-     "murder"
-    ],
-    [
-     "koalicija",
-     "coalition"
-    ],
-    [
-     "razoružanje",
-     "disarmament"
-    ]
-   ]
-  },
-  {
-   "id": "261217232",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/elektricne-cigarete-povezane-s-vecim-promjenama-na-oku-nego-klasicne/261217232",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217232.jpg",
-   "published": "2026-12-17T15:48:00+01:00",
-   "title": [
-    "Elektronske cigarete mogu više promijeniti oko nego obične",
-    "E-cigarettes may change the eye more than ordinary ones"
-   ],
-   "body": [
-    [
-     [
-      "Naučnici iz Južne Koreje otkrili su da su elektronske cigarete povezane s promjenama na oku.",
-      "Scientists from South Korea found that e-cigarettes are linked to changes in the eye."
-     ],
-     [
-      "Te promjene bile su veće nego kod ljudi koji puše obične cigarete.",
-      "These changes were bigger than in people who smoke ordinary cigarettes."
-     ],
-     [
-      "Studiju je objavio stručni časopis JAMA Ophthalmology.",
-      "The study was published by the scientific journal JAMA Ophthalmology."
-     ]
-    ],
-    [
-     [
-      "U istraživanju je učestvovalo 5.023 odraslih osoba bez bolesti oka.",
-      "5,023 adults without eye disease took part in the research."
-     ],
-     [
-      "Samo elektronske cigarete koristilo je 48 ljudi, a obične cigarete 1.002 osobe.",
-      "48 people used only e-cigarettes, and 1,002 people ordinary cigarettes."
-     ],
-     [
-      "Naučnici su mjerili mrežnjaču i sloj krvnih sudova koji je hrani.",
-      "The scientists measured the retina and the layer of blood vessels that feeds it."
-     ],
-     [
-      "Taj sloj kod korisnika elektronskih cigareta bio je deblji, a najveća razlika bila je kod ljudi od 20 do 39 godina.",
-      "In e-cigarette users this layer was thicker, and the biggest difference was in people aged 20 to 39."
-     ]
-    ],
-    [
-     [
-      "Autori misle da bi uzrok mogle biti tvari u tečnostima za elektronske cigarete.",
-      "The authors think that the cause could be substances in the liquids for e-cigarettes."
-     ],
-     [
-      "Ipak, kažu da je prerano reći da li te promjene mogu oštetiti vid.",
-      "However, they say that it is too early to say whether these changes can damage eyesight."
-     ],
-     [
-      "Jedan britanski stručnjak upozorio je da je u studiji bilo samo 48 korisnika elektronskih cigareta.",
-      "A British expert warned that there were only 48 e-cigarette users in the study."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "cigareta",
-     "cigarette"
-    ],
-    [
-     "oko",
-     "eye"
-    ],
-    [
-     "promjena",
-     "change"
-    ],
-    [
-     "studija",
-     "study"
-    ],
-    [
-     "mrežnjača",
-     "retina"
-    ],
-    [
-     "krvni sud",
-     "blood vessel"
-    ],
-    [
-     "tečnost",
-     "liquid"
-    ],
-    [
-     "vid",
-     "eyesight"
-    ]
-   ]
-  },
-  {
-   "id": "261217169",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/najniza-plata-u-rs-u-raste-za-osam-posto-za-srednju-strucnu-spremu-ce-iznositi-1188-km-a-za-visoku-1566-km/261217169",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217169.jpg",
-   "published": "2026-12-17T13:34:00+01:00",
-   "title": [
-    "Najniža plata u RS-u od januara raste za 8 posto",
-    "The minimum wage in RS will rise by 8 percent from January"
-   ],
-   "body": [
-    [
-     [
-      "Premijer Republike Srpske Igor Dodik potvrdio je da najniža plata raste za osam posto od početka nove godine.",
-      "The Prime Minister of Republika Srpska, Igor Dodik, confirmed that the minimum wage will rise by eight percent from the start of the new year."
-     ],
-     [
-      "Dogovor je postignut na sjednici Ekonomsko-socijalnog savjeta RS-a.",
-      "The agreement was reached at a session of the Economic and Social Council of RS."
-     ],
-     [
-      "U tom savjetu zajedno sjede vlada, sindikati i poslodavci.",
-      "The government, trade unions and employers sit together in that council."
-     ]
-    ],
-    [
-     [
-      "Najniža neto plata ove godine iznosi 1.000 KM, a od januara će biti 1.080 KM.",
-      "This year the minimum net wage is 1,000 KM, and from January it will be 1,080 KM."
-     ],
-     [
-      "Iznos zavisi i od škole koju je radnik završio.",
-      "The amount also depends on the school that the worker has finished."
-     ],
-     [
-      "Za četverogodišnju srednju školu plata će biti 1.188 KM, a za fakultet 1.566 KM.",
-      "For a four-year secondary school the wage will be 1,188 KM, and for a university degree 1,566 KM."
-     ],
-     [
-      "Radnici s trogodišnjom srednjom školom dobit će 1.134 KM.",
-      "Workers with a three-year secondary school will get 1,134 KM."
-     ]
-    ],
-    [
-     [
-      "Savez sindikata RS-a tražio je povećanje od 12 do 14 posto.",
-      "The Trade Union Federation of RS asked for an increase of 12 to 14 percent."
-     ],
-     [
-      "Poslodavci su s druge strane predložili samo oko pet posto.",
-      "Employers, on the other hand, proposed only about five percent."
-     ],
-     [
-      "Prethodne dvije godine savjet se nije dogovorio, pa je vlada sama odlučila o plati.",
-      "In the previous two years the council did not agree, so the government decided on the wage on its own."
-     ],
-     [
-      "U Federaciji BiH najniža plata ove godine iznosi 1.027 KM, bez obzira na školu.",
-      "In the Federation of BiH the minimum wage this year is 1,027 KM, regardless of schooling."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "najniža plata",
-     "minimum wage"
-    ],
-    [
-     "povećanje",
-     "increase"
-    ],
-    [
-     "poslodavac",
-     "employer"
-    ],
-    [
-     "radnik",
-     "worker"
-    ],
-    [
-     "iznos",
-     "amount"
-    ],
-    [
-     "dogovor",
-     "agreement"
-    ],
-    [
-     "savjet",
-     "council"
-    ]
-   ]
-  },
-  {
-   "id": "261217166",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/jesse-eisenberg-o-anksioznosti-prilikom-snimanja-filma-the-end-of-the-tour-nisam-mogao-prestati-plakati/261217166",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217166.jpg",
-   "published": "2026-12-17T13:31:00+01:00",
-   "title": [
-    "Jesse Eisenberg je stalno plakao na snimanju filma",
-    "Jesse Eisenberg cried constantly while filming a movie"
-   ],
-   "body": [
-    [
-     [
-      "Američki glumac Jesse Eisenberg godinama otvoreno govori o svojoj anksioznosti, odnosno jakom strahu i nemiru.",
-      "American actor Jesse Eisenberg has spoken openly for years about his anxiety, that is, strong fear and restlessness."
-     ],
-     [
-      "U intervjuu za magazin GQ iz 2024. godine rekao je da mu je snimanje filma \"The End of the Tour\" bilo veoma teško.",
-      "In an interview for GQ magazine from 2024, he said that filming the movie \"The End of the Tour\" was very hard for him."
-     ],
-     [
-      "Rekao je da tokom scena nije mogao prestati plakati.",
-      "He said that he could not stop crying during the scenes."
-     ]
-    ],
-    [
-     [
-      "Film je iz 2015. godine, a govori o novinaru Davidu Lipskyju i piscu Davidu Fosteru Wallaceu.",
-      "The film is from 2015, and it is about journalist David Lipsky and writer David Foster Wallace."
-     ],
-     [
-      "Eisenberg je glumio novinara, a Jason Segel pisca.",
-      "Eisenberg played the journalist, and Jason Segel the writer."
-     ],
-     [
-      "Na kraju mu je reditelj James Ponsoldt morao reći da prestane plakati.",
-      "In the end, director James Ponsoldt had to tell him to stop crying."
-     ],
-     [
-      "Eisenberg se osjećao kao da nije dovoljno dobar, a Segel mu je bio vrlo impozantan.",
-      "Eisenberg felt as if he was not good enough, and Segel was very imposing to him."
-     ]
-    ],
-    [
-     [
-      "Problemi s anksioznošću počeli su mu još u djetinjstvu.",
-      "His problems with anxiety began back in his childhood."
-     ],
-     [
-      "Sa 12 ili 13 godina bio je u posebnoj ustanovi, a kaže da mu je umjetnost spasila život.",
-      "At 12 or 13 he was in a special institution, and he says that art saved his life."
-     ],
-     [
-      "U to vrijeme prestao je ići na terapiju, jer nije znao objasniti šta osjeća.",
-      "At that time he stopped going to therapy, because he did not know how to explain what he felt."
-     ],
-     [
-      "Priznao je da je to vjerovatno bila greška, a nakon snimanja je osjetio olakšanje.",
-      "He admitted that this was probably a mistake, and after the filming he felt relief."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "anksioznost",
-     "anxiety"
-    ],
-    [
-     "snimanje",
-     "filming"
-    ],
-    [
-     "plakati",
-     "to cry"
-    ],
-    [
-     "reditelj",
-     "director"
-    ],
-    [
-     "djetinjstvo",
-     "childhood"
-    ],
-    [
-     "olakšanje",
-     "relief"
-    ]
-   ]
-  },
-  {
-   "id": "261217173",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/kako-je-potrosacka-korpa-u-fbih-rasla-tokom-posljednjih-pet-godina-skuplje-za-nevjerovatnih-1423-km-u-odnosu-na-2021/261217173",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217173.jpg",
-   "published": "2026-12-17T13:29:00+01:00",
-   "title": [
-    "Život u FBiH je za pet godina skuplji 1.423 KM",
-    "Life in FBiH has become 1,423 KM more expensive in five years"
-   ],
-   "body": [
-    [
-     [
-      "Potrošačka korpa za porodicu od četiri člana u Federaciji BiH u novembru je koštala 3.613 KM.",
-      "The consumer basket for a family of four in the Federation of BiH cost 3,613 KM in November."
-     ],
-     [
-      "To je 1.423 KM ili 65 posto više nego u novembru 2021. godine, kada je korpa koštala 2.190 KM.",
-      "That is 1,423 KM or 65 percent more than in November 2021, when the basket cost 2,190 KM."
-     ],
-     [
-      "Podatke je objavio Savez samostalnih sindikata BiH, a koristio je brojeve Federalnog zavoda za statistiku.",
-      "The data was published by the Union of Independent Trade Unions of BiH, and it used figures from the Federal Statistics Office."
-     ]
-    ],
-    [
-     [
-      "Prosječna plata je u istom periodu porasla sa 998 na 1.752 KM, što je rast od skoro 76 posto.",
-      "In the same period, the average salary rose from 998 to 1,752 KM, which is an increase of almost 76 percent."
-     ],
-     [
-      "Plate su tako u postocima rasle brže od cijena, ali razlika u markama je i dalje veća.",
-      "So salaries grew faster than prices in percentages, but the difference in marks is still bigger."
-     ],
-     [
-      "Porodici s jednom prosječnom platom sada nedostaje 1.861 KM do pune korpe.",
-      "A family with one average salary is now short 1,861 KM of a full basket."
-     ],
-     [
-      "Najniža plata od 1.027 KM pokriva samo 28 posto korpe.",
-      "The minimum wage of 1,027 KM covers only 28 percent of the basket."
-     ],
-     [
-      "Najveći skok cijena bio je 2022. godine, kada je korpa poskupjela za skoro 800 KM.",
-      "The biggest price jump was in 2022, when the basket became almost 800 KM more expensive."
-     ]
-    ],
-    [
-     [
-      "Skoro polovina korpe, tačnije 46 posto, odnosi se na hranu.",
-      "Almost half of the basket, 46 percent to be exact, refers to food."
-     ],
-     [
-      "Sindikat prati cijene 86 proizvoda u tri trgovačka centra.",
-      "The union follows the prices of 86 products in three shopping centres."
-     ],
-     [
-      "Slijede troškovi stanovanja, obrazovanja i kulture te odjeće i obuće.",
-      "They are followed by the costs of housing, education and culture, and clothing and footwear."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "potrošačka korpa",
-     "consumer basket"
-    ],
-    [
-     "porodica",
-     "family"
-    ],
-    [
-     "plata",
-     "salary"
-    ],
-    [
-     "prosječan",
-     "average"
-    ],
-    [
-     "sindikat",
-     "trade union"
-    ],
-    [
-     "poskupjeti",
-     "to become more expensive"
-    ],
-    [
-     "hrana",
-     "food"
-    ]
-   ]
-  },
-  {
-   "id": "261217163",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/tariku-muharemovicu-cijena-skocila-na-fantasticnih-55-miliona-eura/261217163",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217163.jpg",
-   "published": "2026-12-17T13:04:00+01:00",
-   "title": [
-    "Tarik Muharemović sada vrijedi 55 miliona eura",
-    "Tarik Muharemović is now worth 55 million euros"
-   ],
-   "body": [
-    [
-     [
-      "Bosanskohercegovački reprezentativac Tarik Muharemović dobio je novu, mnogo veću tržišnu vrijednost.",
-      "Bosnian-Herzegovinian national team player Tarik Muharemović has received a new, much higher market value."
-     ],
-     [
-      "Prema stranici Transfermarkt, štoper Leedsa sada vrijedi 55 miliona eura, a ranije je vrijedio 40 miliona.",
-      "According to the Transfermarkt website, the Leeds centre-back is now worth 55 million euros, and earlier he was worth 40 million."
-     ],
-     [
-      "Tako je još jasnije postao najskuplji igrač reprezentacije BiH.",
-      "So he has become even more clearly the most expensive player in the BiH national team."
-     ]
-    ],
-    [
-     [
-      "Muharemović ima 23 godine i u Leeds je stigao u julu iz italijanskog Sassuola.",
-      "Muharemović is 23 years old and came to Leeds in July from the Italian club Sassuolo."
-     ],
-     [
-      "Potpisao je ugovor na pet godina i od tada je igrao svaku minutu u svih 15 utakmica prvenstva.",
-      "He signed a five-year contract and since then has played every minute in all 15 league matches."
-     ],
-     [
-      "Magazin The Athletic stavio ga je na peto mjesto liste 50 najboljih igrača Premier lige.",
-      "The Athletic magazine put him in fifth place on a list of the 50 best Premier League players."
-     ],
-     [
-      "Prije nešto više od godinu dana vrijedio je najviše pet miliona eura.",
-      "A little more than a year ago he was worth five million euros at most."
-     ]
-    ],
-    [
-     [
-      "Na drugom mjestu liste najskupljih reprezentativaca su Amar Dedić i Kerim Alajbegović, sa po 32 miliona eura.",
-      "In second place on the list of the most expensive national team players are Amar Dedić and Kerim Alajbegović, with 32 million euros each."
-     ],
-     [
-      "Dedić igra za Newcastle, a njegova vrijednost je porasla sa 30 na 32 miliona.",
-      "Dedić plays for Newcastle, and his value rose from 30 to 32 million."
-     ],
-     [
-      "Slijede Ermedin Demirović sa 22 i Esmir Bajraktarević sa 13 miliona eura.",
-      "They are followed by Ermedin Demirović with 22 and Esmir Bajraktarević with 13 million euros."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vrijednost",
-     "value"
-    ],
-    [
-     "vrijediti",
-     "to be worth"
-    ],
-    [
-     "štoper",
-     "centre-back"
-    ],
-    [
-     "reprezentativac",
-     "national team player"
-    ],
-    [
-     "ugovor",
-     "contract"
-    ],
-    [
-     "utakmica",
-     "match"
-    ],
-    [
-     "najskuplji",
-     "most expensive"
-    ]
-   ]
-  },
-  {
-   "id": "261217151",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/putovanja/jablanicko-jezero-i-ove-zime-gotovo-bez-vode-kroz-isuseno-dno-vijuga-neretva/261217151",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217151.jpg",
-   "published": "2026-12-17T12:55:00+01:00",
-   "title": [
-    "Jablaničko jezero je i ove zime skoro bez vode",
-    "Jablanica Lake is almost without water again this winter"
-   ],
-   "body": [
-    [
-     [
-      "Jablaničko jezero ovih dana je skoro potpuno prazno, kao i svake godine prije zime.",
-      "These days Jablanica Lake is almost completely empty, as it is every year before winter."
-     ],
-     [
-      "Snimak dronom portala Klix.ba pokazuje da je od jezera ostalo samo blatnjavo dno.",
-      "Drone footage by the Klix.ba portal shows that only a muddy bottom is left of the lake."
-     ],
-     [
-      "Kroz to dno sada teče rijeka Neretva.",
-      "The Neretva River now flows through that bottom."
-     ]
-    ],
-    [
-     [
-      "Umjesto duboke vode vide se pijesak i šljunak, a voda je ostala samo u nekoliko plitkih bara.",
-      "Instead of deep water, sand and gravel can be seen, and water has stayed only in a few shallow ponds."
-     ],
-     [
-      "Na snimku se vidi i most preko jezera.",
-      "The bridge over the lake can also be seen in the footage."
-     ],
-     [
-      "Neretva teče uskim koritom između obala koje su ranije bile pod vodom.",
-      "The Neretva flows in a narrow riverbed between banks that were previously under water."
-     ],
-     [
-      "Na brdima iznad se još vidi trag do kojeg je nekada dolazila voda.",
-      "On the hills above, the line up to which the water once reached can still be seen."
-     ]
-    ],
-    [
-     [
-      "Jablaničko jezero je vještačko jezero, a nastalo je 1953. godine, kada je izgrađena brana hidroelektrane Jablanica.",
-      "Jablanica Lake is an artificial lake, and it was created in 1953, when the dam of the Jablanica hydroelectric power plant was built."
-     ],
-     [
-      "Iz Elektroprivrede BiH kažu da namjerno ostavljaju prazan prostor u jezeru.",
-      "Elektroprivreda BiH says that it deliberately leaves empty space in the lake."
-     ],
-     [
-      "Tako jezero može primiti mnogo vode kada pada jaka kiša, a to smanjuje opasnost od poplava.",
-      "That way the lake can take in a lot of water when heavy rain falls, and that reduces the danger of floods."
-     ],
-     [
-      "Kada počnu kiše i otopi se snijeg, jezero se ponovo puni.",
-      "When the rains start and the snow melts, the lake fills up again."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "jezero",
-     "lake"
-    ],
-    [
-     "dno",
-     "bottom"
-    ],
-    [
-     "rijeka",
-     "river"
-    ],
-    [
-     "brana",
-     "dam"
-    ],
-    [
-     "hidroelektrana",
-     "hydroelectric power plant"
-    ],
-    [
-     "poplava",
-     "flood"
-    ],
-    [
-     "vještački",
-     "artificial"
-    ],
-    [
-     "plitak",
-     "shallow"
-    ]
-   ]
-  },
-  {
-   "id": "261217147",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/konakovic-ramic-je-glasao-za-igora-dodika-i-to-nakon-sto-je-on-rekao-da-nastavlja-politiku-92/261217147",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217147.jpg",
-   "published": "2026-12-17T12:28:00+01:00",
-   "title": [
-    "Konaković kritikuje Ramića zbog glasa za Igora Dodika",
-    "Konaković criticises Ramić over his vote for Igor Dodik"
-   ],
-   "body": [
-    [
-     [
-      "Lider stranke Narod i pravda Elmedin Konaković kritikovao je Edina Ramića iz SDA.",
-      "The leader of the People and Justice party, Elmedin Konaković, criticised Edin Ramić of the SDA."
-     ],
-     [
-      "Ramić se spominje kao mogući novi predsjedavajući Vijeća ministara BiH.",
-      "Ramić is mentioned as a possible new chairman of the Council of Ministers of BiH."
-     ],
-     [
-      "Konaković je to rekao u video poruci na Facebooku.",
-      "Konaković said this in a video message on Facebook."
-     ]
-    ],
-    [
-     [
-      "On tvrdi da je Ramić u skupštini RS-a glasao za Igora Dodika kao novog premijera RS-a.",
-      "He claims that Ramić voted in the RS assembly for Igor Dodik as the new prime minister of RS."
-     ],
-     [
-      "Prema Konakoviću, Dodik je prije toga najavio nastavak \"politike '92.\" i borbu protiv OHR-a.",
-      "According to Konaković, Dodik had before that announced a continuation of the \"policy of '92\" and a fight against the OHR."
-     ],
-     [
-      "Konaković kaže da Dodik nije ništa rekao o položaju Bošnjaka u RS-u.",
-      "Konaković says that Dodik said nothing about the position of Bosniaks in RS."
-     ],
-     [
-      "Dodao je da Ramićev glas nije bio važan, jer je SNSD imao dovoljno glasova i bez njega.",
-      "He added that Ramić's vote was not important, because the SNSD had enough votes even without him."
-     ],
-     [
-      "Igor Dodik je izabran 15. decembra, a za njega je glasalo 54 od 70 prisutnih poslanika.",
-      "Igor Dodik was elected on 15 December, and 54 of the 70 members present voted for him."
-     ]
-    ],
-    [
-     [
-      "Konaković smatra da SDA mora ispuniti lične uslove Milorada Dodika prije pregovora.",
-      "Konaković believes that the SDA must fulfil Milorad Dodik's personal conditions before negotiations."
-     ],
-     [
-      "Rekao je i da nova koalicija nema potpisan sporazum sa SNSD-om, kakav je imala Trojka.",
-      "He also said that the new coalition does not have a signed agreement with the SNSD, like the one the Troika had."
-     ],
-     [
-      "Predsjednik SDA Bakir Izetbegović prošle sedmice je Igora Dodika nazvao \"vrlo dobrim kadrom\".",
-      "SDA President Bakir Izetbegović called Igor Dodik \"a very good cadre\" last week."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "lider",
-     "leader"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "premijer",
-     "prime minister"
-    ],
-    [
-     "poslanik",
-     "member of parliament"
-    ],
-    [
-     "sporazum",
-     "agreement"
-    ],
-    [
-     "koalicija",
-     "coalition"
-    ],
-    [
-     "pregovori",
-     "negotiations"
     ]
    ]
   }
