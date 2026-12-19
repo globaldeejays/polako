@@ -1,18 +1,844 @@
 {
- "updated": "2026-12-18T18:50:00+01:00",
+ "updated": "2026-12-19T07:50:00+01:00",
  "front": [
-  "261218248",
-  "261218263",
-  "261218196",
-  "261218264",
-  "261218233",
-  "261218244",
+  "261218273",
+  "261219001",
+  "261219002",
+  "261219011",
+  "261219006",
+  "261219004",
   "261218015",
-  "261218245",
-  "261218215",
-  "261218225"
+  "261218319",
+  "261219008",
+  "261218265"
  ],
  "articles": [
+  {
+   "id": "261219011",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/doncic-opet-ubacio-42-poena-za-lakerse-chicago-zaustavio-niz-san-antonija/261219011",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219011.jpg",
+   "published": "2026-12-19T07:32:00+01:00",
+   "title": [
+    "Dončić ponovo postigao 42 poena za Lakerse",
+    "Dončić scores 42 points for the Lakers again"
+   ],
+   "body": [
+    [
+     [
+      "Luka Dončić je noćas postigao 42 poena, a Los Angeles Lakers pobijedili su Minnesotu 131:116.",
+      "Last night Luka Dončić scored 42 points, and the Los Angeles Lakers beat Minnesota 131:116."
+     ],
+     [
+      "Do posljednjeg trenutka nije bilo sigurno da će igrati, jer ima povredu desnog lista.",
+      "Until the last moment it was not certain that he would play, because he has an injury to his right calf."
+     ],
+     [
+      "Imao je i 11 asistencija i 7 skokova, a Austin Reaves dodao je 35 poena.",
+      "He also had 11 assists and 7 rebounds, and Austin Reaves added 35 points."
+     ]
+    ],
+    [
+     [
+      "Minnesota je u četvrtoj četvrtini smanjila zaostatak na samo 4 poena.",
+      "In the fourth quarter Minnesota cut the deficit to just 4 points."
+     ],
+     [
+      "Tada je Dončić preuzeo igru i u završnici postigao 16 poena.",
+      "Then Dončić took over the game and scored 16 points in the finish."
+     ],
+     [
+      "Lakersi su dobili pet od posljednjih šest utakmica i imaju 21 pobjedu i 6 poraza.",
+      "The Lakers have won five of their last six games and have 21 wins and 6 losses."
+     ]
+    ],
+    [
+     [
+      "Iste noći Chicago je pobijedio San Antonio 111:107, iako su Spursi imali najbolji omjer u ligi.",
+      "The same night Chicago beat San Antonio 111:107, although the Spurs had the best record in the league."
+     ],
+     [
+      "Norman Powell je 48 sekundi prije kraja pogodio trojku koja je donijela vodstvo.",
+      "Norman Powell hit a three-pointer 48 seconds before the end that gave the lead."
+     ],
+     [
+      "Victor Wembanyama je za San Antonio imao 28 poena i 13 skokova, ali to nije bilo dovoljno.",
+      "Victor Wembanyama had 28 points and 13 rebounds for San Antonio, but that was not enough."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "postići",
+     "to score"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "zaostatak",
+     "deficit"
+    ],
+    [
+     "pobjeda",
+     "win"
+    ],
+    [
+     "poraz",
+     "loss"
+    ],
+    [
+     "trojka",
+     "three-pointer"
+    ],
+    [
+     "vodstvo",
+     "lead"
+    ]
+   ]
+  },
+  {
+   "id": "261219006",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/dva-zamjenika-serifa-u-michiganu-tesko-ranjena-muskarac-zapucao-na-njih-cim-su-se-priblizili-kuci-i-zabarikadirao-se/261219006",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219006.jpg",
+   "published": "2026-12-19T07:32:00+01:00",
+   "title": [
+    "Dva policajca teško ranjena tokom provjere u Michiganu",
+    "Two police officers seriously wounded during a check in Michigan"
+   ],
+   "body": [
+    [
+     [
+      "Dva zamjenika šerifa teško su ranjena u petak u mjestu Portsmouth Township u američkoj saveznoj državi Michigan.",
+      "Two deputy sheriffs were seriously wounded on Friday in Portsmouth Township in the US state of Michigan."
+     ],
+     [
+      "Šerif je u SAD-u šef lokalne policije.",
+      "In the US a sheriff is the head of the local police."
+     ],
+     [
+      "Oba policajca su u bolnici i u kritičnom su stanju.",
+      "Both officers are in hospital and in critical condition."
+     ]
+    ],
+    [
+     [
+      "Oko 12:40 sati došli su do jedne kuće da provjere da li su stanari dobro.",
+      "Around 12:40 they came to a house to check whether the residents were all right."
+     ],
+     [
+      "Kada su prišli kući, neko je iznutra zapucao na njih.",
+      "When they approached the house, someone opened fire on them from inside."
+     ],
+     [
+      "Policajci su uzvratili vatru i povukli se.",
+      "The officers returned fire and withdrew."
+     ],
+     [
+      "Muškarac se zatim zabarikadirao u kući, a policija je opkolila zgradu.",
+      "The man then barricaded himself in the house, and the police surrounded the building."
+     ]
+    ],
+    [
+     [
+      "Kasno popodne muškarac je ubijen u razmjeni vatre s policijom.",
+      "Late in the afternoon the man was killed in an exchange of fire with the police."
+     ],
+     [
+      "Portparol policije Rene Gonzalez rekao je da su više puta tražili da muškarac izađe.",
+      "Police spokesperson Rene Gonzalez said that they had asked the man several times to come out."
+     ],
+     [
+      "Dodao je da se nada da će se ranjeni policajci oporaviti.",
+      "He added that he hopes the wounded officers will recover."
+     ],
+     [
+      "Imena napadača i policajaca nisu objavljena.",
+      "The names of the attacker and the officers have not been released."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "šerif",
+     "sheriff"
+    ],
+    [
+     "ranjen",
+     "wounded"
+    ],
+    [
+     "bolnica",
+     "hospital"
+    ],
+    [
+     "provjera",
+     "check"
+    ],
+    [
+     "zapucati",
+     "to open fire"
+    ],
+    [
+     "opkoliti",
+     "to surround"
+    ],
+    [
+     "oporaviti se",
+     "to recover"
+    ]
+   ]
+  },
+  {
+   "id": "261219001",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/americkom-specijalcu-prijeti-20-godina-zatvora-ucestvovao-u-hapsenju-madura-pa-iskoristio-tajne-podatke-za-kladenje/261219001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219001.jpg",
+   "published": "2026-12-19T07:28:00+01:00",
+   "title": [
+    "Američki vojnik osuđen zbog klađenja na hapšenje Madura",
+    "American soldier convicted for betting on the arrest of Maduro"
+   ],
+   "body": [
+    [
+     [
+      "Porota u New Yorku proglasila je krivim pripadnika američkih specijalnih snaga Gannona Kena Van Dykea.",
+      "A jury in New York found Gannon Ken Van Dyke, a member of the US Special Forces, guilty."
+     ],
+     [
+      "On se kladio na svrgavanje venecuelanskog predsjednika Nicolása Madura i tako zaradio više od 400.000 dolara.",
+      "He bet on the overthrow of Venezuelan President Nicolás Maduro and earned more than 400,000 dollars that way."
+     ],
+     [
+      "Za elektronsku prevaru prijeti mu do 20 godina zatvora.",
+      "He faces up to 20 years in prison for electronic fraud."
+     ]
+    ],
+    [
+     [
+      "Van Dyke ima 38 godina i u vojsci je od 2008. godine.",
+      "Van Dyke is 38 years old and has been in the army since 2008."
+     ],
+     [
+      "Prema tužilaštvu, učestvovao je u planiranju akcije hapšenja Madura 3. januara.",
+      "According to the prosecution, he took part in planning the operation to arrest Maduro on 3 January."
+     ],
+     [
+      "Krajem decembra 2025. otvorio je račun na platformi Polymarket, gdje se ljudi klade na stvarne događaje.",
+      "At the end of December 2025 he opened an account on the Polymarket platform, where people bet on real events."
+     ],
+     [
+      "Nakon akcije je prodao dio uloga i zatvorio račun.",
+      "After the operation he sold part of his stakes and closed the account."
+     ],
+     [
+      "Za četiri druge optužbe porota ga je oslobodila.",
+      "The jury acquitted him on four other charges."
+     ]
+    ],
+    [
+     [
+      "Njegovi advokati nisu poricali da se kladio.",
+      "His lawyers did not deny that he had placed bets."
+     ],
+     [
+      "Rekli su da je koristio samo javne informacije iz medija i objave Donalda Trumpa.",
+      "They said that he used only public information from the media and posts by Donald Trump."
+     ],
+     [
+      "Van Dyke je na suđenju rekao da nije mislio da krši zakon.",
+      "At the trial Van Dyke said that he did not think he was breaking the law."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "porota",
+     "jury"
+    ],
+    [
+     "klađenje",
+     "betting"
+    ],
+    [
+     "prevara",
+     "fraud"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "tužilaštvo",
+     "prosecution"
+    ],
+    [
+     "hapšenje",
+     "arrest"
+    ],
+    [
+     "advokat",
+     "lawyer"
+    ]
+   ]
+  },
+  {
+   "id": "261219008",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/pusaci-stariji-od-50-godina-cesce-dobiju-gripu-u-vecem-su-riziku-da-se-zaraze-kad-se-razboli-neko-u-domu/261219008",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219008.jpg",
+   "published": "2026-12-19T07:25:00+01:00",
+   "title": [
+    "Pušači stariji od 50 godina češće dobiju gripu",
+    "Smokers over 50 get the flu more often"
+   ],
+   "body": [
+    [
+     [
+      "Novo istraživanje iz Hong Konga pokazuje da pušači stariji od 50 godina lakše dobiju gripu od ukućana.",
+      "A new study from Hong Kong shows that smokers over 50 catch the flu from people they live with more easily."
+     ],
+     [
+      "Njihov rizik je oko 3,7 puta veći nego kod vršnjaka koji ne puše ili su prestali pušiti.",
+      "Their risk is about 3.7 times higher than for people of the same age who do not smoke or have quit."
+     ]
+    ],
+    [
+     [
+      "Naučnici su analizirali podatke iz 635 domaćinstava od 2006. do 2017. godine.",
+      "Scientists analysed data from 635 households from 2006 to 2017."
+     ],
+     [
+      "U svakom domaćinstvu jedna osoba je imala gripu, a ostale su praćene do 9 dana.",
+      "In each household one person had the flu, and the others were followed for up to 9 days."
+     ],
+     [
+      "Od 1.831 člana domaćinstava, gripu je dobilo njih 336.",
+      "Of 1,831 household members, 336 caught the flu."
+     ],
+     [
+      "Zaraženo je 21,6 posto odraslih pušača i 15,5 posto nepušača.",
+      "21.6 percent of adult smokers and 15.5 percent of non-smokers were infected."
+     ],
+     [
+      "Kod mlađih pušača, od 18 do 49 godina, razlika je bila mala.",
+      "Among younger smokers, from 18 to 49, the difference was small."
+     ]
+    ],
+    [
+     [
+      "Autori misle da je razlog slabiji imunitet u starijoj dobi, a pušenje dodatno oštećuje disajne puteve.",
+      "The authors think the reason is weaker immunity at an older age, and smoking further damages the airways."
+     ],
+     [
+      "Zato preporučuju da stariji pušači imaju prednost kod zaštite od gripe.",
+      "That is why they recommend that older smokers have priority for flu protection."
+     ],
+     [
+      "Istraživanje ipak ne dokazuje da pušenje direktno uzrokuje zarazu.",
+      "However, the study does not prove that smoking directly causes infection."
+     ],
+     [
+      "Gripa u Evropi ponovo raste, a ove zime najčešći je virus A(H1N1).",
+      "Flu is rising again in Europe, and this winter the most common virus is A(H1N1)."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pušač",
+     "smoker"
+    ],
+    [
+     "gripa",
+     "flu"
+    ],
+    [
+     "rizik",
+     "risk"
+    ],
+    [
+     "istraživanje",
+     "study, research"
+    ],
+    [
+     "domaćinstvo",
+     "household"
+    ],
+    [
+     "zaraziti se",
+     "to get infected"
+    ],
+    [
+     "imunitet",
+     "immunity"
+    ]
+   ]
+  },
+  {
+   "id": "261219002",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/obracun-bh-centara-u-nba-ligi-nurkic-blizu-triple-doublea-garza-ubacio-10-poena-u-pobjedi-bostona/261219002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219002.jpg",
+   "published": "2026-12-19T07:17:00+01:00",
+   "title": [
+    "NBA: Nurkić i Garza igrali jedan protiv drugog",
+    "NBA: Nurkić and Garza played against each other"
+   ],
+   "body": [
+    [
+     [
+      "Dva bh. košarkaša, Jusuf Nurkić i Luka Garza, sreli su se noćas u NBA ligi.",
+      "Two Bosnian basketball players, Jusuf Nurkić and Luka Garza, met last night in the NBA."
+     ],
+     [
+      "Garzin Boston pobijedio je Nurkićev Utah rezultatom 144:129.",
+      "Garza’s Boston beat Nurkić’s Utah 144:129."
+     ]
+    ],
+    [
+     [
+      "Nurkić je za Utah igrao skoro 26 minuta.",
+      "Nurkić played almost 26 minutes for Utah."
+     ],
+     [
+      "Imao je 9 poena, 12 skokova i 8 asistencija, pa je bio blizu triple-doublea.",
+      "He had 9 points, 12 rebounds and 8 assists, so he was close to a triple-double."
+     ],
+     [
+      "Triple-double znači da igrač ima najmanje 10 u tri različite kategorije.",
+      "A triple-double means that a player has at least 10 in three different categories."
+     ],
+     [
+      "Garza je za 18 minuta ubacio 10 poena, a imao je i 5 skokova i 5 asistencija.",
+      "Garza scored 10 points in 18 minutes, and he also had 5 rebounds and 5 assists."
+     ],
+     [
+      "Najbolji igrač utakmice bio je Jayson Tatum, koji je za Boston postigao 35 poena.",
+      "The best player of the game was Jayson Tatum, who scored 35 points for Boston."
+     ]
+    ],
+    [
+     [
+      "Boston je odlučio utakmicu u drugoj i trećoj četvrtini.",
+      "Boston decided the game in the second and third quarters."
+     ],
+     [
+      "Utah je posljednju četvrtinu dobio 44:29, ali razlika je bila prevelika.",
+      "Utah won the last quarter 44:29, but the gap was too big."
+     ],
+     [
+      "Za Utah je najviše poena, njih 20, ubacio Sensabaugh.",
+      "Sensabaugh scored the most points for Utah, 20."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarkaš",
+     "basketball player"
+    ],
+    [
+     "poen",
+     "point"
+    ],
+    [
+     "skok",
+     "rebound"
+    ],
+    [
+     "asistencija",
+     "assist"
+    ],
+    [
+     "utakmica",
+     "game, match"
+    ],
+    [
+     "četvrtina",
+     "quarter"
+    ],
+    [
+     "razlika",
+     "difference, gap"
+    ]
+   ]
+  },
+  {
+   "id": "261219004",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/showbiz/hrvatska-voditeljica-mia-kovacic-u-vezi-s-mladim-muskarcem-prekrasan-je-predivno-odgojen/261219004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219004.jpg",
+   "published": "2026-12-19T07:16:00+01:00",
+   "title": [
+    "Voditeljica Mia Kovačić potvrdila da ima novu vezu",
+    "Presenter Mia Kovačić confirms she has a new relationship"
+   ],
+   "body": [
+    [
+     [
+      "Hrvatska televizijska voditeljica Mia Kovačić potvrdila je da je u novoj vezi.",
+      "Croatian TV presenter Mia Kovačić has confirmed that she is in a new relationship."
+     ],
+     [
+      "To je rekla u podcastu Bad Advice Club, koji vodi zajedno s Nikolinom Pišek.",
+      "She said this on the podcast Bad Advice Club, which she hosts together with Nikolina Pišek."
+     ]
+    ],
+    [
+     [
+      "Njen partner je mlađi od nje, ali nije rekla kako se zove ni koliko ima godina.",
+      "Her partner is younger than her, but she did not say what his name is or how old he is."
+     ],
+     [
+      "U novoj epizodi razgovarali su o tome koliko su godine važne u vezi.",
+      "In the new episode they talked about how important age is in a relationship."
+     ],
+     [
+      "Kovačić je rekla da je njen partner prekrasan i lijepo odgojen.",
+      "Kovačić said that her partner is wonderful and well brought up."
+     ],
+     [
+      "Pažnju joj pokazuje malim, lijepim gestama, a vezu je nazvala svježom.",
+      "He shows her attention with small, kind gestures, and she called the relationship fresh."
+     ]
+    ],
+    [
+     [
+      "Gosti u studiju su se s njom šalili.",
+      "The guests in the studio joked with her."
+     ],
+     [
+      "Daniela Trbović pitala je da li njen dečko još živi s majkom, a Kovačić je rekla da ne živi.",
+      "Daniela Trbović asked whether her boyfriend still lives with his mother, and Kovačić said that he does not."
+     ],
+     [
+      "Mia Kovačić rijetko govori o privatnom životu.",
+      "Mia Kovačić rarely talks about her private life."
+     ],
+     [
+      "Prošlog mjeseca je u jednom intervjuu rekla da su neki mladići željeli samo fotografiju s njom.",
+      "Last month she said in an interview that some young men only wanted a photo with her."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "voditeljica",
+     "presenter (female)"
+    ],
+    [
+     "veza",
+     "relationship"
+    ],
+    [
+     "potvrditi",
+     "to confirm"
+    ],
+    [
+     "mlađi",
+     "younger"
+    ],
+    [
+     "odgojen",
+     "brought up, raised"
+    ],
+    [
+     "šaliti se",
+     "to joke"
+    ],
+    [
+     "privatni život",
+     "private life"
+    ]
+   ]
+  },
+  {
+   "id": "261218273",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/novi-udarac-za-zapad-u-africi-iran-sklopio-pakt-u-sahelu-amerika-odmah-zaprijetila-sankcijama/261218273",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218273.jpg",
+   "published": "2026-12-19T07:10:00+01:00",
+   "title": [
+    "Iran sklopio savez s tri afričke države, SAD prijeti sankcijama",
+    "Iran forms an alliance with three African states, the US threatens sanctions"
+   ],
+   "body": [
+    [
+     [
+      "Iran je ove sedmice potpisao sporazum o strateškom partnerstvu s Malijem, Nigerom i Burkinom Faso.",
+      "This week Iran signed a strategic partnership agreement with Mali, Niger and Burkina Faso."
+     ],
+     [
+      "Sve tri države u regiji Sahel vode vojne vlasti, a zajedno čine Konfederaciju država Sahela.",
+      "All three states in the Sahel region are run by military governments, and together they form the Confederation of Sahel States."
+     ],
+     [
+      "Iranski ministar vanjskih poslova Abbas Araghchi potpisao je sporazum u Niameyu, glavnom gradu Nigera.",
+      "Iranian Foreign Minister Abbas Araghchi signed the agreement in Niamey, the capital of Niger."
+     ]
+    ],
+    [
+     [
+      "Američki State Department odmah je upozorio te države da bi mogle dobiti sankcije.",
+      "The US State Department immediately warned these states that they could face sanctions."
+     ],
+     [
+      "Sankcije pogađaju strane firme koje posluju s Iranom u bankarstvu, energetici, brodskom prijevozu i avijaciji.",
+      "The sanctions hit foreign companies that do business with Iran in banking, energy, shipping and aviation."
+     ],
+     [
+      "Araghchi je rekao da će dvije strane sarađivati u sigurnosti, borbi protiv terorizma, trgovini, energiji i tehnologiji.",
+      "Araghchi said that the two sides will cooperate in security, the fight against terrorism, trade, energy and technology."
+     ],
+     [
+      "U Niamey je doveo i grupu iranskih privrednika.",
+      "He also brought a group of Iranian businesspeople to Niamey."
+     ]
+    ],
+    [
+     [
+      "Odnosi ovih država sa Zapadom pogoršali su se nakon vojnih udara.",
+      "Relations between these states and the West worsened after the military coups."
+     ],
+     [
+      "Francuska je 2023. godine povukla oko 1.500 vojnika iz Nigera, a SAD je 2024. predao dvije zračne baze.",
+      "In 2023 France withdrew about 1,500 soldiers from Niger, and in 2024 the US handed over two air bases."
+     ],
+     [
+      "Jedan analitičar je rekao da Iran u Africi traži vlade koje mu mogu pomoći da zaobiđe sankcije.",
+      "One analyst said that in Africa Iran is looking for governments that can help it get around sanctions."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sporazum",
+     "agreement"
+    ],
+    [
+     "savez",
+     "alliance"
+    ],
+    [
+     "sankcije",
+     "sanctions"
+    ],
+    [
+     "država",
+     "state, country"
+    ],
+    [
+     "vojni udar",
+     "military coup"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ],
+    [
+     "zaprijetiti",
+     "to threaten"
+    ]
+   ]
+  },
+  {
+   "id": "261218319",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/glumica-genevieve-bujold-preminula-u-84-godini-tokom-karijere-bila-je-nominovana-za-oscara/261218319",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218319.jpg",
+   "published": "2026-12-18T22:41:00+01:00",
+   "title": [
+    "Preminula kanadska glumica Geneviève Bujold",
+    "Canadian actress Geneviève Bujold has died"
+   ],
+   "body": [
+    [
+     [
+      "Kanadska glumica Geneviève Bujold preminula je u petak u Los Angelesu u 84. godini.",
+      "Canadian actress Geneviève Bujold died on Friday in Los Angeles at the age of 84."
+     ],
+     [
+      "Njena porodica objavila je vijest, ali nije navela uzrok smrti.",
+      "Her family announced the news, but did not give the cause of death."
+     ],
+     [
+      "Bujold je rođena 1942. godine u Montrealu.",
+      "Bujold was born in 1942 in Montreal."
+     ]
+    ],
+    [
+     [
+      "Njena karijera trajala je više od 50 godina, a snimila je desetine filmova na francuskom i engleskom.",
+      "Her career lasted more than 50 years, and she made dozens of films in French and English."
+     ],
+     [
+      "Radila je s poznatim režiserima, kao što su Louis Malle, Brian De Palma i David Cronenberg.",
+      "She worked with famous directors such as Louis Malle, Brian De Palma and David Cronenberg."
+     ],
+     [
+      "Za ulogu Anne Boleyn u filmu iz 1969. godine dobila je Zlatni globus i nominaciju za Oscara.",
+      "For the role of Anne Boleyn in a 1969 film she won a Golden Globe and an Oscar nomination."
+     ],
+     [
+      "Igrala je i u filmovima Earthquake, Coma i Dead Ringers.",
+      "She also acted in the films Earthquake, Coma and Dead Ringers."
+     ]
+    ],
+    [
+     [
+      "Tri puta je bila najbolja glumica na kanadskoj filmskoj nagradi.",
+      "Three times she was named best actress at the Canadian film awards."
+     ],
+     [
+      "Godine 2018. dobila je jednu od najvećih kanadskih nagrada za cijelu karijeru.",
+      "In 2018 she received one of Canada’s highest awards for her whole career."
+     ],
+     [
+      "Porodica je napisala da je najviše voljela porodicu i film.",
+      "The family wrote that she loved her family and film most of all."
+     ],
+     [
+      "Iza nje su ostala dva sina, unuka i praunuk.",
+      "She is survived by two sons, a granddaughter and a great-grandson."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumica",
+     "actress"
+    ],
+    [
+     "preminuti",
+     "to pass away"
+    ],
+    [
+     "karijera",
+     "career"
+    ],
+    [
+     "režiser",
+     "film director"
+    ],
+    [
+     "uloga",
+     "role"
+    ],
+    [
+     "nagrada",
+     "award"
+    ],
+    [
+     "porodica",
+     "family"
+    ]
+   ]
+  },
+  {
+   "id": "261218265",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/gotovo-u-potpunosti-desifrovan-babilonski-ep-o-razaranju-svijeta-protumaceno-oko-120-dosad-nepoznatih-stihova/261218265",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218265.jpg",
+   "published": "2026-12-18T20:19:00+01:00",
+   "title": [
+    "Naučnici pročitali skoro cijeli stari babilonski ep",
+    "Scientists have read almost the whole of an old Babylonian epic"
+   ],
+   "body": [
+    [
+     [
+      "Naučnici iz Minhena i Bagdada otkrili su oko 120 nepoznatih stihova babilonskog Epa o Erri.",
+      "Scientists from Munich and Baghdad have discovered about 120 unknown verses of the Babylonian Epic of Erra."
+     ],
+     [
+      "Sada se može pročitati oko 90 posto tog djela.",
+      "About 90 percent of the work can now be read."
+     ],
+     [
+      "Profesor Enrique Jiménez rekao je da je to najveće proširenje teksta u posljednjih 100 godina.",
+      "Professor Enrique Jiménez said that this is the biggest expansion of the text in the last 100 years."
+     ]
+    ],
+    [
+     [
+      "Ep ima pet dijelova i oko 800 stihova, a većinom su to razgovori bogova.",
+      "The epic has five parts and about 800 verses, and most of them are conversations between gods."
+     ],
+     [
+      "Opisuje razaranje Babilonije oko 11. stoljeća prije nove ere.",
+      "It describes the destruction of Babylonia around the 11th century BC."
+     ],
+     [
+      "Glavni lik je Erra, bog rata i uništenja.",
+      "The main character is Erra, the god of war and destruction."
+     ],
+     [
+      "U novom dijelu vrhovni bog Marduk sam naređuje da se uništi njegova zemlja.",
+      "In the new part the chief god Marduk himself orders that his land be destroyed."
+     ]
+    ],
+    [
+     [
+      "Većina glinenih ploča nalazi se u Iračkom nacionalnom muzeju u Bagdadu.",
+      "Most of the clay tablets are in the Iraq National Museum in Baghdad."
+     ],
+     [
+      "Iskopane su prije 40 i više godina, ali ih zbog ratova dugo niko nije proučavao.",
+      "They were dug up 40 or more years ago, but because of wars nobody studied them for a long time."
+     ],
+     [
+      "Oštećene dijelove pomogla je spojiti digitalna biblioteka koja koristi vještačku inteligenciju.",
+      "A digital library that uses artificial intelligence helped put the damaged parts together."
+     ],
+     [
+      "Projekat je trajao pet godina, a novo izdanje ima i prijevod na arapski.",
+      "The project lasted five years, and the new edition also has an Arabic translation."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ep",
+     "epic"
+    ],
+    [
+     "stih",
+     "verse"
+    ],
+    [
+     "razaranje",
+     "destruction"
+    ],
+    [
+     "bog",
+     "god"
+    ],
+    [
+     "glinena ploča",
+     "clay tablet"
+    ],
+    [
+     "proučavati",
+     "to study"
+    ],
+    [
+     "vještačka inteligencija",
+     "artificial intelligence"
+    ]
+   ]
+  },
   {
    "id": "261218264",
    "source": "Klix.ba",
@@ -4808,860 +5634,6 @@
     [
      "dozvola",
      "permission"
-    ]
-   ]
-  },
-  {
-   "id": "261217005",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/americki-operater-upozorava-da-bi-ljeti-mogao-iskljuciti-data-centre-kako-bi-domacinstva-postedio-redukcija-struje/261217005",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217005.jpg",
-   "published": "2026-12-17T06:52:00+01:00",
-   "title": [
-    "U SAD-u bi ljeti mogli isključiti data centre",
-    "Data centres in the USA could be switched off in summer"
-   ],
-   "body": [
-    [
-     [
-      "Najveći operater električne mreže u SAD-u, PJM, upozorio je da bi sljedećeg ljeta mogao isključiti data centre.",
-      "The largest electricity grid operator in the USA, PJM, warned that it could switch off data centres next summer."
-     ],
-     [
-      "Tako bi pokušao spriječiti nestanke struje u domaćinstvima u području oko Washingtona.",
-      "In that way it would try to prevent power cuts in households in the area around Washington."
-     ],
-     [
-      "PJM snabdijeva strujom oko 65 miliona ljudi, a data centri troše sve više energije.",
-      "PJM supplies about 65 million people with electricity, and data centres use more and more energy."
-     ]
-    ],
-    [
-     [
-      "Redukcije bi mogle pogoditi dijelove Marylanda, sjevernu Virginiju i sam Washington.",
-      "Power cuts could hit parts of Maryland, northern Virginia and Washington itself."
-     ],
-     [
-      "Sjeverna Virginija je najveće tržište data centara na svijetu, a u blizini nema dovoljno elektrana.",
-      "Northern Virginia is the largest data centre market in the world, and there are not enough power plants nearby."
-     ],
-     [
-      "Prije isključenja PJM bi kupio struju za hitne slučajeve i zamolio velike potrošače da smanje potrošnju.",
-      "Before a shutdown, PJM would buy emergency electricity and ask large consumers to reduce their consumption."
-     ],
-     [
-      "Kada ostanu bez struje, data centri obično koriste generatore na dizel.",
-      "When they lose power, data centres usually use diesel generators."
-     ]
-    ],
-    [
-     [
-      "Dave Souder iz PJM-a rekao je da su nove elektrane i dalekovodi jedino trajno rješenje.",
-      "Dave Souder from PJM said that new power plants and power lines are the only lasting solution."
-     ],
-     [
-      "PJM već ima pravo da isključi velike potrošače u hitnim slučajevima, ali ga još nije koristio.",
-      "PJM already has the right to switch off large consumers in emergencies, but it has not used it yet."
-     ],
-     [
-      "Direktor David Mills upozorio je da bi bez pomoći vlade situacija bila vrlo neizvjesna.",
-      "Director David Mills warned that without the government's help the situation would be very uncertain."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "struja",
-     "electricity"
-    ],
-    [
-     "mreža",
-     "grid, network"
-    ],
-    [
-     "isključiti",
-     "to switch off"
-    ],
-    [
-     "domaćinstvo",
-     "household"
-    ],
-    [
-     "elektrana",
-     "power plant"
-    ],
-    [
-     "potrošnja",
-     "consumption"
-    ],
-    [
-     "potrošač",
-     "consumer"
-    ],
-    [
-     "rješenje",
-     "solution"
-    ]
-   ]
-  },
-  {
-   "id": "261217001",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/trump-ulozio-veto-na-zakon-o-objavi-dosjea-jeffreyja-epsteina-kongres-najavljuje-odgovor/261217001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217001.jpg",
-   "published": "2026-12-17T06:20:00+01:00",
-   "title": [
-    "Trump stavio veto na zakon o dosjeima Epsteina",
-    "Trump vetoes the law on the Epstein files"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump uložio je u srijedu veto na zakon o dokumentima o Jeffreyju Epsteinu.",
-      "US President Donald Trump vetoed the law on documents about Jeffrey Epstein on Wednesday."
-     ],
-     [
-      "Zakon bi obavezao njegovu administraciju da objavi još dokumenata o tom slučaju.",
-      "The law would oblige his administration to publish more documents about that case."
-     ],
-     [
-      "Trump je Kongresu napisao da je zakon protiv ustava.",
-      "Trump wrote to Congress that the law is against the constitution."
-     ]
-    ],
-    [
-     [
-      "On tvrdi da je Ministarstvo pravde već objavilo sve što može, a da ne povrijedi privatnost žrtava.",
-      "He claims that the Justice Department has already published everything it can without harming the privacy of the victims."
-     ],
-     [
-      "Senat je ovaj mjesec usvojio zakon bez ijednog glasa protiv, a Predstavnički dom gotovo jednoglasno.",
-      "This month the Senate passed the law without a single vote against, and the House of Representatives almost unanimously."
-     ],
-     [
-      "Zakon bi dao žrtvama i članovima Kongresa pravo da tuže službenike koji ne poštuju obaveze.",
-      "The law would give victims and members of Congress the right to sue officials who do not respect their obligations."
-     ],
-     [
-      "Kongres sada može glasati da veto poništi, i tada bi zakon ipak stupio na snagu.",
-      "Congress can now vote to cancel the veto, and then the law would take effect after all."
-     ]
-    ],
-    [
-     [
-      "Demokrata Chuck Schumer rekao je da je to jedan od najjadnijih veta u historiji.",
-      "Democrat Chuck Schumer said that it is one of the most pathetic vetoes in history."
-     ],
-     [
-      "Republikanka Nancy Mace izjavila je da veto neće opstati.",
-      "Republican Nancy Mace stated that the veto will not survive."
-     ],
-     [
-      "Trumpovo ime se pojavljuje u ranije objavljenim dokumentima, ali on nije optužen ni za kakvo krivično djelo.",
-      "Trump's name appears in previously published documents, but he has not been charged with any crime."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "veto",
-     "veto"
-    ],
-    [
-     "zakon",
-     "law"
-    ],
-    [
-     "dosje",
-     "file, dossier"
-    ],
-    [
-     "ustav",
-     "constitution"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ],
-    [
-     "privatnost",
-     "privacy"
-    ],
-    [
-     "tužiti",
-     "to sue"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ]
-   ]
-  },
-  {
-   "id": "261216307",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/auto/i-u-njemackoj-vole-skodu-vec-18-godina-zaredom-je-najuspjesniji-uvozni-brend/261216307",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216307.jpg",
-   "published": "2026-12-16T22:20:00+01:00",
-   "title": [
-    "Škoda je 18 godina zaredom najprodavaniji uvozni brend u Njemačkoj",
-    "Škoda is the best-selling imported brand in Germany for the 18th year in a row"
-   ],
-   "body": [
-    [
-     [
-      "Češka Škoda je već 18 godina zaredom najuspješniji uvozni brend automobila u Njemačkoj.",
-      "The Czech Škoda has been the most successful imported car brand in Germany for 18 years in a row."
-     ],
-     [
-      "Do kraja novembra u Njemačkoj je registrovano 223.736 novih Škodinih vozila.",
-      "By the end of November, 223,736 new Škoda vehicles had been registered in Germany."
-     ],
-     [
-      "Šef Škode u Njemačkoj Frank Barwasser očekuje da će ih do kraja godine biti oko 240.000.",
-      "The head of Škoda in Germany, Frank Barwasser, expects that there will be about 240,000 by the end of the year."
-     ]
-    ],
-    [
-     [
-      "Škoda ima 8,6 posto tržišta i četvrta je među svim brendovima u zemlji.",
-      "Škoda has 8.6 percent of the market and is fourth among all brands in the country."
-     ],
-     [
-      "Više od 200.000 automobila godišnje prodala je u Njemačkoj samo četiri puta.",
-      "It has sold more than 200,000 cars a year in Germany only four times."
-     ],
-     [
-      "Ove godine tu granicu je prešla već u oktobru.",
-      "This year it passed that mark as early as October."
-     ],
-     [
-      "Najviše je porasla prodaja električnih automobila, i to za 49 posto.",
-      "Sales of electric cars rose the most, by 49 percent."
-     ]
-    ],
-    [
-     [
-      "Zato je Škoda sada drugi najveći brend električnih automobila u Njemačkoj.",
-      "That is why Škoda is now the second largest brand of electric cars in Germany."
-     ],
-     [
-      "Kupci mogu birati između 11 modela, od malih automobila do velikih SUV vozila.",
-      "Buyers can choose between 11 models, from small cars to large SUVs."
-     ],
-     [
-      "Nova Octavia je prvi Škodin model s potpunim hibridnim pogonom.",
-      "The new Octavia is Škoda's first model with a full hybrid drive."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "automobil",
-     "car"
-    ],
-    [
-     "uvozni",
-     "imported"
-    ],
-    [
-     "brend",
-     "brand"
-    ],
-    [
-     "prodaja",
-     "sales"
-    ],
-    [
-     "tržište",
-     "market"
-    ],
-    [
-     "vozilo",
-     "vehicle"
-    ],
-    [
-     "kupac",
-     "buyer"
-    ],
-    [
-     "električni",
-     "electric"
-    ]
-   ]
-  },
-  {
-   "id": "261216291",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/caj-uz-odredene-namirnice-moze-smanjiti-apsorpciju-zeljeza-obratite-paznju-na-ovu-naviku/261216291",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216291.jpg",
-   "published": "2026-12-16T20:53:00+01:00",
-   "title": [
-    "Čaj poslije jela može smanjiti unos željeza",
-    "Tea after a meal can reduce iron intake"
-   ],
-   "body": [
-    [
-     [
-      "Mnogi ljudi piju čaj odmah poslije jela, jer misle da pomaže probavi.",
-      "Many people drink tea right after a meal, because they think it helps digestion."
-     ],
-     [
-      "Međutim, crni i zeleni čaj mogu smanjiti koliko željeza tijelo uzme iz hrane.",
-      "However, black and green tea can reduce how much iron the body takes from food."
-     ],
-     [
-      "Za to su odgovorni polifenoli, posebno tanini, koji se u probavi vežu za željezo.",
-      "Polyphenols are responsible for this, especially tannins, which bind to iron during digestion."
-     ]
-    ],
-    [
-     [
-      "To je važno kada jedemo hranu bogatu željezom, kao što su crveno meso, špinat, blitva i grah.",
-      "This is important when we eat food rich in iron, such as red meat, spinach, chard and beans."
-     ],
-     [
-      "Najviše bi trebale paziti žene, posebno one koje imaju jake menstruacije.",
-      "Women should be the most careful, especially those who have heavy periods."
-     ],
-     [
-      "Ako tijelo dugo nema dovoljno željeza, može doći do anemije.",
-      "If the body does not have enough iron for a long time, anaemia can develop."
-     ],
-     [
-      "Znaci su umor, slabost i blijeda koža.",
-      "The signs are tiredness, weakness and pale skin."
-     ]
-    ],
-    [
-     [
-      "Nije jasno koliko mlijeko u čaju mijenja ovaj efekat.",
-      "It is not clear how much milk in tea changes this effect."
-     ],
-     [
-      "Stručnjaci savjetuju da poslije jela sačekamo najmanje sat prije nego što popijemo čaj.",
-      "Experts advise that we wait at least an hour after a meal before we drink tea."
-     ],
-     [
-      "Čaj zato ne treba izbaciti, ali je važno kada ga pijemo.",
-      "So tea does not need to be cut out, but it is important when we drink it."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "čaj",
-     "tea"
-    ],
-    [
-     "željezo",
-     "iron"
-    ],
-    [
-     "probava",
-     "digestion"
-    ],
-    [
-     "hrana",
-     "food"
-    ],
-    [
-     "umor",
-     "tiredness"
-    ],
-    [
-     "slabost",
-     "weakness"
-    ],
-    [
-     "savjetovati",
-     "to advise"
-    ],
-    [
-     "sačekati",
-     "to wait"
-    ]
-   ]
-  },
-  {
-   "id": "261216259",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/misteriozna-misija-jake27-najrjedi-americki-spijunski-avion-sat-i-po-kruzio-nad-jadranom-koga-je-slusao/261216259",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216259.jpg",
-   "published": "2026-12-16T18:30:00+01:00",
-   "title": [
-    "Rijedak američki špijunski avion kružio nad Jadranom",
-    "A rare American spy plane circled over the Adriatic"
-   ],
-   "body": [
-    [
-     [
-      "Američki vojni avion RC-135U u srijedu je oko sat i po kružio iznad južnog Jadrana.",
-      "On Wednesday, the American military plane RC-135U circled over the southern Adriatic for about an hour and a half."
-     ],
-     [
-      "Letio je na visini od oko 11.500 metara, između Dubrovnika i obale Crne Gore i Albanije.",
-      "It flew at a height of about 11,500 metres, between Dubrovnik and the coast of Montenegro and Albania."
-     ],
-     [
-      "Let se mogao pratiti na internetu, a avion je imao oznaku JAKE27.",
-      "The flight could be followed on the internet, and the plane had the call sign JAKE27."
-     ]
-    ],
-    [
-     [
-      "Amerika ima samo 2 takva aviona, a oba su u bazi Offutt u Nebraski.",
-      "America has only 2 such planes, and both are at Offutt base in Nebraska."
-     ],
-     [
-      "Njihov zadatak je da otkriju radarske signale stranih vojnih sistema na kopnu, moru i u zraku.",
-      "Their task is to detect the radar signals of foreign military systems on land, at sea and in the air."
-     ],
-     [
-      "U avionu radi više od 20 ljudi, među njima najmanje 10 stručnjaka za elektronsko ratovanje.",
-      "More than 20 people work in the plane, among them at least 10 experts in electronic warfare."
-     ],
-     [
-      "Avion je poletio iz Velike Britanije, a prije Jadrana letio je i iznad Crnog mora.",
-      "The plane took off from Great Britain, and before the Adriatic it also flew over the Black Sea."
-     ]
-    ],
-    [
-     [
-      "Ovi avioni obično lete blizu Rusije i Kine, na primjer iznad Baltika ili Crnog mora.",
-      "These planes usually fly near Russia and China, for example over the Baltic or the Black Sea."
-     ],
-     [
-      "Zato je let neobičan, jer su sve zemlje oko južnog Jadrana članice NATO-a.",
-      "That is why the flight is unusual, because all the countries around the southern Adriatic are NATO members."
-     ],
-     [
-      "Prema javnim podacima, takav avion ranije nije zabilježen iznad Jadrana.",
-      "According to public data, such a plane has not been recorded over the Adriatic before."
-     ],
-     [
-      "Zvanično objašnjenje za ovaj let još nije objavljeno.",
-      "An official explanation for this flight has not yet been published."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "avion",
-     "plane"
-    ],
-    [
-     "kružiti",
-     "to circle"
-    ],
-    [
-     "visina",
-     "height"
-    ],
-    [
-     "obala",
-     "coast"
-    ],
-    [
-     "zadatak",
-     "task"
-    ],
-    [
-     "signal",
-     "signal"
-    ],
-    [
-     "neobičan",
-     "unusual"
-    ],
-    [
-     "objašnjenje",
-     "explanation"
-    ]
-   ]
-  },
-  {
-   "id": "261216250",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/vucic-pozvao-na-bojkot-izbora-ko-izade-27-decembra-glasa-za-teror-i-zacrnjeni-ekran-informera/261216250",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216250.jpg",
-   "published": "2026-12-16T17:43:00+01:00",
-   "title": [
-    "Vučić poziva građane Srbije da ne glasaju",
-    "Vučić calls on the citizens of Serbia not to vote"
-   ],
-   "body": [
-    [
-     [
-      "Bivši predsjednik Srbije Aleksandar Vučić pozvao je građane da ne izađu na predsjedničke izbore 27. decembra.",
-      "The former president of Serbia, Aleksandar Vučić, called on citizens not to go to the presidential election on 27 December."
-     ],
-     [
-      "To je rekao u srijedu na konferenciji za medije u sjedištu svoje stranke SNS u Beogradu.",
-      "He said this on Wednesday at a press conference at the headquarters of his party SNS in Belgrade."
-     ],
-     [
-      "Rekao je da svi koji glasaju podržavaju zabranu televizije Informer.",
-      "He said that everyone who votes supports the ban on the television channel Informer."
-     ]
-    ],
-    [
-     [
-      "Regulatorno tijelo za medije zabranilo je program Informera na 7 dana.",
-      "The regulatory body for the media banned Informer's programme for 7 days."
-     ],
-     [
-      "Vučić tvrdi da je zabrana počela baš sada kako ljudi ne bi gledali skupštinu SNS-a.",
-      "Vučić claims that the ban started right now so that people would not watch the SNS assembly."
-     ],
-     [
-      "Skupština počinje u četvrtak u 15:00 i bit će otvorena za javnost.",
-      "The assembly starts on Thursday at 15:00 and will be open to the public."
-     ],
-     [
-      "Vučić je najavio da će stranka dobiti nova vodstva i novo Političko vijeće.",
-      "Vučić announced that the party would get new leadership and a new Political Council."
-     ]
-    ],
-    [
-     [
-      "SNS je početkom decembra odlučio da neće učestvovati na ovim izborima.",
-      "At the beginning of December, the SNS decided that it would not take part in this election."
-     ],
-     [
-      "Izbori su prijevremeni jer je Vučić krajem septembra podnio ostavku.",
-      "The election is early because Vučić resigned at the end of September."
-     ],
-     [
-      "Na parlamentarnim izborima 25. oktobra većinu je osvojila Studentska lista.",
-      "In the parliamentary election on 25 October, the Student List won a majority."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "izbori",
-     "election"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "stranka",
-     "party"
-    ],
-    [
-     "zabrana",
-     "ban"
-    ],
-    [
-     "skupština",
-     "assembly"
-    ],
-    [
-     "ostavka",
-     "resignation"
-    ],
-    [
-     "prijevremen",
-     "early"
-    ],
-    [
-     "većina",
-     "majority"
-    ]
-   ]
-  },
-  {
-   "id": "261216226",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/putovanja/ramsko-jezero-pokazalo-svoje-drugo-lice-vodostaj-se-povukao/261216226",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216226.jpg",
-   "published": "2026-12-16T17:39:00+01:00",
-   "title": [
-    "Ramsko jezero gotovo bez vode: dno se vidi",
-    "Rama Lake almost without water: the bottom is visible"
-   ],
-   "body": [
-    [
-     [
-      "Nivo vode u Ramskom jezeru toliko je nizak da se vide velike površine dna.",
-      "The water level in Rama Lake is so low that large areas of the bottom are visible."
-     ],
-     [
-      "Fotografije iz zraka pokazuju ispucalu smeđu zemlju na mjestima gdje je obično tirkizna voda.",
-      "Photos from the air show cracked brown earth in places where there is usually turquoise water."
-     ],
-     [
-      "Jezero se nalazi u općini Prozor-Rama, oko 70 kilometara sjeverno od Mostara.",
-      "The lake is in the municipality of Prozor-Rama, about 70 kilometres north of Mostar."
-     ]
-    ],
-    [
-     [
-      "Voda se povukla u središnji dio, a nekadašnja ostrva sada izgledaju kao brda.",
-      "The water has withdrawn to the central part, and the former islands now look like hills."
-     ],
-     [
-      "Iz blata vire stari panjevi, a kroz blato teku mali potoci.",
-      "Old tree stumps stick out of the mud, and small streams run through the mud."
-     ],
-     [
-      "Jezero je dugo oko 12 kilometara, a najdublje je oko 95 metara.",
-      "The lake is about 12 kilometres long, and its deepest point is about 95 metres."
-     ],
-     [
-      "Nivo vode se može promijeniti i za 55 metara.",
-      "The water level can change by as much as 55 metres."
-     ]
-    ],
-    [
-     [
-      "Ramsko jezero je vještačko i nastalo je 1968. godine, kada je napravljena brana na rijeci Rami.",
-      "Rama Lake is artificial and was created in 1968, when a dam was built on the Rama River."
-     ],
-     [
-      "Njegova voda pokreće hidroelektranu Rama, koja proizvodi struju.",
-      "Its water drives the Rama hydroelectric power plant, which produces electricity."
-     ],
-     [
-      "Nivo zavisi od kiše i od rada elektrane.",
-      "The level depends on rain and on the work of the power plant."
-     ],
-     [
-      "Jezero se ponovo puni u proljeće, kada se otopi snijeg na planinama.",
-      "The lake fills up again in spring, when the snow on the mountains melts."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "jezero",
-     "lake"
-    ],
-    [
-     "nivo",
-     "level"
-    ],
-    [
-     "dno",
-     "bottom"
-    ],
-    [
-     "blato",
-     "mud"
-    ],
-    [
-     "ostrvo",
-     "island"
-    ],
-    [
-     "brana",
-     "dam"
-    ],
-    [
-     "vještački",
-     "artificial"
-    ],
-    [
-     "puniti se",
-     "to fill up"
-    ]
-   ]
-  },
-  {
-   "id": "261216249",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/mirvic-okuplja-zanimljivu-ekipu-u-unisu-skoro-postavljen-na-kljucnu-poziciju/261216249",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216249.jpg",
-   "published": "2026-12-16T17:39:00+01:00",
-   "title": [
-    "Alen Škoro postao sportski direktor Unisa iz Vogošće",
-    "Alen Škoro has become sporting director of Unis from Vogošća"
-   ],
-   "body": [
-    [
-     [
-      "Bivši napadač Sarajeva Alen Škoro novi je sportski direktor kluba Unis iz Vogošće.",
-      "Former Sarajevo striker Alen Škoro is the new sporting director of the club Unis from Vogošća."
-     ],
-     [
-      "Klub je saopćio da će Škoro voditi cijeli sportski dio kluba.",
-      "The club announced that Škoro will run the whole sporting side of the club."
-     ],
-     [
-      "Unis sada igra u Drugoj ligi FBiH, koja je treći rang bh. nogometa.",
-      "Unis now plays in the Second League of the FBiH, which is the third tier of Bosnian football."
-     ]
-    ],
-    [
-     [
-      "Cilj kluba je da napravi jak tim koji bi jednog dana igrao u Premijer ligi BiH.",
-      "The club's goal is to build a strong team that would one day play in the Premier League of BiH."
-     ],
-     [
-      "Klub želi razviti i školu nogometa za mlade igrače.",
-      "The club also wants to develop a football school for young players."
-     ],
-     [
-      "Za Sarajevo je Škoro odigrao 138 utakmica i postigao 57 golova.",
-      "Škoro played 138 matches for Sarajevo and scored 57 goals."
-     ],
-     [
-      "Igrao je i za reprezentaciju BiH, a u inostranstvu za klubove kao što su Marseille i Rijeka.",
-      "He also played for the BiH national team, and abroad for clubs such as Marseille and Rijeka."
-     ]
-    ],
-    [
-     [
-      "Nakon karijere radio je u Akademiji Sarajeva, prvo kao šef skautinga, a zatim kao direktor.",
-      "After his career he worked at the Sarajevo Academy, first as head of scouting and then as director."
-     ],
-     [
-      "Klub od prošle sedmice zvanično vodi Sanin Mirvić.",
-      "Since last week, the club has been officially run by Sanin Mirvić."
-     ],
-     [
-      "On je u Unis došao u augustu, nakon neuspjele saradnje sa Željezničarom.",
-      "He came to Unis in August, after an unsuccessful partnership with Željezničar."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napadač",
-     "striker"
-    ],
-    [
-     "klub",
-     "club"
-    ],
-    [
-     "liga",
-     "league"
-    ],
-    [
-     "cilj",
-     "goal, aim"
-    ],
-    [
-     "utakmica",
-     "match"
-    ],
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "inostranstvo",
-     "abroad"
-    ],
-    [
-     "saradnja",
-     "cooperation, partnership"
-    ]
-   ]
-  },
-  {
-   "id": "261216228",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/auto/noviteti/kineski-brend-jetour-stigao-u-bih-otvoren-prvi-prodajno-servisni-centar/261216228",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261216228.jpg",
-   "published": "2026-12-16T17:23:00+01:00",
-   "title": [
-    "Kineski automobili Jetour stigli u Bosnu i Hercegovinu",
-    "Chinese Jetour cars have arrived in Bosnia and Herzegovina"
-   ],
-   "body": [
-    [
-     [
-      "Kineski proizvođač automobila Jetour otvorio je prvi prodajni i servisni centar u BiH.",
-      "The Chinese car maker Jetour has opened its first sales and service centre in BiH."
-     ],
-     [
-      "Centar se nalazi u Istočnom Sarajevu, a uskoro bi trebali stići i Banja Luka, Bijeljina, Mostar i Tuzla.",
-      "The centre is in Istočno Sarajevo, and Banja Luka, Bijeljina, Mostar and Tuzla should follow soon."
-     ],
-     [
-      "Jetour pripada kineskoj grupi Chery, a uvoznik za BiH je firma AC Nešković.",
-      "Jetour belongs to the Chinese Chery group, and the importer for BiH is the company AC Nešković."
-     ]
-    ],
-    [
-     [
-      "Brend brzo raste: 2018. godine prodao je 40.009 vozila, a 2025. čak 750.237.",
-      "The brand is growing fast: in 2018 it sold 40,009 vehicles, and in 2025 as many as 750,237."
-     ],
-     [
-      "Najjeftiniji model u BiH je Dashing, čija cijena počinje od 53.990 KM.",
-      "The cheapest model in BiH is the Dashing, whose price starts at 53,990 KM."
-     ],
-     [
-      "Najskuplji je T2 s pogonom na sva 4 točka, koji košta 81.990 KM.",
-      "The most expensive is the T2 with four-wheel drive, which costs 81,990 KM."
-     ],
-     [
-      "Kupci dobijaju garanciju od 7 godina ili 150.000 kilometara.",
-      "Buyers get a warranty of 7 years or 150,000 kilometres."
-     ]
-    ],
-    [
-     [
-      "Direktorica firme AC Nešković Jelena Janjić rekla je da su izabrali automobile koje bi i sami vozili.",
-      "The director of the company AC Nešković, Jelena Janjić, said that they chose cars they would drive themselves."
-     ],
-     [
-      "Ona je dodala da Jetour nudi luksuz i kvalitet po pristupačnoj cijeni.",
-      "She added that Jetour offers luxury and quality at an affordable price."
-     ],
-     [
-      "Početkom godine trebao bi stići i najmanji model, X50.",
-      "At the beginning of the year the smallest model, the X50, should also arrive."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "proizvođač",
-     "manufacturer"
-    ],
-    [
-     "automobil",
-     "car"
-    ],
-    [
-     "uvoznik",
-     "importer"
-    ],
-    [
-     "vozilo",
-     "vehicle"
-    ],
-    [
-     "cijena",
-     "price"
-    ],
-    [
-     "garancija",
-     "warranty"
-    ],
-    [
-     "kupac",
-     "buyer"
-    ],
-    [
-     "pristupačan",
-     "affordable"
     ]
    ]
   }
