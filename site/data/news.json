@@ -1,18 +1,864 @@
 {
- "updated": "2026-12-20T13:50:00+01:00",
+ "updated": "2026-12-20T18:50:00+01:00",
  "front": [
-  "261220059",
-  "261220067",
-  "261220056",
-  "261220061",
-  "261220057",
-  "261220064",
-  "261220023",
-  "261220044",
+  "261218211",
+  "261220125",
+  "261220120",
+  "261220117",
+  "261220110",
+  "261220127",
+  "261220076",
+  "261220087",
   "261220027",
-  "261220043"
+  "261220077"
  ],
  "articles": [
+  {
+   "id": "261218211",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/je-li-obavezna-srednja-skola-u-kantonu-sarajevo-promasaj-ili-dobar-potez/261218211",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261218211.jpg",
+   "published": "2026-12-20T18:17:00+01:00",
+   "title": [
+    "Obavezna srednja škola u Sarajevu: dobar potez ili greška?",
+    "Compulsory secondary school in Sarajevo: a good move or a mistake?"
+   ],
+   "body": [
+    [
+     [
+      "Srednja škola je u Kantonu Sarajevo obavezna od 2024. godine.",
+      "Secondary school has been compulsory in Sarajevo Canton since 2024."
+     ],
+     [
+      "Učenici moraju ići u školu dok ne dobiju zanimanje, a najduže do 22. godine.",
+      "Students must attend school until they gain a qualification, and at the latest until the age of 22."
+     ],
+     [
+      "Prije toga su bila obavezna samo prva dva razreda.",
+      "Before that, only the first two grades were compulsory."
+     ],
+     [
+      "Roditelji koji ne upišu dijete mogu platiti kaznu od 500 do 700 KM.",
+      "Parents who do not enrol their child can pay a fine of 500 to 700 KM."
+     ]
+    ],
+    [
+     [
+      "Ove godine je upisano 4.270 učenika, što je 78 više nego 2023. godine.",
+      "This year 4,270 students enrolled, which is 78 more than in 2023."
+     ],
+     [
+      "Ministarstvo je ove godine centru za socijalni rad prijavilo 79 djece koja nisu upisana.",
+      "This year the ministry reported 79 children who were not enrolled to the social work centre."
+     ],
+     [
+      "Sindikat smatra da zakon donosi samo loše posljedice, jer neki učenici imaju i 600 neopravdanih sati.",
+      "The union believes the law brings only bad consequences, because some students have as many as 600 unexcused hours."
+     ],
+     [
+      "Predsjednik sindikata Admir Šuvalić rekao je da je obavezno obrazovanje postalo fakultativno, odnosno neobavezno.",
+      "Union president Admir Šuvalić said that compulsory education has become optional."
+     ]
+    ],
+    [
+     [
+      "Roditelji podržavaju zakon, ali kažu da porodice trebaju pomoć za knjige i opremu.",
+      "Parents support the law, but say families need help with books and equipment."
+     ],
+     [
+      "Antonija Sučić iz udruženja srednjoškolaca rekla je da učenik ne bi trebao ostati u školi samo zbog zakona.",
+      "Antonija Sučić from the secondary school students' association said that a student should not stay in school only because of the law."
+     ],
+     [
+      "Stručnjak Nedim Krajišnik smatra da je ideja dobra, ali da škole trebaju bolje nastavnike i više podrške.",
+      "Expert Nedim Krajišnik believes the idea is good, but that schools need better teachers and more support."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "obavezan",
+     "compulsory"
+    ],
+    [
+     "srednja škola",
+     "secondary school"
+    ],
+    [
+     "upisati",
+     "to enrol"
+    ],
+    [
+     "kazna",
+     "fine, penalty"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "učenik",
+     "student, pupil"
+    ],
+    [
+     "zakon",
+     "law"
+    ],
+    [
+     "nastavnik",
+     "teacher"
+    ]
+   ]
+  },
+  {
+   "id": "261220127",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/djevojcica-13-bez-marame-utrcala-na-teren-u-iranu-navijacice-izborile-njeno-pustanje/261220127",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220127.jpg",
+   "published": "2026-12-20T18:02:00+01:00",
+   "title": [
+    "Djevojčica bez marame utrčala na teren u Iranu",
+    "Girl without a headscarf ran onto the pitch in Iran"
+   ],
+   "body": [
+    [
+     [
+      "Djevojčica od 13 godina bez marame utrčala je na teren tokom utakmice kod Teherana.",
+      "A 13-year-old girl without a headscarf ran onto the pitch during a match near Tehran."
+     ],
+     [
+      "Igrali su Esteghlal i Fajr Sepasi na stadionu u gradu Shahr-e Qods.",
+      "Esteghlal and Fajr Sepasi were playing at the stadium in the town of Shahr-e Qods."
+     ],
+     [
+      "Djevojčica je s klupskom zastavom potrčala prema igraču Esteghlala Yasiru Asaniju jer ga je htjela zagrliti.",
+      "The girl ran towards Esteghlal player Yasir Asani with a club flag because she wanted to hug him."
+     ]
+    ],
+    [
+     [
+      "Utakmica je kratko prekinuta, a moralna policija ju je odvela sa terena.",
+      "The match was briefly stopped, and the morality police took her off the pitch."
+     ],
+     [
+      "Djevojčica se opirala, smijala se i mahala publici.",
+      "The girl resisted, laughed and waved to the crowd."
+     ],
+     [
+      "Žene na tribini glasno su tražile da je puste, i na kraju su je pustili.",
+      "The women in the stands loudly demanded that she be released, and in the end she was released."
+     ],
+     [
+      "Kasnije je rekla da je samo htjela doći do Asanijevog dresa.",
+      "She later said that she had only wanted to get Asani's shirt."
+     ]
+    ],
+    [
+     [
+      "Snimci su se brzo proširili društvenim mrežama.",
+      "The videos spread quickly on social networks."
+     ],
+     [
+      "Mnogi su se sjetili Sahar Khodayari, koja je umrla 2019. godine nakon hapšenja jer je htjela ući na stadion.",
+      "Many remembered Sahar Khodayari, who died in 2019 after being arrested because she wanted to enter a stadium."
+     ],
+     [
+      "Nakon toga Iran je ženama dozvolio da gledaju utakmice, ali zakon o marami još vrijedi.",
+      "After that Iran allowed women to watch matches, but the headscarf law still applies."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "djevojčica",
+     "girl"
+    ],
+    [
+     "marama",
+     "headscarf"
+    ],
+    [
+     "teren",
+     "pitch, field"
+    ],
+    [
+     "zagrliti",
+     "to hug"
+    ],
+    [
+     "prekinuti",
+     "to stop, to interrupt"
+    ],
+    [
+     "pustiti",
+     "to release, to let go"
+    ],
+    [
+     "tribina",
+     "stand (in a stadium)"
+    ],
+    [
+     "dres",
+     "jersey, shirt"
+    ]
+   ]
+  },
+  {
+   "id": "261220125",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/promijenjena-lokacija-doceka-nove-godine-u-sarajevu-umjesto-na-parkingu-odrzat-ce-se-ispred-scc-a/261220125",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220125.jpg",
+   "published": "2026-12-20T17:45:00+01:00",
+   "title": [
+    "Doček Nove godine u Sarajevu bit će ispred SCC-a",
+    "New Year's Eve celebration in Sarajevo will be in front of SCC"
+   ],
+   "body": [
+    [
+     [
+      "Glavni doček Nove godine u Sarajevu neće biti na parkingu iza tržnog centra SCC.",
+      "The main New Year's Eve celebration in Sarajevo will not be in the car park behind the SCC shopping centre."
+     ],
+     [
+      "Koncert će se održati ispred SCC-a, blizu zgrade Parlamenta BiH na glavnoj ulici.",
+      "The concert will be held in front of SCC, near the BiH Parliament building on the main street."
+     ],
+     [
+      "To je za Klix.ba potvrdio gradski vijećnik Vedad Deljković iz DF-a.",
+      "City councillor Vedad Deljković from DF confirmed this to Klix.ba."
+     ]
+    ],
+    [
+     [
+      "Deljković je rekao da je prijedlog poslao gradonačelniku Samiru Avdiću još 27. oktobra.",
+      "Deljković said he had sent the proposal to Mayor Samir Avdić back on 27 October."
+     ],
+     [
+      "Parking iza SCC-a je privatan, pa bi grad morao platiti najam.",
+      "The car park behind SCC is private, so the city would have to pay rent."
+     ],
+     [
+      "Zbog toga je gradska vlast dobila mnogo kritika.",
+      "Because of that, the city government received a lot of criticism."
+     ],
+     [
+      "Prostor ispred SCC-a je javni, a promjena bi gradu uštedjela nešto novca.",
+      "The space in front of SCC is public, and the change would save the city some money."
+     ]
+    ],
+    [
+     [
+      "Na dočeku će nastupiti Zabranjeno pušenje, Bombaj štampa, Helem nejse, Samir Kadirić i HB Bend.",
+      "Zabranjeno pušenje, Bombaj štampa, Helem nejse, Samir Kadirić and HB Bend will perform at the celebration."
+     ],
+     [
+      "Više detalja grad će predstaviti na konferenciji za medije 23. decembra.",
+      "The city will present more details at a press conference on 23 December."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "doček Nove godine",
+     "New Year's Eve celebration"
+    ],
+    [
+     "lokacija",
+     "location"
+    ],
+    [
+     "vijećnik",
+     "councillor"
+    ],
+    [
+     "gradonačelnik",
+     "mayor"
+    ],
+    [
+     "najam",
+     "rent"
+    ],
+    [
+     "javni",
+     "public"
+    ],
+    [
+     "uštedjeti",
+     "to save (money)"
+    ],
+    [
+     "nastupiti",
+     "to perform"
+    ]
+   ]
+  },
+  {
+   "id": "261220117",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/sutra-najkraci-dan-i-najduza-noc-u-godini-a-onda-dani-postaju-sve-duzi/261220117",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220117.jpg",
+   "published": "2026-12-20T17:25:00+01:00",
+   "title": [
+    "Sutra je najkraći dan u godini, zatim dani rastu",
+    "Tomorrow is the shortest day of the year, then the days grow"
+   ],
+   "body": [
+    [
+     [
+      "U ponedjeljak, 21. decembra, bit će najkraći dan i najduža noć u godini.",
+      "On Monday, 21 December, there will be the shortest day and the longest night of the year."
+     ],
+     [
+      "Zimski solsticij počinje u 21:50 po našem vremenu.",
+      "The winter solstice begins at 21:50 our time."
+     ],
+     [
+      "Tada na sjevernoj polovini Zemlje počinje astronomska zima.",
+      "That is when astronomical winter begins in the northern half of the Earth."
+     ]
+    ],
+    [
+     [
+      "U Sarajevu će dan trajati samo oko 8 sati i 54 minute.",
+      "In Sarajevo the day will last only about 8 hours and 54 minutes."
+     ],
+     [
+      "Sunce će izaći malo poslije 7:15, a zaći će oko 16:10.",
+      "The sun will rise shortly after 7:15 and will set around 16:10."
+     ],
+     [
+      "Od 22. decembra dani će postajati duži, ali na početku samo nekoliko sekundi dnevno.",
+      "From 22 December the days will become longer, but at first only a few seconds a day."
+     ],
+     [
+      "Do 31. decembra sunce će zalaziti u 16:18, pa će se razlika prvo vidjeti uveče.",
+      "By 31 December the sun will set at 16:18, so the difference will first be seen in the evening."
+     ]
+    ],
+    [
+     [
+      "Jutra će još neko vrijeme biti tamna, jer najkasniji izlazak sunca dolazi početkom januara.",
+      "Mornings will stay dark for some time, because the latest sunrise comes at the beginning of January."
+     ],
+     [
+      "Razlog je to što Zemlja ne kruži oko Sunca u savršenom krugu.",
+      "The reason is that the Earth does not orbit the Sun in a perfect circle."
+     ],
+     [
+      "Astronomska zima traje do 20. marta 2027. godine, a najhladniji dani obično dolaze poslije solsticija.",
+      "Astronomical winter lasts until 20 March 2027, and the coldest days usually come after the solstice."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "najkraći",
+     "shortest"
+    ],
+    [
+     "noć",
+     "night"
+    ],
+    [
+     "solsticij",
+     "solstice"
+    ],
+    [
+     "trajati",
+     "to last"
+    ],
+    [
+     "izaći",
+     "to rise (sun), to go out"
+    ],
+    [
+     "zaći",
+     "to set (sun)"
+    ],
+    [
+     "sekunda",
+     "second"
+    ],
+    [
+     "krug",
+     "circle"
+    ]
+   ]
+  },
+  {
+   "id": "261220120",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/magyar-u-butmiru-s-komandantom-eufor-a-razgovarao-o-sigurnosnoj-situaciji-u-bih/261220120",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220120.jpg",
+   "published": "2026-12-20T17:19:00+01:00",
+   "title": [
+    "Mađarski premijer Magyar posjetio bazu EUFOR-a u Butmiru",
+    "Hungarian Prime Minister Magyar visited the EUFOR base in Butmir"
+   ],
+   "body": [
+    [
+     [
+      "Mađarski premijer Peter Magyar u nedjelju je posjetio komandu EUFOR-a u bazi Butmir u Sarajevu.",
+      "Hungarian Prime Minister Peter Magyar visited the EUFOR command at the Butmir base in Sarajevo on Sunday."
+     ],
+     [
+      "Tamo se sastao s komandantom misije, generalom Mauriziom Frondom.",
+      "There he met the commander of the mission, General Maurizio Fronda."
+     ],
+     [
+      "EUFOR je saopćio da su razgovarali o sigurnosnoj situaciji u Bosni i Hercegovini.",
+      "EUFOR announced that they had talked about the security situation in Bosnia and Herzegovina."
+     ]
+    ],
+    [
+     [
+      "Razgovarali su i o operaciji Althea, kako se zove misija EUFOR-a u BiH.",
+      "They also talked about Operation Althea, as the EUFOR mission in BiH is called."
+     ],
+     [
+      "Fronda je predstavio aktivnosti misije i zahvalio Mađarskoj na podršci.",
+      "Fronda presented the mission's activities and thanked Hungary for its support."
+     ],
+     [
+      "On je rekao da je važna saradnja s institucijama, lokalnim vlastima i građanima.",
+      "He said that cooperation with institutions, local authorities and citizens is important."
+     ],
+     [
+      "Na sastanku su pohvalili i rad mađarskih vojnika koji služe u EUFOR-u.",
+      "At the meeting they also praised the work of the Hungarian soldiers who serve in EUFOR."
+     ]
+    ],
+    [
+     [
+      "Nakon sastanka Magyar se potpisao u knjigu gostiju i razmijenio poklone s Frondom.",
+      "After the meeting Magyar signed the guest book and exchanged gifts with Fronda."
+     ],
+     [
+      "Zatim se družio s mađarskim vojnicima u bazi.",
+      "Then he spent time with the Hungarian soldiers at the base."
+     ],
+     [
+      "Tokom posjete Sarajevu nisu planirani službeni sastanci s domaćim političarima.",
+      "No official meetings with local politicians were planned during the visit to Sarajevo."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "premijer",
+     "prime minister"
+    ],
+    [
+     "baza",
+     "base"
+    ],
+    [
+     "komandant",
+     "commander"
+    ],
+    [
+     "sigurnosni",
+     "security (adj.)"
+    ],
+    [
+     "misija",
+     "mission"
+    ],
+    [
+     "vojnik",
+     "soldier"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ],
+    [
+     "posjeta",
+     "visit"
+    ]
+   ]
+  },
+  {
+   "id": "261220110",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/nacelnik-generalstaba-irana-nadoknadili-smo-skoro-sve-naoruzanje-koje-smo-ispalili/261220110",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220110.jpg",
+   "published": "2026-12-20T17:01:00+01:00",
+   "title": [
+    "Iranski general: Nadoknadili smo skoro sve ispaljeno oružje",
+    "Iranian general: We have replaced almost all the weapons we fired"
+   ],
+   "body": [
+    [
+     [
+      "Načelnik Generalštaba iranske vojske Ali Abdolahi rekao je u nedjelju da je Iran nadoknadio skoro svo oružje.",
+      "The chief of the General Staff of the Iranian army, Ali Abdolahi, said on Sunday that Iran had replaced almost all its weapons."
+     ],
+     [
+      "Riječ je o oružju koje je Iran ispalio tokom rata.",
+      "These are the weapons that Iran fired during the war."
+     ],
+     [
+      "To je izjavio tokom posjete državnoj televiziji IRINN u Teheranu, javlja agencija Reuters.",
+      "He said this during a visit to the state television IRINN in Tehran, the Reuters agency reports."
+     ]
+    ],
+    [
+     [
+      "Abdolahi je rekao da Iran sada ima vrlo dobru vojnu proizvodnju.",
+      "Abdolahi said that Iran now has very good military production."
+     ],
+     [
+      "Nije rekao o kojem se oružju radi niti koliko ga ima.",
+      "He did not say which weapons are involved or how many there are."
+     ],
+     [
+      "Iranski mediji objavili su i prve snimke postavljanja mina u Hormuškom moreuzu.",
+      "Iranian media also published the first footage of mines being laid in the Strait of Hormuz."
+     ],
+     [
+      "Dan ranije Revolucionarna garda je saopćila da su četiri tankera zapaljena nakon eksplozija u moreuzu.",
+      "A day earlier the Revolutionary Guard announced that four tankers had been set on fire after explosions in the strait."
+     ]
+    ],
+    [
+     [
+      "SAD i Izrael napali su Iran 28. februara.",
+      "The USA and Israel attacked Iran on 28 February."
+     ],
+     [
+      "Iran je nakon toga napadao Izrael i zemlje Zaljeva u kojima su američke baze.",
+      "After that Iran attacked Israel and the Gulf countries where there are American bases."
+     ],
+     [
+      "Sukob je otežao promet brodova i podigao cijene energije u svijetu.",
+      "The conflict has made ship traffic more difficult and raised energy prices around the world."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "načelnik",
+     "chief, head"
+    ],
+    [
+     "oružje",
+     "weapons"
+    ],
+    [
+     "nadoknaditi",
+     "to replace, to make up for"
+    ],
+    [
+     "ispaliti",
+     "to fire (a weapon)"
+    ],
+    [
+     "proizvodnja",
+     "production"
+    ],
+    [
+     "mina",
+     "mine (explosive)"
+    ],
+    [
+     "moreuz",
+     "strait"
+    ],
+    [
+     "sukob",
+     "conflict"
+    ]
+   ]
+  },
+  {
+   "id": "261220077",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/historicar-godinama-trazio-autora-crteza-iz-1808-godine-umjetna-inteligencija-ga-nasla-za-22-minute/261220077",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220077.jpg",
+   "published": "2026-12-20T15:29:00+01:00",
+   "title": [
+    "Umjetna inteligencija za 22 minute našla autora starih crteža",
+    "Artificial intelligence found the author of old drawings in 22 minutes"
+   ],
+   "body": [
+    [
+     [
+      "Kanadski historičar Mark Humphries godinama je tražio autora jedne knjige crteža iz 1808. godine.",
+      "Canadian historian Mark Humphries spent years searching for the author of a book of drawings from 1808."
+     ],
+     [
+      "Knjiga se čuva u biblioteci Univerziteta Yale, a autor se nikada nije potpisao.",
+      "The book is kept in the Yale University library, and the author never signed it."
+     ],
+     [
+      "Novi model kompanije OpenAI našao je mogućeg autora za 22 minute.",
+      "A new model from the company OpenAI found a possible author in 22 minutes."
+     ]
+    ],
+    [
+     [
+      "Knjiga ima 84 stranice, a na 34 stranice su crteži iz Kanade.",
+      "The book has 84 pages, and 34 pages have drawings from Canada."
+     ],
+     [
+      "Humphries je modelu dao slike stranica, svoj naučni rad i kratko pitanje.",
+      "Humphries gave the model images of the pages, his academic paper and a short question."
+     ],
+     [
+      "Model je zaključio da je autor francuski plemić Louis de Rohan-Chabot, koji je 1808. bio britanski oficir u Kanadi.",
+      "The model concluded that the author was French nobleman Louis de Rohan-Chabot, who was a British officer in Canada in 1808."
+     ],
+     [
+      "Pomoću starih pisama i jednog dnevnika model je pokazao da je Chabot tada bio na tim mjestima.",
+      "With the help of old letters and a diary, the model showed that Chabot was in those places at the time."
+     ]
+    ],
+    [
+     [
+      "Humphries je zatim našao Chabotov putni dnevnik, u kojem je rukopis isti kao na crtežima.",
+      "Humphries then found Chabot's travel diary, in which the handwriting is the same as on the drawings."
+     ],
+     [
+      "Isti zadatak je dao i modelu kompanije Anthropic, koji je za 35 minuta došao do istog imena, ali nije našao dnevnik.",
+      "He gave the same task to a model from the company Anthropic, which reached the same name in 35 minutes, but did not find the diary."
+     ],
+     [
+      "Humphries je rekao da historičari sada mogu dobiti veliku pomoć od umjetne inteligencije.",
+      "Humphries said that historians can now get great help from artificial intelligence."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "historičar",
+     "historian"
+    ],
+    [
+     "crtež",
+     "drawing"
+    ],
+    [
+     "autor",
+     "author"
+    ],
+    [
+     "umjetna inteligencija",
+     "artificial intelligence"
+    ],
+    [
+     "dnevnik",
+     "diary"
+    ],
+    [
+     "rukopis",
+     "handwriting"
+    ],
+    [
+     "plemić",
+     "nobleman"
+    ],
+    [
+     "zadatak",
+     "task"
+    ]
+   ]
+  },
+  {
+   "id": "261220087",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/pred-punim-gledalistem-u-sarajevskom-rtv-domu-premijerno-izvedena-predstava-devet-zivota/261220087",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220087.jpg",
+   "published": "2026-12-20T14:56:00+01:00",
+   "title": [
+    "Predstava \"Devet života\" izvedena pred punom salom u Sarajevu",
+    "The play \"Nine Lives\" performed to a full house in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Predstava \"Devet života\" premijerno je izvedena 17. i 18. decembra u RTV domu u Sarajevu.",
+      "The play \"Nine Lives\" premiered on 17 and 18 December at the RTV dom in Sarajevo."
+     ],
+     [
+      "Obje večeri sala je bila puna, a publika je pokazala veliki interes.",
+      "Both evenings the hall was full, and the audience showed great interest."
+     ],
+     [
+      "Predstava je nastala prema priči američke spisateljice Ursule K. Le Guin.",
+      "The play is based on a story by the American writer Ursula K. Le Guin."
+     ]
+    ],
+    [
+     [
+      "Režirao ju je Abas Hamzi, a to je diplomski rad studentice Azre Dževahirić s Akademije scenskih umjetnosti.",
+      "It was directed by Abas Hamzi, and it is the graduation project of student Azra Dževahirić from the Academy of Performing Arts."
+     ],
+     [
+      "U predstavi glumi 13 glumaca.",
+      "13 actors perform in the play."
+     ],
+     [
+      "Ona spaja naučnu fantastiku i pozorište, a zgrada RTV doma postala je dio scene.",
+      "It combines science fiction and theatre, and the RTV dom building became part of the stage."
+     ],
+     [
+      "Publika može čuti muziku uživo i vidjeti video projekcije, a koristi se i umjetna inteligencija.",
+      "The audience can hear live music and see video projections, and artificial intelligence is also used."
+     ]
+    ],
+    [
+     [
+      "Predstava je završila projekat udruženja OKUP o neobičnim prostorima za umjetnost.",
+      "The play completed the OKUP association's project about unusual spaces for art."
+     ],
+     [
+      "Projekat je podržalo Ministarstvo civilnih poslova BiH.",
+      "The project was supported by the Ministry of Civil Affairs of BiH."
+     ],
+     [
+      "Autori teksta kažu da pune sale pokazuju da ljude zanima savremena i nezavisna umjetnost.",
+      "The authors of the text say that the full halls show that people are interested in contemporary and independent art."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "predstava",
+     "play, performance"
+    ],
+    [
+     "premijera",
+     "premiere"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "pozorište",
+     "theatre"
+    ],
+    [
+     "scena",
+     "stage"
+    ],
+    [
+     "umjetnost",
+     "art"
+    ],
+    [
+     "savremen",
+     "contemporary"
+    ]
+   ]
+  },
+  {
+   "id": "261220076",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/snijeg-na-bjelasnici-i-jahorini-tek-pred-bozic-za-skijanje-do-nove-godine-nedovoljno/261220076",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220076.jpg",
+   "published": "2026-12-20T13:57:00+01:00",
+   "title": [
+    "Snijeg na Bjelašnici i Jahorini tek pred Božić",
+    "Snow on Bjelašnica and Jahorina only before Christmas"
+   ],
+   "body": [
+    [
+     [
+      "Na Bjelašnici i Jahorini neće biti mnogo snijega prije Badnjaka.",
+      "There will not be much snow on Bjelašnica and Jahorina before Christmas Eve."
+     ],
+     [
+      "Snijeg se očekuje od četvrtka, 24. decembra, do subote, 26. decembra.",
+      "Snow is expected from Thursday, 24 December, to Saturday, 26 December."
+     ],
+     [
+      "Federalni hidrometeorološki zavod najavljuje za ponedjeljak oblačno vrijeme i kišu u cijeloj BiH.",
+      "The Federal Hydrometeorological Institute forecasts cloudy weather and rain across BiH for Monday."
+     ]
+    ],
+    [
+     [
+      "Prema prognozama, do subote bi na Bjelašnici moglo pasti između 9 i 18 centimetara snijega.",
+      "According to forecasts, between 9 and 18 centimetres of snow could fall on Bjelašnica by Saturday."
+     ],
+     [
+      "Na Jahorini se očekuje između 4 i 15 centimetara.",
+      "On Jahorina between 4 and 15 centimetres are expected."
+     ],
+     [
+      "Od 27. do 31. decembra trebalo bi biti suho i sunčano.",
+      "From 27 to 31 December it should be dry and sunny."
+     ],
+     [
+      "Noći će biti hladne, ali dnevne temperature mogle bi doći do 10 stepeni, pa bi se tanki snijeg otopio.",
+      "The nights will be cold, but daytime temperatures could reach 10 degrees, so the thin snow would melt."
+     ]
+    ],
+    [
+     [
+      "Zato snijega za skijanje do Nove godine vjerovatno neće biti dovoljno.",
+      "That is why there will probably not be enough snow for skiing until the New Year."
+     ],
+     [
+      "Za 1. i 2. januar najavljena je kiša na planinama, a 3. januara možda novi snijeg.",
+      "Rain on the mountains is forecast for 1 and 2 January, and possibly new snow on 3 January."
+     ],
+     [
+      "Skijaši bi trebali pratiti obavijesti olimpijskih centara o otvaranju staza.",
+      "Skiers should follow the announcements of the Olympic centres about the opening of the slopes."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "skijanje",
+     "skiing"
+    ],
+    [
+     "Badnjak",
+     "Christmas Eve"
+    ],
+    [
+     "prognoza",
+     "forecast"
+    ],
+    [
+     "otopiti se",
+     "to melt"
+    ],
+    [
+     "dovoljno",
+     "enough"
+    ],
+    [
+     "planina",
+     "mountain"
+    ],
+    [
+     "staza",
+     "ski slope, trail"
+    ]
+   ]
+  },
   {
    "id": "261220043",
    "source": "Klix.ba",
@@ -4832,836 +5678,6 @@
     [
      "bijeg",
      "escape, flight"
-    ]
-   ]
-  },
-  {
-   "id": "261218245",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/drama-zbog-nove-netflixove-serije-traze-otkazivanje-jer-podsjeca-na-tragediju-u-kojoj-je-poginulo-16-ljudi/261218245",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218245.jpg",
-   "published": "2026-12-18T16:37:00+01:00",
-   "title": [
-    "Peticija traži da Netflix otkaže novu seriju o hokeju",
-    "Petition asks Netflix to cancel new hockey series"
-   ],
-   "body": [
-    [
-     [
-      "Na stranici change.org pokrenuta je peticija koja traži da Netflix otkaže seriju The Sticks.",
-      "A petition has been launched on change.org asking Netflix to cancel the series The Sticks."
-     ],
-     [
-      "Kritičari kažu da serija podsjeća na tragediju iz 2018. godine u Kanadi, u kojoj je poginulo 16 ljudi.",
-      "Critics say the series resembles a tragedy from 2018 in Canada, in which 16 people died."
-     ],
-     [
-      "Premijera je planirana za 4. februar.",
-      "The premiere is planned for 4 February."
-     ]
-    ],
-    [
-     [
-      "Serija ima 8 epizoda i prati srednjoškolski hokejaški tim iz malog grada u Minnesoti.",
-      "The series has 8 episodes and follows a high school hockey team from a small town in Minnesota."
-     ],
-     [
-      "U priči jedna udovica preuzima tim nakon što je umrlo nekoliko igrača.",
-      "In the story, a widow takes over the team after several players have died."
-     ],
-     [
-      "Glavnu ulogu igra Michelle Monaghan, a trejler je objavljen 15. decembra.",
-      "Michelle Monaghan plays the lead role, and the trailer was released on 15 December."
-     ],
-     [
-      "Seriju je napravila kompanija 21 Laps, koja je napravila i Stranger Things.",
-      "The series was made by the company 21 Laps, which also made Stranger Things."
-     ]
-    ],
-    [
-     [
-      "U aprilu 2018. godine autobus juniorskog tima Humboldt Broncos sudario se s kamionom.",
-      "In April 2018, the bus of the junior team Humboldt Broncos collided with a truck."
-     ],
-     [
-      "Scott Thomas, čiji je sin Evan poginuo u nesreći, rekao je da serija uopće ne prikazuje ono što im se desilo.",
-      "Scott Thomas, whose son Evan died in the crash, said that the series does not show what happened to them at all."
-     ],
-     [
-      "Netflix je odgovorio da je serija izmišljena i da nije inspirisana stvarnim događajem.",
-      "Netflix replied that the series is fictional and not inspired by a real event."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "peticija",
-     "petition"
-    ],
-    [
-     "otkazati",
-     "to cancel"
-    ],
-    [
-     "serija",
-     "series"
-    ],
-    [
-     "poginuti",
-     "to be killed, to die (in an accident)"
-    ],
-    [
-     "udovica",
-     "widow"
-    ],
-    [
-     "nesreća",
-     "accident"
-    ],
-    [
-     "izmišljen",
-     "fictional, made up"
-    ]
-   ]
-  },
-  {
-   "id": "261218215",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/secer-i-meso-s-rostilja-ostecuju-kolagen-u-kozi-cime-ih-zamijeniti/261218215",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218215.jpg",
-   "published": "2026-12-18T16:24:00+01:00",
-   "title": [
-    "Šećer i meso s roštilja mogu oštetiti kožu",
-    "Sugar and grilled meat can damage the skin"
-   ],
-   "body": [
-    [
-     [
-      "Kolagen daje koži čvrstoću i elastičnost, ali ga s godinama ima sve manje.",
-      "Collagen gives the skin firmness and elasticity, but there is less and less of it with age."
-     ],
-     [
-      "Istraživanja pokazuju da hrana s mnogo šećera i hrana pečena na visokoj temperaturi mogu ubrzati taj proces.",
-      "Research shows that food with a lot of sugar and food cooked at high temperatures can speed up this process."
-     ],
-     [
-      "S druge strane, vitamin C pomaže tijelu da stvara novi kolagen.",
-      "On the other hand, vitamin C helps the body make new collagen."
-     ]
-    ],
-    [
-     [
-      "Šećer se veže za kolagen i stvara spojeve koje tijelo teško popravlja.",
-      "Sugar binds to collagen and creates compounds that the body has trouble repairing."
-     ],
-     [
-      "Naučnici iz New Yorka izmjerili su te spojeve u 549 vrsta hrane.",
-      "Scientists from New York measured these compounds in 549 kinds of food."
-     ],
-     [
-      "Pečenje na roštilju, prženje i pečenje u rerni povećali su ih od 10 do 100 puta.",
-      "Grilling, frying and roasting in the oven increased them from 10 to 100 times."
-     ],
-     [
-      "Studija s 3.267 žena pokazala je da žene koje piju 8 ili više pića sedmično imaju više bora.",
-      "A study with 3,267 women showed that women who have 8 or more drinks a week have more wrinkles."
-     ]
-    ],
-    [
-     [
-      "Umjesto slatkiša, stručnjaci savjetuju svježe voće, a umjesto bijelog brašna integralne žitarice.",
-      "Instead of sweets, experts advise fresh fruit, and instead of white flour, whole grains."
-     ],
-     [
-      "Meso je bolje kuhati, dinstati ili pripremati na pari.",
-      "It is better to boil, stew or steam meat."
-     ],
-     [
-      "Vitamina C ima mnogo u paprikama, kiviju, jagodama, brokuli i kupusu.",
-      "There is a lot of vitamin C in peppers, kiwi, strawberries, broccoli and cabbage."
-     ],
-     [
-      "Najbolje ih je jesti svježe, jer toplota uništava vitamin C.",
-      "It is best to eat them fresh, because heat destroys vitamin C."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "koža",
-     "skin"
-    ],
-    [
-     "šećer",
-     "sugar"
-    ],
-    [
-     "roštilj",
-     "grill, barbecue"
-    ],
-    [
-     "bora",
-     "wrinkle"
-    ],
-    [
-     "voće",
-     "fruit"
-    ],
-    [
-     "toplota",
-     "heat"
-    ],
-    [
-     "oštetiti",
-     "to damage"
-    ]
-   ]
-  },
-  {
-   "id": "261218225",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/gastro/cevapi-burek-i-jabukovaca-sarajevo-medu-100-najboljih-gastronomskih-destinacija-na-svijetu/261218225",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218225.jpg",
-   "published": "2026-12-18T15:37:00+01:00",
-   "title": [
-    "Sarajevo među 100 najboljih gradova za hranu na svijetu",
-    "Sarajevo among the 100 best food cities in the world"
-   ],
-   "body": [
-    [
-     [
-      "Vodič TasteAtlas u petak je objavio listu 100 najboljih gradova za hranu na svijetu.",
-      "The TasteAtlas guide on Friday published a list of the 100 best food cities in the world."
-     ],
-     [
-      "Sarajevo je na 69. mjestu s prosječnom ocjenom 4,12.",
-      "Sarajevo is in 69th place with an average rating of 4.12."
-     ],
-     [
-      "To je jedini grad iz bivše Jugoslavije na listi.",
-      "It is the only city from the former Yugoslavia on the list."
-     ]
-    ],
-    [
-     [
-      "U Sarajevu TasteAtlas preporučuje ćevape, burek i jabukovaču, a spominje i Sarajevsku pivaru.",
-      "In Sarajevo, TasteAtlas recommends ćevapi, burek and apple brandy, and it also mentions the Sarajevo Brewery."
-     ],
-     [
-      "Od restorana preporučuje ćevabdžinice Nune i Željo te aščinicu Hadžibajrić.",
-      "Among restaurants, it recommends the ćevapi shops Nune and Željo and the Hadžibajrić eatery."
-     ],
-     [
-      "Istu ocjenu kao Sarajevo imaju i London, Los Angeles i kineski grad Chengdu.",
-      "London, Los Angeles and the Chinese city of Chengdu have the same rating as Sarajevo."
-     ],
-     [
-      "Na prvom mjestu je Tokio s ocjenom 4,66, a slijede Pariz i Istanbul.",
-      "In first place is Tokyo with a rating of 4.66, followed by Paris and Istanbul."
-     ]
-    ],
-    [
-     [
-      "Italija ima najviše gradova na listi, čak 13.",
-      "Italy has the most cities on the list, as many as 13."
-     ],
-     [
-      "Među njima su Rim, Napulj, Bologna, Firenca i Venecija.",
-      "Among them are Rome, Naples, Bologna, Florence and Venice."
-     ],
-     [
-      "Od gradova u regiji Solun je na 31. mjestu, Atina na 36., a Budimpešta na 41. mjestu.",
-      "Of the cities in the region, Thessaloniki is in 31st place, Athens in 36th and Budapest in 41st."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "lista",
-     "list"
-    ],
-    [
-     "ocjena",
-     "rating, grade"
-    ],
-    [
-     "prosječan",
-     "average"
-    ],
-    [
-     "preporučiti",
-     "to recommend"
-    ],
-    [
-     "mjesto",
-     "place"
-    ],
-    [
-     "jabukovača",
-     "apple brandy"
-    ],
-    [
-     "bivši",
-     "former"
-    ]
-   ]
-  },
-  {
-   "id": "261218161",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/vinko-marinovic-podnio-neopozivu-ostavku-na-mjesto-trenera-borca/261218161",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218161.jpg",
-   "published": "2026-12-18T13:04:00+01:00",
-   "title": [
-    "Trener Borca dao ostavku nakon poraza 0:6",
-    "Borac coach resigns after a 0:6 defeat"
-   ],
-   "body": [
-    [
-     [
-      "Vinko Marinović podnio je neopozivu ostavku na mjesto trenera Borca iz Banje Luke.",
-      "Vinko Marinović has submitted an irrevocable resignation as coach of Borac from Banja Luka."
-     ],
-     [
-      "Klub je to objavio dan nakon teškog poraza od latvijske Rige.",
-      "The club announced it a day after a heavy defeat against Latvian club Riga."
-     ],
-     [
-      "Ostavku je dao i njegov prvi pomoćnik Danimir Milkanović.",
-      "His first assistant Danimir Milkanović also resigned."
-     ]
-    ],
-    [
-     [
-      "Borac je u Banjoj Luci izgubio 0:6 u posljednjem kolu Konferencijske lige.",
-      "Borac lost 0:6 in Banja Luka in the last round of the Conference League."
-     ],
-     [
-      "To je najteži evropski poraz u historiji kluba.",
-      "It is the heaviest European defeat in the club's history."
-     ],
-     [
-      "Marinović je ovo bio treći put trener Borca.",
-      "This was Marinović's third time as Borac coach."
-     ],
-     [
-      "U tom periodu klub je osvojio titulu prvaka i ušao u ligašku fazu Konferencijske lige.",
-      "In that period the club won the championship title and reached the league phase of the Conference League."
-     ]
-    ],
-    [
-     [
-      "Klub mu se zahvalio na radu i poželio obojici puno sreće u karijeri.",
-      "The club thanked him for his work and wished both of them good luck in their careers."
-     ],
-     [
-      "Posljednju utakmicu jesenskog dijela Borac će igrati na stadionu \"Rođeni\" u Vrapčićima.",
-      "Borac will play the last match of the autumn part of the season at the \"Rođeni\" stadium in Vrapčići."
-     ],
-     [
-      "Tada će ekipu voditi pomoćnik Igor Mirković.",
-      "At that time the team will be led by assistant Igor Mirković."
-     ],
-     [
-      "Uprava će do kraja godine održati više sastanaka, a nakon toga će objaviti ime novog trenera.",
-      "The management will hold several meetings by the end of the year, and after that it will announce the name of the new coach."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ostavka",
-     "resignation"
-    ],
-    [
-     "neopoziv",
-     "irrevocable"
-    ],
-    [
-     "trener",
-     "coach"
-    ],
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "pomoćnik",
-     "assistant"
-    ],
-    [
-     "kolo",
-     "round (of a competition)"
-    ],
-    [
-     "uprava",
-     "management, board"
-    ]
-   ]
-  },
-  {
-   "id": "261218160",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/nikola-todorovic-udario-granicnog-policajca-bih-sakom-u-glavu-osuden-na-dva-mjeseca-zatvora/261218160",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218160.jpg",
-   "published": "2026-12-18T13:04:00+01:00",
-   "title": [
-    "Udario graničnog policajca, osuđen na dva mjeseca zatvora",
-    "He hit a border police officer and was sentenced to two months in prison"
-   ],
-   "body": [
-    [
-     [
-      "Sud BiH osudio je Nikolu Todorovića na 2 mjeseca zatvora jer je udario graničnog policajca.",
-      "The Court of BiH sentenced Nikola Todorović to 2 months in prison because he hit a border police officer."
-     ],
-     [
-      "Presuda se zasniva na sporazumu o priznanju krivnje.",
-      "The verdict is based on a plea agreement."
-     ],
-     [
-      "To znači da je optuženi priznao djelo i dogovorio kaznu s tužilaštvom.",
-      "This means that the defendant admitted the offence and agreed on a sentence with the prosecution."
-     ]
-    ],
-    [
-     [
-      "Incident se dogodio 2. juna 2022. godine oko 13:20 na graničnom prelazu Bratunac – Novi most.",
-      "The incident happened on 2 June 2022 at about 13:20 at the Bratunac – Novi most border crossing."
-     ],
-     [
-      "Todorović je došao na prelaz, iako nije htio preći granicu.",
-      "Todorović came to the crossing, although he did not want to cross the border."
-     ],
-     [
-      "Policajci su ga više puta upozorili i naredili mu da ode, ali on je to odbio.",
-      "The officers warned him several times and ordered him to leave, but he refused."
-     ],
-     [
-      "Bio je vidno uznemiren, kretao se po prelazu bez dozvole i prijetio policajcima.",
-      "He was visibly agitated, moved around the crossing without permission and threatened the officers."
-     ],
-     [
-      "Na kraju je jednog policajca udario šakom u glavu.",
-      "In the end he hit one officer in the head with his fist."
-     ]
-    ],
-    [
-     [
-      "Sud ga je proglasio krivim za napad na službenu osobu.",
-      "The court found him guilty of attacking an official."
-     ],
-     [
-      "Presuda je objavljena 16. decembra u sedmičnom pregledu rada suda.",
-      "The verdict was announced on 16 December in the court's weekly review of its work."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "granični",
-     "border (adj.)"
-    ],
-    [
-     "policajac",
-     "police officer"
-    ],
-    [
-     "presuda",
-     "verdict"
-    ],
-    [
-     "osuditi",
-     "to sentence"
-    ],
-    [
-     "prelaz",
-     "crossing"
-    ],
-    [
-     "šaka",
-     "fist"
-    ],
-    [
-     "prijetiti",
-     "to threaten"
-    ],
-    [
-     "zatvor",
-     "prison"
-    ]
-   ]
-  },
-  {
-   "id": "261218138",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/amar-osim-pred-povratkom-u-zeljeznicar-dolazi-s-planom-da-vrati-denisa-corica-na-trenersku-klupu/261218138",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218138.jpg",
-   "published": "2026-12-18T12:45:00+01:00",
-   "title": [
-    "Amar Osim mogao bi se vratiti u Željezničar",
-    "Amar Osim could return to Željezničar"
-   ],
-   "body": [
-    [
-     [
-      "Amar Osim bi se ove zime mogao vratiti u Željezničar.",
-      "Amar Osim could return to Željezničar this winter."
-     ],
-     [
-      "To su Klixu nezvanično potvrdili ljudi bliski klubu.",
-      "People close to the club unofficially confirmed this to Klix."
-     ],
-     [
-      "Osim ne bi bio trener, nego sportski direktor, kada klub dobije novu upravu.",
-      "Osim would not be the coach, but the sporting director, once the club gets new management."
-     ]
-    ],
-    [
-     [
-      "Njegov prvi zadatak bio bi da izabere novog trenera.",
-      "His first task would be to choose a new coach."
-     ],
-     [
-      "Najvjerovatnije bi to bio Denis Ćorić, koji je Željezničar već vodio od juna 2024. do maja 2025. godine.",
-      "Most likely it would be Denis Ćorić, who already led Željezničar from June 2024 to May 2025."
-     ],
-     [
-      "Ćorić je tada odveo klub u Konferencijsku ligu, ali je smijenjen nakon poraza od Širokog Brijega.",
-      "Ćorić then took the club to the Conference League, but was dismissed after a defeat against Široki Brijeg."
-     ],
-     [
-      "Sada vodi crnogorsku Sutjesku iz Nikšića.",
-      "He now coaches Sutjeska from Nikšić in Montenegro."
-     ]
-    ],
-    [
-     [
-      "Osim je najuspješniji trener u historiji Željezničara i s klubom je osvojio 10 trofeja.",
-      "Osim is the most successful coach in Željezničar's history and won 10 trophies with the club."
-     ],
-     [
-      "Klub nije bio prvak od 2013. godine.",
-      "The club has not been champion since 2013."
-     ],
-     [
-      "Nova uprava prvo mora dogovoriti uslove s obojicom, a čini se da su obojica spremni doći na Grbavicu.",
-      "The new management must first agree terms with both, and it seems both are ready to come to Grbavica."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "povratak",
-     "return"
-    ],
-    [
-     "sportski direktor",
-     "sporting director"
-    ],
-    [
-     "uprava",
-     "management, board"
-    ],
-    [
-     "trofej",
-     "trophy"
-    ],
-    [
-     "smijeniti",
-     "to dismiss"
-    ],
-    [
-     "nezvanično",
-     "unofficially"
-    ],
-    [
-     "uslov",
-     "condition, term"
-    ]
-   ]
-  },
-  {
-   "id": "261218150",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/hanka-paldum-objavila-fotografiju-s-rudarima-staru-47-godina-neke-veze-se-nikad-ne-raskidaju/261218150",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218150.jpg",
-   "published": "2026-12-18T12:38:00+01:00",
-   "title": [
-    "Hanka Paldum objavila staru fotografiju s rudarima",
-    "Hanka Paldum posts an old photo with miners"
-   ],
-   "body": [
-    [
-     [
-      "Pjevačica Hanka Paldum objavila je na Instagramu fotografiju staru 47 godina.",
-      "Singer Hanka Paldum posted a 47-year-old photo on Instagram."
-     ],
-     [
-      "Crno-bijela slika nastala je 1979. godine u Staroj jami u Kaknju.",
-      "The black-and-white picture was taken in 1979 in the Old Mine in Kakanj."
-     ],
-     [
-      "Tada je promovisala album \"Voljela sam, voljela\".",
-      "At that time she was promoting the album \"Voljela sam, voljela\"."
-     ]
-    ],
-    [
-     [
-      "Na fotografiji nosi rudarsku kacigu, drži mikrofon i pozdravlja rudare.",
-      "In the photo she is wearing a miner's helmet, holding a microphone and greeting the miners."
-     ],
-     [
-      "Napisala je da postoje susreti i pjesme koje vrijeme nikada ne izbriše.",
-      "She wrote that there are encounters and songs that time never erases."
-     ],
-     [
-      "Rekla je da su rudari uvijek zasluživali posebno poštovanje zbog snage, časti i teškog rada.",
-      "She said that miners have always deserved special respect because of their strength, honour and hard work."
-     ],
-     [
-      "Prošle su decenije, ali njena ljubav prema pjesmi i prijateljstvo s rudarima ostali su isti.",
-      "Decades have passed, but her love of song and her friendship with the miners have stayed the same."
-     ]
-    ],
-    [
-     [
-      "Paldum će povodom Dana rudara održati 3 koncerta.",
-      "Paldum will hold 3 concerts to mark Miners' Day."
-     ],
-     [
-      "Pjevat će 18. decembra u Brezi, 19. decembra u Kaknju i 21. decembra u Varešu.",
-      "She will sing on 18 December in Breza, 19 December in Kakanj and 21 December in Vareš."
-     ],
-     [
-      "Svi koncerti počinju u 18:00, a pjevačica kaže da se jako raduje susretu sa \"svojim rudarima\".",
-      "All the concerts start at 18:00, and the singer says she is really looking forward to meeting \"her miners\"."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevačica",
-     "singer (female)"
-    ],
-    [
-     "rudar",
-     "miner"
-    ],
-    [
-     "jama",
-     "mine, pit"
-    ],
-    [
-     "kaciga",
-     "helmet"
-    ],
-    [
-     "poštovanje",
-     "respect"
-    ],
-    [
-     "decenija",
-     "decade"
-    ],
-    [
-     "susret",
-     "meeting, encounter"
-    ]
-   ]
-  },
-  {
-   "id": "261218139",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/gastro/tasteatlas-uvrstio-sirnicu-na-15-mjesto-liste-najboljih-pekarskih-proizvoda-na-svijetu/261218139",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218139.jpg",
-   "published": "2026-12-18T12:34:00+01:00",
-   "title": [
-    "Bosanska sirnica među najboljim pecivima na svijetu",
-    "Bosnian sirnica among the best pastries in the world"
-   ],
-   "body": [
-    [
-     [
-      "Bosanska sirnica našla se na 15. mjestu liste najboljih pekarskih proizvoda na svijetu.",
-      "Bosnian sirnica has taken 15th place on the list of the best bakery products in the world."
-     ],
-     [
-      "Listu je objavio gastronomski vodič TasteAtlas u okviru svojih godišnjih nagrada.",
-      "The list was published by the food guide TasteAtlas as part of its annual awards."
-     ],
-     [
-      "Sirnica je dobila prosječnu ocjenu 4,30.",
-      "Sirnica received an average rating of 4.30."
-     ]
-    ],
-    [
-     [
-      "Rang-lista se zasniva na 36.925 ocjena za 536 vrsta peciva.",
-      "The ranking is based on 36,925 ratings for 536 kinds of pastry."
-     ],
-     [
-      "TasteAtlas opisuje sirnicu kao slanu pitu od tankih kora, sa sirom, pavlakom i jajima.",
-      "TasteAtlas describes sirnica as a savoury pie made of thin pastry sheets, with cheese, sour cream and eggs."
-     ],
-     [
-      "Pazarske mantije iz Srbije su na 18. mjestu, a makedonski zelnik na 21. mjestu.",
-      "Pazar mantije from Serbia are in 18th place, and Macedonian zelnik in 21st place."
-     ],
-     [
-      "Na prvom mjestu je portugalski kolač Pastel de Belém s ocjenom 4,60.",
-      "In first place is the Portuguese pastry Pastel de Belém with a rating of 4.60."
-     ]
-    ],
-    [
-     [
-      "BiH je dobro prošla i na drugim listama ovog vodiča.",
-      "BiH also did well on other lists of this guide."
-     ],
-     [
-      "Bosanska kuhinja je na 26. mjestu među 100 najboljih kuhinja svijeta.",
-      "Bosnian cuisine is in 26th place among the world's 100 best cuisines."
-     ],
-     [
-      "Travnički ćevapi su 19. među jelima, a Sarajevo je 69. na listi gradova s najboljom hranom.",
-      "Travnik ćevapi are 19th among dishes, and Sarajevo is 69th on the list of cities with the best food."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sirnica",
-     "cheese pie"
-    ],
-    [
-     "pecivo",
-     "pastry, baked good"
-    ],
-    [
-     "lista",
-     "list"
-    ],
-    [
-     "ocjena",
-     "rating, grade"
-    ],
-    [
-     "kora",
-     "pastry sheet"
-    ],
-    [
-     "pavlaka",
-     "sour cream"
-    ],
-    [
-     "kuhinja",
-     "cuisine, kitchen"
-    ],
-    [
-     "jelo",
-     "dish"
-    ]
-   ]
-  },
-  {
-   "id": "261218132",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/novakovic-bursac-gradani-bi-nakon-18-januara-mogli-ostati-bez-novih-licnih-karata-i-vozackih-dozvola/261218132",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218132.jpg",
-   "published": "2026-12-18T12:15:00+01:00",
-   "title": [
-    "Građani bi mogli ostati bez novih ličnih karata",
-    "Citizens could be left without new ID cards"
-   ],
-   "body": [
-    [
-     [
-      "Poslanica SNSD-a Snježana Novaković Bursać upozorava na problem s novim ličnim kartama i vozačkim dozvolama.",
-      "SNSD member of parliament Snježana Novaković Bursać is warning about a problem with new ID cards and driving licences."
-     ],
-     [
-      "Ona kaže da agencija IDDEEA neće na vrijeme nabaviti obrasce za ove dokumente.",
-      "She says that the IDDEEA agency will not obtain the forms for these documents in time."
-     ],
-     [
-      "IDDEEA je državna agencija koja izdaje lične dokumente u BiH.",
-      "IDDEEA is the state agency that issues personal documents in BiH."
-     ]
-    ],
-    [
-     [
-      "Sadašnji ugovor ističe 18. januara.",
-      "The current contract expires on 18 January."
-     ],
-     [
-      "Prema njenim riječima, nakon toga neće biti pravnog osnova za izdavanje dokumenata.",
-      "According to her, after that there will be no legal basis for issuing the documents."
-     ],
-     [
-      "Uprava agencije od augusta 2025. godine ne uspijeva završiti javnu nabavku obrazaca i opreme.",
-      "The agency's management has not managed to finish the public procurement of forms and equipment since August 2025."
-     ],
-     [
-      "Ured za razmatranje žalbi je tendersku dokumentaciju vraćao 4 ili 5 puta, jer nije bila u skladu sa zakonom.",
-      "The Appeals Review Office returned the tender documents 4 or 5 times, because they were not in line with the law."
-     ]
-    ],
-    [
-     [
-      "Novaković Bursać je rekla da postupak traje već godinu i po.",
-      "Novaković Bursać said that the procedure has already lasted a year and a half."
-     ],
-     [
-      "Ona je na sjednici Predstavničkog doma postavila pismeno pitanje i očekuje odgovor.",
-      "She asked a written question at a session of the House of Representatives and expects an answer."
-     ],
-     [
-      "Agencija bi mogla pokušati produžiti postojeći ugovor, ali ona misli da je vremena malo.",
-      "The agency could try to extend the existing contract, but she thinks there is little time."
-     ],
-     [
-      "IDDEEA se do sada nije oglasila o ovim tvrdnjama.",
-      "IDDEEA has not commented on these claims so far."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "lična karta",
-     "ID card"
-    ],
-    [
-     "vozačka dozvola",
-     "driving licence"
-    ],
-    [
-     "obrazac",
-     "form"
-    ],
-    [
-     "nabavka",
-     "procurement, purchase"
-    ],
-    [
-     "ugovor",
-     "contract"
-    ],
-    [
-     "žalba",
-     "appeal, complaint"
-    ],
-    [
-     "izdavati",
-     "to issue"
     ]
    ]
   }
