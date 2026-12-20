@@ -1,18 +1,950 @@
 {
- "updated": "2026-12-20T07:50:00+01:00",
+ "updated": "2026-12-20T13:50:00+01:00",
  "front": [
-  "261220001",
-  "261219154",
-  "261220003",
-  "261220002",
-  "261220005",
-  "261220009",
-  "261219152",
-  "261220004",
-  "261219008",
-  "261219080"
+  "261220059",
+  "261220067",
+  "261220056",
+  "261220061",
+  "261220057",
+  "261220064",
+  "261220023",
+  "261220044",
+  "261220027",
+  "261220043"
  ],
  "articles": [
+  {
+   "id": "261220043",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/tri-decenije-svake-zime-hibernirala-naucnici-zavirili-u-mozak-zene-kojoj-je-temperatura-padala-na-31-stepen/261220043",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220043.jpg",
+   "published": "2026-12-20T13:34:00+01:00",
+   "title": [
+    "Naučnici istražili mozak žene koja je zimi \"hibernirala\"",
+    "Scientists examined the brain of a woman who \"hibernated\" in winter"
+   ],
+   "body": [
+    [
+     [
+      "Jedna žena iz Holandije je 30 godina svake zime padala u stanje slično zimskom snu.",
+      "A woman from the Netherlands fell into a state similar to winter sleep every winter for 30 years."
+     ],
+     [
+      "Njena tjelesna temperatura padala je do 31 °C, a pokreti i reakcije su joj bili spori.",
+      "Her body temperature dropped to 31 °C, and her movements and reactions were slow."
+     ],
+     [
+      "Svakog proljeća bilo joj je bolje, a ljeti je bila potpuno normalna.",
+      "Every spring she got better, and in summer she was completely normal."
+     ]
+    ],
+    [
+     [
+      "Umrla je sa 57 godina, nakon teške operacije pluća, a mozak je ostavila nauci.",
+      "She died at 57, after a difficult lung operation, and she left her brain to science."
+     ],
+     [
+      "Istraživanje je vodila Chun-Xia Yi iz bolnice Amsterdam UMC.",
+      "The research was led by Chun-Xia Yi from the Amsterdam UMC hospital."
+     ],
+     [
+      "Naučnici su proučavali hipotalamus, dio mozga koji kontroliše tjelesnu temperaturu i hormone.",
+      "The scientists studied the hypothalamus, the part of the brain that controls body temperature and hormones."
+     ],
+     [
+      "Njegov oblik je bio normalan, ali su signali važnih hormona skoro nestali.",
+      "Its shape was normal, but the signals of important hormones had almost disappeared."
+     ],
+     [
+      "Jednog proteina bilo je oko 10 puta manje nego kod drugih žena iste dobi.",
+      "There was about 10 times less of one protein than in other women of the same age."
+     ]
+    ],
+    [
+     [
+      "Yi je rekla da se isto dešava kod malih životinja tekunica dok hiberniraju.",
+      "Yi said that the same thing happens in small animals called ground squirrels while they hibernate."
+     ],
+     [
+      "Autori misle da je to tijelo žene možda zaštitilo od niskih temperatura.",
+      "The authors think that this may have protected the woman's body from low temperatures."
+     ],
+     [
+      "Tim sada planira analizirati njen genom kako bi pronašao moguće uzroke.",
+      "The team now plans to analyse her genome in order to find possible causes."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "mozak",
+     "brain"
+    ],
+    [
+     "žena",
+     "woman"
+    ],
+    [
+     "temperatura",
+     "temperature"
+    ],
+    [
+     "zima",
+     "winter"
+    ],
+    [
+     "naučnik",
+     "scientist"
+    ],
+    [
+     "istraživanje",
+     "research"
+    ],
+    [
+     "tijelo",
+     "body"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ]
+   ]
+  },
+  {
+   "id": "261220067",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/borac-poveo-iz-penala-protiv-veleza-pogledajte-situaciju-koja-je-izazvala-petominutnu-nedoumicu-sudija/261220067",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220067.jpg",
+   "published": "2026-12-20T13:28:00+01:00",
+   "title": [
+    "Borac vodi protiv Veleža nakon penala i duge VAR provjere",
+    "Borac leads against Velež after a penalty and a long VAR check"
+   ],
+   "body": [
+    [
+     [
+      "Borac iz Banje Luke vodi sa 1:0 protiv Veleža na stadionu Rođeni u Mostaru.",
+      "Borac from Banja Luka is leading 1:0 against Velež at the Rođeni stadium in Mostar."
+     ],
+     [
+      "To je zaostala utakmica 10. kola WWin lige BiH i posljednja utakmica prvog dijela sezone.",
+      "It is a postponed match of the 10th round of the WWin League of BiH and the last match of the first part of the season."
+     ],
+     [
+      "Gol je iz penala u 18. minuti postigao David Vuković.",
+      "The goal was scored from a penalty in the 18th minute by David Vuković."
+     ]
+    ],
+    [
+     [
+      "Sudija Luka Bilbija dosudio je penal tek nakon VAR provjere, koja je trajala oko 5 minuta.",
+      "Referee Luka Bilbija awarded the penalty only after a VAR check that lasted about 5 minutes."
+     ],
+     [
+      "Sudije u VAR sobi tražile su da Bilbija sam pogleda snimak.",
+      "The referees in the VAR room asked Bilbija to watch the footage himself."
+     ],
+     [
+      "Na kraju je odlučeno da je prekršaj napravio igrač Veleža Adin Bajrić.",
+      "In the end it was decided that the foul was committed by Velež player Adin Bajrić."
+     ],
+     [
+      "Prije utakmice Borac je bio drugi sa 44 boda, jedan bod iza Zrinjskog.",
+      "Before the match Borac was second with 44 points, one point behind Zrinjski."
+     ],
+     [
+      "Velež je bio osmi sa 17 bodova.",
+      "Velež was eighth with 17 points."
+     ]
+    ],
+    [
+     [
+      "Ako pobijedi, Borac će preuzeti prvo mjesto na tabeli.",
+      "If it wins, Borac will take first place in the table."
+     ],
+     [
+      "Klub je nedavno izgubio 0:6 od Rige u Konferencijskoj ligi, što je njegov najteži poraz u Evropi.",
+      "The club recently lost 0:6 to Riga in the Conference League, which is its heaviest defeat in Europe."
+     ],
+     [
+      "Nakon tog poraza trener Vinko Marinović je dao ostavku, a ekipu sada vodi Igor Mirković.",
+      "After that defeat coach Vinko Marinović resigned, and the team is now led by Igor Mirković."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "penal",
+     "penalty"
+    ],
+    [
+     "sudija",
+     "referee"
+    ],
+    [
+     "prekršaj",
+     "foul"
+    ],
+    [
+     "bod",
+     "point"
+    ],
+    [
+     "tabela",
+     "league table"
+    ],
+    [
+     "poraz",
+     "defeat"
+    ],
+    [
+     "ostavka",
+     "resignation"
+    ]
+   ]
+  },
+  {
+   "id": "261220064",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/bajraktarevic-perisic-i-kostic-pomazu-mi-da-se-osjecam-kao-kod-kuce/261220064",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220064.jpg",
+   "published": "2026-12-20T13:12:00+01:00",
+   "title": [
+    "Bajraktarević se u PSV-u osjeća kao kod kuće",
+    "Bajraktarević feels at home at PSV"
+   ],
+   "body": [
+    [
+     [
+      "Reprezentativac BiH Esmir Bajraktarević govorio je za holandski magazin Voetbal International.",
+      "BiH international Esmir Bajraktarević spoke to the Dutch magazine Voetbal International."
+     ],
+     [
+      "On igra za PSV, a rekao je da je blizak sa saigračima Ivanom Perišićem i Filipom Kostićem.",
+      "He plays for PSV, and he said that he is close to his teammates Ivan Perišić and Filip Kostić."
+     ],
+     [
+      "Bajraktarević ima 21 godinu, a rođen je i odrastao u Americi.",
+      "Bajraktarević is 21 years old, and he was born and grew up in America."
+     ]
+    ],
+    [
+     [
+      "Trojica igrača su nedavno večerala u bosanskom restoranu Klopa u Tilburgu.",
+      "The three players recently had dinner at the Bosnian restaurant Klopa in Tilburg."
+     ],
+     [
+      "Prema njegovim riječima, to je predložio Perišić jednog slobodnog dana.",
+      "According to him, Perišić suggested it on a day off."
+     ],
+     [
+      "Bajraktarević je rekao da je Klopa jedini restoran u blizini koji ima našu tradicionalnu hranu.",
+      "Bajraktarević said that Klopa is the only restaurant nearby that has our traditional food."
+     ],
+     [
+      "Dodao je da mu je Perišić najviše pomogao kada je došao u klub.",
+      "He added that Perišić helped him the most when he came to the club."
+     ]
+    ],
+    [
+     [
+      "Sada sva trojica mogu razgovarati na svom jeziku.",
+      "Now all three can talk in their own language."
+     ],
+     [
+      "Mladi igrač misli da im balkanski stil daje nešto više i na terenu.",
+      "The young player thinks that the Balkan style gives them something extra on the pitch too."
+     ],
+     [
+      "Blizak je i s Amerikancem Ricardom Pepijem, jer obojica govore engleski na isti način.",
+      "He is also close to the American Ricardo Pepi, because both speak English the same way."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "saigrač",
+     "teammate"
+    ],
+    [
+     "reprezentativac",
+     "national team player"
+    ],
+    [
+     "večerati",
+     "to have dinner"
+    ],
+    [
+     "hrana",
+     "food"
+    ],
+    [
+     "jezik",
+     "language"
+    ],
+    [
+     "teren",
+     "pitch, field"
+    ],
+    [
+     "odrasti",
+     "to grow up"
+    ]
+   ]
+  },
+  {
+   "id": "261220056",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/objavljena-imovinska-karta-aleksandra-cupica-ima-tri-stana-kucu-njivu-sumu-i-tri-vozila-starija-od-10-godina/261220056",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220056.jpg",
+   "published": "2026-12-20T13:04:00+01:00",
+   "title": [
+    "Čupić ima tri stana, a ne sedam kako je tvrdio Vučić",
+    "Čupić has three apartments, not seven as Vučić claimed"
+   ],
+   "body": [
+    [
+     [
+      "Aleksandar Čupić, predsjednik Skupštine Srbije i vršilac dužnosti predsjednika države, predao je izvještaj o imovini.",
+      "Aleksandar Čupić, the speaker of the Serbian Assembly and acting president of the country, has submitted a report on his property."
+     ],
+     [
+      "Izvještaj je predao Agenciji za sprečavanje korupcije, a javan je od 17. decembra.",
+      "He submitted the report to the Agency for the Prevention of Corruption, and it has been public since 17 December."
+     ],
+     [
+      "Iz njega se vidi da Čupić ima tri stana, a ne sedam.",
+      "It shows that Čupić has three apartments, not seven."
+     ]
+    ],
+    [
+     [
+      "Dva stana imaju 50 i 58,9 kvadratnih metara, a treći ima 42 kvadrata.",
+      "Two apartments have 50 and 58.9 square metres, and the third has 42 square metres."
+     ],
+     [
+      "On ima i kuću, poslovni prostor, 4 parking mjesta, dvije šume i dvije njive.",
+      "He also has a house, a business space, 4 parking spaces, two forests and two fields."
+     ],
+     [
+      "Vozi tri stara vozila: Opel iz 2011, Fiat Doblo iz 2005. i Renault Trafic iz 2013. godine.",
+      "He drives three old vehicles: an Opel from 2011, a Fiat Doblo from 2005 and a Renault Trafic from 2013."
+     ],
+     [
+      "Nema štednje u bankama, a kao predsjednik Skupštine prima oko 3.900 KM mjesečno.",
+      "He has no savings in banks, and as speaker of the Assembly he earns about 3,900 KM a month."
+     ]
+    ],
+    [
+     [
+      "U novembru su poslanici SNS-a, među njima i Vučić, tvrdili da Čupić ima sedam stanova u Beogradu.",
+      "In November SNS deputies, among them Vučić, claimed that Čupić has seven apartments in Belgrade."
+     ],
+     [
+      "Čupić je rekao da su oni pogrešno pročitali ugovor o gradnji koji je potpisao.",
+      "Čupić said that they had misread a construction contract that he had signed."
+     ],
+     [
+      "Dodao je da kao otac šestero djece ne bi imao ništa protiv da je to istina.",
+      "He added that as the father of six children he would not mind if it were true."
+     ],
+     [
+      "Rekao je i da očekuje izvinjenje ako se pokaže da tvrdnje nisu tačne.",
+      "He also said that he expects an apology if the claims turn out not to be true."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "imovina",
+     "property, assets"
+    ],
+    [
+     "stan",
+     "apartment"
+    ],
+    [
+     "skupština",
+     "assembly"
+    ],
+    [
+     "izvještaj",
+     "report"
+    ],
+    [
+     "njiva",
+     "field"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "štednja",
+     "savings"
+    ],
+    [
+     "izvinjenje",
+     "apology"
+    ]
+   ]
+  },
+  {
+   "id": "261220061",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/sastanak-hdz-a-i-snsd-a-u-ponedjeljak-u-mostaru-na-stolu-formiranje-vlasti/261220061",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220061.jpg",
+   "published": "2026-12-20T12:57:00+01:00",
+   "title": [
+    "HDZ i SNSD se u ponedjeljak sastaju u Mostaru",
+    "HDZ and SNSD meet in Mostar on Monday"
+   ],
+   "body": [
+    [
+     [
+      "Delegacije HDZ-a BiH i SNSD-a sastat će se u ponedjeljak, 21. decembra, u Mostaru.",
+      "Delegations of HDZ BiH and SNSD will meet on Monday, 21 December, in Mostar."
+     ],
+     [
+      "Sastanak počinje u 12 sati u Domu HDZ-a BiH, a glavna tema je formiranje vlasti.",
+      "The meeting starts at 12 o'clock in the HDZ BiH House, and the main topic is the forming of a government."
+     ],
+     [
+      "Isti sastanak je bio zakazan za 9. decembar, ali je dan ranije odgođen.",
+      "The same meeting was scheduled for 9 December, but it was postponed a day earlier."
+     ]
+    ],
+    [
+     [
+      "Lider HDZ-a Dragan Čović rekao je da stranka priprema dokument o saradnji.",
+      "HDZ leader Dragan Čović said that the party is preparing a document on cooperation."
+     ],
+     [
+      "U njemu će biti riječi o ravnopravnosti naroda i o Izbornom zakonu.",
+      "It will deal with the equality of peoples and with the Election Law."
+     ],
+     [
+      "Rok od 15 dana da Predsjedništvo BiH predloži predsjedavajućeg Vijeća ministara već je prošao.",
+      "The 15-day deadline for the BiH Presidency to propose the chair of the Council of Ministers has already passed."
+     ],
+     [
+      "Kao mogući kandidat najčešće se spominje Edin Ramić iz SDA.",
+      "Edin Ramić from the SDA is most often mentioned as a possible candidate."
+     ]
+    ],
+    [
+     [
+      "U Federaciji BiH još nije formiran Dom naroda, pa nema ni nove vlade.",
+      "In the Federation of BiH the House of Peoples has not yet been formed, so there is no new government either."
+     ],
+     [
+      "Čović se boji da se to neće desiti do kraja godine.",
+      "Čović fears that this will not happen by the end of the year."
+     ],
+     [
+      "Prema zakonu, vlada Federacije trebala bi biti formirana do kraja februara.",
+      "According to the law, the government of the Federation should be formed by the end of February."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sastanak",
+     "meeting"
+    ],
+    [
+     "vlast",
+     "government, authorities"
+    ],
+    [
+     "stranka",
+     "party"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ],
+    [
+     "rok",
+     "deadline"
+    ],
+    [
+     "kandidat",
+     "candidate"
+    ],
+    [
+     "odgoditi",
+     "to postpone"
+    ]
+   ]
+  },
+  {
+   "id": "261220059",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/pet-km-i-dva-metka-za-svakog-ubijenog-psa-tuzilastvo-formiralo-predmet-protiv-lovackog-drustva-iz-gracanice/261220059",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220059.jpg",
+   "published": "2026-12-20T12:42:00+01:00",
+   "title": [
+    "Tužilaštvo istražuje lovce iz Gračanice zbog ubijanja pasa",
+    "Prosecutors investigate hunters from Gračanica over the killing of dogs"
+   ],
+   "body": [
+    [
+     [
+      "Kantonalno tužilaštvo Tuzlanskog kantona otvorilo je predmet protiv Lovačkog društva \"Srndać\" iz Gračanice.",
+      "The Cantonal Prosecutor's Office of Tuzla Canton has opened a case against the hunting society \"Srndać\" from Gračanica."
+     ],
+     [
+      "Razlog je dokument u kojem je društvo lovcima nudilo nagradu za svakog ubijenog psa.",
+      "The reason is a document in which the society offered hunters a reward for every dog killed."
+     ],
+     [
+      "Tužilaštvo je agenciji Fena reklo da će sa policijom provjeriti sve navode.",
+      "The prosecutor's office told the agency Fena that it will check all the claims together with the police."
+     ]
+    ],
+    [
+     [
+      "U pismu od 14. decembra piše da bi lovac za svakog psa dobio 5 KM nižu članarinu i 2 metka.",
+      "The letter of 14 December says that for each dog a hunter would get a membership fee 5 KM lower and 2 bullets."
+     ],
+     [
+      "Pismo je objavilo udruženje \"Prijatelji životinja\", a društvo je 16. decembra poništilo tu odluku.",
+      "The letter was published by the association \"Friends of Animals\", and the society annulled that decision on 16 December."
+     ],
+     [
+      "Prema izvještajima gradonačelnika, lovci su od 2021. do kraja 2024. ubili 1.782 psa i 149 mačaka.",
+      "According to the mayor's reports, from 2021 to the end of 2024 the hunters killed 1,782 dogs and 149 cats."
+     ],
+     [
+      "Najviše pasa, njih 854, ubijeno je 2021. godine.",
+      "The most dogs, 854 of them, were killed in 2021."
+     ],
+     [
+      "Grad je društvu za to svake godine davao novac iz budžeta, najčešće 5.000 KM.",
+      "Every year the city gave the society money from the budget for this, most often 5,000 KM."
+     ]
+    ],
+    [
+     [
+      "Lovci kažu da im zakon dozvoljava da uklone pse i mačke koji su dalje od 300 metara od kuća.",
+      "The hunters say the law allows them to remove dogs and cats that are more than 300 metres from houses."
+     ],
+     [
+      "U Hrvatskoj, kako je rekalo njihovo ministarstvo, takav zakon ne postoji.",
+      "In Croatia, as its ministry said, no such law exists."
+     ],
+     [
+      "Federalni poslanik Admir Čavalić predložio je izmjene Zakona o lovstvu kako bi se životinje bolje zaštitile.",
+      "Federal MP Admir Čavalić has proposed changes to the Law on Hunting so that animals would be better protected."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "lovac",
+     "hunter"
+    ],
+    [
+     "pas",
+     "dog"
+    ],
+    [
+     "mačka",
+     "cat"
+    ],
+    [
+     "nagrada",
+     "reward"
+    ],
+    [
+     "članarina",
+     "membership fee"
+    ],
+    [
+     "metak",
+     "bullet, cartridge"
+    ],
+    [
+     "zakon",
+     "law"
+    ]
+   ]
+  },
+  {
+   "id": "261220057",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/jeste-li-vidjeli-kakav-je-yamal-dosao-na-utakmicu-ponovo-je-privukao-veliku-paznju/261220057",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220057.jpg",
+   "published": "2026-12-20T12:07:00+01:00",
+   "title": [
+    "Povrijeđeni Yamal privukao pažnju odjećom na utakmici",
+    "Injured Yamal attracted attention with his clothes at the match"
+   ],
+   "body": [
+    [
+     [
+      "Lamine Yamal nije igrao jer je povrijeđen, ali je ponovo privukao veliku pažnju.",
+      "Lamine Yamal did not play because he is injured, but he again attracted a lot of attention."
+     ],
+     [
+      "Na utakmicu Barcelone i Real Sociedada na Camp Nou došao je u neobičnoj odjeći.",
+      "He came to the match between Barcelona and Real Sociedad at Camp Nou in unusual clothes."
+     ],
+     [
+      "Fotografiju je objavio španski list Mundo Deportivo.",
+      "The photo was published by the Spanish paper Mundo Deportivo."
+     ]
+    ],
+    [
+     [
+      "Nosio je dugi smeđi kaput, prugastu košulju, smeđu kravatu i široke tamne farmerke.",
+      "He wore a long brown coat, a striped shirt, a brown tie and wide dark jeans."
+     ],
+     [
+      "Najviše pažnje privukla je velika torba Louis Vuitton, ali njena cijena nije poznata.",
+      "The large Louis Vuitton bag attracted the most attention, but its price is not known."
+     ],
+     [
+      "Prije desetak dana na drugoj utakmici nosio je odjeću i nakit koji su vrijedili više od 30.000 dolara.",
+      "About ten days earlier, at another match, he wore clothes and jewellery that were worth more than 30,000 dollars."
+     ],
+     [
+      "Stručnjaci za modu kažu da on kombinuje odijela i kravate s trenerkama.",
+      "Fashion experts say that he combines suits and ties with tracksuits."
+     ]
+    ],
+    [
+     [
+      "Yamal ne igra od 2. decembra, kada je povrijedio zadnju stranu desne butine.",
+      "Yamal has not played since 2 December, when he injured the back of his right thigh."
+     ],
+     [
+      "Barcelona je i bez njega pobijedila sa 3:0, iako je od 38. minute igrala s igračem manje.",
+      "Barcelona won 3:0 even without him, although it played with one player fewer from the 38th minute."
+     ],
+     [
+      "Ekipa je 2026. godinu završila na prvom mjestu, 11 bodova ispred Real Madrida.",
+      "The team finished 2026 in first place, 11 points ahead of Real Madrid."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "odjeća",
+     "clothes"
+    ],
+    [
+     "kaput",
+     "coat"
+    ],
+    [
+     "torba",
+     "bag"
+    ],
+    [
+     "kravata",
+     "tie"
+    ],
+    [
+     "nakit",
+     "jewellery"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "pažnja",
+     "attention"
+    ]
+   ]
+  },
+  {
+   "id": "261220044",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/samuel-l-jackson-prozvao-marvel-jer-ga-nema-u-avengers-doomsday-ja-sam-nick-fury-znam-sve/261220044",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220044.jpg",
+   "published": "2026-12-20T11:04:00+01:00",
+   "title": [
+    "Samuel L. Jackson nezadovoljan što ga nema u novom filmu",
+    "Samuel L. Jackson unhappy that he is not in the new film"
+   ],
+   "body": [
+    [
+     [
+      "Glumac Samuel L. Jackson kritikovao je Marvel jer njegovog lika Nicka Furyja nema u filmu \"Avengers: Doomsday\".",
+      "Actor Samuel L. Jackson criticised Marvel because his character Nick Fury is not in the film \"Avengers: Doomsday\"."
+     ],
+     [
+      "Film je u kina stigao 18. decembra.",
+      "The film arrived in cinemas on 18 December."
+     ],
+     [
+      "Jackson je o tome govorio za magazin Entertainment Weekly.",
+      "Jackson spoke about it to the magazine Entertainment Weekly."
+     ]
+    ],
+    [
+     [
+      "On se pita i zašto Fury nije bio u velikoj bitci u Wakandi u filmu \"Endgame\" iz 2019. godine.",
+      "He also wonders why Fury was not in the big battle in Wakanda in the film \"Endgame\" from 2019."
+     ],
+     [
+      "Rekao je da je Nick Fury lik koji zna sve što se dešava u svijetu.",
+      "He said that Nick Fury is a character who knows everything that happens in the world."
+     ],
+     [
+      "Nije ga bilo ni u filmu \"Captain America: Civil War\" iz 2016. godine.",
+      "He was also not in the film \"Captain America: Civil War\" from 2016."
+     ],
+     [
+      "Jackson se našalio da bi Fury tada poslao heroje u njihove sobe da se smire.",
+      "Jackson joked that Fury would then have sent the heroes to their rooms to calm down."
+     ]
+    ],
+    [
+     [
+      "Ipak, rekao je da je imao sreće jer je radio na filmovima kao što su \"Jurassic Park\" i \"Star Wars\".",
+      "Still, he said that he had been lucky because he worked on films such as \"Jurassic Park\" and \"Star Wars\"."
+     ],
+     [
+      "Marvel mu je u oktobru rekao da će biti u sljedećem filmu, \"Avengers: Secret Wars\".",
+      "In October Marvel told him that he would be in the next film, \"Avengers: Secret Wars\"."
+     ],
+     [
+      "Premijera tog filma planirana je za 17. decembar 2027. godine.",
+      "The premiere of that film is planned for 17 December 2027."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "lik",
+     "character"
+    ],
+    [
+     "film",
+     "film"
+    ],
+    [
+     "kino",
+     "cinema"
+    ],
+    [
+     "bitka",
+     "battle"
+    ],
+    [
+     "sreća",
+     "luck"
+    ],
+    [
+     "premijera",
+     "premiere"
+    ]
+   ]
+  },
+  {
+   "id": "261220027",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/zasto-zglobovi-vise-bole-kad-zahladi-i-sta-pomaze-ujutro-kad-se-tesko-pokrecemo/261220027",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220027.jpg",
+   "published": "2026-12-20T09:12:00+01:00",
+   "title": [
+    "Zašto zglobovi zimi više bole i šta pomaže",
+    "Why joints hurt more in winter and what helps"
+   ],
+   "body": [
+    [
+     [
+      "Mnogi ljudi primijete da ih zimi koljena, kukovi ili prsti bole više nego ljeti.",
+      "Many people notice that their knees, hips or fingers hurt more in winter than in summer."
+     ],
+     [
+      "Prema bolnici Northwestern Medicine iz SAD-a, to nije problem samo ljudi koji imaju artritis.",
+      "According to the hospital Northwestern Medicine from the USA, this is not only a problem of people who have arthritis."
+     ],
+     [
+      "Kod onih koji već imaju bolest zglobova, simptomi su obično jači.",
+      "In those who already have a joint disease, the symptoms are usually stronger."
+     ]
+    ],
+    [
+     [
+      "Istraživanja o vezi vremena i bola nisu jasna, pa naučnici još ne znaju tačan uzrok.",
+      "Research on the link between weather and pain is not clear, so scientists still do not know the exact cause."
+     ],
+     [
+      "Jedna studija u Britaniji pratila je oko 13.000 ljudi i pokazala da je bol jači kada je vlažno i vjetrovito.",
+      "One study in Britain followed about 13,000 people and showed that the pain is stronger when it is humid and windy."
+     ],
+     [
+      "Hladnoća čini mišiće i zglobove krućim, a ljudi se zimi i manje kreću.",
+      "Cold makes muscles and joints stiffer, and people also move less in winter."
+     ],
+     [
+      "Ujutro je najteže, jer tečnost u zglobovima postane gušća nakon dugog odmora.",
+      "The morning is the hardest, because the fluid in the joints becomes thicker after a long rest."
+     ]
+    ],
+    [
+     [
+      "Stručnjaci kažu da toplina mnogo pomaže, na primjer topla kupka ili tuš.",
+      "Experts say that warmth helps a lot, for example a warm bath or shower."
+     ],
+     [
+      "Korisno je lagano se istegnuti u krevetu prije nego što ustanete.",
+      "It is useful to stretch gently in bed before you get up."
+     ],
+     [
+      "Redovna fizička aktivnost jača mišiće, pa ukočenost bude rjeđa i blaža.",
+      "Regular physical activity strengthens the muscles, so stiffness becomes less frequent and milder."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zglob",
+     "joint"
+    ],
+    [
+     "koljeno",
+     "knee"
+    ],
+    [
+     "bol",
+     "pain"
+    ],
+    [
+     "hladnoća",
+     "cold"
+    ],
+    [
+     "mišić",
+     "muscle"
+    ],
+    [
+     "ukočenost",
+     "stiffness"
+    ],
+    [
+     "toplina",
+     "warmth"
+    ],
+    [
+     "kupka",
+     "bath"
+    ]
+   ]
+  },
+  {
+   "id": "261220023",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/topli-dani-na-izmaku-sedmica-pocinje-kisom-a-do-kraja-decembra-jutra-ispod-nule/261220023",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220023.jpg",
+   "published": "2026-12-20T08:50:00+01:00",
+   "title": [
+    "Kraj toplih dana: kiša, a pred Novu godinu mraz",
+    "End of the warm days: rain, and frost before New Year"
+   ],
+   "body": [
+    [
+     [
+      "Topli decembarski dani u BiH bliže se kraju, prema prognozi Federalnog hidrometeorološkog zavoda.",
+      "The warm December days in BiH are coming to an end, according to the forecast of the Federal Hydrometeorological Institute."
+     ],
+     [
+      "Danas je oblačno, a kiša pada u Hercegovini, na zapadu i u dijelu centralne Bosne.",
+      "Today it is cloudy, and rain is falling in Herzegovina, in the west and in part of central Bosnia."
+     ],
+     [
+      "Temperature su još visoke, od 12 do 18 °C, a na sjeveru do 20 °C.",
+      "Temperatures are still high, from 12 to 18 °C, and in the north up to 20 °C."
+     ]
+    ],
+    [
+     [
+      "U ponedjeljak se očekuje jača kiša, posebno u Hercegovini, a moguća je i grmljavina.",
+      "On Monday heavier rain is expected, especially in Herzegovina, and thunder is also possible."
+     ],
+     [
+      "Na planinama će tokom noći pasti snijeg.",
+      "Snow will fall on the mountains during the night."
+     ],
+     [
+      "U utorak kiša prestaje poslijepodne, a dnevna temperatura bit će od 6 do 12 °C.",
+      "On Tuesday the rain stops in the afternoon, and the daytime temperature will be from 6 to 12 °C."
+     ],
+     [
+      "U srijedu i četvrtak bit će hladnije, sa jutrima od 0 do 6 °C.",
+      "On Wednesday and Thursday it will be colder, with mornings from 0 to 6 °C."
+     ]
+    ],
+    [
+     [
+      "U posljednjoj sedmici godine vrijeme bi trebalo biti stabilnije, ali osjetno hladnije.",
+      "In the last week of the year the weather should be more stable, but noticeably colder."
+     ],
+     [
+      "Jutra bi u Bosni mogla biti od -4 do 1 °C, a dani od -1 do 4 °C.",
+      "Mornings in Bosnia could be from -4 to 1 °C, and days from -1 to 4 °C."
+     ],
+     [
+      "Zavod kaže da je ova duga prognoza samo informativna i da je kratka prognoza pouzdanija.",
+      "The institute says that this long-range forecast is for information only and that the short-range forecast is more reliable."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "prognoza",
+     "forecast"
+    ],
+    [
+     "kiša",
+     "rain"
+    ],
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "mraz",
+     "frost"
+    ],
+    [
+     "grmljavina",
+     "thunder"
+    ],
+    [
+     "planina",
+     "mountain"
+    ],
+    [
+     "hladno",
+     "cold"
+    ]
+   ]
+  },
   {
    "id": "261220009",
    "source": "Klix.ba",
@@ -4730,938 +5662,6 @@
     [
      "izdavati",
      "to issue"
-    ]
-   ]
-  },
-  {
-   "id": "261218135",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/sbih-utvrdio-listu-kandidata-za-ministre-u-novoj-vladi-kantona-sarajevo-ovo-su-prijedlozi-za-pet-resora/261218135",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218135.jpg",
-   "published": "2026-12-18T12:12:00+01:00",
-   "title": [
-    "SBiH predložila kandidate za ministre u Vladi KS",
-    "SBiH proposes candidates for ministers in the Sarajevo Canton government"
-   ],
-   "body": [
-    [
-     [
-      "Stranka za BiH utvrdila je listu kandidata za ministre u novoj Vladi Kantona Sarajevo.",
-      "The Party for BiH has drawn up a list of candidates for ministers in the new Government of Sarajevo Canton."
-     ],
-     [
-      "Listu je usvojilo kantonalno vijeće stranke.",
-      "The list was adopted by the party's cantonal council."
-     ],
-     [
-      "Konačnu odluku donijet će Predsjedništvo stranke na sjednici početkom sljedeće sedmice.",
-      "The final decision will be made by the party Presidency at a session at the start of next week."
-     ]
-    ],
-    [
-     [
-      "Prema dogovoru nove koalicije, SBiH će dobiti 5 ministarstava.",
-      "According to the agreement of the new coalition, SBiH will get 5 ministries."
-     ],
-     [
-      "Za obrazovanje su predloženi Muamer Bandić i Admir Lisica, a za pravdu Marina Arčun Amidžić i Šukrija Bakšić.",
-      "Muamer Bandić and Admir Lisica have been proposed for education, and Marina Arčun Amidžić and Šukrija Bakšić for justice."
-     ],
-     [
-      "Za boračka pitanja kandidati su Jasmin Šaljić i Enes Husejnović.",
-      "For veterans' affairs the candidates are Jasmin Šaljić and Enes Husejnović."
-     ],
-     [
-      "Za finansije je predložen Emir Dedović, a za komunalnu privredu i prostorno uređenje Sandin Balić.",
-      "Emir Dedović has been proposed for finance, and Sandin Balić for communal services and spatial planning."
-     ]
-    ],
-    [
-     [
-      "SBiH je na oktobarskim izborima u Kantonu Sarajevo dobila 19,06 posto glasova.",
-      "SBiH won 19.06 percent of the vote in Sarajevo Canton in the October elections."
-     ],
-     [
-      "Tako sada ima 7 mjesta u Skupštini, a 2022. godine imala je 5.",
-      "So it now has 7 seats in the Assembly, while in 2022 it had 5."
-     ],
-     [
-      "Zajedno sa SDA i DF-om ima 18 od 35 mjesta, što je mala, ali dovoljna većina.",
-      "Together with the SDA and DF it has 18 of 35 seats, which is a small but sufficient majority."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kandidat",
-     "candidate"
-    ],
-    [
-     "ministar",
-     "minister"
-    ],
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "koalicija",
-     "coalition"
-    ],
-    [
-     "ministarstvo",
-     "ministry"
-    ],
-    [
-     "većina",
-     "majority"
-    ],
-    [
-     "skupština",
-     "assembly"
-    ]
-   ]
-  },
-  {
-   "id": "261218124",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/zahiragic-istekao-je-rok-predsjednistvo-bih-jos-nije-predlozilo-mandatara-vijeca-ministara/261218124",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218124.jpg",
-   "published": "2026-12-18T11:42:00+01:00",
-   "title": [
-    "Predsjedništvo BiH nije na vrijeme predložilo mandatara",
-    "The BiH Presidency did not propose a prime minister-designate in time"
-   ],
-   "body": [
-    [
-     [
-      "Rok za prijedlog novog predsjedavajućeg Vijeća ministara BiH je istekao, a Predsjedništvo još nije donijelo odluku.",
-      "The deadline for proposing a new chair of the BiH Council of Ministers has expired, and the Presidency has still not made a decision."
-     ],
-     [
-      "To je rekao Haris Zahiragić iz SDA, koji je izabran za predsjednika Komisije za pripremu Vijeća ministara.",
-      "This was said by Haris Zahiragić of the SDA, who was elected chair of the Commission for the preparation of the Council of Ministers."
-     ],
-     [
-      "Mandatar je osoba koja dobije zadatak da sastavi novu vladu.",
-      "The prime minister-designate is the person who gets the task of forming a new government."
-     ]
-    ],
-    [
-     [
-      "Zakonski rok je 15 dana, a počeo je 1. decembra, kada je konstituisan Predstavnički dom.",
-      "The legal deadline is 15 days, and it began on 1 December, when the House of Representatives was constituted."
-     ],
-     [
-      "Komisija je vodstvo izabrala sa 9 glasova za i jednim suzdržanim.",
-      "The commission elected its leadership with 9 votes in favour and one abstention."
-     ],
-     [
-      "Zamjenici su Snježana Novaković Bursać iz SNSD-a i Predrag Kožul iz HDZ-a.",
-      "The deputies are Snježana Novaković Bursać of the SNSD and Predrag Kožul of the HDZ."
-     ],
-     [
-      "SDA treba izabrati kandidata, ali formalni prijedlog mora doći od Predsjedništva, gdje ta stranka nema člana.",
-      "The SDA should choose the candidate, but the formal proposal must come from the Presidency, where that party has no member."
-     ],
-     [
-      "Najčešće se spominje ime Edina Ramića, ali stranka još nije službeno odlučila.",
-      "The name most often mentioned is Edin Ramić, but the party has not officially decided yet."
-     ]
-    ],
-    [
-     [
-      "Zahiragić je rekao da je komisija spremna početi posao čim dobije prijedlog.",
-      "Zahiragić said that the commission is ready to start work as soon as it receives the proposal."
-     ],
-     [
-      "Dodao je da SDA neće prihvatiti zahtjeve da se nadležnosti vrate sa države ili da se mijenja sastav Ustavnog suda.",
-      "He added that the SDA will not accept demands that competences be returned from the state or that the composition of the Constitutional Court be changed."
-     ],
-     [
-      "Prema njegovim riječima, stranka je otvorena za razgovore o EU, ekonomiji i mladima.",
-      "According to him, the party is open to talks about the EU, the economy and young people."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "rok",
-     "deadline"
-    ],
-    [
-     "isteći",
-     "to expire"
-    ],
-    [
-     "mandatar",
-     "prime minister-designate"
-    ],
-    [
-     "Predsjedništvo",
-     "Presidency"
-    ],
-    [
-     "komisija",
-     "commission"
-    ],
-    [
-     "prijedlog",
-     "proposal"
-    ],
-    [
-     "nadležnost",
-     "competence, jurisdiction"
-    ],
-    [
-     "stranka",
-     "party"
-    ]
-   ]
-  },
-  {
-   "id": "261218059",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/sta-znaci-pritisak-12090-i-kada-se-javiti-ljekaru/261218059",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218059.jpg",
-   "published": "2026-12-18T09:04:00+01:00",
-   "title": [
-    "Šta znači pritisak 120/90 i kada ići ljekaru",
-    "What a blood pressure of 120/90 means and when to see a doctor"
-   ],
-   "body": [
-    [
-     [
-      "Mnogi ljudi ne znaju šta znači krvni pritisak od 120/90 i da li trebaju ići ljekaru.",
-      "Many people do not know what a blood pressure of 120/90 means and whether they should go to the doctor."
-     ],
-     [
-      "Gornja vrijednost pokazuje pritisak u arterijama kada srce kuca.",
-      "The upper value shows the pressure in the arteries when the heart beats."
-     ],
-     [
-      "Donja vrijednost pokazuje pritisak dok se srce odmara između otkucaja.",
-      "The lower value shows the pressure while the heart rests between beats."
-     ]
-    ],
-    [
-     [
-      "Prema evropskim smjernicama iz 2024. godine, normalan pritisak je ispod 120/70.",
-      "According to European guidelines from 2024, normal pressure is below 120/70."
-     ],
-     [
-      "Kod pritiska 120/90 gornja vrijednost je povišena, a donja već pokazuje hipertenziju, odnosno visok pritisak.",
-      "With a pressure of 120/90 the upper value is elevated, and the lower one already indicates hypertension, that is, high blood pressure."
-     ],
-     [
-      "Ipak, jedno mjerenje nije dijagnoza, a ljekari traže mjerenja u više različitih dana.",
-      "However, one measurement is not a diagnosis, and doctors look for measurements on several different days."
-     ],
-     [
-      "Ako se takve vrijednosti ponavljaju nekoliko dana, treba se javiti porodičnom ljekaru.",
-      "If such values repeat for several days, you should contact your family doctor."
-     ]
-    ],
-    [
-     [
-      "Hitna pomoć je potrebna kada je pritisak 180/120 ili viši, a osoba ima jaku glavobolju ili bol u grudima.",
-      "Emergency help is needed when the pressure is 180/120 or higher and the person has a severe headache or chest pain."
-     ],
-     [
-      "Prema podacima WHO-a, oko 1,4 milijarde odraslih ima visok pritisak, a 600 miliona to ne zna.",
-      "According to WHO data, about 1.4 billion adults have high blood pressure, and 600 million do not know it."
-     ],
-     [
-      "Stručnjaci savjetuju manje soli, više voća i povrća te najmanje 150 minuta kretanja sedmično.",
-      "Experts advise less salt, more fruit and vegetables, and at least 150 minutes of exercise a week."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "krvni pritisak",
-     "blood pressure"
-    ],
-    [
-     "vrijednost",
-     "value"
-    ],
-    [
-     "srce",
-     "heart"
-    ],
-    [
-     "mjerenje",
-     "measurement"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "povišen",
-     "elevated"
-    ],
-    [
-     "smjernica",
-     "guideline"
-    ],
-    [
-     "so",
-     "salt"
-    ]
-   ]
-  },
-  {
-   "id": "261218021",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/na-autoputu-prema-banjoj-luci-poginuo-vozac-kamiona-srbijanskih-registarskih-tablica/261218021",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218021.jpg",
-   "published": "2026-12-18T07:36:00+01:00",
-   "title": [
-    "Vozač kamiona poginuo na autoputu kod Banje Luke",
-    "Truck driver killed on the motorway near Banja Luka"
-   ],
-   "body": [
-    [
-     [
-      "Vozač kamiona s prikolicom poginuo je jutros na autoputu \"9. januar\" kod Banje Luke.",
-      "The driver of a truck with a trailer was killed this morning on the \"9 January\" motorway near Banja Luka."
-     ],
-     [
-      "Kamion je imao registarske tablice Srbije i sletio je s ceste kod Mahovljanske petlje.",
-      "The truck had Serbian licence plates and went off the road near the Mahovljani interchange."
-     ],
-     [
-      "Nesreću je za Klix.ba potvrdio MUP Republike Srpske.",
-      "The Republika Srpska Interior Ministry confirmed the accident to Klix.ba."
-     ]
-    ],
-    [
-     [
-      "Saobraćaj od Laktaša prema Banjoj Luci je zatvoren nakon petlje Laktaši.",
-      "Traffic from Laktaši towards Banja Luka is closed after the Laktaši interchange."
-     ],
-     [
-      "Policija skreće vozila i vodi ih s autoputa u Laktašima.",
-      "The police are diverting vehicles and leading them off the motorway at Laktaši."
-     ],
-     [
-      "Vozači koji idu od Doboja prema Banjoj Luci moraju izaći s autoputa u Laktašima.",
-      "Drivers who are travelling from Doboj towards Banja Luka must leave the motorway at Laktaši."
-     ],
-     [
-      "Na terenu trebaju slušati upute policije.",
-      "On the spot they should follow the instructions of the police."
-     ]
-    ],
-    [
-     [
-      "Policija još radi uviđaj, a to znači da istražuje mjesto nesreće.",
-      "The police are still carrying out an on-site investigation, which means they are examining the accident site."
-     ],
-     [
-      "Uzrok nesreće još nije poznat.",
-      "The cause of the accident is not yet known."
-     ],
-     [
-      "Ime i godine vozača policija nije objavila.",
-      "The police have not published the driver's name and age."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kamion",
-     "truck"
-    ],
-    [
-     "prikolica",
-     "trailer"
-    ],
-    [
-     "autoput",
-     "motorway"
-    ],
-    [
-     "poginuti",
-     "to be killed"
-    ],
-    [
-     "saobraćaj",
-     "traffic"
-    ],
-    [
-     "uviđaj",
-     "on-site investigation"
-    ],
-    [
-     "uzrok",
-     "cause"
-    ]
-   ]
-  },
-  {
-   "id": "261218014",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/zaboravljeni-dio-zenskog-tijela-koji-je-nauka-otpisala-mogao-bi-biti-mnogo-vazniji-nego-sto-se-mislilo/261218014",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218014.jpg",
-   "published": "2026-12-18T07:32:00+01:00",
-   "title": [
-    "Zaboravljeni dio ženskog tijela mogao bi biti važan",
-    "A forgotten part of the female body could be important"
-   ],
-   "body": [
-    [
-     [
-      "Naučnici sa univerziteta Duke u SAD-u istraživali su mali dio ženskog tijela koji se zove rete ovarii.",
-      "Scientists from Duke University in the US have studied a small part of the female body called the rete ovarii."
-     ],
-     [
-      "To je mreža sitnih cjevčica pored jajnika.",
-      "It is a network of tiny tubes next to the ovary."
-     ],
-     [
-      "Prvi ga je opisao njemački anatom Wilhelm Waldeyer 1870. godine.",
-      "The German anatomist Wilhelm Waldeyer first described it in 1870."
-     ]
-    ],
-    [
-     [
-      "Kasnije je nestao iz novih udžbenika, jer su mnogi mislili da nema nikakvu funkciju.",
-      "Later it disappeared from new textbooks, because many thought it had no function at all."
-     ],
-     [
-      "Istraživanje je urađeno na miševima, a rezultati su objavljeni u časopisu eLife.",
-      "The research was done on mice, and the results were published in the journal eLife."
-     ],
-     [
-      "Naučnici su otkrili da ova struktura ima 3 dijela koji ostaju i kod odraslih životinja.",
-      "The scientists discovered that this structure has 3 parts that remain in adult animals too."
-     ],
-     [
-      "Jedan dio proizvodi proteine koji bi mogli biti važni za rad jajnika.",
-      "One part produces proteins that could be important for how the ovary works."
-     ]
-    ],
-    [
-     [
-      "Doktorica Helen O'Neill rekla je da bi struktura mogla primati signale iz tijela i slati ih jajniku.",
-      "Doctor Helen O'Neill said that the structure could receive signals from the body and send them to the ovary."
-     ],
-     [
-      "Ipak, upozorila je da još nije poznato da li se isto dešava kod žena.",
-      "However, she warned that it is not yet known whether the same happens in women."
-     ],
-     [
-      "Doktorica Shirin Lakhani rekla je da je to područje slabo istraženo, pa je ovo uzbudljivo otkriće.",
-      "Doctor Shirin Lakhani said that this area is poorly researched, so this is an exciting discovery."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "tijelo",
-     "body"
-    ],
-    [
-     "jajnik",
-     "ovary"
-    ],
-    [
-     "naučnik",
-     "scientist"
-    ],
-    [
-     "udžbenik",
-     "textbook"
-    ],
-    [
-     "istraživanje",
-     "research"
-    ],
-    [
-     "miš",
-     "mouse"
-    ],
-    [
-     "otkriće",
-     "discovery"
-    ]
-   ]
-  },
-  {
-   "id": "261218015",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/magla-otezava-saobracaj-na-putevima-u-bih-niske-temperature-povecavaju-rizik/261218015",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218015.jpg",
-   "published": "2026-12-18T07:15:00+01:00",
-   "title": [
-    "Gusta magla i poledica otežavaju vožnju u BiH",
-    "Thick fog and black ice make driving difficult in BiH"
-   ],
-   "body": [
-    [
-     [
-      "Magla jutros otežava saobraćaj na mnogim putevima u Bosni i Hercegovini.",
-      "Fog is making traffic difficult on many roads in Bosnia and Herzegovina this morning."
-     ],
-     [
-      "Tokom noći i jutra na nekim mjestima bila je vrlo gusta, javlja BIHAMK.",
-      "During the night and the morning it was very thick in some places, BIHAMK reports."
-     ],
-     [
-      "Zbog niskih temperatura postoji i opasnost od poledice, a to je tanak led na cesti.",
-      "Because of low temperatures there is also a danger of black ice, which is a thin layer of ice on the road."
-     ]
-    ],
-    [
-     [
-      "Posebno su opasne ceste koje su mokre ili vlažne.",
-      "Roads that are wet or damp are especially dangerous."
-     ],
-     [
-      "BIHAMK poručuje da sama zimska oprema nije garancija sigurne vožnje.",
-      "BIHAMK says that winter equipment alone is not a guarantee of safe driving."
-     ],
-     [
-      "Vozači trebaju smanjiti brzinu, držati razmak i upaliti odgovarajuća svjetla.",
-      "Drivers should reduce their speed, keep their distance and turn on the right lights."
-     ]
-    ],
-    [
-     [
-      "Na nekoliko dionica radovi usporavaju saobraćaj, na primjer na autoputu kod Zenice i Tarčina.",
-      "On several sections works are slowing traffic, for example on the motorway near Zenica and Tarčin."
-     ],
-     [
-      "Na putu od Srbljana do Bosanske Krupe zbog oštećenog mosta ne smiju prolaziti vozila teža od 20 tona.",
-      "On the road from Srbljani to Bosanska Krupa vehicles heavier than 20 tonnes may not pass because of a damaged bridge."
-     ],
-     [
-      "Na mnogim dionicama saobraćaj ide samo jednom trakom.",
-      "On many sections traffic runs in only one lane."
-     ],
-     [
-      "Na graničnim prelazima putnička vozila ne čekaju duže od 30 minuta.",
-      "At border crossings passenger vehicles do not wait longer than 30 minutes."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "magla",
-     "fog"
-    ],
-    [
-     "poledica",
-     "black ice"
-    ],
-    [
-     "vožnja",
-     "driving"
-    ],
-    [
-     "brzina",
-     "speed"
-    ],
-    [
-     "razmak",
-     "distance, gap"
-    ],
-    [
-     "dionica",
-     "road section"
-    ],
-    [
-     "traka",
-     "lane"
-    ]
-   ]
-  },
-  {
-   "id": "261218006",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/burna-noc-na-kosovu-zbog-hapsenja-ramusa-haradinaja-njegove-pristalice-zapalile-policijsku-stanicu/261218006",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218006.jpg",
-   "published": "2026-12-18T06:54:00+01:00",
-   "title": [
-    "Neredi u Prištini nakon hapšenja Ramuša Haradinaja",
-    "Riots in Pristina after the arrest of Ramush Haradinaj"
-   ],
-   "body": [
-    [
-     [
-      "Pristalice bivšeg premijera Kosova Ramuša Haradinaja u četvrtak navečer napale su policijsku stanicu u Prištini.",
-      "Supporters of former Kosovo prime minister Ramush Haradinaj attacked a police station in Pristina on Thursday evening."
-     ],
-     [
-      "Haradinaj je bio zadržan u toj stanici nakon incidenta u skupštini.",
-      "Haradinaj was being held at that station after an incident in the assembly."
-     ],
-     [
-      "Tokom rasprave o budžetu udario je šamar zastupniku vladajuće stranke Salihu Zybi.",
-      "During a debate on the budget he slapped Salih Zyba, an MP of the ruling party."
-     ]
-    ],
-    [
-     [
-      "Protest je počeo u 17 sati na glavnom trgu, a zatim su ljudi otišli do stanice.",
-      "The protest began at 17:00 on the main square, and then people went to the station."
-     ],
-     [
-      "Neki su bacali vatromet, tvrde predmete i Molotovljeve koktele na policiju i zgradu.",
-      "Some threw fireworks, hard objects and Molotov cocktails at the police and the building."
-     ],
-     [
-      "Policija je odgovorila biber-sprejom, palicama i suzavcem.",
-      "The police responded with pepper spray, batons and tear gas."
-     ],
-     [
-      "Prema policiji, povrijeđeno je 5 policajaca, a agencija AFP javlja o 15 povrijeđenih demonstranata.",
-      "According to the police, 5 officers were injured, and the agency AFP reports 15 injured demonstrators."
-     ],
-     [
-      "Na stanici su razbijeni prozori, a snimci pokazuju vatru i dim u zgradi.",
-      "Windows were broken at the station, and footage shows fire and smoke in the building."
-     ]
-    ],
-    [
-     [
-      "Sud u Prištini pustio je Haradinaja iste noći, iako je tužilaštvo tražilo zadržavanje do 48 sati.",
-      "The court in Pristina released Haradinaj the same night, although the prosecution had asked for detention of up to 48 hours."
-     ],
-     [
-      "Mjesec dana ne smije prilaziti Zybi bliže od 5 metara u skupštini.",
-      "For a month he must not come closer than 5 metres to Zyba in the assembly."
-     ],
-     [
-      "Opozicija je rekla da je hapšenje bilo pretjerano i političko.",
-      "The opposition said that the arrest was excessive and political."
-     ],
-     [
-      "Nakon puštanja Haradinaj je došao među pristalice, a protest je završio oko 23 sata.",
-      "After his release Haradinaj came among his supporters, and the protest ended around 23:00."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pristalica",
-     "supporter"
-    ],
-    [
-     "hapšenje",
-     "arrest"
-    ],
-    [
-     "skupština",
-     "assembly"
-    ],
-    [
-     "šamar",
-     "slap"
-    ],
-    [
-     "suzavac",
-     "tear gas"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "tužilaštvo",
-     "prosecution"
-    ]
-   ]
-  },
-  {
-   "id": "261218003",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/kanada-cyber-napadi-mogu-privremeno-odsjeci-gradove-gradanima-receno-sta-trebaju-spremiti/261218003",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218003.jpg",
-   "published": "2026-12-18T06:31:00+01:00",
-   "title": [
-    "Kanada savjetuje građane da se pripreme za cyber napade",
-    "Canada advises citizens to prepare for cyber attacks"
-   ],
-   "body": [
-    [
-     [
-      "Kanadski premijer Mark Carney rekao je da cyber napadi mogu privremeno odsjeći gradove.",
-      "Canadian prime minister Mark Carney said that cyber attacks could temporarily cut off cities."
-     ],
-     [
-      "To je izjavio u četvrtak u Ottawi, tokom razgovora s premijerom Singapura Lawrenceom Wongom.",
-      "He said that on Thursday in Ottawa, during talks with the prime minister of Singapore, Lawrence Wong."
-     ],
-     [
-      "Prema njegovim riječima, opasnost raste i zbog umjetne inteligencije.",
-      "According to him, the danger is also growing because of artificial intelligence."
-     ]
-    ],
-    [
-     [
-      "Vlada je ove sedmice savjetovala građane da kod kuće imaju gotovinu, papirne mape i kopije važnih dokumenata.",
-      "This week the government advised citizens to have cash, paper maps and copies of important documents at home."
-     ],
-     [
-      "Porodice bi se trebale dogovoriti gdje će se naći ako ne rade telefoni i internet.",
-      "Families should agree where they will meet if phones and the internet do not work."
-     ],
-     [
-      "Na pitanje koliko gotovine treba imati, Carney je odgovorio da je dovoljan skroman iznos.",
-      "Asked how much cash one should have, Carney answered that a modest amount is enough."
-     ],
-     [
-      "Vlada upozorava da jedan problem može pogoditi banke, struju, saobraćaj i zdravstvo.",
-      "The government warns that one problem can affect banks, electricity, transport and healthcare."
-     ]
-    ],
-    [
-     [
-      "Carney je rekao da ovo nije upozorenje na napad koji dolazi odmah.",
-      "Carney said that this is not a warning of an attack that is coming immediately."
-     ],
-     [
-      "Ipak, broj cyber napada je, kako tvrdi, 10 puta veći nego prije nekoliko mjeseci.",
-      "Still, the number of cyber attacks is, as he claims, 10 times higher than a few months ago."
-     ],
-     [
-      "Na samitu G20 predložio je novo međunarodno tijelo za sigurnost tehnologije.",
-      "At the G20 summit he proposed a new international body for technology security."
-     ],
-     [
-      "Zemlje G20 nisu podržale njegov prijedlog.",
-      "The G20 countries did not support his proposal."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "premijer",
-     "prime minister"
-    ],
-    [
-     "gotovina",
-     "cash"
-    ],
-    [
-     "dokument",
-     "document"
-    ],
-    [
-     "upozorenje",
-     "warning"
-    ],
-    [
-     "opasnost",
-     "danger"
-    ],
-    [
-     "prijedlog",
-     "proposal"
-    ]
-   ]
-  },
-  {
-   "id": "261218001",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/ukrajinci-napali-krimski-most-tokom-noci-centralni-luk-pogoden-sa-sest-projektila/261218001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218001.jpg",
-   "published": "2026-12-18T06:27:00+01:00",
-   "title": [
-    "Krimski most ponovo napadnut tokom noći",
-    "Crimean Bridge attacked again during the night"
-   ],
-   "body": [
-    [
-     [
-      "Krimski most, koji povezuje Rusiju i okupirani Krim, napadnut je u noći na petak.",
-      "The Crimean Bridge, which connects Russia and occupied Crimea, was attacked in the night before Friday."
-     ],
-     [
-      "O tome je pisao Telegram kanal \"Krimski vjetar\", koji prati događaje na poluostrvu.",
-      "The Telegram channel \"Crimean Wind\", which follows events on the peninsula, wrote about it."
-     ],
-     [
-      "Ni Kijev ni Moskva napad još nisu potvrdili.",
-      "Neither Kyiv nor Moscow has confirmed the attack yet."
-     ]
-    ],
-    [
-     [
-      "Oko ponoći ljudi su javili eksplozije kod Kerčkog moreuza.",
-      "Around midnight people reported explosions near the Kerch Strait."
-     ],
-     [
-      "Kanal je u 3:38 napisao da je luk željezničkog mosta pogođen 5 ili 6 puta, ali da još stoji.",
-      "At 3:38 the channel wrote that the arch of the railway bridge had been hit 5 or 6 times, but that it was still standing."
-     ],
-     [
-      "Prema Kyiv Postu, most su pogodile ukrajinske rakete Neptun.",
-      "According to the Kyiv Post, the bridge was hit by Ukrainian Neptune missiles."
-     ],
-     [
-      "Nakon toga su javljene i eksplozije u Feodosiji, oko 90 kilometara od mosta.",
-      "After that, explosions were also reported in Feodosia, about 90 kilometres from the bridge."
-     ]
-    ],
-    [
-     [
-      "Rusija je izgradila most nakon što je 2014. godine pripojila Krim.",
-      "Russia built the bridge after it annexed Crimea in 2014."
-     ],
-     [
-      "Sredinom novembra 3 napada za jednu sedmicu uništila su jedan od glavnih lukova.",
-      "In mid-November, 3 attacks in one week destroyed one of the main arches."
-     ],
-     [
-      "Od tada auta ne mogu preći most, a vozovi voze manje nego prije.",
-      "Since then cars cannot cross the bridge, and trains run less than before."
-     ],
-     [
-      "Krajem novembra Zelenski je, prema Kyiv Postu, naredio da se most potpuno uništi.",
-      "At the end of November, according to the Kyiv Post, Zelensky ordered that the bridge be completely destroyed."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "most",
-     "bridge"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "luk",
-     "arch"
-    ],
-    [
-     "poluostrvo",
-     "peninsula"
-    ],
-    [
-     "pogoditi",
-     "to hit"
-    ],
-    [
-     "raketa",
-     "missile"
-    ],
-    [
-     "uništiti",
-     "to destroy"
-    ]
-   ]
-  },
-  {
-   "id": "261218002",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/i-jutros-zagaden-zrak-u-sarajevu-ali-manje-nego-sinoc-najgore-na-otoci-i-saraj-polju/261218002",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261218002.jpg",
-   "published": "2026-12-18T06:23:00+01:00",
-   "title": [
-    "Zrak u Sarajevu i jutros zagađen, ali bolji nego sinoć",
-    "Air in Sarajevo polluted again this morning, but better than last night"
-   ],
-   "body": [
-    [
-     [
-      "Zrak u Sarajevu jutros je ponovo zagađen, ali manje nego sinoć.",
-      "The air in Sarajevo is polluted again this morning, but less than last night."
-     ],
-     [
-      "Najgore je bilo na Otoci, u Saraj Polju i u Hadžićima.",
-      "It was worst at Otoka, in Saraj Polje and in Hadžići."
-     ],
-     [
-      "Podatke je u 6 sati objavio Federalni hidrometeorološki zavod.",
-      "The Federal Hydrometeorological Institute published the data at 6 o'clock."
-     ]
-    ],
-    [
-     [
-      "U Saraj Polju vrijednost sitnih čestica PM10 bila je 89, a PM2.5 bila je 88 mikrograma.",
-      "In Saraj Polje the value of fine PM10 particles was 89, and PM2.5 was 88 micrograms."
-     ],
-     [
-      "Na Vijećnici, u Ilijašu i na Ilidži zrak je bio umjereno zagađen.",
-      "At the City Hall, in Ilijaš and in Ilidža the air was moderately polluted."
-     ],
-     [
-      "Dobar zrak imali su Ivan Sedlo i Vogošća.",
-      "Ivan Sedlo and Vogošća had good air."
-     ],
-     [
-      "Jučer u 18 sati prosjek za PM2.5 bio je 145, a jutros je pao na 67.",
-      "Yesterday at 18:00 the average for PM2.5 was 145, and this morning it fell to 67."
-     ]
-    ],
-    [
-     [
-      "Službenu ocjenu kvaliteta zraka daje Zavod za javno zdravstvo kantona prema prosjeku u 8 sati.",
-      "The Institute for Public Health of the canton gives the official air quality rating based on the average at 8 o'clock."
-     ],
-     [
-      "U BiH se danas očekuje oblačno vrijeme, a u Hercegovini i zapadnoj Bosni kiša.",
-      "Cloudy weather is expected in BiH today, and rain in Herzegovina and western Bosnia."
-     ],
-     [
-      "Dnevna temperatura bit će od 7 do 13 stepeni.",
-      "The daytime temperature will be from 7 to 13 degrees."
-     ],
-     [
-      "U Sarajevu se očekuje oko 10 stepeni i moguća slaba kiša.",
-      "About 10 degrees and possible light rain are expected in Sarajevo."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zrak",
-     "air"
-    ],
-    [
-     "zagađen",
-     "polluted"
-    ],
-    [
-     "čestica",
-     "particle"
-    ],
-    [
-     "vrijednost",
-     "value"
-    ],
-    [
-     "prosjek",
-     "average"
-    ],
-    [
-     "umjereno",
-     "moderately"
-    ],
-    [
-     "oblačno",
-     "cloudy"
     ]
    ]
   }
