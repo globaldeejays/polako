@@ -1,18 +1,806 @@
 {
- "updated": "2026-12-19T18:50:00+01:00",
+ "updated": "2026-12-20T07:50:00+01:00",
  "front": [
-  "261219131",
-  "261219130",
-  "261219081",
-  "261219125",
-  "261219094",
-  "261219121",
-  "261219055",
-  "261219129",
+  "261220001",
+  "261219154",
+  "261220003",
+  "261220002",
+  "261220005",
+  "261220009",
+  "261219152",
+  "261220004",
   "261219008",
-  "261219101"
+  "261219080"
  ],
  "articles": [
+  {
+   "id": "261220009",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/modailjepota/dzejla-ramovic-poput-balerine-na-nastupu-u-mostaru-bijela-cipka-korzet-i-dokoljenice/261220009",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220009.jpg",
+   "published": "2026-12-20T07:34:00+01:00",
+   "title": [
+    "Džejla Ramović u bijeloj haljini nastupila u Mostaru",
+    "Džejla Ramović performed in Mostar in a white dress"
+   ],
+   "body": [
+    [
+     [
+      "Pjevačica Džejla Ramović nastupila je u Mostaru u bijeloj mini haljini od čipke.",
+      "Singer Džejla Ramović performed in Mostar in a white lace mini dress."
+     ],
+     [
+      "Video njenog izgleda objavio je frizer Frano Filipović.",
+      "Hairdresser Frano Filipović published a video of her look."
+     ],
+     [
+      "U videu ona pozira u hotelskoj sobi i pokazuje haljinu sa svih strana.",
+      "In the video she poses in a hotel room and shows the dress from all sides."
+     ]
+    ],
+    [
+     [
+      "Haljina ima uski korzet, kratke rukave i visoku kragnu.",
+      "The dress has a narrow corset, short sleeves and a high collar."
+     ],
+     [
+      "Od struka se suknja širi kao zvono, a leđa su od prozirne čipke.",
+      "From the waist the skirt widens like a bell, and the back is made of see-through lace."
+     ],
+     [
+      "Uz haljinu je nosila bijele čizme do iznad koljena i bijele cipele.",
+      "With the dress she wore white boots up to above the knee and white shoes."
+     ],
+     [
+      "Kosu je skupila u nisku punđu, pa je izgledala kao balerina.",
+      "She put her hair up in a low bun, so she looked like a ballerina."
+     ]
+    ],
+    [
+     [
+      "U videu se čuje muzika iz Čajkovskijevog baleta Labuđe jezero.",
+      "In the video you can hear music from Tchaikovsky's ballet Swan Lake."
+     ],
+     [
+      "Pratioci su u komentarima hvalili njen izgled.",
+      "Followers praised her look in the comments."
+     ],
+     [
+      "Ramović je nedavno objavila duet Suze s hrvatskim pjevačem Jakovom Jozinovićem.",
+      "Ramović recently released the duet Suze with Croatian singer Jakov Jozinović."
+     ],
+     [
+      "Pjesma je izašla 20. novembra, a prvi put su je uživo pjevali u Sarajevu.",
+      "The song came out on 20 November, and they first sang it live in Sarajevo."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjevačica",
+     "singer (female)"
+    ],
+    [
+     "haljina",
+     "dress"
+    ],
+    [
+     "čipka",
+     "lace"
+    ],
+    [
+     "nastupiti",
+     "to perform"
+    ],
+    [
+     "kosa",
+     "hair"
+    ],
+    [
+     "izgled",
+     "look, appearance"
+    ],
+    [
+     "pratilac",
+     "follower"
+    ],
+    [
+     "suknja",
+     "skirt"
+    ]
+   ]
+  },
+  {
+   "id": "261220002",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/masovna-hapsenja-na-protestima-u-francuskoj-privedene-662-osobe-policija-koristila-suzavac/261220002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220002.jpg",
+   "published": "2026-12-20T07:28:00+01:00",
+   "title": [
+    "Na protestima u Francuskoj privedene 662 osobe",
+    "662 people detained at protests in France"
+   ],
+   "body": [
+    [
+     [
+      "Francuska policija je u subotu privela 662 osobe na protestima protiv visokih cijena.",
+      "French police detained 662 people on Saturday at protests against high prices."
+     ],
+     [
+      "Protesti su bili u isto vrijeme kada su ljudi kupovali poklone pred Božić.",
+      "The protests took place at the same time as people were buying presents before Christmas."
+     ],
+     [
+      "Policija je na nekim mjestima koristila suzavac.",
+      "In some places the police used tear gas."
+     ]
+    ],
+    [
+     [
+      "Prema ministarstvu unutrašnjih poslova, na ulicama je bilo oko 73.000 ljudi, od toga 5.500 u Parizu.",
+      "According to the interior ministry, about 73,000 people were on the streets, 5,500 of them in Paris."
+     ],
+     [
+      "Vlasti su poslale 70.000 policajaca i žandara, skoro jednog za svakog demonstranta.",
+      "The authorities sent 70,000 police officers and gendarmes, almost one for every demonstrator."
+     ],
+     [
+      "Ministar Laurent Nuñez rekao je da je misija izvršena.",
+      "Minister Laurent Nuñez said that the mission was accomplished."
+     ],
+     [
+      "Agencija Reuters je javila da nije bilo ozbiljnog nasilja ni pljačke.",
+      "The Reuters agency reported that there was no serious violence or looting."
+     ],
+     [
+      "Ipak, neki ljudi su pravili barijere, prevrtali kontejnere za smeće i rušili novogodišnje jelke.",
+      "Still, some people made barricades, overturned rubbish bins and knocked down Christmas trees."
+     ]
+    ],
+    [
+     [
+      "Trgovine i banke u Parizu zatvorile su izloge daskama, a hoteli su spustili cijene.",
+      "Shops and banks in Paris covered their windows with boards, and hotels lowered their prices."
+     ],
+     [
+      "Protesti su počeli u septembru u srednjim školama zbog manjka nastavnika.",
+      "The protests began in September in secondary schools because of a shortage of teachers."
+     ],
+     [
+      "Kasnije su postali pokret protiv rasta troškova života, kojem su se pridružili i sindikati.",
+      "Later they became a movement against the rising cost of living, which trade unions also joined."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "privesti",
+     "to detain"
+    ],
+    [
+     "suzavac",
+     "tear gas"
+    ],
+    [
+     "demonstrant",
+     "demonstrator"
+    ],
+    [
+     "nasilje",
+     "violence"
+    ],
+    [
+     "pljačka",
+     "looting"
+    ],
+    [
+     "trošak",
+     "cost"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "pokret",
+     "movement"
+    ]
+   ]
+  },
+  {
+   "id": "261220003",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/iranski-uvoz-zeljeznicom-ucetverostrucen-zbog-americke-pomorske-blokade/261220003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220003.jpg",
+   "published": "2026-12-20T07:20:00+01:00",
+   "title": [
+    "Iran sada uvozi četiri puta više robe vozom",
+    "Iran now imports four times more goods by train"
+   ],
+   "body": [
+    [
+     [
+      "Iran je ove godine uvezao mnogo više robe željeznicom nego prošle godine.",
+      "Iran imported much more goods by rail this year than last year."
+     ],
+     [
+      "Razlog je američka pomorska blokada, koja otežava trgovinu morem.",
+      "The reason is the American naval blockade, which makes trade by sea harder."
+     ],
+     [
+      "Blokada znači da američki brodovi ne puštaju robu prema iranskim lukama.",
+      "The blockade means that American ships do not let goods through to Iranian ports."
+     ]
+    ],
+    [
+     [
+      "U prvih 8 mjeseci iranske godine, koja je počela u martu, uvoz vozom je porastao za 332 posto.",
+      "In the first 8 months of the Iranian year, which began in March, imports by train rose by 332 percent."
+     ],
+     [
+      "Prošle godine je u istom periodu stiglo oko 222.000 tona robe.",
+      "Last year about 222,000 tonnes of goods arrived in the same period."
+     ],
+     [
+      "Ove godine je to skoro milion tona.",
+      "This year it is almost a million tonnes."
+     ],
+     [
+      "Izvoz željeznicom je porastao sa 19.034 na oko 30.000 tona.",
+      "Exports by rail rose from 19,034 to about 30,000 tonnes."
+     ]
+    ],
+    [
+     [
+      "Vozom najviše stižu proizvodi od željeza i čelika, cement i građevinski materijal.",
+      "Mostly iron and steel products, cement and building materials arrive by train."
+     ],
+     [
+      "Prevoze se i naftni derivati, odnosno proizvodi od nafte.",
+      "Petroleum derivatives, that is products made from oil, are also transported."
+     ],
+     [
+      "Podatke je predstavio Ali Emami iz iranske Organizacije za promociju trgovine.",
+      "The data was presented by Ali Emami from Iran's Trade Promotion Organization."
+     ],
+     [
+      "On je govorio na sastanku o trgovini željeznicom između Irana i Kine.",
+      "He spoke at a meeting on rail trade between Iran and China."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "uvoz",
+     "import"
+    ],
+    [
+     "izvoz",
+     "export"
+    ],
+    [
+     "željeznica",
+     "railway"
+    ],
+    [
+     "blokada",
+     "blockade"
+    ],
+    [
+     "trgovina",
+     "trade"
+    ],
+    [
+     "tona",
+     "tonne"
+    ],
+    [
+     "čelik",
+     "steel"
+    ],
+    [
+     "porasti",
+     "to rise"
+    ]
+   ]
+  },
+  {
+   "id": "261220005",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/lakersi-i-bez-doncica-u-sjajnom-derbiju-savladali-jokicev-denver-nevjerovatni-flagg-upisao-48-poena-za-dallas/261220005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220005.jpg",
+   "published": "2026-12-20T07:20:00+01:00",
+   "title": [
+    "Lakersi bez Dončića pobijedili Denver",
+    "The Lakers beat Denver without Dončić"
+   ],
+   "body": [
+    [
+     [
+      "Los Angeles Lakersi su u NBA ligi pobijedili Denver Nuggetse rezultatom 114:106.",
+      "The Los Angeles Lakers beat the Denver Nuggets 114:106 in the NBA league."
+     ],
+     [
+      "Utakmica je igrana u Denveru, a Lakersima je to četvrta pobjeda zaredom.",
+      "The game was played in Denver, and it is the Lakers' fourth win in a row."
+     ],
+     [
+      "Luka Dončić nije igrao zbog povrede desnog lista.",
+      "Luka Dončić did not play because of an injury to his right calf."
+     ]
+    ],
+    [
+     [
+      "Za Lakerse je Austin Reaves postigao 27 poena, a Quentin Grimes 25.",
+      "For the Lakers, Austin Reaves scored 27 points, and Quentin Grimes 25."
+     ],
+     [
+      "Denver je vodio 103:100 manje od 4 minute prije kraja.",
+      "Denver led 103:100 less than 4 minutes before the end."
+     ],
+     [
+      "Nakon toga su Lakersi napravili seriju od 11:2 i došli do pobjede.",
+      "After that the Lakers made an 11:2 run and reached the win."
+     ],
+     [
+      "Kod Denvera je najbolji bio Jamal Murray sa 29 poena, a Nikola Jokić je postigao 18.",
+      "For Denver, Jamal Murray was the best with 29 points, and Nikola Jokić scored 18."
+     ]
+    ],
+    [
+     [
+      "Lakersi sada imaju 22 pobjede i 6 poraza, a Denver je izgubio dvije utakmice zaredom.",
+      "The Lakers now have 22 wins and 6 losses, and Denver has lost two games in a row."
+     ],
+     [
+      "Iste noći je Dallas pobijedio Chicago sa 128:107.",
+      "The same night Dallas beat Chicago 128:107."
+     ],
+     [
+      "Mladi Cooper Flagg je za Dallas postigao čak 48 poena.",
+      "Young Cooper Flagg scored as many as 48 points for Dallas."
+     ],
+     [
+      "Lakersi u ponedjeljak igraju kod kuće protiv Indiane.",
+      "On Monday the Lakers play at home against Indiana."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pobijediti",
+     "to beat, to win"
+    ],
+    [
+     "utakmica",
+     "game, match"
+    ],
+    [
+     "poen",
+     "point"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "zaredom",
+     "in a row"
+    ],
+    [
+     "poraz",
+     "loss, defeat"
+    ],
+    [
+     "voditi",
+     "to lead"
+    ],
+    [
+     "rezultat",
+     "score, result"
+    ]
+   ]
+  },
+  {
+   "id": "261220004",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/gala-koncertom-pred-punom-salom-narodnog-pozorista-imtm-obiljezio-15-godina-muzickog-teatra/261220004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220004.jpg",
+   "published": "2026-12-20T07:18:00+01:00",
+   "title": [
+    "iMTM koncertom proslavio 15 godina muzičkog teatra",
+    "iMTM celebrated 15 years of musical theatre with a concert"
+   ],
+   "body": [
+    [
+     [
+      "Umjetnička organizacija iMTM proslavila je 15 godina rada velikim koncertom u Sarajevu.",
+      "The arts organization iMTM celebrated 15 years of work with a big concert in Sarajevo."
+     ],
+     [
+      "Gala koncert je održan u subotu navečer u punoj sali Narodnog pozorišta.",
+      "The gala concert was held on Saturday evening in a full hall of the National Theatre."
+     ],
+     [
+      "Publika je slušala poznate pjesme iz svjetskih mjuzikla.",
+      "The audience listened to well-known songs from world musicals."
+     ]
+    ],
+    [
+     [
+      "Nastupilo je oko 30 umjetnika, a izveli su pjesme iz mjuzikla Briljantin, Prljavi ples, Annie i Chicago.",
+      "About 30 artists performed, and they sang songs from the musicals Grease, Dirty Dancing, Annie and Chicago."
+     ],
+     [
+      "Muzička direktorica koncerta bila je Alma Ferović-Fazlić, koja je i osnovala iMTM.",
+      "The concert's music director was Alma Ferović-Fazlić, who also founded iMTM."
+     ],
+     [
+      "Svirao je bend BHRT-a, a gosti su bili trubač, saksofonista i pijanista.",
+      "A BHRT band played, and the guests were a trumpeter, a saxophonist and a pianist."
+     ],
+     [
+      "Posebnu nagradu dobila je Sanja Nuhanović iz Slavonskog Broda za dugu saradnju.",
+      "Sanja Nuhanović from Slavonski Brod received a special award for long cooperation."
+     ]
+    ],
+    [
+     [
+      "Organizacija se sjetila i preminulog glumca Tonija Kovačevića, koji je bio njen član.",
+      "The organization also remembered the late actor Toni Kovačević, who was its member."
+     ],
+     [
+      "Ferović-Fazlić je rekla da je to bila najposebnija noć u njenom životu.",
+      "Ferović-Fazlić said that it was the most special night of her life."
+     ],
+     [
+      "iMTM je osnovan 2011. godine i ima škole klavira, gitare, pjevanja i muzičkog teatra.",
+      "iMTM was founded in 2011 and has schools of piano, guitar, singing and musical theatre."
+     ],
+     [
+      "U tim školama uče djeca, mladi i odrasli.",
+      "Children, young people and adults learn in these schools."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "koncert",
+     "concert"
+    ],
+    [
+     "mjuzikl",
+     "musical"
+    ],
+    [
+     "pozorište",
+     "theatre"
+    ],
+    [
+     "umjetnik",
+     "artist"
+    ],
+    [
+     "nagrada",
+     "award"
+    ],
+    [
+     "osnovati",
+     "to found"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ]
+   ]
+  },
+  {
+   "id": "261220001",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/kamenje-vatra-i-zapaljen-policijski-auto-povrijedena-43-izraelska-policajca-u-neredima-protiv-eisenkota/261220001",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261220001.jpg",
+   "published": "2026-12-20T07:13:00+01:00",
+   "title": [
+    "Neredi u Tel Avivu: povrijeđena 43 policajca",
+    "Riots in Tel Aviv: 43 police officers injured"
+   ],
+   "body": [
+    [
+     [
+      "U Tel Avivu je u noći na nedjelju protest pristalica Benjamina Netanyahua prerastao u nerede.",
+      "In Tel Aviv, on the night before Sunday, a protest by supporters of Benjamin Netanyahu turned into riots."
+     ],
+     [
+      "Ljudi su protestovali protiv nove vlade koju vodi Gadi Eisenkot.",
+      "People were protesting against the new government led by Gadi Eisenkot."
+     ],
+     [
+      "Prema podacima policije, povrijeđena su najmanje 43 policajca, a uhapšeno je 45 osoba.",
+      "According to police figures, at least 43 police officers were injured, and 45 people were arrested."
+     ]
+    ],
+    [
+     [
+      "Skup je počeo na raskrsnici Kaplan, a novinari AFP-a su prvo izbrojali 7.000 do 8.000 ljudi.",
+      "The rally began at the Kaplan junction, and AFP journalists first counted 7,000 to 8,000 people."
+     ],
+     [
+      "Demonstranti su probili policijske barijere i izašli na autoput Ayalon, glavnu cestu kroz grad.",
+      "Demonstrators broke through police barriers and went onto the Ayalon highway, the main road through the city."
+     ],
+     [
+      "Tamo su palili gume i bacali kamenje i metalne predmete na policiju, a zapaljeno je i jedno policijsko vozilo.",
+      "There they burned tyres and threw stones and metal objects at the police, and one police vehicle was also set on fire."
+     ],
+     [
+      "Policija je poslala oko 1.000 ljudi, konjicu i vodene topove.",
+      "The police sent about 1,000 people, mounted police and water cannons."
+     ],
+     [
+      "Saobraćaj vozova u centralnom Izraelu je stao jer su ljudi bili na prugama.",
+      "Train traffic in central Israel stopped because people were on the tracks."
+     ]
+    ],
+    [
+     [
+      "Rano ujutro policija je objavila da su sve ceste ponovo otvorene.",
+      "Early in the morning the police announced that all roads were open again."
+     ],
+     [
+      "Netanyahu je u video poruci rekao pristalicama da ne napadaju policajce.",
+      "In a video message, Netanyahu told his supporters not to attack police officers."
+     ],
+     [
+      "U istoj poruci je ministra Yaira Golana nazvao fašistom i optužio ga da koristi previše sile.",
+      "In the same message he called minister Yair Golan a fascist and accused him of using too much force."
+     ],
+     [
+      "Policija je rekla da će odgovorni završiti pred sudom.",
+      "The police said that those responsible will end up in court."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "neredi",
+     "riots"
+    ],
+    [
+     "policajac",
+     "police officer"
+    ],
+    [
+     "pristalica",
+     "supporter"
+    ],
+    [
+     "autoput",
+     "highway"
+    ],
+    [
+     "uhapsiti",
+     "to arrest"
+    ],
+    [
+     "vlada",
+     "government"
+    ],
+    [
+     "kamenje",
+     "stones"
+    ],
+    [
+     "sila",
+     "force"
+    ]
+   ]
+  },
+  {
+   "id": "261219154",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/huti-poslali-upozorenje-rijadu-evakuirajte-sve-saudijske-luke-na-crvenom-moru/261219154",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219154.jpg",
+   "published": "2026-12-19T23:05:00+01:00",
+   "title": [
+    "Huti prijete saudijskim lukama na Crvenom moru",
+    "The Houthis threaten Saudi ports on the Red Sea"
+   ],
+   "body": [
+    [
+     [
+      "Huti iz Jemena upozorili su da bi luka Džeda i sve saudijske luke na Crvenom moru mogle biti njihove mete.",
+      "The Houthis from Yemen warned that the port of Jeddah and all Saudi ports on the Red Sea could be their targets."
+     ],
+     [
+      "To je rekao njihov vojni glasnogovornik Yahya Sari nakon napada na jemensku luku Ras Isa.",
+      "Their military spokesman Yahya Sari said this after an attack on the Yemeni port of Ras Isa."
+     ],
+     [
+      "Napad je izvela koalicija koju vodi Saudijska Arabija.",
+      "The attack was carried out by a coalition led by Saudi Arabia."
+     ]
+    ],
+    [
+     [
+      "Sari je rekao da radnici u lukama ne trebaju ostati i da odmah moraju otići.",
+      "Sari said that workers in the ports should not stay and that they must leave immediately."
+     ],
+     [
+      "Pozvao je i brodarske kompanije da brodove odmah sklone iz saudijskih luka.",
+      "He also called on shipping companies to move their ships out of Saudi ports immediately."
+     ],
+     [
+      "Koalicija je u subotu objavila da je pogodila važne resurse Huta u luci Ras Isa.",
+      "The coalition announced on Saturday that it had hit important Houthi resources in the port of Ras Isa."
+     ],
+     [
+      "Prema koaliciji, Huti su tamo čuvali prokrijumčarenu robu za svoje vojne operacije.",
+      "According to the coalition, the Houthis kept smuggled goods there for their military operations."
+     ]
+    ],
+    [
+     [
+      "Ovo nije prva takva prijetnja, jer je Sari slično upozorenje poslao 29. novembra i 14. decembra.",
+      "This is not the first such threat, because Sari sent a similar warning on 29 November and 14 December."
+     ],
+     [
+      "Ras Isa je važan naftni terminal u provinciji Hodeida, koju kontrolišu Huti.",
+      "Ras Isa is an important oil terminal in Hodeidah province, which the Houthis control."
+     ],
+     [
+      "Džeda je najvažnija saudijska luka na Crvenom moru.",
+      "Jeddah is the most important Saudi port on the Red Sea."
+     ],
+     [
+      "Te luke su posljednjih mjeseci postale važnije zbog rata protiv Irana i problema u Hormuškom moreuzu.",
+      "These ports have become more important in recent months because of the war against Iran and problems in the Strait of Hormuz."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "luka",
+     "port"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "prijetnja",
+     "threat"
+    ],
+    [
+     "meta",
+     "target"
+    ],
+    [
+     "glasnogovornik",
+     "spokesman"
+    ],
+    [
+     "brod",
+     "ship"
+    ],
+    [
+     "roba",
+     "goods"
+    ],
+    [
+     "moreuz",
+     "strait"
+    ]
+   ]
+  },
+  {
+   "id": "261219152",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/u-banjoj-luci-i-gradaccu-danas-izmjereno-18-c-sutra-kisa-i-olujni-udari-vjetra/261219152",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219152.jpg",
+   "published": "2026-12-19T20:50:00+01:00",
+   "title": [
+    "Toplo u decembru: 18 °C, a u nedjelju kiša i vjetar",
+    "Warm in December: 18 °C, and rain and wind on Sunday"
+   ],
+   "body": [
+    [
+     [
+      "U Bosni i Hercegovini je u subotu bilo neobično toplo za decembar.",
+      "In Bosnia and Herzegovina it was unusually warm for December on Saturday."
+     ],
+     [
+      "Najtoplije je u 13 sati bilo u Banjoj Luci i Gradačcu, gdje je izmjereno 18 °C.",
+      "The warmest at 13:00 was in Banja Luka and Gradačac, where 18 °C was measured."
+     ],
+     [
+      "Podatke je objavio Federalni hidrometeorološki zavod.",
+      "The data was published by the Federal Hydrometeorological Institute."
+     ]
+    ],
+    [
+     [
+      "Vrijeme je bilo umjereno do pretežno oblačno, a kiša je padala samo ponegdje.",
+      "The weather was moderately to mostly cloudy, and rain fell only here and there."
+     ],
+     [
+      "Najhladnije je bilo na Bjelašnici sa 1 °C, a na planinama je pao slab snijeg.",
+      "The coldest was on Bjelašnica with 1 °C, and light snow fell in the mountains."
+     ],
+     [
+      "U Sarajevu i Mostaru bilo je 13 °C, a u Tuzli i Zenici 16 °C.",
+      "In Sarajevo and Mostar it was 13 °C, and in Tuzla and Zenica 16 °C."
+     ]
+    ],
+    [
+     [
+      "Za nedjelju se očekuje kiša, posebno u Hercegovini i zapadnoj Bosni.",
+      "Rain is expected on Sunday, especially in Herzegovina and western Bosnia."
+     ],
+     [
+      "Južni vjetar će povremeno imati jake i olujne udare.",
+      "The southern wind will occasionally have strong and storm-force gusts."
+     ],
+     [
+      "Ponegdje su mogući pljuskovi i grmljavina, a najviše kiše bi moglo pasti u sjevernoj Hercegovini.",
+      "Showers and thunder are possible in places, and the most rain could fall in northern Herzegovina."
+     ],
+     [
+      "Dnevna temperatura bit će od 10 do 16 °C, a na jugu i sjeveru do 18 °C.",
+      "The daytime temperature will be from 10 to 16 °C, and up to 18 °C in the south and north."
+     ],
+     [
+      "U Sarajevu se očekuje oko 14 °C, uz vjetar i povremeno slabu kišu.",
+      "Around 14 °C is expected in Sarajevo, with wind and occasional light rain."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kiša",
+     "rain"
+    ],
+    [
+     "vjetar",
+     "wind"
+    ],
+    [
+     "udar",
+     "gust"
+    ],
+    [
+     "oblačno",
+     "cloudy"
+    ],
+    [
+     "izmjeriti",
+     "to measure"
+    ],
+    [
+     "pljusak",
+     "shower (rain)"
+    ],
+    [
+     "grmljavina",
+     "thunder"
+    ],
+    [
+     "toplo",
+     "warm"
+    ]
+   ]
+  },
   {
    "id": "261219129",
    "source": "Klix.ba",
@@ -774,6 +1562,104 @@
     [
      "tradicija",
      "tradition"
+    ]
+   ]
+  },
+  {
+   "id": "261219080",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/presao-vise-od-milion-kilometara-s-dacijom-logan-mcv-na-plin-i-ustedio-cak-50000-eura-na-gorivu/261219080",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261219080.jpg",
+   "published": "2026-12-19T14:05:00+01:00",
+   "title": [
+    "Bugarin vozio Daciju na plin više od milion kilometara",
+    "A Bulgarian drove a Dacia on gas for more than a million kilometres"
+   ],
+   "body": [
+    [
+     [
+      "Nikolay Merdzhanov iz Bugarske prešao je više od milion kilometara sa svojom Dacijom Logan MCV.",
+      "Nikolay Merdzhanov from Bulgaria has driven more than a million kilometres in his Dacia Logan MCV."
+     ],
+     [
+      "Auto je kupio nov 2008. godine i odmah ugradio sistem za plin.",
+      "He bought the car new in 2008 and immediately had a gas system installed."
+     ],
+     [
+      "Kada je razgovarao s novinarima, brojač je pokazivao 1.029.804 kilometra.",
+      "When he spoke with journalists, the odometer showed 1,029,804 kilometres."
+     ]
+    ],
+    [
+     [
+      "Auto nikada nije bio taksi, nego je služio porodici i porodičnom biznisu.",
+      "The car was never a taxi, but served the family and the family business."
+     ],
+     [
+      "Godišnje je prelazio između 55.000 i 60.000 kilometara.",
+      "He drove between 55,000 and 60,000 kilometres a year."
+     ],
+     [
+      "Putovao je po Evropi, a dva puta je išao do Groningena u Holandiji, oko 2.600 kilometara u jednom pravcu.",
+      "He travelled around Europe, and twice he went to Groningen in the Netherlands, about 2,600 kilometres one way."
+     ],
+     [
+      "U gradu auto troši oko 9,3 litra plina na 100 kilometara.",
+      "In the city the car uses about 9.3 litres of gas per 100 kilometres."
+     ],
+     [
+      "Merdzhanov procjenjuje da je na gorivu uštedio oko 50.000 eura.",
+      "Merdzhanov estimates that he saved about 50,000 euros on fuel."
+     ]
+    ],
+    [
+     [
+      "Motor nikada nije otvaran zbog velikih popravki, a on kaže da je zaslužno redovno održavanje.",
+      "The engine was never opened for big repairs, and he says regular maintenance deserves the credit."
+     ],
+     [
+      "Ulje mijenja svakih 15.000 kilometara i koristi samo originalne dijelove.",
+      "He changes the oil every 15,000 kilometres and uses only original parts."
+     ],
+     [
+      "Sa kćerkama je pisao kompaniji Dacia o ovom rekordu, ali odgovor još nije stigao.",
+      "With his daughters he wrote to the Dacia company about this record, but an answer has not arrived yet."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "plin",
+     "gas (LPG)"
+    ],
+    [
+     "gorivo",
+     "fuel"
+    ],
+    [
+     "uštedjeti",
+     "to save"
+    ],
+    [
+     "održavanje",
+     "maintenance"
+    ],
+    [
+     "motor",
+     "engine"
+    ],
+    [
+     "popravka",
+     "repair"
+    ],
+    [
+     "dio",
+     "part"
+    ],
+    [
+     "potrošiti",
+     "to use up, to consume"
     ]
    ]
   },
@@ -4776,868 +5662,6 @@
     [
      "oblačno",
      "cloudy"
-    ]
-   ]
-  },
-  {
-   "id": "261217294",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/zna-se-ko-je-najbitniji-saveznik-sad-a-turska-i-saudijska-arabija-ce-dobit-slabije-avione-f-35-od-izraela/261217294",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217294.jpg",
-   "published": "2026-12-18T06:16:00+01:00",
-   "title": [
-    "Turska i Saudijska Arabija dobit će slabije avione F-35",
-    "Turkey and Saudi Arabia will get weaker F-35 planes"
-   ],
-   "body": [
-    [
-     [
-      "Avioni F-35 koje SAD prodaje Saudijskoj Arabiji i Turskoj bit će slabiji od izraelskih.",
-      "The F-35 planes that the US is selling to Saudi Arabia and Turkey will be weaker than the Israeli ones."
-     ],
-     [
-      "To piše izraelski list Israel Hayom u analizi novinara Aharona Lapidota.",
-      "The Israeli newspaper Israel Hayom writes this in an analysis by journalist Aharon Lapidot."
-     ],
-     [
-      "Te zemlje neće dobiti najnovije rakete ni najbolje sisteme za elektronsko ratovanje.",
-      "Those countries will not get the newest missiles or the best systems for electronic warfare."
-     ]
-    ],
-    [
-     [
-      "Izraelski F-35 ima svoje računare, komunikacije i oružje, pa je jedinstven u svijetu.",
-      "The Israeli F-35 has its own computers, communications and weapons, so it is unique in the world."
-     ],
-     [
-      "SAD će kontrolisati održavanje i nove verzije softvera za saudijske i turske avione.",
-      "The US will control maintenance and new software versions for the Saudi and Turkish planes."
-     ],
-     [
-      "Saudijska Arabija planira kupiti do 48 aviona, a posao je vrijedan do 24,3 milijarde dolara.",
-      "Saudi Arabia plans to buy up to 48 planes, and the deal is worth up to 24.3 billion dollars."
-     ],
-     [
-      "Turska bi mogla kupiti između 40 i 100 aviona, ali pregovori još traju.",
-      "Turkey could buy between 40 and 100 planes, but negotiations are still going on."
-     ]
-    ],
-    [
-     [
-      "Turska je izbačena iz programa 2019. godine jer je kupila ruski sistem S-400.",
-      "Turkey was thrown out of the programme in 2019 because it bought the Russian S-400 system."
-     ],
-     [
-      "Lapidot upozorava da bi ti avioni mogli prikupljati podatke o izraelskoj protivzračnoj odbrani.",
-      "Lapidot warns that those planes could collect data about Israeli air defence."
-     ],
-     [
-      "On predlaže da Izrael kupi još aviona i uloži u nove sisteme za otkrivanje.",
-      "He proposes that Israel buy more planes and invest in new detection systems."
-     ],
-     [
-      "Izrael je do sada bio jedina zemlja u regiji s takvim avionima.",
-      "Until now Israel was the only country in the region with such planes."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "avion",
-     "plane"
-    ],
-    [
-     "saveznik",
-     "ally"
-    ],
-    [
-     "oružje",
-     "weapon"
-    ],
-    [
-     "održavanje",
-     "maintenance"
-    ],
-    [
-     "pregovori",
-     "negotiations"
-    ],
-    [
-     "odbrana",
-     "defence"
-    ],
-    [
-     "uložiti",
-     "to invest"
-    ]
-   ]
-  },
-  {
-   "id": "261217322",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/mcconaughey-se-vraca-romanticnim-komedijama-glumit-ce-predsjednika-sad-a-koji-krije-ljubav-s-rosamund-pike/261217322",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217322.jpg",
-   "published": "2026-12-17T22:42:00+01:00",
-   "title": [
-    "McConaughey i Rosamund Pike u novoj romantičnoj komediji",
-    "McConaughey and Rosamund Pike in a new romantic comedy"
-   ],
-   "body": [
-    [
-     [
-      "Netflix je kupio romantičnu komediju \"Affairs of State\" s Matthewom McConaugheyjem i Rosamund Pike.",
-      "Netflix has bought the romantic comedy \"Affairs of State\" with Matthew McConaughey and Rosamund Pike."
-     ],
-     [
-      "McConaughey će glumiti američkog predsjednika, a Pike novu britansku premijerku.",
-      "McConaughey will play the American president, and Pike the new British prime minister."
-     ],
-     [
-      "Njih dvoje su nekada bili u vezi, ali to niko ne zna.",
-      "The two of them were once in a relationship, but nobody knows it."
-     ]
-    ],
-    [
-     [
-      "Prema portalu Deadline, film je ponuđen studijima pred Dan zahvalnosti i dobio je nekoliko ponuda.",
-      "According to the Deadline portal, the film was offered to studios before Thanksgiving and received several offers."
-     ],
-     [
-      "Režirat će ga Emma Holly Jones, a scenarij je napisao Pat Cunnane.",
-      "Emma Holly Jones will direct it, and Pat Cunnane wrote the script."
-     ],
-     [
-      "Cunnane je šest godina radio u Bijeloj kući dok je predsjednik bio Barack Obama.",
-      "Cunnane worked in the White House for six years while Barack Obama was president."
-     ],
-     [
-      "Producent je i kompanija Working Title, koja je snimila filmove \"Notting Hill\" i \"Love Actually\".",
-      "The producer is also the company Working Title, which made the films \"Notting Hill\" and \"Love Actually\"."
-     ]
-    ],
-    [
-     [
-      "Ovo je prva romantična komedija za McConaugheyja nakon skoro 20 godina.",
-      "This is McConaughey's first romantic comedy in almost 20 years."
-     ],
-     [
-      "Početkom 2000-ih bio je jedna od zvijezda tog žanra.",
-      "In the early 2000s he was one of the stars of that genre."
-     ],
-     [
-      "Pike je s kompanijom Working Title već snimila film \"Ponos i predrasude\" 2005. godine.",
-      "Pike already made the film \"Pride & Prejudice\" with Working Title in 2005."
-     ],
-     [
-      "Datum premijere još nije poznat.",
-      "The premiere date is not yet known."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "komedija",
-     "comedy"
-    ],
-    [
-     "glumiti",
-     "to act, to play"
-    ],
-    [
-     "predsjednik",
-     "president"
-    ],
-    [
-     "veza",
-     "relationship"
-    ],
-    [
-     "ponuda",
-     "offer"
-    ],
-    [
-     "scenarij",
-     "script"
-    ],
-    [
-     "žanr",
-     "genre"
-    ]
-   ]
-  },
-  {
-   "id": "261217285",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/auto/savjeti/koji-automobili-su-najpouzdaniji-i-najjeftiniji-za-odrzavanje-na-duze-staze/261217285",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217285.jpg",
-   "published": "2026-12-17T20:09:00+01:00",
-   "title": [
-    "Koji su automobili najpouzdaniji i najjeftiniji za održavanje",
-    "Which cars are the most reliable and cheapest to maintain"
-   ],
-   "body": [
-    [
-     [
-      "Klix.ba je pogledao koji automobili su najpouzdaniji i najjeftiniji za održavanje kroz 10 godina.",
-      "Klix.ba looked at which cars are the most reliable and cheapest to maintain over 10 years."
-     ],
-     [
-      "Tekst se zasniva na izvještajima organizacija OCU, TÜV i njemačkog auto-kluba ADAC.",
-      "The text is based on reports by the organisations OCU, TÜV and the German automobile club ADAC."
-     ],
-     [
-      "Računica uključuje vožnju od 150.000 do 180.000 kilometara, servise i kvarove.",
-      "The calculation includes driving of 150,000 to 180,000 kilometres, services and breakdowns."
-     ]
-    ],
-    [
-     [
-      "Japanski brendovi kao Toyota, Suzuki, Mazda, Honda i Lexus imaju relativno malo ozbiljnih kvarova.",
-      "Japanese brands such as Toyota, Suzuki, Mazda, Honda and Lexus have relatively few serious breakdowns."
-     ],
-     [
-      "Toyota Corolla Hybrid opisana je kao najbolji izbor, jer je pouzdana i troši malo goriva.",
-      "The Toyota Corolla Hybrid is described as the best choice, because it is reliable and uses little fuel."
-     ],
-     [
-      "Suzuki Swift je jeftin za održavanje, a dijelove je lako naći.",
-      "The Suzuki Swift is cheap to maintain, and parts are easy to find."
-     ],
-     [
-      "Od skupljih automobila preporučuje se BMW serije 3, ali su dijelovi i servis skuplji.",
-      "Among more expensive cars the BMW 3 Series is recommended, but the parts and servicing are more expensive."
-     ],
-     [
-      "Električni modeli Tesla Model Y i BYD Atto 3 imaju više od 60% manje pokretnih dijelova.",
-      "The electric models Tesla Model Y and BYD Atto 3 have more than 60% fewer moving parts."
-     ]
-    ],
-    [
-     [
-      "Glavni zaključak je da je pouzdanost važnija od cijene automobila.",
-      "The main conclusion is that reliability is more important than the price of the car."
-     ],
-     [
-      "Auto koji je nekoliko hiljada eura jeftiniji može na kraju koštati više zbog čestih kvarova.",
-      "A car that is a few thousand euros cheaper can cost more in the end because of frequent breakdowns."
-     ],
-     [
-      "Kupci bi zato trebali gledati i potrošnju goriva, redovne servise i cijenu dijelova.",
-      "Buyers should therefore also look at fuel consumption, regular servicing and the price of parts."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pouzdan",
-     "reliable"
-    ],
-    [
-     "održavanje",
-     "maintenance"
-    ],
-    [
-     "kvar",
-     "breakdown"
-    ],
-    [
-     "gorivo",
-     "fuel"
-    ],
-    [
-     "dio",
-     "part"
-    ],
-    [
-     "izbor",
-     "choice"
-    ],
-    [
-     "zaključak",
-     "conclusion"
-    ]
-   ]
-  },
-  {
-   "id": "261217277",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/udruzenje-generala-bih-odgovorilo-primorcu-vi-trebate-biti-zahvalni-nama-bez-naseg-otpora-bila-bi-vam-velika-srbija/261217277",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217277.jpg",
-   "published": "2026-12-17T18:30:00+01:00",
-   "title": [
-    "Udruženje generala BiH oštro odgovorilo Maxu Primorcu",
-    "The Association of Generals of BiH sharply answered Max Primorac"
-   ],
-   "body": [
-    [
-     [
-      "Udruženje generala BiH odgovorilo je Maxu Primorcu, bivšem službeniku američke agencije USAID.",
-      "The Association of Generals of BiH answered Max Primorac, a former official of the American agency USAID."
-     ],
-     [
-      "Primorac danas radi kao istraživač u američkom institutu Heritage.",
-      "Today Primorac works as a researcher at the American Heritage institute."
-     ],
-     [
-      "On je na mreži X napisao da bez hrvatske podrške u ratu ne bi bilo ni bošnjačke nacije.",
-      "He wrote on the X network that without Croatian support in the war there would not even be a Bosniak nation."
-     ]
-    ],
-    [
-     [
-      "Primorac je to napisao kada je komentarisao tekst o oštećenjima na mostu Pelješac.",
-      "Primorac wrote this when he commented on a text about damage to the Pelješac Bridge."
-     ],
-     [
-      "Hrvatska firma koja upravlja mostom potvrdila je da su pukotine na svih šest stubova.",
-      "The Croatian company that manages the bridge confirmed that there are cracks on all six pillars."
-     ],
-     [
-      "Popravka bi trebala početi u proljeće 2027. godine.",
-      "The repair should start in spring 2027."
-     ]
-    ],
-    [
-     [
-      "Izjavu udruženja potpisao je predsjednik, penzionisani general Vahid Karavelić.",
-      "The association's statement was signed by its president, retired general Vahid Karavelić."
-     ],
-     [
-      "Udruženje kaže da je Primorac zamijenio uzrok i posljedicu.",
-      "The association says that Primorac mixed up cause and effect."
-     ],
-     [
-      "Generali su napisali da bi bez njihovog otpora granica Velike Srbije bila na liniji Virovitica, Karlovac i Karlobag.",
-      "The generals wrote that without their resistance the border of Greater Serbia would be on the line Virovitica, Karlovac and Karlobag."
-     ],
-     [
-      "Zato su poručili da bi Primorac njima trebao biti zahvalan.",
-      "That is why they said that Primorac should be grateful to them."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "udruženje",
-     "association"
-    ],
-    [
-     "podrška",
-     "support"
-    ],
-    [
-     "rat",
-     "war"
-    ],
-    [
-     "most",
-     "bridge"
-    ],
-    [
-     "pukotina",
-     "crack"
-    ],
-    [
-     "otpor",
-     "resistance"
-    ],
-    [
-     "granica",
-     "border"
-    ],
-    [
-     "zahvalan",
-     "grateful"
-    ]
-   ]
-  },
-  {
-   "id": "261217274",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/pucnjava-u-porodicnoj-kuci-u-lukavcu-muskarac-povrijeden-nakon-bjekstva-dvije-osobe-uhapsene/261217274",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217274.jpg",
-   "published": "2026-12-17T18:11:00+01:00",
-   "title": [
-    "Pucnjava u kući u Lukavcu, dvije osobe uhapšene",
-    "Shooting in a house in Lukavac, two people arrested"
-   ],
-   "body": [
-    [
-     [
-      "U jednoj porodičnoj kući na području Lukavca danas je korišteno vatreno oružje.",
-      "Firearms were used today in a family house in the Lukavac area."
-     ],
-     [
-      "Povrijeđen je muškarac iz Lukavca koji je rođen 1989. godine.",
-      "A man from Lukavac who was born in 1989 was injured."
-     ],
-     [
-      "Policija je prijavu dobila oko 15:40 sati.",
-      "The police received the report at around 15:40."
-     ]
-    ],
-    [
-     [
-      "Hitna pomoć Doma zdravlja Lukavac pružila mu je prvu pomoć.",
-      "The emergency service of the Lukavac Health Centre gave him first aid."
-     ],
-     [
-      "Nakon toga je prevezen u Univerzitetski klinički centar Tuzla.",
-      "After that he was taken to the University Clinical Centre Tuzla."
-     ],
-     [
-      "Dvije osobe iz Lukavca pobjegle su s mjesta događaja nakon pucnjave.",
-      "Two people from Lukavac fled the scene after the shooting."
-     ],
-     [
-      "Policija ih je ubrzo pronašla i uhapsila.",
-      "The police soon found and arrested them."
-     ],
-     [
-      "Odvedeni su u Policijsku upravu MUP-a TK.",
-      "They were taken to the Police Administration of the Tuzla Canton Interior Ministry."
-     ]
-    ],
-    [
-     [
-      "Na teren su izašli policajci, kriminalistički inspektori i specijalna jedinica MUP-a TK.",
-      "Police officers, criminal investigators and a special unit of the Tuzla Canton Interior Ministry went to the scene."
-     ],
-     [
-      "Mjesto događaja je odmah osigurano.",
-      "The scene was secured right away."
-     ],
-     [
-      "Uviđaj, odnosno istragu na mjestu događaja, vodi kantonalni tužilac.",
-      "The on-site examination, that is, the investigation at the scene, is led by the cantonal prosecutor."
-     ],
-     [
-      "Glasnogovornica policije rekla je da još nije poznato zašto je došlo do pucnjave.",
-      "The police spokeswoman said that it is not yet known why the shooting happened."
-     ],
-     [
-      "Ne zna se ni koliko su teške povrede muškarca.",
-      "It is also not known how serious the man's injuries are."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pucnjava",
-     "shooting"
-    ],
-    [
-     "oružje",
-     "weapon"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "uhapsiti",
-     "to arrest"
-    ],
-    [
-     "pobjeći",
-     "to flee, to run away"
-    ],
-    [
-     "tužilac",
-     "prosecutor"
-    ],
-    [
-     "povreda",
-     "injury"
-    ]
-   ]
-  },
-  {
-   "id": "261217267",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/novi-spanski-triler-najgledaniji-na-netflixu-na-mrezama-se-nizu-preporuke-ako-niste-gledali-trcite/261217267",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217267.jpg",
-   "published": "2026-12-17T18:01:00+01:00",
-   "title": [
-    "Novi španski triler je najgledaniji film na Netflixu",
-    "A new Spanish thriller is the most-watched film on Netflix"
-   ],
-   "body": [
-    [
-     [
-      "Španski film \"Proxies\" postao je najgledaniji film na Netflixu koji nije na engleskom jeziku.",
-      "The Spanish film \"Proxies\" has become the most-watched film on Netflix that is not in English."
-     ],
-     [
-      "Režirao ga je Oriol Paulo, a na Netflix je stigao 11. decembra.",
-      "It was directed by Oriol Paulo, and it arrived on Netflix on 11 December."
-     ],
-     [
-      "U prva tri dana imao je 9,2 miliona pregleda.",
-      "In the first three days it had 9.2 million views."
-     ]
-    ],
-    [
-     [
-      "Radnja počinje ujutro na Badnjak, kada nepoznati muškarac uđe u policijsku stanicu.",
-      "The story begins on the morning of Christmas Eve, when an unknown man walks into a police station."
-     ],
-     [
-      "On priznaje da je ubio dvije, a možda i tri osobe.",
-      "He confesses that he killed two, and maybe even three people."
-     ],
-     [
-      "Njegova priča je povezana sa slučajem koji je davno zatvoren.",
-      "His story is connected with a case that was closed long ago."
-     ],
-     [
-      "Glavnu ulogu igra Eduard Fernandez, a film traje dva sata i šest minuta.",
-      "Eduard Fernandez plays the lead role, and the film lasts two hours and six minutes."
-     ]
-    ],
-    [
-     [
-      "Gledaoci na mreži X film preporučuju uglavnom zbog neočekivanih obrta.",
-      "Viewers on the X network recommend the film mostly because of its unexpected twists."
-     ],
-     [
-      "Neki su mu dali ocjenu 10 od 10, a jedan korisnik čak 12 od 10.",
-      "Some gave it a rating of 10 out of 10, and one user even 12 out of 10."
-     ],
-     [
-      "Kritičari su manje oduševljeni, pa neki kažu da obrti s vremenom djeluju umjetno.",
-      "Critics are less enthusiastic, so some say that the twists start to seem artificial over time."
-     ],
-     [
-      "Paulo je poznat i po filmu \"Nevidljivi gost\", koji je kasnije snimljen i u Indiji i Italiji.",
-      "Paulo is also known for the film \"The Invisible Guest\", which was later remade in India and Italy."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "triler",
-     "thriller"
-    ],
-    [
-     "gledati",
-     "to watch"
-    ],
-    [
-     "pregled",
-     "view"
-    ],
-    [
-     "radnja",
-     "plot"
-    ],
-    [
-     "priznati",
-     "to confess"
-    ],
-    [
-     "slučaj",
-     "case"
-    ],
-    [
-     "obrt",
-     "twist"
-    ],
-    [
-     "kritičar",
-     "critic"
-    ]
-   ]
-  },
-  {
-   "id": "261217253",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/demobilisani-borci-u-fbih-ce-do-kraja-ove-godine-dobiti-punu-egzistencijalnu-naknadu/261217253",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217253.jpg",
-   "published": "2026-12-17T17:19:00+01:00",
-   "title": [
-    "Demobilisani borci u FBiH dobit će punu naknadu do kraja godine",
-    "Demobilised fighters in FBiH will get the full allowance until the end of the year"
-   ],
-   "body": [
-    [
-     [
-      "Vlada Federacije BiH odlučila je da demobilisani borci dobiju punu egzistencijalnu naknadu za posljednja tri mjeseca ove godine.",
-      "The Government of the Federation of BiH decided that demobilised fighters will get the full subsistence allowance for the last three months of this year."
-     ],
-     [
-      "To znači da im za oktobar, novembar i decembar naknada neće biti smanjena.",
-      "This means that their allowance will not be reduced for October, November and December."
-     ],
-     [
-      "Odluku je predložilo federalno ministarstvo koje brine o boračkim pitanjima.",
-      "The decision was proposed by the federal ministry that deals with veterans' issues."
-     ]
-    ],
-    [
-     [
-      "Borci dobijaju 6,44 KM za svaki mjesec koji su proveli u odbrani Bosne i Hercegovine.",
-      "Fighters get 6.44 KM for every month they spent defending Bosnia and Herzegovina."
-     ],
-     [
-      "Tako bi borac sa 40 mjeseci u vojsci dobio 257,60 KM mjesečno.",
-      "So a fighter with 40 months in the army would get 257.60 KM a month."
-     ],
-     [
-      "Zakon dozvoljava vladi da smanji iznos ako u budžetu nema dovoljno novca.",
-      "The law allows the government to reduce the amount if there is not enough money in the budget."
-     ],
-     [
-      "Ipak, puna naknada isplaćena je i za ljeto, kao i prošle godine.",
-      "However, the full allowance was also paid for the summer, as it was last year."
-     ]
-    ],
-    [
-     [
-      "Zakon je na početku predviđao 5 KM po mjesecu, ali se iznos od 2024. usklađuje kao penzije.",
-      "At first the law set 5 KM per month, but since 2024 the amount has been adjusted like pensions."
-     ],
-     [
-      "U julu je parlament uveo i novi borački dodatak od 1,50 KM po mjesecu borbe.",
-      "In July parliament also introduced a new fighters' supplement of 1.50 KM per month of combat."
-     ],
-     [
-      "Prema prijedlogu, to pravo ima 383.500 ljudi, a to bi godišnje koštalo oko 234,7 miliona KM.",
-      "According to the proposal, 383,500 people have this right, and it would cost about 234.7 million KM a year."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "borac",
-     "fighter, veteran"
-    ],
-    [
-     "naknada",
-     "allowance, compensation"
-    ],
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "odbrana",
-     "defence"
-    ],
-    [
-     "budžet",
-     "budget"
-    ],
-    [
-     "iznos",
-     "amount"
-    ],
-    [
-     "dodatak",
-     "supplement"
-    ],
-    [
-     "penzija",
-     "pension"
-    ]
-   ]
-  },
-  {
-   "id": "261217252",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/zestok-udarac-za-trumpa-kongres-mu-sa-415-glasova-srusio-veto-na-zakon-o-epsteinu-ceka-se-senat/261217252",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217252.jpg",
-   "published": "2026-12-17T17:18:00+01:00",
-   "title": [
-    "Kongres srušio Trumpov veto na zakon o Epsteinu",
-    "Congress overturns Trump's veto on the Epstein law"
-   ],
-   "body": [
-    [
-     [
-      "Predstavnički dom američkog Kongresa u četvrtak je srušio veto predsjednika Donalda Trumpa.",
-      "On Thursday the House of Representatives of the US Congress overturned President Donald Trump's veto."
-     ],
-     [
-      "Riječ je o zakonu koji traži da vlada objavi još dokumenata o Jeffreyju Epsteinu.",
-      "It is a law that requires the government to publish more documents about Jeffrey Epstein."
-     ],
-     [
-      "Sada o vetu mora glasati i Senat.",
-      "Now the Senate must also vote on the veto."
-     ]
-    ],
-    [
-     [
-      "Za rušenje veta glasalo je 415 zastupnika, a protiv samo 5 republikanaca.",
-      "415 representatives voted to overturn the veto, and only 5 Republicans voted against."
-     ],
-     [
-      "Trump je stavio veto u srijedu kasno navečer, manje od 20 minuta prije roka.",
-      "Trump issued the veto late on Wednesday evening, less than 20 minutes before the deadline."
-     ],
-     [
-      "Za rušenje veta potrebne su dvije trećine glasova u oba doma.",
-      "Two thirds of the votes in both chambers are needed to overturn a veto."
-     ],
-     [
-      "Ako i Senat to uradi, zakon će važiti bez Trumpovog potpisa.",
-      "If the Senate also does this, the law will be valid without Trump's signature."
-     ]
-    ],
-    [
-     [
-      "Trump je napisao da je zakon protiv ustava i da bi mu opet stavio veto.",
-      "Trump wrote that the law is against the constitution and that he would veto it again."
-     ],
-     [
-      "Ministarstvo pravde kaže da je već objavilo milione stranica dokumenata.",
-      "The Justice Department says that it has already published millions of pages of documents."
-     ],
-     [
-      "Neki republikanci rekli su da je predsjednik pogriješio, a demokrate govore o zataškavanju.",
-      "Some Republicans said that the president made a mistake, and Democrats talk about a cover-up."
-     ],
-     [
-      "Vođa većine u Senatu John Thune rekao je da će Senat glasati što prije.",
-      "Senate Majority Leader John Thune said that the Senate will vote as soon as possible."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "veto",
-     "veto"
-    ],
-    [
-     "zakon",
-     "law"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "dokument",
-     "document"
-    ],
-    [
-     "potpis",
-     "signature"
-    ],
-    [
-     "ustav",
-     "constitution"
-    ],
-    [
-     "zataškavanje",
-     "cover-up"
-    ]
-   ]
-  },
-  {
-   "id": "261217255",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/zmajevi-probili-granicu-od-200-miliona-eura-cetvorica-igraca-nose-dvije-trecine-cijene/261217255",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261217255.jpg",
-   "published": "2026-12-17T17:15:00+01:00",
-   "title": [
-    "Reprezentacija BiH sada vrijedi više od 200 miliona eura",
-    "The BiH national team is now worth more than 200 million euros"
-   ],
-   "body": [
-    [
-     [
-      "Nogometna reprezentacija Bosne i Hercegovine prvi put vrijedi više od 200 miliona eura.",
-      "The football national team of Bosnia and Herzegovina is worth more than 200 million euros for the first time."
-     ],
-     [
-      "Prema stranici Transfermarkt, nakon današnje procjene vrijednost tima je 210,6 miliona eura.",
-      "According to the Transfermarkt website, after today's estimate the team's value is 210.6 million euros."
-     ],
-     [
-      "Najviše su porasle cijene Tarika Muharemovića i Amara Dedića.",
-      "The prices of Tarik Muharemović and Amar Dedić rose the most."
-     ]
-    ],
-    [
-     [
-      "Muharemović, štoper Leedsa, sada vrijedi 55 miliona eura umjesto 40 miliona.",
-      "Muharemović, a Leeds centre-back, is now worth 55 million euros instead of 40 million."
-     ],
-     [
-      "Dedić igra za Newcastle, a njegova vrijednost je porasla sa 30 na 32 miliona.",
-      "Dedić plays for Newcastle, and his value rose from 30 to 32 million."
-     ],
-     [
-      "Četiri igrača zajedno vrijede 141 milion eura, što je oko dvije trećine cijele cijene.",
-      "Four players together are worth 141 million euros, which is about two thirds of the whole price."
-     ],
-     [
-      "Pored Muharemovića i Dedića, to su Kerim Alajbegović sa 32 miliona i Ermedin Demirović sa 22 miliona.",
-      "Besides Muharemović and Dedić, these are Kerim Alajbegović with 32 million and Ermedin Demirović with 22 million."
-     ]
-    ],
-    [
-     [
-      "Procjena obuhvata 25 igrača, a njihova prosječna starost je 25,3 godine.",
-      "The estimate covers 25 players, and their average age is 25.3 years."
-     ],
-     [
-      "Čak 23 igrača igraju u inostranstvu.",
-      "As many as 23 players play abroad."
-     ],
-     [
-      "Muharemović je prije nešto više od godinu dana vrijedio do 5 miliona eura.",
-      "A little over a year ago Muharemović was worth up to 5 million euros."
-     ],
-     [
-      "Ove sezone odigrao je svaku minutu u svih 15 ligaških utakmica Leedsa.",
-      "This season he played every minute in all 15 of Leeds' league matches."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "vrijediti",
-     "to be worth"
-    ],
-    [
-     "vrijednost",
-     "value"
-    ],
-    [
-     "procjena",
-     "estimate"
-    ],
-    [
-     "štoper",
-     "centre-back"
-    ],
-    [
-     "prosječan",
-     "average"
-    ],
-    [
-     "inostranstvo",
-     "abroad"
-    ],
-    [
-     "utakmica",
-     "match"
     ]
    ]
   }
