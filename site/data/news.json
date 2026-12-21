@@ -1,18 +1,782 @@
 {
- "updated": "2026-12-21T07:50:00+01:00",
+ "updated": "2026-12-21T13:45:00+01:00",
  "front": [
-  "261221018",
-  "261221006",
-  "261221007",
-  "261221002",
-  "261221019",
-  "261221008",
+  "261221134",
+  "261221167",
+  "261221138",
+  "261221104",
+  "261221119",
+  "261221180",
   "261221012",
-  "261221005",
+  "261221174",
   "261221025",
-  "261220163"
+  "261221140"
  ],
  "articles": [
+  {
+   "id": "261221180",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/most-u-brckom-koji-povezuje-bih-i-hrvatsku-i-dalje-je-zatvoren-gradanima-se-preporucuju-alternativni-prijelazi/261221180",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261221180.jpg",
+   "published": "2026-12-21T13:32:00+01:00",
+   "title": [
+    "Most između Brčkog i Hrvatske i dalje je zatvoren",
+    "The bridge between Brčko and Croatia is still closed"
+   ],
+   "body": [
+    [
+     [
+      "Most na Savi između Brčkog i Gunje u Hrvatskoj i dalje je zatvoren za sav saobraćaj.",
+      "The bridge on the Sava between Brčko and Gunja in Croatia is still closed to all traffic."
+     ],
+     [
+      "Ne mogu ga koristiti ni vozila ni pješaci.",
+      "Neither vehicles nor pedestrians can use it."
+     ],
+     [
+      "Most je zatvoren u subotu, 19. decembra, u 18:30, nakon što je primijećeno oštećenje.",
+      "The bridge was closed on Saturday, 19 December, at 18:30, after damage was noticed."
+     ]
+    ],
+    [
+     [
+      "Oštećen je prvi betonski stub na strani Brčkog, a vide se i pukotine na betonskim nosačima.",
+      "The first concrete pillar on the Brčko side is damaged, and cracks can also be seen on the concrete girders."
+     ],
+     [
+      "Most su pregledali predstavnici JP Putevi Brčko i policija.",
+      "Representatives of JP Putevi Brčko and the police inspected the bridge."
+     ],
+     [
+      "Stručnjaci Hrvatskih cesta trebaju procijeniti stanje i predložiti šta dalje.",
+      "Experts from Hrvatske ceste are to assess the condition and propose what next."
+     ],
+     [
+      "Još se ne zna koliko je oštećenje veliko ni kada bi most mogao biti otvoren.",
+      "It is not yet known how big the damage is or when the bridge could be opened."
+     ]
+    ],
+    [
+     [
+      "Građanima se preporučuje da koriste druge prijelaze, a najbliži je Orašje–Županja.",
+      "Citizens are advised to use other crossings, and the nearest is Orašje–Županja."
+     ],
+     [
+      "Taj most ima samo dvije trake, zato se pred praznike očekuju duže kolone.",
+      "That bridge has only two lanes, so longer queues are expected before the holidays."
+     ],
+     [
+      "Most Brčko–Gunja već je bio zatvoren za kamione i autobuse 2019. godine, a otvoren je prošle godine nakon obnove.",
+      "The Brčko–Gunja bridge was already closed to trucks and buses in 2019, and it was opened last year after renovation."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "most",
+     "bridge"
+    ],
+    [
+     "zatvoren",
+     "closed"
+    ],
+    [
+     "oštećenje",
+     "damage"
+    ],
+    [
+     "stub",
+     "pillar"
+    ],
+    [
+     "pukotina",
+     "crack"
+    ],
+    [
+     "prijelaz",
+     "crossing"
+    ],
+    [
+     "stručnjak",
+     "expert"
+    ],
+    [
+     "traka",
+     "lane"
+    ]
+   ]
+  },
+  {
+   "id": "261221174",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/srbijanska-glumica-stanislava-stasa-nikolic-igra-u-filmu-dune-part-three-radila-i-s-robertom-pattinsonom/261221174",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261221174.jpg",
+   "published": "2026-12-21T13:25:00+01:00",
+   "title": [
+    "Glumica iz Srbije igra u filmu Dune: Part Three",
+    "An actress from Serbia plays in the film Dune: Part Three"
+   ],
+   "body": [
+    [
+     [
+      "Srbijanska glumica Stanislava Staša Nikolić ima ulogu u filmu „Dune: Part Three“.",
+      "Serbian actress Stanislava Staša Nikolić has a role in the film \"Dune: Part Three\"."
+     ],
+     [
+      "To je posljednji dio trilogije reditelja Denisa Villeneuvea, prema romanima Franka Herberta.",
+      "It is the last part of director Denis Villeneuve's trilogy, based on the novels of Frank Herbert."
+     ],
+     [
+      "Ona igra dvorsku damu carice Irulan, koju glumi Florence Pugh.",
+      "She plays a lady-in-waiting to Empress Irulan, who is played by Florence Pugh."
+     ]
+    ],
+    [
+     [
+      "Do premijere nije smjela govoriti o ulozi jer joj je to zabranjivao ugovor.",
+      "Until the premiere she was not allowed to talk about the role because her contract forbade it."
+     ],
+     [
+      "Na snimanju je radila i s Robertom Pattinsonom.",
+      "During filming she also worked with Robert Pattinson."
+     ],
+     [
+      "U filmu glume i Timothée Chalamet, Zendaya, Jason Momoa i Javier Bardem.",
+      "Timothée Chalamet, Zendaya, Jason Momoa and Javier Bardem also act in the film."
+     ],
+     [
+      "Nikolić je 16. decembra bila na posebnoj projekciji filma u Beogradu.",
+      "On 16 December Nikolić was at a special screening of the film in Belgrade."
+     ]
+    ],
+    [
+     [
+      "Glumu je počela u pozorištu u Nišu, a Fakultet dramskih umjetnosti u Beogradu završila je 2020. godine.",
+      "She started acting in a theatre in Niš, and she finished the Faculty of Dramatic Arts in Belgrade in 2020."
+     ],
+     [
+      "Nakon toga je studirala i u Moskvi.",
+      "After that she also studied in Moscow."
+     ],
+     [
+      "Domaća publika zna je iz serije „Tate“, a sada igra u seriji „Zaklela se zemlja raju“.",
+      "Local audiences know her from the series \"Tate\", and now she plays in the series \"Zaklela se zemlja raju\"."
+     ],
+     [
+      "Igrala je i u horor filmu „Tarot“ iz 2024. godine.",
+      "She also played in the 2024 horror film \"Tarot\"."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumica",
+     "actress"
+    ],
+    [
+     "uloga",
+     "role"
+    ],
+    [
+     "reditelj",
+     "director"
+    ],
+    [
+     "ugovor",
+     "contract"
+    ],
+    [
+     "snimanje",
+     "filming"
+    ],
+    [
+     "projekcija",
+     "screening"
+    ],
+    [
+     "pozorište",
+     "theatre"
+    ],
+    [
+     "publika",
+     "audience"
+    ]
+   ]
+  },
+  {
+   "id": "261221167",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/kisa-ne-prestaje-padati-u-hercegovini-ulice-mostara-potpuno-poplavljene-saobracaj-otezan/261221167",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261221167.jpg",
+   "published": "2026-12-21T12:59:00+01:00",
+   "title": [
+    "Jaka kiša u Hercegovini, ulice u Mostaru pod vodom",
+    "Heavy rain in Herzegovina, streets in Mostar under water"
+   ],
+   "body": [
+    [
+     [
+      "Jaka kiša u ponedjeljak od jutra pada u Hercegovini.",
+      "Heavy rain has been falling in Herzegovina since Monday morning."
+     ],
+     [
+      "Neke ulice i ceste u Mostaru su poplavljene, a saobraćaj je otežan.",
+      "Some streets and roads in Mostar are flooded, and traffic is difficult."
+     ],
+     [
+      "Na sjevernom ulazu u grad, posebno kod Vrapčića, stvorile su se velike kolone vozila.",
+      "At the northern entrance to the city, especially near Vrapčići, long lines of vehicles have formed."
+     ]
+    ],
+    [
+     [
+      "Federalni hidrometeorološki zavod izdao je narandžasto upozorenje zbog obilnih padavina i jakog vjetra.",
+      "The Federal Hydrometeorological Institute issued an orange warning because of heavy precipitation and strong wind."
+     ],
+     [
+      "U Hercegovini se danas očekuje od 40 do 90 litara kiše po metru kvadratnom, a lokalno i do 120.",
+      "In Herzegovina today 40 to 90 litres of rain per square metre are expected, and locally up to 120."
+     ],
+     [
+      "Udari vjetra mogu imati brzinu od 50 do 80 kilometara na sat.",
+      "Gusts of wind can reach speeds of 50 to 80 kilometres per hour."
+     ],
+     [
+      "U Komoranima kod Livna voda prijeti da uđe u kuće jer kanali nisu očišćeni.",
+      "In Komorani near Livno water is threatening to enter houses because the canals have not been cleaned."
+     ]
+    ],
+    [
+     [
+      "Vlasti upozoravaju da bi mali vodotoci u srednjem slivu Neretve mogli brzo narasti i izliti se.",
+      "The authorities warn that small streams in the middle Neretva basin could rise quickly and overflow."
+     ],
+     [
+      "BIHAMK savjetuje vozačima da ne voze kroz poplavljene dijelove ceste.",
+      "BIHAMK advises drivers not to drive through flooded parts of the road."
+     ],
+     [
+      "Na cestama su moguća klizišta i odroni kamenja.",
+      "Landslides and rockfalls are possible on the roads."
+     ],
+     [
+      "Vrijeme bi se trebalo smiriti u utorak, kada kiša prestaje poslije podne.",
+      "The weather should calm down on Tuesday, when the rain stops in the afternoon."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kiša",
+     "rain"
+    ],
+    [
+     "poplavljen",
+     "flooded"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "padavine",
+     "precipitation"
+    ],
+    [
+     "vjetar",
+     "wind"
+    ],
+    [
+     "klizište",
+     "landslide"
+    ],
+    [
+     "vodotok",
+     "stream, watercourse"
+    ],
+    [
+     "kolona",
+     "line of vehicles"
+    ]
+   ]
+  },
+  {
+   "id": "261221138",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/poceo-sastanak-snsd-a-i-hdz-a-u-mostaru-na-stolu-vlast-ohr-ali-i-strane-sudije/261221138",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261221138.jpg",
+   "published": "2026-12-21T12:03:00+01:00",
+   "title": [
+    "SNSD i HDZ u Mostaru razgovaraju o novoj vlasti",
+    "SNSD and HDZ talk about the new government in Mostar"
+   ],
+   "body": [
+    [
+     [
+      "U Kući HDZ-a BiH u Mostaru u ponedjeljak je počeo sastanak delegacija SNSD-a i HDZ-a BiH.",
+      "A meeting of the SNSD and HDZ BiH delegations began on Monday at the HDZ BiH House in Mostar."
+     ],
+     [
+      "Glavna tema je formiranje vlasti nakon izbora.",
+      "The main topic is forming the government after the elections."
+     ],
+     [
+      "Milorad Dodik najavio je da će se razgovarati i o OHR-u i stranim sudijama u Ustavnom sudu BiH.",
+      "Milorad Dodik announced that they will also talk about the OHR and foreign judges in the Constitutional Court of BiH."
+     ]
+    ],
+    [
+     [
+      "Delegaciju SNSD-a vodi Dodik, a u njoj su i Željka Cvijanović i Staša Košarac.",
+      "The SNSD delegation is led by Dodik, and it also includes Željka Cvijanović and Staša Košarac."
+     ],
+     [
+      "Za HDZ BiH na sastanku su Dragan Čović, Borjana Krišto i članica Predsjedništva BiH Darijana Filipović.",
+      "At the meeting for HDZ BiH are Dragan Čović, Borjana Krišto and member of the BiH Presidency Darijana Filipović."
+     ],
+     [
+      "Čović je u petak rekao da HDZ priprema dokument o saradnji, između ostalog o Izbornom zakonu.",
+      "Čović said on Friday that HDZ is preparing a document on cooperation, among other things about the Election Law."
+     ]
+    ],
+    [
+     [
+      "Predsjedništvo BiH još nije predložilo kandidata za predsjedavajućeg Vijeća ministara, iako je rok od 15 dana prošao.",
+      "The BiH Presidency has not yet proposed a candidate for chairman of the Council of Ministers, although the 15-day deadline has passed."
+     ],
+     [
+      "Kao kandidat SDA najčešće se spominje Edin Ramić.",
+      "Edin Ramić is most often mentioned as the SDA candidate."
+     ],
+     [
+      "Ni vlada u Federaciji ne može biti izabrana dok se ne formira Dom naroda.",
+      "The government in the Federation also cannot be elected until the House of Peoples is formed."
+     ],
+     [
+      "Nakon Mostara očekuje se sastanak SNSD-a i SDA.",
+      "After Mostar a meeting of SNSD and SDA is expected."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sastanak",
+     "meeting"
+    ],
+    [
+     "delegacija",
+     "delegation"
+    ],
+    [
+     "vlast",
+     "government, authority"
+    ],
+    [
+     "sudija",
+     "judge"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ],
+    [
+     "rok",
+     "deadline"
+    ],
+    [
+     "predsjedavajući",
+     "chairman"
+    ],
+    [
+     "kandidat",
+     "candidate"
+    ]
+   ]
+  },
+  {
+   "id": "261221140",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/gastro/dvije-sarajevske-cevabdzinice-medu-100-najboljih-restorana-svijeta-prema-izboru-tasteatlasa/261221140",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261221140.jpg",
+   "published": "2026-12-21T12:03:00+01:00",
+   "title": [
+    "Dvije sarajevske ćevabdžinice među najboljim restoranima svijeta",
+    "Two Sarajevo ćevapi shops among the world's best restaurants"
+   ],
+   "body": [
+    [
+     [
+      "Dvije ćevabdžinice iz Sarajeva, Nune i Željo, nalaze se na listama portala TasteAtlas.",
+      "Two ćevapi shops from Sarajevo, Nune and Željo, are on the lists of the TasteAtlas portal."
+     ],
+     [
+      "Portal piše o hrani i tradicionalnim jelima iz cijelog svijeta.",
+      "The portal writes about food and traditional dishes from all over the world."
+     ],
+     [
+      "Liste su dio nagrada TasteAtlas Awards 26/27.",
+      "The lists are part of the TasteAtlas Awards 26/27."
+     ]
+    ],
+    [
+     [
+      "Nune je među 100 najboljih tradicionalnih restorana na svijetu.",
+      "Nune is among the 100 best traditional restaurants in the world."
+     ],
+     [
+      "Portal hvali njene ćevape u somunu s lukom i kajmakom, ali i sudžukice.",
+      "The portal praises its ćevapi in somun with onion and kajmak, and also the sudžukice."
+     ],
+     [
+      "Željo je na listi 100 legendarnih restorana, a poznat je od 1968. godine.",
+      "Željo is on the list of 100 legendary restaurants, and it has been known since 1968."
+     ],
+     [
+      "Restorani na listama nisu poredani po mjestu, nego po državama.",
+      "The restaurants on the lists are not ordered by place, but by countries."
+     ]
+    ],
+    [
+     [
+      "Na listama su i restorani iz regije, na primjer kafana Tri šešira iz Beograda, otvorena 1864. godine.",
+      "Restaurants from the region are also on the lists, for example the Tri šešira tavern from Belgrade, opened in 1864."
+     ],
+     [
+      "Ovog mjeseca TasteAtlas je Sarajevo stavio među 100 najboljih gradova za hranu na svijetu.",
+      "This month TasteAtlas put Sarajevo among the 100 best food cities in the world."
+     ],
+     [
+      "Kuhinja Bosne i Hercegovine je na 26. mjestu na listi najboljih kuhinja.",
+      "The cuisine of Bosnia and Herzegovina is in 26th place on the list of the best cuisines."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ćevabdžinica",
+     "ćevapi shop"
+    ],
+    [
+     "restoran",
+     "restaurant"
+    ],
+    [
+     "lista",
+     "list"
+    ],
+    [
+     "jelo",
+     "dish"
+    ],
+    [
+     "luk",
+     "onion"
+    ],
+    [
+     "hvaliti",
+     "to praise"
+    ],
+    [
+     "kuhinja",
+     "cuisine"
+    ],
+    [
+     "legendaran",
+     "legendary"
+    ]
+   ]
+  },
+  {
+   "id": "261221134",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/hasanovic-nece-podrzati-budzet-za-2027-godinu-sramota-je-da-se-pred-institucije-bih-stavi-ovakav-dokument/261221134",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261221134.jpg",
+   "published": "2026-12-21T11:31:00+01:00",
+   "title": [
+    "Zamjenik ministra Hasanović neće podržati budžet za 2027. godinu",
+    "Deputy minister Hasanović will not support the 2027 budget"
+   ],
+   "body": [
+    [
+     [
+      "Muhamed Hasanović, zamjenik ministra finansija i trezora BiH, rekao je da neće podržati prijedlog budžeta za 2027. godinu.",
+      "Muhamed Hasanović, Deputy Minister of Finance and Treasury of BiH, said that he will not support the draft budget for 2027."
+     ],
+     [
+      "Prijedlog je pripremio ministar finansija iz SNSD-a.",
+      "The draft was prepared by the finance minister from SNSD."
+     ],
+     [
+      "Hasanović kaže da je sramota da se takav dokument stavi pred institucije BiH.",
+      "Hasanović says it is a disgrace that such a document is put before the institutions of BiH."
+     ]
+    ],
+    [
+     [
+      "Prema njegovim riječima, kapitalna ulaganja su manja za 80,31 posto.",
+      "According to him, capital investments are 80.31 percent lower."
+     ],
+     [
+      "Čak 69 od 75 institucija nema nijedan novi projekat, a Granična policija i Ministarstvo odbrane neće dobiti ništa za ulaganja.",
+      "As many as 69 of 75 institutions have no new project, and the Border Police and the Ministry of Defence will get nothing for investments."
+     ],
+     [
+      "Plate rastu za 13,70 posto, što Hasanović smatra opravdanim, ali novac za to dolazi iz drugih troškova.",
+      "Salaries are rising by 13.70 percent, which Hasanović considers justified, but the money for that comes from other costs."
+     ],
+     [
+      "Budžet prvi put planira i kredit od 95 miliona KM da bi se pokrio deficit.",
+      "For the first time the budget also plans a loan of 95 million KM to cover the deficit."
+     ],
+     [
+      "Ako Centralna banka uplati manje novca, kredit bi mogao biti mnogo veći.",
+      "If the Central Bank pays in less money, the loan could be much bigger."
+     ]
+    ],
+    [
+     [
+      "Hasanović misli da smanjenja nisu greška, nego plan da institucije postoje samo na papiru.",
+      "Hasanović thinks the cuts are not a mistake, but a plan for the institutions to exist only on paper."
+     ],
+     [
+      "Prije nego što se proces nastavi, traži realniji plan prihoda i jasna pravila za kredit.",
+      "Before the process continues, he is asking for a more realistic revenue plan and clear rules for the loan."
+     ],
+     [
+      "Rekao je da je budžet uravnotežen samo na papiru i da ga podržava onaj ko želi slabiju državu.",
+      "He said the budget is balanced only on paper and that whoever supports it wants a weaker state."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "budžet",
+     "budget"
+    ],
+    [
+     "zamjenik",
+     "deputy"
+    ],
+    [
+     "ulaganje",
+     "investment"
+    ],
+    [
+     "plata",
+     "salary"
+    ],
+    [
+     "kredit",
+     "loan"
+    ],
+    [
+     "deficit",
+     "deficit"
+    ],
+    [
+     "sramota",
+     "disgrace"
+    ],
+    [
+     "podržati",
+     "to support"
+    ]
+   ]
+  },
+  {
+   "id": "261221119",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/djevojka-poginula-u-teskoj-saobracajnoj-nesreci-kod-zivinica-sedam-osoba-povrijedeno/261221119",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261221119.jpg",
+   "published": "2026-12-21T11:07:00+01:00",
+   "title": [
+    "Mlada žena poginula u nesreći kod Živinica",
+    "Young woman killed in a crash near Živinice"
+   ],
+   "body": [
+    [
+     [
+      "U teškoj saobraćajnoj nesreći kod Živinica poginula je djevojka od 20 godina.",
+      "A 20-year-old young woman was killed in a serious traffic accident near Živinice."
+     ],
+     [
+      "Nesreća se dogodila u nedjelju oko 23:45 na magistralnom putu u mjestu Gornja Višća.",
+      "The accident happened on Sunday at around 23:45 on the main road in the village of Gornja Višća."
+     ],
+     [
+      "Sudarili su se Audi i Golf, a oba vozača su iz Banovića.",
+      "An Audi and a Golf collided, and both drivers are from Banovići."
+     ]
+    ],
+    [
+     [
+      "Djevojka je vozila Golf i umrla je u Univerzitetskom kliničkom centru Tuzla.",
+      "The young woman was driving the Golf and died at the University Clinical Centre Tuzla."
+     ],
+     [
+      "Osam osoba je prvo dobilo pomoć u Domu zdravlja Živinice, a onda je prevezeno u Tuzlu.",
+      "Eight people first received help at the Živinice Health Centre, and then they were taken to Tuzla."
+     ],
+     [
+      "Vozač Audija, koji je rođen 2003. godine, teško je povrijeđen.",
+      "The driver of the Audi, who was born in 2003, was seriously injured."
+     ]
+    ],
+    [
+     [
+      "Uviđaj je vodio dežurni tužilac Kantonalnog tužilaštva Tuzlanskog kantona.",
+      "The on-site investigation was led by the duty prosecutor of the Cantonal Prosecutor's Office of Tuzla Canton."
+     ],
+     [
+      "Policija iz Živinica i saobraćajna jedinica MUP-a pomogli su u radu.",
+      "Police from Živinice and the traffic unit of the Interior Ministry helped in the work."
+     ],
+     [
+      "Informacije o nesreći objavila je Uprava policije MUP-a Tuzlanskog kantona.",
+      "The information about the accident was published by the Police Administration of the Tuzla Canton Interior Ministry."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "nesreća",
+     "accident"
+    ],
+    [
+     "poginuti",
+     "to be killed"
+    ],
+    [
+     "sudariti se",
+     "to collide"
+    ],
+    [
+     "vozač",
+     "driver"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "uviđaj",
+     "on-site investigation"
+    ],
+    [
+     "tužilac",
+     "prosecutor"
+    ],
+    [
+     "magistralni put",
+     "main road"
+    ]
+   ]
+  },
+  {
+   "id": "261221104",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/uhapsen-komandant-zatvorske-straze-u-tuzli-asim-aljic-sumnja-se-na-pogodovanje-zatvorenicima/261221104",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261221104.jpg",
+   "published": "2026-12-21T10:43:00+01:00",
+   "title": [
+    "Uhapšen komandant zatvorske straže u Tuzli Asim Aljić",
+    "Prison guard commander in Tuzla Asim Aljić arrested"
+   ],
+   "body": [
+    [
+     [
+      "Policija je u ponedjeljak u Kazneno-popravnom zavodu Tuzla uhapsila četiri osobe.",
+      "On Monday the police arrested four people in the Tuzla prison."
+     ],
+     [
+      "Među njima je Asim Aljić, komandant zatvorske straže i bivši direktor zatvora.",
+      "Among them is Asim Aljić, the commander of the prison guard and former director of the prison."
+     ],
+     [
+      "Akcija je počela u 5 sati ujutro, po nalogu Kantonalnog tužilaštva.",
+      "The operation began at 5 in the morning, on the order of the Cantonal Prosecutor's Office."
+     ]
+    ],
+    [
+     [
+      "Osim Aljića, uhapšena su dva čuvara i jedna medicinska radnica zatvora.",
+      "Besides Aljić, two guards and one medical worker of the prison were arrested."
+     ],
+     [
+      "Sumnja se da su zloupotrijebili položaj i pomagali nekim zatvorenicima.",
+      "They are suspected of abusing their position and helping some prisoners."
+     ],
+     [
+      "Prema nezvaničnim informacijama, zatvorenici su dobijali zabranjene stvari, među njima i drogu.",
+      "According to unofficial information, the prisoners were getting forbidden things, among them drugs."
+     ],
+     [
+      "Neki su u zatvoru koristili i mobitele.",
+      "Some also used mobile phones in prison."
+     ],
+     [
+      "Policija je pretresla prostorije u zatvoru, lokaciju u Kozlovcu i Aljićevu kuću.",
+      "The police searched rooms in the prison, a location in Kozlovac and Aljić's house."
+     ]
+    ],
+    [
+     [
+      "Aljić je dugo bio član SDA i načelnik Živinica.",
+      "Aljić was a member of SDA for a long time and the mayor of Živinice."
+     ],
+     [
+      "Iz stranke je isključen u aprilu 2023. godine.",
+      "He was expelled from the party in April 2023."
+     ],
+     [
+      "Na lokalnim izborima 2024. kandidirao se kao član Naroda i pravde, uz podršku SDP-a.",
+      "In the 2024 local elections he ran as a member of Narod i pravda, with the support of SDP."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "uhapsiti",
+     "to arrest"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "straža",
+     "guard (service)"
+    ],
+    [
+     "čuvar",
+     "guard"
+    ],
+    [
+     "zatvorenik",
+     "prisoner"
+    ],
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "položaj",
+     "position"
+    ],
+    [
+     "pretresti",
+     "to search"
+    ]
+   ]
+  },
   {
    "id": "261221025",
    "source": "Klix.ba",
@@ -4954,746 +5718,6 @@
     [
      "korupcija",
      "corruption"
-    ]
-   ]
-  },
-  {
-   "id": "261219055",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/izdato-narandzasto-upozorenje-za-nedjelju-ocekuje-se-olujni-vjetar-u-vecem-dijelu-bih/261219055",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261219055.jpg",
-   "published": "2026-12-19T12:14:00+01:00",
-   "title": [
-    "Narandžasto upozorenje: u nedjelju olujni vjetar u BiH",
-    "Orange warning: storm-force wind in BiH on Sunday"
-   ],
-   "body": [
-    [
-     [
-      "Federalni hidrometeorološki zavod izdao je narandžasto upozorenje za nedjelju, 20. decembra.",
-      "The Federal Hydrometeorological Institute issued an orange warning for Sunday, 20 December."
-     ],
-     [
-      "U većem dijelu Bosne i Hercegovine očekuje se jak i olujni vjetar.",
-      "Strong and storm-force wind is expected in most of Bosnia and Herzegovina."
-     ],
-     [
-      "Vjetar će puhati s juga i jugozapada, a udari bi mogli imati od 50 do 80 km/h.",
-      "The wind will blow from the south and southwest, and gusts could reach 50 to 80 km/h."
-     ]
-    ],
-    [
-     [
-      "Zavod savjetuje stanovnicima da se pripreme, jer vjetar može čupati drveće i nositi predmete.",
-      "The institute advises residents to get ready, because the wind can uproot trees and carry objects."
-     ],
-     [
-      "Moguća je i šteta na zgradama, a neka mjesta bi mogla ostati bez struje.",
-      "Damage to buildings is also possible, and some places could be left without electricity."
-     ],
-     [
-      "Danas je pretežno oblačno, s kišom u Hercegovini, na zapadu i u dijelu centralne Bosne.",
-      "Today it is mostly cloudy, with rain in Herzegovina, in the west and in part of central Bosnia."
-     ],
-     [
-      "Dnevna temperatura je od 8 do 14, a na krajnjem jugu i sjeveru do 17 stepeni.",
-      "The daytime temperature is from 8 to 14, and in the far south and north up to 17 degrees."
-     ]
-    ],
-    [
-     [
-      "I u nedjelju će biti oblačno, a jača kiša se očekuje na sjeveru Hercegovine.",
-      "On Sunday it will also be cloudy, and heavier rain is expected in the north of Herzegovina."
-     ],
-     [
-      "Ujutro će biti od 6 do 12 stepeni.",
-      "In the morning it will be from 6 to 12 degrees."
-     ],
-     [
-      "Tokom dana temperatura će biti od 10 do 16, a na jugu i sjeveru do 18 stepeni.",
-      "During the day the temperature will be from 10 to 16, and in the south and north up to 18 degrees."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "upozorenje",
-     "warning"
-    ],
-    [
-     "olujni",
-     "storm-force"
-    ],
-    [
-     "vjetar",
-     "wind"
-    ],
-    [
-     "udar",
-     "gust"
-    ],
-    [
-     "drveće",
-     "trees"
-    ],
-    [
-     "struja",
-     "electricity"
-    ],
-    [
-     "oblačno",
-     "cloudy"
-    ],
-    [
-     "kiša",
-     "rain"
-    ]
-   ]
-  },
-  {
-   "id": "261219054",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/satelitski-snimci-otkrivaju-pozadinu-kako-je-somaliland-postao-kljucni-saveznik-emirata-i-izraela/261219054",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261219054.jpg",
-   "published": "2026-12-19T11:49:00+01:00",
-   "title": [
-    "Emirati poslali izaslanika u Somaliland, Somalija ljuta",
-    "The Emirates sent an envoy to Somaliland, Somalia is angry"
-   ],
-   "body": [
-    [
-     [
-      "Ujedinjeni Arapski Emirati imenovali su svog izaslanika u Somalilandu, regiji na sjeveru Somalije.",
-      "The United Arab Emirates have appointed their envoy in Somaliland, a region in the north of Somalia."
-     ],
-     [
-      "Diplomata Mohammed Almeheiri je u četvrtak u gradu Hargeisi predao dokumente predsjedniku Somalilanda.",
-      "Diplomat Mohammed Almeheiri handed his documents to the president of Somaliland on Thursday in the city of Hargeisa."
-     ],
-     [
-      "Ovo ipak nije službeno priznanje nezavisnosti Somalilanda.",
-      "However, this is not an official recognition of Somaliland's independence."
-     ]
-    ],
-    [
-     [
-      "Somalija kaže da je to ozbiljno kršenje njenog suvereniteta i traži da Emirati povuku odluku.",
-      "Somalia says that this is a serious violation of its sovereignty and demands that the Emirates withdraw the decision."
-     ],
-     [
-      "Odnosi dvije zemlje su već loši, jer je Somalija u januaru otkazala sporazume s Emiratima.",
-      "Relations between the two countries are already bad, because Somalia cancelled its agreements with the Emirates in January."
-     ],
-     [
-      "U novembru je ambasador Emirata morao napustiti zemlju za 72 sata.",
-      "In November the Emirates' ambassador had to leave the country within 72 hours."
-     ],
-     [
-      "Satelitski snimci pokazuju da je vojna baza Emirata u luci Berbera skoro gotova.",
-      "Satellite images show that the Emirates' military base in the port of Berbera is almost finished."
-     ]
-    ],
-    [
-     [
-      "Somaliland je proglasio nezavisnost 1991. godine, ali ga priznaje samo Izrael.",
-      "Somaliland declared independence in 1991, but only Israel recognises it."
-     ],
-     [
-      "Regija je važna jer je blizu Bab al-Mandeba, jednog od najvažnijih morskih puteva na svijetu.",
-      "The region is important because it is near Bab al-Mandab, one of the most important sea routes in the world."
-     ],
-     [
-      "Izrael je sada objavio da građani Somalilanda mogu online tražiti turističku vizu.",
-      "Israel has now announced that citizens of Somaliland can apply for a tourist visa online."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "izaslanik",
-     "envoy"
-    ],
-    [
-     "priznanje",
-     "recognition"
-    ],
-    [
-     "nezavisnost",
-     "independence"
-    ],
-    [
-     "kršenje",
-     "violation"
-    ],
-    [
-     "sporazum",
-     "agreement"
-    ],
-    [
-     "ambasador",
-     "ambassador"
-    ],
-    [
-     "luka",
-     "port"
-    ],
-    [
-     "viza",
-     "visa"
-    ]
-   ]
-  },
-  {
-   "id": "261219035",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/plutajuci-data-centar-kod-norveske-vjetar-daje-struju-more-hladi/261219035",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261219035.jpg",
-   "published": "2026-12-19T11:13:00+01:00",
-   "title": [
-    "Plutajući data centar kod Norveške koristi vjetar i more",
-    "A floating data centre off Norway uses wind and the sea"
-   ],
-   "body": [
-    [
-     [
-      "Kod obale Norveške početkom sljedeće godine počet će raditi plutajući data centar.",
-      "A floating data centre will start working off the coast of Norway early next year."
-     ],
-     [
-      "Data centar je mjesto gdje rade mnogi serveri, odnosno računari za internet usluge.",
-      "A data centre is a place where many servers, that is computers for internet services, work."
-     ],
-     [
-      "Struju će mu davati vjetroturbina, a more će hladiti opremu.",
-      "A wind turbine will give it electricity, and the sea will cool the equipment."
-     ]
-    ],
-    [
-     [
-      "Prototip je napravila kalifornijska kompanija Aikido Technologies u brodogradilištu u Louisiani.",
-      "The prototype was built by the Californian company Aikido Technologies in a shipyard in Louisiana."
-     ],
-     [
-      "Krajem ovog mjeseca kreće prema Norveškoj, gdje će oko 2 godine biti blizu Stavangera.",
-      "At the end of this month it will set off for Norway, where it will be near Stavanger for about 2 years."
-     ],
-     [
-      "Voda u zatvorenom krugu prima toplotu od servera i predaje je okolnom moru.",
-      "Water in a closed loop takes heat from the servers and passes it on to the surrounding sea."
-     ],
-     [
-      "Norveška državna kompanija Enova dala je projektu skoro 10 miliona kruna, oko milion dolara.",
-      "The Norwegian state company Enova gave the project almost 10 million kroner, about a million dollars."
-     ]
-    ],
-    [
-     [
-      "Direktor Sam Kanner kaže da tako rješavaju dva problema: gdje graditi i kako brzo dobiti struju.",
-      "Director Sam Kanner says that in this way they solve two problems: where to build and how to get electricity quickly."
-     ],
-     [
-      "Na kopnu data centri često nailaze na otpor stanovnika, a priključak na mrežu može trajati godinama.",
-      "On land data centres often meet resistance from residents, and a grid connection can take years."
-     ],
-     [
-      "Neke ekološke organizacije ipak upozoravaju da bi ovakvi centri mogli štetiti životinjama u moru.",
-      "However, some environmental organisations warn that such centres could harm animals in the sea."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "plutajući",
-     "floating"
-    ],
-    [
-     "obala",
-     "coast"
-    ],
-    [
-     "vjetroturbina",
-     "wind turbine"
-    ],
-    [
-     "oprema",
-     "equipment"
-    ],
-    [
-     "hladiti",
-     "to cool"
-    ],
-    [
-     "brodogradilište",
-     "shipyard"
-    ],
-    [
-     "toplota",
-     "heat"
-    ],
-    [
-     "otpor",
-     "resistance"
-    ]
-   ]
-  },
-  {
-   "id": "261219011",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/doncic-opet-ubacio-42-poena-za-lakerse-chicago-zaustavio-niz-san-antonija/261219011",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261219011.jpg",
-   "published": "2026-12-19T07:32:00+01:00",
-   "title": [
-    "Dončić ponovo postigao 42 poena za Lakerse",
-    "Dončić scores 42 points for the Lakers again"
-   ],
-   "body": [
-    [
-     [
-      "Luka Dončić je noćas postigao 42 poena, a Los Angeles Lakers pobijedili su Minnesotu 131:116.",
-      "Last night Luka Dončić scored 42 points, and the Los Angeles Lakers beat Minnesota 131:116."
-     ],
-     [
-      "Do posljednjeg trenutka nije bilo sigurno da će igrati, jer ima povredu desnog lista.",
-      "Until the last moment it was not certain that he would play, because he has an injury to his right calf."
-     ],
-     [
-      "Imao je i 11 asistencija i 7 skokova, a Austin Reaves dodao je 35 poena.",
-      "He also had 11 assists and 7 rebounds, and Austin Reaves added 35 points."
-     ]
-    ],
-    [
-     [
-      "Minnesota je u četvrtoj četvrtini smanjila zaostatak na samo 4 poena.",
-      "In the fourth quarter Minnesota cut the deficit to just 4 points."
-     ],
-     [
-      "Tada je Dončić preuzeo igru i u završnici postigao 16 poena.",
-      "Then Dončić took over the game and scored 16 points in the finish."
-     ],
-     [
-      "Lakersi su dobili pet od posljednjih šest utakmica i imaju 21 pobjedu i 6 poraza.",
-      "The Lakers have won five of their last six games and have 21 wins and 6 losses."
-     ]
-    ],
-    [
-     [
-      "Iste noći Chicago je pobijedio San Antonio 111:107, iako su Spursi imali najbolji omjer u ligi.",
-      "The same night Chicago beat San Antonio 111:107, although the Spurs had the best record in the league."
-     ],
-     [
-      "Norman Powell je 48 sekundi prije kraja pogodio trojku koja je donijela vodstvo.",
-      "Norman Powell hit a three-pointer 48 seconds before the end that gave the lead."
-     ],
-     [
-      "Victor Wembanyama je za San Antonio imao 28 poena i 13 skokova, ali to nije bilo dovoljno.",
-      "Victor Wembanyama had 28 points and 13 rebounds for San Antonio, but that was not enough."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "postići",
-     "to score"
-    ],
-    [
-     "povreda",
-     "injury"
-    ],
-    [
-     "zaostatak",
-     "deficit"
-    ],
-    [
-     "pobjeda",
-     "win"
-    ],
-    [
-     "poraz",
-     "loss"
-    ],
-    [
-     "trojka",
-     "three-pointer"
-    ],
-    [
-     "vodstvo",
-     "lead"
-    ]
-   ]
-  },
-  {
-   "id": "261219006",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/dva-zamjenika-serifa-u-michiganu-tesko-ranjena-muskarac-zapucao-na-njih-cim-su-se-priblizili-kuci-i-zabarikadirao-se/261219006",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261219006.jpg",
-   "published": "2026-12-19T07:32:00+01:00",
-   "title": [
-    "Dva policajca teško ranjena tokom provjere u Michiganu",
-    "Two police officers seriously wounded during a check in Michigan"
-   ],
-   "body": [
-    [
-     [
-      "Dva zamjenika šerifa teško su ranjena u petak u mjestu Portsmouth Township u američkoj saveznoj državi Michigan.",
-      "Two deputy sheriffs were seriously wounded on Friday in Portsmouth Township in the US state of Michigan."
-     ],
-     [
-      "Šerif je u SAD-u šef lokalne policije.",
-      "In the US a sheriff is the head of the local police."
-     ],
-     [
-      "Oba policajca su u bolnici i u kritičnom su stanju.",
-      "Both officers are in hospital and in critical condition."
-     ]
-    ],
-    [
-     [
-      "Oko 12:40 sati došli su do jedne kuće da provjere da li su stanari dobro.",
-      "Around 12:40 they came to a house to check whether the residents were all right."
-     ],
-     [
-      "Kada su prišli kući, neko je iznutra zapucao na njih.",
-      "When they approached the house, someone opened fire on them from inside."
-     ],
-     [
-      "Policajci su uzvratili vatru i povukli se.",
-      "The officers returned fire and withdrew."
-     ],
-     [
-      "Muškarac se zatim zabarikadirao u kući, a policija je opkolila zgradu.",
-      "The man then barricaded himself in the house, and the police surrounded the building."
-     ]
-    ],
-    [
-     [
-      "Kasno popodne muškarac je ubijen u razmjeni vatre s policijom.",
-      "Late in the afternoon the man was killed in an exchange of fire with the police."
-     ],
-     [
-      "Portparol policije Rene Gonzalez rekao je da su više puta tražili da muškarac izađe.",
-      "Police spokesperson Rene Gonzalez said that they had asked the man several times to come out."
-     ],
-     [
-      "Dodao je da se nada da će se ranjeni policajci oporaviti.",
-      "He added that he hopes the wounded officers will recover."
-     ],
-     [
-      "Imena napadača i policajaca nisu objavljena.",
-      "The names of the attacker and the officers have not been released."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "šerif",
-     "sheriff"
-    ],
-    [
-     "ranjen",
-     "wounded"
-    ],
-    [
-     "bolnica",
-     "hospital"
-    ],
-    [
-     "provjera",
-     "check"
-    ],
-    [
-     "zapucati",
-     "to open fire"
-    ],
-    [
-     "opkoliti",
-     "to surround"
-    ],
-    [
-     "oporaviti se",
-     "to recover"
-    ]
-   ]
-  },
-  {
-   "id": "261219001",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/americkom-specijalcu-prijeti-20-godina-zatvora-ucestvovao-u-hapsenju-madura-pa-iskoristio-tajne-podatke-za-kladenje/261219001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261219001.jpg",
-   "published": "2026-12-19T07:28:00+01:00",
-   "title": [
-    "Američki vojnik osuđen zbog klađenja na hapšenje Madura",
-    "American soldier convicted for betting on the arrest of Maduro"
-   ],
-   "body": [
-    [
-     [
-      "Porota u New Yorku proglasila je krivim pripadnika američkih specijalnih snaga Gannona Kena Van Dykea.",
-      "A jury in New York found Gannon Ken Van Dyke, a member of the US Special Forces, guilty."
-     ],
-     [
-      "On se kladio na svrgavanje venecuelanskog predsjednika Nicolása Madura i tako zaradio više od 400.000 dolara.",
-      "He bet on the overthrow of Venezuelan President Nicolás Maduro and earned more than 400,000 dollars that way."
-     ],
-     [
-      "Za elektronsku prevaru prijeti mu do 20 godina zatvora.",
-      "He faces up to 20 years in prison for electronic fraud."
-     ]
-    ],
-    [
-     [
-      "Van Dyke ima 38 godina i u vojsci je od 2008. godine.",
-      "Van Dyke is 38 years old and has been in the army since 2008."
-     ],
-     [
-      "Prema tužilaštvu, učestvovao je u planiranju akcije hapšenja Madura 3. januara.",
-      "According to the prosecution, he took part in planning the operation to arrest Maduro on 3 January."
-     ],
-     [
-      "Krajem decembra 2025. otvorio je račun na platformi Polymarket, gdje se ljudi klade na stvarne događaje.",
-      "At the end of December 2025 he opened an account on the Polymarket platform, where people bet on real events."
-     ],
-     [
-      "Nakon akcije je prodao dio uloga i zatvorio račun.",
-      "After the operation he sold part of his stakes and closed the account."
-     ],
-     [
-      "Za četiri druge optužbe porota ga je oslobodila.",
-      "The jury acquitted him on four other charges."
-     ]
-    ],
-    [
-     [
-      "Njegovi advokati nisu poricali da se kladio.",
-      "His lawyers did not deny that he had placed bets."
-     ],
-     [
-      "Rekli su da je koristio samo javne informacije iz medija i objave Donalda Trumpa.",
-      "They said that he used only public information from the media and posts by Donald Trump."
-     ],
-     [
-      "Van Dyke je na suđenju rekao da nije mislio da krši zakon.",
-      "At the trial Van Dyke said that he did not think he was breaking the law."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "porota",
-     "jury"
-    ],
-    [
-     "klađenje",
-     "betting"
-    ],
-    [
-     "prevara",
-     "fraud"
-    ],
-    [
-     "zatvor",
-     "prison"
-    ],
-    [
-     "tužilaštvo",
-     "prosecution"
-    ],
-    [
-     "hapšenje",
-     "arrest"
-    ],
-    [
-     "advokat",
-     "lawyer"
-    ]
-   ]
-  },
-  {
-   "id": "261219008",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/pusaci-stariji-od-50-godina-cesce-dobiju-gripu-u-vecem-su-riziku-da-se-zaraze-kad-se-razboli-neko-u-domu/261219008",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261219008.jpg",
-   "published": "2026-12-19T07:25:00+01:00",
-   "title": [
-    "Pušači stariji od 50 godina češće dobiju gripu",
-    "Smokers over 50 get the flu more often"
-   ],
-   "body": [
-    [
-     [
-      "Novo istraživanje iz Hong Konga pokazuje da pušači stariji od 50 godina lakše dobiju gripu od ukućana.",
-      "A new study from Hong Kong shows that smokers over 50 catch the flu from people they live with more easily."
-     ],
-     [
-      "Njihov rizik je oko 3,7 puta veći nego kod vršnjaka koji ne puše ili su prestali pušiti.",
-      "Their risk is about 3.7 times higher than for people of the same age who do not smoke or have quit."
-     ]
-    ],
-    [
-     [
-      "Naučnici su analizirali podatke iz 635 domaćinstava od 2006. do 2017. godine.",
-      "Scientists analysed data from 635 households from 2006 to 2017."
-     ],
-     [
-      "U svakom domaćinstvu jedna osoba je imala gripu, a ostale su praćene do 9 dana.",
-      "In each household one person had the flu, and the others were followed for up to 9 days."
-     ],
-     [
-      "Od 1.831 člana domaćinstava, gripu je dobilo njih 336.",
-      "Of 1,831 household members, 336 caught the flu."
-     ],
-     [
-      "Zaraženo je 21,6 posto odraslih pušača i 15,5 posto nepušača.",
-      "21.6 percent of adult smokers and 15.5 percent of non-smokers were infected."
-     ],
-     [
-      "Kod mlađih pušača, od 18 do 49 godina, razlika je bila mala.",
-      "Among younger smokers, from 18 to 49, the difference was small."
-     ]
-    ],
-    [
-     [
-      "Autori misle da je razlog slabiji imunitet u starijoj dobi, a pušenje dodatno oštećuje disajne puteve.",
-      "The authors think the reason is weaker immunity at an older age, and smoking further damages the airways."
-     ],
-     [
-      "Zato preporučuju da stariji pušači imaju prednost kod zaštite od gripe.",
-      "That is why they recommend that older smokers have priority for flu protection."
-     ],
-     [
-      "Istraživanje ipak ne dokazuje da pušenje direktno uzrokuje zarazu.",
-      "However, the study does not prove that smoking directly causes infection."
-     ],
-     [
-      "Gripa u Evropi ponovo raste, a ove zime najčešći je virus A(H1N1).",
-      "Flu is rising again in Europe, and this winter the most common virus is A(H1N1)."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pušač",
-     "smoker"
-    ],
-    [
-     "gripa",
-     "flu"
-    ],
-    [
-     "rizik",
-     "risk"
-    ],
-    [
-     "istraživanje",
-     "study, research"
-    ],
-    [
-     "domaćinstvo",
-     "household"
-    ],
-    [
-     "zaraziti se",
-     "to get infected"
-    ],
-    [
-     "imunitet",
-     "immunity"
-    ]
-   ]
-  },
-  {
-   "id": "261219002",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/obracun-bh-centara-u-nba-ligi-nurkic-blizu-triple-doublea-garza-ubacio-10-poena-u-pobjedi-bostona/261219002",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261219002.jpg",
-   "published": "2026-12-19T07:17:00+01:00",
-   "title": [
-    "NBA: Nurkić i Garza igrali jedan protiv drugog",
-    "NBA: Nurkić and Garza played against each other"
-   ],
-   "body": [
-    [
-     [
-      "Dva bh. košarkaša, Jusuf Nurkić i Luka Garza, sreli su se noćas u NBA ligi.",
-      "Two Bosnian basketball players, Jusuf Nurkić and Luka Garza, met last night in the NBA."
-     ],
-     [
-      "Garzin Boston pobijedio je Nurkićev Utah rezultatom 144:129.",
-      "Garza’s Boston beat Nurkić’s Utah 144:129."
-     ]
-    ],
-    [
-     [
-      "Nurkić je za Utah igrao skoro 26 minuta.",
-      "Nurkić played almost 26 minutes for Utah."
-     ],
-     [
-      "Imao je 9 poena, 12 skokova i 8 asistencija, pa je bio blizu triple-doublea.",
-      "He had 9 points, 12 rebounds and 8 assists, so he was close to a triple-double."
-     ],
-     [
-      "Triple-double znači da igrač ima najmanje 10 u tri različite kategorije.",
-      "A triple-double means that a player has at least 10 in three different categories."
-     ],
-     [
-      "Garza je za 18 minuta ubacio 10 poena, a imao je i 5 skokova i 5 asistencija.",
-      "Garza scored 10 points in 18 minutes, and he also had 5 rebounds and 5 assists."
-     ],
-     [
-      "Najbolji igrač utakmice bio je Jayson Tatum, koji je za Boston postigao 35 poena.",
-      "The best player of the game was Jayson Tatum, who scored 35 points for Boston."
-     ]
-    ],
-    [
-     [
-      "Boston je odlučio utakmicu u drugoj i trećoj četvrtini.",
-      "Boston decided the game in the second and third quarters."
-     ],
-     [
-      "Utah je posljednju četvrtinu dobio 44:29, ali razlika je bila prevelika.",
-      "Utah won the last quarter 44:29, but the gap was too big."
-     ],
-     [
-      "Za Utah je najviše poena, njih 20, ubacio Sensabaugh.",
-      "Sensabaugh scored the most points for Utah, 20."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "košarkaš",
-     "basketball player"
-    ],
-    [
-     "poen",
-     "point"
-    ],
-    [
-     "skok",
-     "rebound"
-    ],
-    [
-     "asistencija",
-     "assist"
-    ],
-    [
-     "utakmica",
-     "game, match"
-    ],
-    [
-     "četvrtina",
-     "quarter"
-    ],
-    [
-     "razlika",
-     "difference, gap"
     ]
    ]
   }
