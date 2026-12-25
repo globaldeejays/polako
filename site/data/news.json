@@ -1,17 +1,927 @@
 {
- "updated": "2026-12-24T18:43:17+01:00",
+ "updated": "2026-12-25T07:43:46+01:00",
  "front": [
-  "261224142",
-  "261224224",
-  "261224233",
-  "261224208",
-  "261224234",
-  "261224220",
-  "261224231",
-  "261224171",
-  "261224198"
+  "261225007",
+  "261225002",
+  "261225014",
+  "261225004",
+  "261225012",
+  "261225008",
+  "261224296",
+  "261225016",
+  "261224284"
  ],
  "articles": [
+  {
+   "id": "261225016",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/tokom-praznika-povecane-su-sanse-da-dobijete-srcani-udar-ove-simptome-ne-biste-trebali-ignorisati/261225016",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225016.jpg",
+   "published": "2026-12-25T07:38:00+01:00",
+   "title": [
+    "Srčani udar je češći za praznike: koje znakove treba prepoznati",
+    "Heart attacks are more common during holidays: which signs to recognise"
+   ],
+   "body": [
+    [
+     [
+      "Bol u grudima ili mučnina nakon prazničnog ručka ne moraju biti posljedica previše hrane.",
+      "Chest pain or nausea after a holiday lunch need not be the result of too much food."
+     ],
+     [
+      "Kardiolog Francesco Lo Monaco upozorio je u britanskom Metrou da to mogu biti znakovi srčanog udara.",
+      "Cardiologist Francesco Lo Monaco warned in the British Metro that these can be signs of a heart attack."
+     ],
+     [
+      "Slana i masna hrana, alkohol i hladnoća u ovo doba godine dodatno opterećuju srce.",
+      "Salty and fatty food, alcohol and cold put extra strain on the heart at this time of year."
+     ]
+    ],
+    [
+     [
+      "Važni znakovi su pritisak ili pečenje u grudima i bol koji se širi u ruku, vilicu ili leđa.",
+      "Important signs are pressure or burning in the chest and pain that spreads to the arm, jaw or back."
+     ],
+     [
+      "Mogu se pojaviti i hladan znoj, vrtoglavica, slabost i nedostatak zraka.",
+      "Cold sweat, dizziness, weakness and shortness of breath can also appear."
+     ],
+     [
+      "Simptomi se nekada razvijaju polako, pa ih ljudi zamijene za problem sa stomakom.",
+      "Symptoms sometimes develop slowly, so people mistake them for a stomach problem."
+     ],
+     [
+      "Kod žena su znakovi češće blaži i one ih lakše zanemare.",
+      "In women the signs are more often milder, and they ignore them more easily."
+     ]
+    ],
+    [
+     [
+      "Ko sumnja na srčani udar, treba odmah pozvati hitnu pomoć i ne smije sam voziti do bolnice.",
+      "Anyone who suspects a heart attack should call an ambulance immediately and must not drive to the hospital themselves."
+     ],
+     [
+      "Ljekar kaže da je najopasnije čekati da praznici prođu.",
+      "The doctor says that the most dangerous thing is to wait for the holidays to pass."
+     ],
+     [
+      "Švedsko istraživanje iz 2018. obuhvatilo je više od 283.000 srčanih udara.",
+      "A Swedish study from 2018 covered more than 283,000 heart attacks."
+     ],
+     [
+      "Rizik je na Badnje veče bio 37 posto veći nego u sedmicama prije i poslije praznika.",
+      "The risk on Christmas Eve was 37 percent higher than in the weeks before and after the holiday."
+     ],
+     [
+      "Istraživanje pokazuje vezu s praznicima, ali ne dokazuje šta je uzrok.",
+      "The study shows a link with the holidays, but does not prove what the cause is."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "srčani udar",
+     "heart attack"
+    ],
+    [
+     "grudi",
+     "chest"
+    ],
+    [
+     "mučnina",
+     "nausea"
+    ],
+    [
+     "znoj",
+     "sweat"
+    ],
+    [
+     "vrtoglavica",
+     "dizziness"
+    ],
+    [
+     "hitna pomoć",
+     "ambulance, emergency service"
+    ],
+    [
+     "rizik",
+     "risk"
+    ],
+    [
+     "istraživanje",
+     "study, research"
+    ]
+   ]
+  },
+  {
+   "id": "261225014",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/obustavljen-saobracaj-prema-palama-zbog-velikog-pozara-na-bentbasi-vozila-se-preusmjeravaju-na-tranzit/261225014",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225014.jpg",
+   "published": "2026-12-25T07:22:00+01:00",
+   "title": [
+    "Zbog požara na Bentbaši zatvoren put prema Palama",
+    "Road towards Pale closed because of the fire at Bentbaša"
+   ],
+   "body": [
+    [
+     [
+      "Saobraćaj iz Sarajeva prema Palama preko Bentbaše obustavljen je zbog velikog požara.",
+      "Traffic from Sarajevo towards Pale via Bentbaša has been suspended because of a large fire."
+     ],
+     [
+      "Ulica Bentbaša zatvorena je od sinoć, a vozila idu drugim putem.",
+      "Bentbaša Street has been closed since last night, and vehicles are taking another route."
+     ],
+     [
+      "O tome je jutros vozače obavijestio BIHAMK, auto-moto klub koji prati stanje na putevima.",
+      "Drivers were informed about this this morning by BIHAMK, the motoring club that monitors road conditions."
+     ]
+    ],
+    [
+     [
+      "Vozila se preusmjeravaju na tranzit, odnosno na ulicu Put mladih muslimana.",
+      "Vehicles are being redirected to the transit road, that is, to Put mladih muslimana Street."
+     ],
+     [
+      "Vozačima se savjetuje da koriste taj put dok vatrogasci ne završe posao.",
+      "Drivers are advised to use that route until the firefighters finish their work."
+     ],
+     [
+      "Vatra je zahvatila restoran \"Bazeni\", koji se nalazi na izlazu iz grada prema Palama.",
+      "The fire engulfed the restaurant \"Bazeni\", which is located at the exit from the city towards Pale."
+     ],
+     [
+      "Vatrogasci su dobili poziv u 2:10, a na terenu im pomaže policija.",
+      "The firefighters received the call at 2:10, and the police are helping them on the ground."
+     ]
+    ],
+    [
+     [
+      "Prema prvim informacijama, u požaru niko nije povrijeđen.",
+      "According to initial information, nobody was injured in the fire."
+     ],
+     [
+      "Ipak, vatra je potpuno uništila objekat.",
+      "However, the fire completely destroyed the building."
+     ],
+     [
+      "Gašenje je jutros još trajalo, pa se nije znalo kada će se put otvoriti.",
+      "Firefighting was still going on this morning, so it was not known when the road would open."
+     ],
+     [
+      "Uzrok požara utvrdit će se nakon istrage.",
+      "The cause of the fire will be determined after an investigation."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "saobraćaj",
+     "traffic"
+    ],
+    [
+     "vozač",
+     "driver"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "put",
+     "road, route"
+    ],
+    [
+     "obustaviti",
+     "to suspend, to stop"
+    ],
+    [
+     "izlaz",
+     "exit"
+    ],
+    [
+     "gašenje",
+     "putting out a fire"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ]
+   ]
+  },
+  {
+   "id": "261225012",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/borilacki-sportovi/jake-paul-brutalno-nokautiran-drugi-mec-zaredom-opet-je-zavrsio-u-bolnici/261225012",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225012.jpg",
+   "published": "2026-12-25T07:17:00+01:00",
+   "title": [
+    "Jake Paul nokautiran u Dubaiju i ponovo završio u bolnici",
+    "Jake Paul knocked out in Dubai and in hospital again"
+   ],
+   "body": [
+    [
+     [
+      "Francuski borac Cedric Doumbe nokautirao je Jakea Paula u boksačkom meču u Dubaiju.",
+      "French fighter Cedric Doumbe knocked out Jake Paul in a boxing match in Dubai."
+     ],
+     [
+      "Meč je održan u četvrtak navečer u Coca-Cola Areni i trebao je imati osam rundi.",
+      "The match was held on Thursday evening at the Coca-Cola Arena and was supposed to have eight rounds."
+     ],
+     [
+      "Završen je u šestoj, samo jednu sekundu prije njenog kraja, nakon jakog udarca lijevom rukom.",
+      "It ended in the sixth, just one second before its end, after a strong punch with the left hand."
+     ]
+    ],
+    [
+     [
+      "Paul je poslije borbe otišao u bolnicu.",
+      "Paul went to hospital after the fight."
+     ],
+     [
+      "Njegov poslovni partner rekao je da ljekari to nisu tražili, ali ga je on nagovorio na pregled.",
+      "His business partner said that the doctors had not asked for this, but that he persuaded him to have a check-up."
+     ],
+     [
+      "Paul se na Instagramu našalio na račun poraza i objavio snimak nokauta.",
+      "On Instagram, Paul joked about the defeat and posted a clip of the knockout."
+     ],
+     [
+      "Doumbe je rekao da se Paul nije mogao sjetiti šta se dogodilo i da treba snimiti mozak.",
+      "Doumbe said that Paul could not remember what had happened and that he should have a brain scan."
+     ]
+    ],
+    [
+     [
+      "Paulu je ovo drugi poraz nokautom zaredom.",
+      "This is Paul's second knockout defeat in a row."
+     ],
+     [
+      "U decembru prošle godine pobijedio ga je Anthony Joshua, koji mu je tada slomio vilicu.",
+      "In December last year he was beaten by Anthony Joshua, who broke his jaw then."
+     ],
+     [
+      "Paul sada ima 12 pobjeda i tri poraza.",
+      "Paul now has 12 wins and three defeats."
+     ],
+     [
+      "Prije meča je najavio da će završiti karijeru ako izgubi, ali poslije nije htio to potvrditi.",
+      "Before the match he announced that he would end his career if he lost, but afterwards he did not want to confirm it."
+     ],
+     [
+      "U ring je ušao i britanski jutjuber KSI i pozvao ga na borbu, a Paul je rekao da je spreman.",
+      "British YouTuber KSI also entered the ring and challenged him to a fight, and Paul said he was ready."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "meč",
+     "match, fight"
+    ],
+    [
+     "borac",
+     "fighter"
+    ],
+    [
+     "poraz",
+     "defeat"
+    ],
+    [
+     "pobjeda",
+     "win"
+    ],
+    [
+     "udarac",
+     "punch, blow"
+    ],
+    [
+     "bolnica",
+     "hospital"
+    ],
+    [
+     "pregled",
+     "check-up"
+    ],
+    [
+     "vilica",
+     "jaw"
+    ]
+   ]
+  },
+  {
+   "id": "261225008",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/sesnaestogodisnjak-bacio-cetiri-rucne-bombe-na-dvije-kuce-kako-kriminalne-grupe-vrbuju-maloljetnike-u-srbiji/261225008",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225008.jpg",
+   "published": "2026-12-25T07:06:00+01:00",
+   "title": [
+    "Tinejdžer u Srbiji osumnjičen za napade bombama na dvije kuće",
+    "Teenager in Serbia suspected of bomb attacks on two houses"
+   ],
+   "body": [
+    [
+     [
+      "Policija u Srbiji sumnja da je 16-godišnjak iz Obrenovca bacio ručne bombe na dvije porodične kuće.",
+      "Police in Serbia suspect that a 16-year-old from Obrenovac threw hand grenades at two family houses."
+     ],
+     [
+      "Prvi napad dogodio se 24. novembra u Čeneju kod Novog Sada, a drugi 16. decembra u Stublinama kod Obrenovca.",
+      "The first attack happened on 24 November in Čenej near Novi Sad, and the second on 16 December in Stubline near Obrenovac."
+     ],
+     [
+      "U svakom napadu korištene su po dvije bombe.",
+      "Two grenades were used in each attack."
+     ]
+    ],
+    [
+     [
+      "Policija nije rekla da li je neko platio mladiću da to uradi.",
+      "The police did not say whether someone had paid the young man to do it."
+     ],
+     [
+      "Sličan slučaj dogodio se u aprilu u Kragujevcu, gdje je eksplozija oštetila poslovni prostor.",
+      "A similar case happened in April in Kragujevac, where an explosion damaged business premises."
+     ],
+     [
+      "Tužilaštvo tvrdi da je 24-godišnjak na taj napad nagovorio maloljetnika koji je dugovao novac za drogu.",
+      "The prosecution claims that a 24-year-old persuaded a minor who owed money for drugs to carry out that attack."
+     ],
+     [
+      "Ponudio mu je da mu obriše dug od 800 eura i da mu plati još 200 eura.",
+      "He offered to cancel his debt of 800 euros and to pay him another 200 euros."
+     ]
+    ],
+    [
+     [
+      "O ovom problemu je u septembru govorio tužilac za organizovani kriminal Mladen Nenadić.",
+      "The prosecutor for organised crime, Mladen Nenadić, spoke about this problem in September."
+     ],
+     [
+      "Rekao je da kriminalne grupe djecu najčešće traže preko posrednika, pa je teško otkriti vođe.",
+      "He said that criminal groups most often look for children through intermediaries, so it is hard to discover the leaders."
+     ],
+     [
+      "Mete su najčešće siromašni mladi ljudi iz porodica s problemima.",
+      "The targets are most often poor young people from families with problems."
+     ],
+     [
+      "Prema njegovim riječima, novac koji dobiju je mali, a više ih privlači status u grupi.",
+      "According to him, the money they get is small, and they are attracted more by status in the group."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "maloljetnik",
+     "minor"
+    ],
+    [
+     "dug",
+     "debt"
+    ],
+    [
+     "tužilac",
+     "prosecutor"
+    ],
+    [
+     "posrednik",
+     "intermediary"
+    ],
+    [
+     "meta",
+     "target"
+    ],
+    [
+     "nagovoriti",
+     "to persuade"
+    ],
+    [
+     "siromašan",
+     "poor"
+    ]
+   ]
+  },
+  {
+   "id": "261225004",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/muskarac-iz-bih-osuden-u-danskoj-zbog-napada-dobio-novo-upozorenje-za-protjerivanje/261225004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225004.jpg",
+   "published": "2026-12-25T06:29:00+01:00",
+   "title": [
+    "Muškarac iz BiH osuđen u Danskoj, ali neće biti protjeran",
+    "Man from BiH convicted in Denmark, but will not be expelled"
+   ],
+   "body": [
+    [
+     [
+      "Sud u danskom gradu Roskildeu osudio je 41-godišnjeg muškarca iz BiH na 40 dana zatvora.",
+      "A court in the Danish city of Roskilde sentenced a 41-year-old man from BiH to 40 days in prison."
+     ],
+     [
+      "On je šakom udario drugog čovjeka u glavu, što je na sudu i priznao.",
+      "He punched another man in the head, which he also admitted in court."
+     ],
+     [
+      "Sud ga nije protjerao iz zemlje, ali mu je dao novo upozorenje.",
+      "The court did not expel him from the country, but it gave him a new warning."
+     ]
+    ],
+    [
+     [
+      "Napad se dogodio 27. decembra 2025. ispred jedne firme u mjestu Karlslunde.",
+      "The attack happened on 27 December 2025 in front of a company in the town of Karlslunde."
+     ],
+     [
+      "Drugi čovjek ga je optužio da odnosi palete, a on ga je zatim udario.",
+      "The other man accused him of taking away pallets, and he then hit him."
+     ],
+     [
+      "Povrede žrtve nisu bile teške.",
+      "The victim's injuries were not serious."
+     ],
+     [
+      "Na kaznu je uticalo i to što je muškarac ranije osuđivan za slična djela.",
+      "The sentence was also influenced by the fact that the man had earlier been convicted of similar offences."
+     ]
+    ],
+    [
+     [
+      "U Dansku je došao iz BiH kada je imao osam godina.",
+      "He came to Denmark from BiH when he was eight years old."
+     ],
+     [
+      "Sud smatra da postoje zakonski uslovi za protjerivanje, ali bi ono prekršilo međunarodne obaveze Danske.",
+      "The court believes that the legal conditions for expulsion exist, but that it would violate Denmark's international obligations."
+     ],
+     [
+      "Zato je izrečeno upozorenje, koje danski zakon predviđa u takvim slučajevima.",
+      "That is why a warning was issued, which Danish law provides for in such cases."
+     ],
+     [
+      "Ako muškarac ponovo dođe pred sud, ranije upozorenje moglo bi mu otežati položaj.",
+      "If the man comes before the court again, the earlier warning could make his position more difficult."
+     ],
+     [
+      "Ipak, novo djelo ne znači automatski protjerivanje, jer se svaki slučaj posebno procjenjuje.",
+      "Still, a new offence does not automatically mean expulsion, because each case is assessed separately."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sud",
+     "court"
+    ],
+    [
+     "kazna",
+     "sentence, penalty"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "protjerivanje",
+     "expulsion"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "obaveza",
+     "obligation"
+    ]
+   ]
+  },
+  {
+   "id": "261225007",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/vjernici-sirom-svijeta-danas-slave-bozic-dan-rodenja-isusa-krista/261225007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225007.jpg",
+   "published": "2026-12-25T06:16:00+01:00",
+   "title": [
+    "Vjernici u BiH i svijetu danas slave Božić",
+    "Believers in BiH and around the world celebrate Christmas today"
+   ],
+   "body": [
+    [
+     [
+      "Katolici i drugi kršćani koji koriste gregorijanski kalendar danas slave Božić.",
+      "Catholics and other Christians who use the Gregorian calendar are celebrating Christmas today."
+     ],
+     [
+      "Na taj dan vjernici se sjećaju rođenja Isusa Krista.",
+      "On this day believers remember the birth of Jesus Christ."
+     ],
+     [
+      "Redakcija portala Klix.ba čestitala je praznik svima koji ga slave.",
+      "The editorial team of the Klix.ba portal wished a happy holiday to everyone who celebrates it."
+     ]
+    ],
+    [
+     [
+      "Nakon svečanih misa vjernici se vraćaju kući, gdje ih čekaju okićena jelka, jaslice i najbliža porodica.",
+      "After the festive masses, believers return home, where a decorated tree, a nativity scene and their closest family await them."
+     ],
+     [
+      "Dan obično provode za zajedničkim stolom, uz razgovor i dječiju radost.",
+      "They usually spend the day at a shared table, with conversation and children's joy."
+     ],
+     [
+      "U Bosni i Hercegovini Božić se ne slavi samo u domovima vjernika.",
+      "In Bosnia and Herzegovina, Christmas is not celebrated only in believers' homes."
+     ],
+     [
+      "Komšije i prijatelji čestitaju jedni drugima i dijele kolače i kafu, bez obzira na vjeru.",
+      "Neighbours and friends congratulate each other and share cakes and coffee, regardless of religion."
+     ],
+     [
+      "Redakcija smatra da taj običaj treba čuvati.",
+      "The editorial team believes that this custom should be preserved."
+     ]
+    ],
+    [
+     [
+      "U čestitki se spominju i bolesni, usamljeni i ljudi koji su daleko od svojih najdražih.",
+      "The greeting also mentions the sick, the lonely and people who are far from their loved ones."
+     ],
+     [
+      "Njima bi poziv ili kratka posjeta mogli biti najljepši poklon.",
+      "For them, a call or a short visit could be the nicest gift."
+     ],
+     [
+      "Posebne čestitke dobili su i oni koji danas rade u bolnicama, policiji, vatrogasnim stanicama i za volanom.",
+      "Special greetings also went to those who are working today in hospitals, the police, fire stations and behind the wheel."
+     ],
+     [
+      "Redakcija je svima poželjela zdravlje, mir i toplinu doma.",
+      "The editorial team wished everyone health, peace and the warmth of home."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "Božić",
+     "Christmas"
+    ],
+    [
+     "vjernik",
+     "believer"
+    ],
+    [
+     "praznik",
+     "holiday"
+    ],
+    [
+     "misa",
+     "mass"
+    ],
+    [
+     "običaj",
+     "custom"
+    ],
+    [
+     "komšija",
+     "neighbour"
+    ],
+    [
+     "čestitka",
+     "greeting"
+    ],
+    [
+     "usamljen",
+     "lonely"
+    ]
+   ]
+  },
+  {
+   "id": "261225002",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/pozar-velikih-razmjera-na-sarajevskoj-bentbasi-gori-restoran-bazeni-vatrogasci-se-i-dalje-bore-s-vatrom/261225002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225002.jpg",
+   "published": "2026-12-25T06:04:00+01:00",
+   "title": [
+    "Veliki požar zahvatio restoran na Bentbaši u Sarajevu",
+    "A large fire has engulfed a restaurant at Bentbaša in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Veliki požar izbio je noćas u restoranu \"Bazeni\" na Bentbaši u Sarajevu.",
+      "A large fire broke out last night in the restaurant \"Bazeni\" at Bentbaša in Sarajevo."
+     ],
+     [
+      "Profesionalna vatrogasna brigada dobila je poziv u 2:10, oko dva sata nakon ponoći.",
+      "The professional fire brigade received the call at 2:10, about two hours after midnight."
+     ],
+     [
+      "Na mjesto požara su upućeni vatrogasci, a tamo je bila i policija.",
+      "Firefighters were sent to the scene of the fire, and the police were there too."
+     ]
+    ],
+    [
+     [
+      "Vatrogasci su za Klix.ba rekli da je riječ o požaru velikih razmjera.",
+      "The firefighters told Klix.ba that it was a large-scale fire."
+     ],
+     [
+      "Veliki broj njih satima je pokušavao staviti vatru pod kontrolu.",
+      "A large number of them tried for hours to bring the fire under control."
+     ],
+     [
+      "Kada je Klix.ba rano jutros objavio vijest, borba s vatrom još je trajala.",
+      "When Klix.ba published the news early this morning, the fight against the fire was still going on."
+     ],
+     [
+      "Fotografije s mjesta događaja redakciji je poslao jedan čitalac.",
+      "A reader sent the newsroom photographs from the scene."
+     ]
+    ],
+    [
+     [
+      "Još se ne zna zašto je restoran počeo gorjeti.",
+      "It is still not known why the restaurant started burning."
+     ],
+     [
+      "Uzrok će biti poznat tek kada se požar ugasi i kada se završi uviđaj, odnosno pregled mjesta događaja.",
+      "The cause will be known only when the fire is put out and the on-site investigation, that is, the inspection of the scene, is finished."
+     ],
+     [
+      "Tada će se znati i kolika je materijalna šteta.",
+      "Then it will also be known how great the material damage is."
+     ],
+     [
+      "Prema prvim procjenama, ona će biti veoma velika.",
+      "According to first estimates, it will be very large."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "požar",
+     "fire"
+    ],
+    [
+     "vatrogasac",
+     "firefighter"
+    ],
+    [
+     "vatra",
+     "fire, flame"
+    ],
+    [
+     "ponoć",
+     "midnight"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "šteta",
+     "damage"
+    ],
+    [
+     "uviđaj",
+     "on-site investigation"
+    ],
+    [
+     "ugasiti",
+     "to put out"
+    ]
+   ]
+  },
+  {
+   "id": "261224296",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/preminuo-dj-sammy-b-jedan-od-osnivaca-grupe-jungle-brothers/261224296",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261224296.jpg",
+   "published": "2026-12-24T22:50:00+01:00",
+   "title": [
+    "Umro DJ Sammy B iz hip-hop grupe Jungle Brothers",
+    "DJ Sammy B of the hip-hop group Jungle Brothers has died"
+   ],
+   "body": [
+    [
+     [
+      "DJ Sammy B, jedan od osnivača američke hip-hop grupe Jungle Brothers, umro je u 59. godini.",
+      "DJ Sammy B, one of the founders of the American hip-hop group Jungle Brothers, has died at the age of 59."
+     ],
+     [
+      "Njegovo pravo ime bilo je Sammy Burwell.",
+      "His real name was Sammy Burwell."
+     ],
+     [
+      "Okolnosti njegove smrti nisu objavljene.",
+      "The circumstances of his death have not been published."
+     ]
+    ],
+    [
+     [
+      "Grupa je nastala u New Yorku sredinom 1980-ih godina.",
+      "The group was formed in New York in the mid-1980s."
+     ],
+     [
+      "Uz njega su u njoj bili Mike Gee i Afrika Baby Bam.",
+      "Mike Gee and Afrika Baby Bam were in it with him."
+     ],
+     [
+      "Prvi album objavili su 1988. godine, a na njemu je i pjesma \"I'll House You\".",
+      "They released their first album in 1988, and it includes the song \"I'll House You\"."
+     ],
+     [
+      "U toj pjesmi spojili su hip-hop i house muziku.",
+      "In that song they combined hip-hop and house music."
+     ],
+     [
+      "Već sljedeće godine izašao je i njihov drugi album.",
+      "Their second album came out the very next year."
+     ]
+    ],
+    [
+     [
+      "Jungle Brothers su bili među osnivačima kolektiva Native Tongues, kojem su pripadali i De La Soul i Queen Latifah.",
+      "Jungle Brothers were among the founders of the Native Tongues collective, to which De La Soul and Queen Latifah also belonged."
+     ],
+     [
+      "Sammy B posljednjih godina nije nastupao s grupom.",
+      "Sammy B had not performed with the group in recent years."
+     ],
+     [
+      "Kada su fanovi 2024. pitali zašto ga nema na turneji, druga dva člana nisu navela razlog.",
+      "When fans asked in 2024 why he was not on the tour, the other two members did not give a reason."
+     ],
+     [
+      "Poručili su da će on uvijek imati posebno mjesto u grupi.",
+      "They said that he would always have a special place in the group."
+     ],
+     [
+      "On je jednom rekao da ih ne bi mogao mrziti, jer su zajedno proputovali svijet.",
+      "He once said that he could not hate them, because they had travelled the world together."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "osnivač",
+     "founder"
+    ],
+    [
+     "grupa",
+     "group, band"
+    ],
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "smrt",
+     "death"
+    ],
+    [
+     "član",
+     "member"
+    ],
+    [
+     "turneja",
+     "tour"
+    ],
+    [
+     "nastupati",
+     "to perform"
+    ],
+    [
+     "razlog",
+     "reason"
+    ]
+   ]
+  },
+  {
+   "id": "261224284",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/putovanja/za-dvije-sedmice-u-kini-nikao-grad-od-leda-spust-niz-snjezni-mount-everest-dug-je-1314-metara/261224284",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261224284.jpg",
+   "published": "2026-12-24T22:00:00+01:00",
+   "title": [
+    "U Kini za dvije sedmice izgrađen grad od leda",
+    "City of ice built in China in two weeks"
+   ],
+   "body": [
+    [
+     [
+      "Radnici u kineskom gradu Changchunu završavaju veliki park od leda i snijega.",
+      "Workers in the Chinese city of Changchun are finishing a large park made of ice and snow."
+     ],
+     [
+      "Gradnja je počela tek 9. decembra, a otvaranje je planirano za 26. decembar.",
+      "Construction began only on 9 December, and the opening is planned for 26 December."
+     ],
+     [
+      "Parku je ovo osma sezona.",
+      "This is the park's eighth season."
+     ]
+    ],
+    [
+     [
+      "Park se nalazi na sjeveroistoku Kine i velik je kao skoro 220 fudbalskih terena.",
+      "The park is in the northeast of China and is as big as almost 220 football pitches."
+     ],
+     [
+      "U njemu ima više od 200 skulptura, a posjetioci će vidjeti i ledene palače i dvorce.",
+      "It has more than 200 sculptures, and visitors will also see ice palaces and castles."
+     ],
+     [
+      "Najduži snježni tobogan ima 1.314 metara i nosi kinesko ime za Mount Everest.",
+      "The longest snow slide is 1,314 metres long and bears the Chinese name for Mount Everest."
+     ],
+     [
+      "Ledeni tobogan je kraći i dug je 520 metara.",
+      "The ice slide is shorter and is 520 metres long."
+     ],
+     [
+      "Radnici motornim pilama oblikuju velike blokove leda, a mašine ih zatim stavljaju na mjesto.",
+      "Workers shape large blocks of ice with chainsaws, and machines then put them in place."
+     ]
+    ],
+    [
+     [
+      "Posjetioci će se moći ugrijati u 18 toplih kućica i gledati nastupe glumaca.",
+      "Visitors will be able to warm up in 18 heated cabins and watch performances by actors."
+     ],
+     [
+      "Novi dio parka posvećen je poznatim kineskim romanima, među kojima je i \"Putovanje na zapad\".",
+      "A new part of the park is dedicated to famous Chinese novels, among them \"Journey to the West\"."
+     ],
+     [
+      "Changchun će od 15. do 25. januara biti domaćin Zimske univerzijade, takmičenja za sportiste studente.",
+      "From 15 to 25 January, Changchun will host the Winter Universiade, a competition for student athletes."
+     ],
+     [
+      "Očekuje se da će doći sportisti iz više od 50 zemalja.",
+      "Athletes from more than 50 countries are expected to come."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "led",
+     "ice"
+    ],
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "tobogan",
+     "slide"
+    ],
+    [
+     "dvorac",
+     "castle"
+    ],
+    [
+     "posjetilac",
+     "visitor"
+    ],
+    [
+     "gradnja",
+     "construction"
+    ],
+    [
+     "domaćin",
+     "host"
+    ],
+    [
+     "takmičenje",
+     "competition"
+    ]
+   ]
+  },
   {
    "id": "261224208",
    "source": "Klix.ba",
@@ -5015,884 +5925,6 @@
     [
      "gradonačelnik",
      "mayor"
-    ]
-   ]
-  },
-  {
-   "id": "261222333",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/replike-u-filmu-o-michaelu-jacksonu-mijenjane-umjetnom-inteligencijom-otkriveno-sta-je-studio-pokusao-sakriti/261222333",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222333.jpg",
-   "published": "2026-12-22T22:46:00+01:00",
-   "title": [
-    "Umjetna inteligencija mijenjala dijaloge u filmu o Michaelu Jacksonu",
-    "Artificial intelligence changed dialogue in the film about Michael Jackson"
-   ],
-   "body": [
-    [
-     [
-      "Studio Lionsgate je koristio umjetnu inteligenciju da promijeni dijaloge u filmu \"Michael\", objavio je portal Deadline.",
-      "The studio Lionsgate used artificial intelligence to change dialogue in the film \"Michael\", the website Deadline reported."
-     ],
-     [
-      "Studio to ranije nije rekao javnosti.",
-      "The studio had not told the public about this before."
-     ],
-     [
-      "Promijenjena su oko 24 kadra, a posao je uradila kompanija Flawless.",
-      "About 24 shots were changed, and the work was done by the company Flawless."
-     ]
-    ],
-    [
-     [
-      "Njena tehnologija mijenja pokrete usana, tako da glumac izgleda kao da govori novi tekst.",
-      "Its technology changes the movements of the lips, so that the actor looks as if he is speaking the new lines."
-     ],
-     [
-      "Zato se scene ne moraju ponovo snimati.",
-      "That is why the scenes do not have to be shot again."
-     ],
-     [
-      "Prvobitni kraj filma govorio je o optužbama protiv pjevača za zlostavljanje djece.",
-      "The original ending of the film dealt with the child abuse accusations against the singer."
-     ],
-     [
-      "Producenti su 2025. godine shvatili da to krši jedan stari dogovor, pa su snimili novi kraj.",
-      "In 2025 the producers realised that this breaks an old agreement, so they shot a new ending."
-     ],
-     [
-      "Neki raniji dijelovi filma tada više nisu odgovarali novoj priči.",
-      "Some earlier parts of the film then no longer fit the new story."
-     ]
-    ],
-    [
-     [
-      "Deadline piše da su glumci pristali na promjene.",
-      "Deadline writes that the actors agreed to the changes."
-     ],
-     [
-      "Lionsgate nije želio komentarisati ovu vijest.",
-      "Lionsgate did not want to comment on this news."
-     ],
-     [
-      "Michaela Jacksona u filmu glumi njegov nećak Jaafar Jackson.",
-      "Michael Jackson is played in the film by his nephew Jaafar Jackson."
-     ],
-     [
-      "Film je u kinima zaradio više od milijardu dolara, a kompanija Flawless je u oktobru prestala raditi.",
-      "The film earned more than a billion dollars in cinemas, while the company Flawless stopped working in October."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "umjetna inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "dijalog",
-     "dialogue"
-    ],
-    [
-     "kadar",
-     "shot, frame"
-    ],
-    [
-     "usne",
-     "lips"
-    ],
-    [
-     "optužba",
-     "accusation"
-    ],
-    [
-     "dogovor",
-     "agreement"
-    ],
-    [
-     "pristati",
-     "to agree, to consent"
-    ],
-    [
-     "nećak",
-     "nephew"
-    ]
-   ]
-  },
-  {
-   "id": "261222332",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/trebate-vise-jastuka-da-biste-spavali-kardiolozi-kazu-da-to-moze-biti-znak-srcane-slabosti/261222332",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222332.jpg",
-   "published": "2026-12-22T22:35:00+01:00",
-   "title": [
-    "Potreba za više jastuka može biti znak slabog srca",
-    "Needing more pillows can be a sign of a weak heart"
-   ],
-   "body": [
-    [
-     [
-      "Ako vam odjednom treba jastuk više da biste lakše disali, uzrok može biti srce, upozoravaju kardiolozi.",
-      "If you suddenly need an extra pillow to breathe more easily, the cause may be your heart, cardiologists warn."
-     ],
-     [
-      "Spavanje na visokom jastuku samo po sebi nije problem.",
-      "Sleeping on a high pillow is not a problem in itself."
-     ],
-     [
-      "Važna je promjena, kada osoba koja je ranije spavala ravno počne teško disati dok leži.",
-      "What matters is a change, when a person who used to sleep flat starts to have trouble breathing while lying down."
-     ]
-    ],
-    [
-     [
-      "Kada legnemo, dio krvi iz nogu ide prema plućima.",
-      "When we lie down, some of the blood from the legs moves towards the lungs."
-     ],
-     [
-      "Zdravo srce lako pumpa tu krv, ali slabo srce to ne može dovoljno brzo.",
-      "A healthy heart pumps that blood easily, but a weak heart cannot do it fast enough."
-     ],
-     [
-      "Tada tečnost može ući u pluća i otežati disanje.",
-      "Then fluid can enter the lungs and make breathing harder."
-     ],
-     [
-      "Drugi znakovi su otečene noge i stomak, veća težina i naglo buđenje bez daha.",
-      "Other signs are swollen legs and stomach, higher weight and suddenly waking up out of breath."
-     ],
-     [
-      "Kardiolog Bradley Serwer kaže da visok jastuk samo ublažava simptom, a problem sa srcem ostaje.",
-      "Cardiologist Bradley Serwer says that a high pillow only eases the symptom, while the heart problem remains."
-     ]
-    ],
-    [
-     [
-      "Uzrok mogu biti i bolesti pluća, zato je važno otići na pregled.",
-      "Lung diseases can also be the cause, so it is important to go for a check-up."
-     ],
-     [
-      "Ljekaru treba reći kada je problem počeo i koliko jastuka koristite.",
-      "You should tell the doctor when the problem started and how many pillows you use."
-     ],
-     [
-      "Ako uz težak dah osjećate i bol u grudima, odmah pozovite hitnu pomoć na broj 124.",
-      "If you also feel chest pain along with shortness of breath, call an ambulance immediately on 124."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "jastuk",
-     "pillow"
-    ],
-    [
-     "srce",
-     "heart"
-    ],
-    [
-     "disati",
-     "to breathe"
-    ],
-    [
-     "pluća",
-     "lungs"
-    ],
-    [
-     "krv",
-     "blood"
-    ],
-    [
-     "pregled",
-     "check-up"
-    ],
-    [
-     "uzrok",
-     "cause"
-    ],
-    [
-     "hitna pomoć",
-     "ambulance, emergency service"
-    ]
-   ]
-  },
-  {
-   "id": "261222315",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/ljubimci/cimpanza-roger-na-floridi-prvi-u-svojoj-vrsti-dobio-pacemaker-koji-mu-je-spasio-zivot-oporavio-se-zapanjujuce-brzo/261222315",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222315.jpg",
-   "published": "2026-12-22T22:29:00+01:00",
-   "title": [
-    "Čimpanza Roger prvi u svojoj vrsti dobio pejsmejker",
-    "Roger the chimpanzee is the first of his species to get a pacemaker"
-   ],
-   "body": [
-    [
-     [
-      "Čimpanza Roger s Floride prvi je u svojoj vrsti dobio pejsmejker, mali uređaj koji kontroliše rad srca.",
-      "Roger, a chimpanzee from Florida, is the first of his species to get a pacemaker, a small device that controls the work of the heart."
-     ],
-     [
-      "Roger ima 35 godina i živi u utočištu za čimpanze u gradu Fort Pierceu.",
-      "Roger is 35 years old and lives in a chimpanzee sanctuary in the town of Fort Pierce."
-     ],
-     [
-      "Operacija je bila 1. augusta, ali su stručnjaci čekali tri mjeseca da budu sigurni da nema komplikacija.",
-      "The operation was on 1 August, but the experts waited three months to be sure that there were no complications."
-     ]
-    ],
-    [
-     [
-      "Ljekari redovno prate Rogerovo srce od 2020. godine.",
-      "Doctors have regularly monitored Roger's heart since 2020."
-     ],
-     [
-      "Ove godine su primijetili da mu je puls naglo pao, pa je postojao veliki rizik da srce stane.",
-      "This year they noticed that his pulse had suddenly dropped, so there was a high risk that his heart would stop."
-     ],
-     [
-      "Uređaj su kroz venu u nozi doveli do srca dok je Roger spavao pod anestezijom.",
-      "They guided the device through a vein in his leg to the heart while Roger was asleep under anaesthesia."
-     ],
-     [
-      "Pejsmejker nema žice i radi na bateriju.",
-      "The pacemaker has no wires and runs on a battery."
-     ]
-    ],
-    [
-     [
-      "Roger se nekoliko dana oporavljao na odvojenom mjestu, a zatim se vratio u svoju grupu.",
-      "Roger recovered for a few days in a separate place, and then he returned to his group."
-     ],
-     [
-      "Direktorica utočišta Ana Paula Tavares rekla je da se oporavio vrlo brzo i da je opet vođa grupe.",
-      "The director of the sanctuary, Ana Paula Tavares, said that he recovered very quickly and is the leader of the group again."
-     ],
-     [
-      "Srce mu provjeravaju dva puta sedmično, a svi rezultati su dobri.",
-      "They check his heart twice a week, and all the results are good."
-     ],
-     [
-      "Roger živi u utočištu od 2002. godine, kada je spašen iz laboratorije u Novom Meksiku.",
-      "Roger has lived in the sanctuary since 2002, when he was rescued from a laboratory in New Mexico."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "čimpanza",
-     "chimpanzee"
-    ],
-    [
-     "uređaj",
-     "device"
-    ],
-    [
-     "utočište",
-     "sanctuary, shelter"
-    ],
-    [
-     "operacija",
-     "operation, surgery"
-    ],
-    [
-     "oporaviti se",
-     "to recover"
-    ],
-    [
-     "vođa",
-     "leader"
-    ],
-    [
-     "žica",
-     "wire"
-    ],
-    [
-     "spasiti",
-     "to save, to rescue"
-    ]
-   ]
-  },
-  {
-   "id": "261222257",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/pomocnika-direktora-zatvora-u-tuzli-i-ostale-uhapsene-terete-da-su-zatvorenicima-unosili-drogu-mobitele-i-supstance-za-misice/261222257",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222257.jpg",
-   "published": "2026-12-22T18:36:00+01:00",
-   "title": [
-    "Tužilaštvo traži pritvor za četiri radnika zatvora u Tuzli",
-    "Prosecutors seek detention for four employees of the prison in Tuzla"
-   ],
-   "body": [
-    [
-     [
-      "Tužilaštvo Tuzlanskog kantona traži mjesec dana pritvora za četiri osobe koje rade u zatvoru u Tuzli.",
-      "The Prosecutor's Office of Tuzla Canton is seeking one month of detention for four people who work at the prison in Tuzla."
-     ],
-     [
-      "To su pomoćnik direktora i komandant straže Asim Aljić, dva stražara i jedna medicinska sestra.",
-      "They are the assistant director and guard commander Asim Aljić, two guards and one nurse."
-     ],
-     [
-      "Policija ih je uhapsila u ponedjeljak, a u utorak ujutro ih je predala Tužilaštvu.",
-      "The police arrested them on Monday and handed them over to the Prosecutor's Office on Tuesday morning."
-     ]
-    ],
-    [
-     [
-      "Tužilaštvo sumnja da su od 2024. do decembra 2026. zloupotrebljavali svoj položaj.",
-      "The Prosecutor's Office suspects that they abused their position from 2024 to December 2026."
-     ],
-     [
-      "Prema sumnjama, zatvorenicima su omogućili da dobiju hranu, novac, drogu i mobitele.",
-      "According to the suspicions, they made it possible for prisoners to get food, money, drugs and mobile phones."
-     ],
-     [
-      "U zatvor su navodno stizale i supstance za jačanje mišića.",
-      "Substances for building muscle also allegedly reached the prison."
-     ],
-     [
-      "Aljić i dvojica stražara su, kako se sumnja, skrivali i napade zatvorenika na radnike zatvora.",
-      "Aljić and the two guards are also suspected of hiding attacks by prisoners on prison staff."
-     ],
-     [
-      "Tužilaštvo tvrdi da nisu prijavili ni snimke kamera na kojima se to vidi.",
-      "The Prosecutor's Office claims that they did not report the camera recordings that show this either."
-     ]
-    ],
-    [
-     [
-      "Policija je pretražila više prostorija u zatvoru, ali i objekte u Tuzli i Živinicama.",
-      "The police searched several rooms in the prison, but also buildings in Tuzla and Živinice."
-     ],
-     [
-      "Osumnjičeni su već ispitani, a istraga se nastavlja.",
-      "The suspects have already been questioned, and the investigation is continuing."
-     ],
-     [
-      "O pritvoru će odlučiti Općinski sud u Tuzli.",
-      "The Municipal Court in Tuzla will decide on the detention."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pritvor",
-     "detention"
-    ],
-    [
-     "zatvor",
-     "prison"
-    ],
-    [
-     "zatvorenik",
-     "prisoner"
-    ],
-    [
-     "stražar",
-     "guard"
-    ],
-    [
-     "tužilaštvo",
-     "prosecutor's office"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "sumnjati",
-     "to suspect"
-    ]
-   ]
-  },
-  {
-   "id": "261222282",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/novi-hit-u-kinima-avengers-doomsday-za-samo-sest-dana-zaradio-milijardu-dolara/261222282",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222282.jpg",
-   "published": "2026-12-22T18:20:00+01:00",
-   "title": [
-    "Novi film \"Avengers\" za šest dana zaradio milijardu dolara",
-    "New \"Avengers\" film earned a billion dollars in six days"
-   ],
-   "body": [
-    [
-     [
-      "Marvelov film \"Avengers: Doomsday\" zaradio je više od milijardu dolara za samo šest dana.",
-      "Marvel's film \"Avengers: Doomsday\" has earned more than a billion dollars in just six days."
-     ],
-     [
-      "Jednako brzo do tog iznosa stigao je i \"Spider-Man: Brand New Day\", piše Variety.",
-      "\"Spider-Man: Brand New Day\" reached that amount just as quickly, Variety writes."
-     ],
-     [
-      "Brži je bio samo \"Avengers: Endgame\", koji je 2019. već prvog vikenda zaradio 1,2 milijarde.",
-      "Only \"Avengers: Endgame\" was faster, earning 1.2 billion already in its first weekend in 2019."
-     ]
-    ],
-    [
-     [
-      "U Sjevernoj Americi novi film je u ponedjeljak zaradio 47,2 miliona dolara.",
-      "In North America the new film earned 47.2 million dollars on Monday."
-     ],
-     [
-      "To je najviše do sada za taj dan u sedmici, a ukupna zarada tamo iznosi 412 miliona.",
-      "That is the most so far for that day of the week, and the total earnings there are 412 million."
-     ],
-     [
-      "Snimanje je koštalo 400 miliona dolara, a na reklamu je potrošeno više od 150 miliona.",
-      "Production cost 400 million dollars, and more than 150 million was spent on advertising."
-     ]
-    ],
-    [
-     [
-      "Ipak, kritike su loše, a ni ocjene publike nisu tako dobre.",
-      "Still, the reviews are bad, and the audience ratings are not so good either."
-     ],
-     [
-      "Zato je pitanje hoće li ljudi film gledati više puta, kao što su gledali \"Brand New Day\".",
-      "That is why it is a question whether people will watch the film several times, as they did with \"Brand New Day\"."
-     ],
-     [
-      "S druge strane, filmovi iz decembra obično ostaju duže u kinima zbog praznika.",
-      "On the other hand, films from December usually stay in cinemas longer because of the holidays."
-     ],
-     [
-      "Ovo je šesti film koji je u 2026. zaradio više od milijardu dolara.",
-      "This is the sixth film to earn more than a billion dollars in 2026."
-     ],
-     [
-      "Nastavak, \"Avengers: Secret Wars\", stiže u kina 17. decembra 2027. godine.",
-      "The sequel, \"Avengers: Secret Wars\", arrives in cinemas on 17 December 2027."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zaraditi",
-     "to earn"
-    ],
-    [
-     "milijarda",
-     "billion"
-    ],
-    [
-     "iznos",
-     "amount"
-    ],
-    [
-     "zarada",
-     "earnings"
-    ],
-    [
-     "kritika",
-     "review, criticism"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "nastavak",
-     "sequel"
-    ],
-    [
-     "kino",
-     "cinema"
-    ]
-   ]
-  },
-  {
-   "id": "261222283",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/milosu-vucevicu-odreden-pritvor-oglasio-se-i-vucic-ja-sam-sljedeci-platio-sam-cijenu-bahatosti-pojedinaca/261222283",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222283.jpg",
-   "published": "2026-12-22T18:18:00+01:00",
-   "title": [
-    "Bivši premijer Srbije Miloš Vučević mjesec dana u pritvoru",
-    "Former Serbian prime minister Miloš Vučević in detention for one month"
-   ],
-   "body": [
-    [
-     [
-      "Viši sud u Novom Sadu odredio je pritvor od mjesec dana za Miloša Vučevića.",
-      "The Higher Court in Novi Sad ordered one month of detention for Miloš Vučević."
-     ],
-     [
-      "Vučević je bivši premijer Srbije i bivši gradonačelnik Novog Sada.",
-      "Vučević is a former prime minister of Serbia and a former mayor of Novi Sad."
-     ],
-     [
-      "Sud smatra da bi na slobodi mogao uticati na svjedoke.",
-      "The court believes that he could influence witnesses if he were free."
-     ]
-    ],
-    [
-     [
-      "Policija ga je uhapsila u ponedjeljak zajedno s još osam osoba.",
-      "The police arrested him on Monday together with eight other people."
-     ],
-     [
-      "Tužilaštvo sumnja da je grad, dok ga je vodio Vučević, preskupo plaćao zemljište za jednu cestu.",
-      "The prosecution suspects that the city, while Vučević led it, paid too much for land for a road."
-     ],
-     [
-      "Ta cesta nikada nije izgrađena.",
-      "That road was never built."
-     ],
-     [
-      "Njegov advokat Dragan Palibrk kaže da za pritvor nema pravnog osnova, jer je od tada prošlo mnogo vremena.",
-      "His lawyer Dragan Palibrk says there is no legal basis for detention, because a lot of time has passed since then."
-     ]
-    ],
-    [
-     [
-      "U utorak je zadržan i gradonačelnik Beograda Aleksandar Šapić, zbog sumnje da nije prijavio svu imovinu.",
-      "The mayor of Belgrade, Aleksandar Šapić, was also held on Tuesday, on suspicion that he did not report all his property."
-     ],
-     [
-      "Predsjednik Aleksandar Vučić govorio je o hapšenjima na skupu stranke SNS u mjestu Melenci.",
-      "President Aleksandar Vučić spoke about the arrests at a rally of the SNS party in the village of Melenci."
-     ],
-     [
-      "Rekao je da je on sljedeći i da je platio cijenu bahatosti pojedinaca.",
-      "He said that he is next and that he has paid the price for the arrogance of individuals."
-     ],
-     [
-      "Priznao je da i sam nosi veliki dio krivice, ali je pitao zašto policija ne hapsi kriminalce koji bacaju bombe.",
-      "He admitted that he himself carries a large part of the blame, but asked why the police do not arrest criminals who throw bombs."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pritvor",
-     "detention"
-    ],
-    [
-     "premijer",
-     "prime minister"
-    ],
-    [
-     "gradonačelnik",
-     "mayor"
-    ],
-    [
-     "svjedok",
-     "witness"
-    ],
-    [
-     "zemljište",
-     "land"
-    ],
-    [
-     "imovina",
-     "property, assets"
-    ],
-    [
-     "krivica",
-     "blame, guilt"
-    ],
-    [
-     "bahatost",
-     "arrogance"
-    ]
-   ]
-  },
-  {
-   "id": "261222278",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/neville-o-muharemovicu-vrhunski-igrac-a-unitedu-trebaju-defanzivci/261222278",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222278.jpg",
-   "published": "2026-12-22T18:12:00+01:00",
-   "title": [
-    "Gary Neville hvali Tarika Muharemovića iz Leedsa",
-    "Gary Neville praises Tarik Muharemović of Leeds"
-   ],
-   "body": [
-    [
-     [
-      "Bivši kapiten Manchester Uniteda Gary Neville nazvao je Tarika Muharemovića vrhunskim igračem.",
-      "Former Manchester United captain Gary Neville called Tarik Muharemović a top player."
-     ],
-     [
-      "O reprezentativcu BiH govorio je u ponedjeljak navečer na televiziji Sky Sports.",
-      "He spoke about the BiH international on Monday evening on the Sky Sports channel."
-     ],
-     [
-      "Izabrao ga je i u svoj najbolji tim dosadašnjeg dijela sezone u Premier ligi.",
-      "He also picked him for his best Premier League team of the season so far."
-     ]
-    ],
-    [
-     [
-      "Neville smatra da je štoper Leedsa stabilan i pouzdan igrač i očekuje da će ga tražiti mnogi klubovi.",
-      "Neville thinks that the Leeds centre-back is a stable and reliable player and expects that many clubs will want him."
-     ],
-     [
-      "Zatim je dodao da Unitedu u januaru treba nekoliko odbrambenih igrača, \"pa možda...\".",
-      "Then he added that United need several defensive players in January, \"so maybe...\"."
-     ],
-     [
-      "Rečenicu nije završio, ali su je britanski mediji shvatili kao šalu da bi United mogao dovesti Muharemovića.",
-      "He did not finish the sentence, but the British media took it as a joke that United could sign Muharemović."
-     ],
-     [
-      "Našalio se i da ga navijači Leedsa ionako ne vole, a da ga nakon ovoga sigurno neće voljeti.",
-      "He also joked that Leeds fans do not like him anyway, and that after this they certainly will not."
-     ]
-    ],
-    [
-     [
-      "Muharemović je ljetos došao u Leeds iz italijanskog Sassuola.",
-      "Muharemović came to Leeds this summer from the Italian club Sassuolo."
-     ],
-     [
-      "Portal TEAMtalk piše da je odigrao svaku minutu na 16 ligaških utakmica.",
-      "The website TEAMtalk writes that he has played every minute of 16 league matches."
-     ],
-     [
-      "Loptu je iz opasnosti izbio 128 puta, više nego iko drugi u ligi.",
-      "He has cleared the ball from danger 128 times, more than anyone else in the league."
-     ],
-     [
-      "Njegov ugovor traje do 2031. godine, a Leeds ga zimi navodno ne želi prodati.",
-      "His contract runs until 2031, and Leeds reportedly do not want to sell him in the winter."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vrhunski",
-     "top, first-class"
-    ],
-    [
-     "štoper",
-     "centre-back"
-    ],
-    [
-     "reprezentativac",
-     "national team player"
-    ],
-    [
-     "navijač",
-     "fan"
-    ],
-    [
-     "ugovor",
-     "contract"
-    ],
-    [
-     "šala",
-     "joke"
-    ],
-    [
-     "pouzdan",
-     "reliable"
-    ]
-   ]
-  },
-  {
-   "id": "261222268",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/showbiz/buba-corelli-posjetio-centar-za-slijepu-i-slabovidnu-djecu-i-omladinu-u-sarajevu-uzivao-u-druzenju-s-njima/261222268",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222268.jpg",
-   "published": "2026-12-22T18:01:00+01:00",
-   "title": [
-    "Buba Corelli donio poklone slijepoj i slabovidnoj djeci u Sarajevu",
-    "Buba Corelli brought gifts to blind and visually impaired children in Sarajevo"
-   ],
-   "body": [
-    [
-     [
-      "Reper Buba Corelli posjetio je Centar za slijepu i slabovidnu djecu i omladinu u Sarajevu.",
-      "The rapper Buba Corelli visited the Centre for Blind and Visually Impaired Children and Youth in Sarajevo."
-     ],
-     [
-      "Djeci je podijelio paketiće i proveo neko vrijeme u razgovoru i druženju s njima.",
-      "He gave the children gift packages and spent some time talking and socialising with them."
-     ],
-     [
-      "O posjeti su iz Centra pisali na društvenim mrežama.",
-      "The Centre wrote about the visit on social media."
-     ]
-    ],
-    [
-     [
-      "Iz Centra kažu da im je muzičar poklonio i svoje vrijeme, pažnju i mnogo osmijeha.",
-      "The Centre says that the musician also gave them his time, attention and many smiles."
-     ],
-     [
-      "Učenici i zaposleni zajedno su se fotografisali s njim, a snimili su i video-poruke.",
-      "The students and staff took photos together with him, and they also recorded video messages."
-     ],
-     [
-      "Djevojčica Adna imala je priliku da svira zajedno s gostima.",
-      "A girl named Adna had the chance to play music together with the guests."
-     ],
-     [
-      "Centar je zahvalio gostima, ali i Valentini, koja je organizovala posjetu.",
-      "The Centre thanked the guests, but also Valentina, who organised the visit."
-     ]
-    ],
-    [
-     [
-      "Ovo nije prvi put da Buba Corelli pomaže djeci.",
-      "This is not the first time that Buba Corelli has helped children."
-     ],
-     [
-      "U martu 2024. on i Jala Brat došli su s poklonima u Roditeljsku kuću u Sarajevu.",
-      "In March 2024 he and Jala Brat came with gifts to the Parents' House in Sarajevo."
-     ],
-     [
-      "Tada su donirali 50.000 KM udruženju koje pomaže djeci oboljeloj od raka.",
-      "They donated 50,000 KM then to an association that helps children with cancer."
-     ],
-     [
-      "Novac je bio namijenjen za lijekove, smještaj i druge potrebe djece.",
-      "The money was meant for medicines, accommodation and other needs of the children."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poklon",
-     "gift"
-    ],
-    [
-     "slijep",
-     "blind"
-    ],
-    [
-     "slabovidan",
-     "visually impaired"
-    ],
-    [
-     "omladina",
-     "youth"
-    ],
-    [
-     "posjeta",
-     "visit"
-    ],
-    [
-     "osmijeh",
-     "smile"
-    ],
-    [
-     "udruženje",
-     "association"
-    ],
-    [
-     "lijek",
-     "medicine"
-    ]
-   ]
-  },
-  {
-   "id": "261222269",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/kucaiured/gasiti-bojler-ili-ga-drzati-ukljucenim-sta-se-zaista-vise-isplati/261222269",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261222269.jpg",
-   "published": "2026-12-22T17:31:00+01:00",
-   "title": [
-    "Da li se više isplati gasiti bojler ili ne",
-    "Does it pay off more to switch off the water heater or not"
-   ],
-   "body": [
-    [
-     [
-      "Bojler koji gasite kada vam ne treba topla voda troši manje struje od onog koji stalno radi.",
-      "A water heater that you switch off when you do not need hot water uses less electricity than one that is always on."
-     ],
-     [
-      "Razlika je ipak manja nego što mnogi misle.",
-      "Still, the difference is smaller than many people think."
-     ],
-     [
-      "Neki vjeruju da ponovno grijanje vode potroši svu uštedu, ali to nije tačno.",
-      "Some believe that heating the water again uses up all the savings, but that is not true."
-     ],
-     [
-      "Topla voda u bojleru stalno gubi toplotu, pa se grijač pali i kada niko ne koristi vodu.",
-      "Hot water in the tank constantly loses heat, so the heater turns on even when nobody is using water."
-     ]
-    ],
-    [
-     [
-      "Prema jednoj starijoj američkoj studiji, tajmer može smanjiti troškove grijanja vode za 5 do 8 posto.",
-      "According to an older American study, a timer can reduce the cost of heating water by 5 to 8 percent."
-     ],
-     [
-      "Kod bojlera s dobrom izolacijom ušteda je manja, jer voda dugo ostaje topla.",
-      "With a well-insulated water heater the savings are smaller, because the water stays warm for a long time."
-     ],
-     [
-      "Irska agencija za energiju preporučuje da bojler radi, na primjer, po jedan sat ujutro i navečer.",
-      "The Irish energy agency recommends that the water heater runs, for example, for one hour each in the morning and evening."
-     ]
-    ],
-    [
-     [
-      "Važna je i temperatura, jer se bakterija legionela najbolje razvija između 25 i 45 stepeni.",
-      "The temperature is also important, because the legionella bacterium grows best between 25 and 45 degrees."
-     ],
-     [
-      "Ona može izazvati tešku upalu pluća.",
-      "It can cause severe pneumonia."
-     ],
-     [
-      "Zato stručnjaci preporučuju da voda u bojleru bude zagrijana na 60 stepeni, posebno nakon duže pauze.",
-      "That is why experts recommend that the water in the tank is heated to 60 degrees, especially after a longer break."
-     ],
-     [
-      "Ko ima brojilo s dvije tarife, može uštedjeti i ako vodu grije kada je struja jeftinija.",
-      "Anyone who has a meter with two tariffs can also save by heating the water when electricity is cheaper."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "bojler",
-     "water heater"
-    ],
-    [
-     "struja",
-     "electricity"
-    ],
-    [
-     "ušteda",
-     "savings"
-    ],
-    [
-     "grijanje",
-     "heating"
-    ],
-    [
-     "trošak",
-     "cost"
-    ],
-    [
-     "gasiti",
-     "to switch off"
-    ],
-    [
-     "upala pluća",
-     "pneumonia"
-    ],
-    [
-     "brojilo",
-     "meter"
     ]
    ]
   }
