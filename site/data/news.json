@@ -1,17 +1,923 @@
 {
- "updated": "2026-12-25T13:43:06+01:00",
+ "updated": "2026-12-25T18:43:33+01:00",
  "front": [
-  "261225093",
-  "261225110",
-  "261225074",
-  "261225116",
-  "261225100",
-  "261225114",
-  "261225106",
-  "261225016",
-  "261225117"
+  "261225221",
+  "261225212",
+  "261225215",
+  "261225202",
+  "261225198",
+  "261225208",
+  "261225136",
+  "261225133",
+  "261225209"
  ],
  "articles": [
+  {
+   "id": "261225221",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/vlada-fbih-presjekla-trgovine-s-hranom-i-picem-duzne-2-januara-raditi-od-9-do-17-sati/261225221",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225221.jpg",
+   "published": "2026-12-25T18:26:00+01:00",
+   "title": [
+    "Prodavnice hrane u Federaciji BiH moraju raditi 2. januara",
+    "Food shops in the Federation of BiH must open on January 2"
+   ],
+   "body": [
+    [
+     [
+      "Prodavnice hrane i pića u Federaciji BiH radit će 2. januara 2027, iako je to neradni dan.",
+      "Food and drink shops in the Federation of BiH will be open on January 2, 2027, although it is a public holiday."
+     ],
+     [
+      "Tako je odlučila Vlada FBiH na prijedlog Federalnog ministarstva trgovine.",
+      "This was decided by the Government of the Federation of BiH at the proposal of the Federal Ministry of Trade."
+     ],
+     [
+      "Radno vrijeme mora biti između 9 i 17 sati, a trgovine trebaju raditi samo koliko je potrebno.",
+      "Opening hours must be between 9 a.m. and 5 p.m., and shops should operate only as much as necessary."
+     ]
+    ],
+    [
+     [
+      "Odluku je tražilo Udruženje poslodavaca, jer su 1, 2. i 3. januar neradni dani.",
+      "The employers' association asked for the decision because January 1, 2 and 3 are non-working days."
+     ],
+     [
+      "Mnogi svježi proizvodi imaju kratak rok trajanja, pa bi 4. januara police mogle biti skoro prazne.",
+      "Many fresh products have a short shelf life, so the shelves could be almost empty on January 4."
+     ],
+     [
+      "Ministarstvo kaže da ova mjera važi samo jedan dan.",
+      "The ministry says that this measure applies for one day only."
+     ],
+     [
+      "Trgovine koje mogu osigurati dovoljno robe iz ranijih zaliha ne moraju raditi.",
+      "Shops that can provide enough goods from earlier stocks do not have to open."
+     ]
+    ],
+    [
+     [
+      "Radnici imaju pravo na odmor tokom rada i na veću platu za rad na praznik.",
+      "Workers have the right to a break during work and to higher pay for working on a holiday."
+     ],
+     [
+      "Sindikat radnika trgovine ranije je bio protiv ovog prijedloga.",
+      "The trade workers' union was against this proposal earlier."
+     ],
+     [
+      "Iz sindikata su rekli da su praznici poznati unaprijed i da poslodavci moraju bolje planirati zalihe.",
+      "The union said that the holidays are known in advance and that employers must plan their stocks better."
+     ],
+     [
+      "Vlada je sličnu odluku donijela i prošle godine.",
+      "The government made a similar decision last year too."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "prodavnica",
+     "shop"
+    ],
+    [
+     "neradni dan",
+     "non-working day, public holiday"
+    ],
+    [
+     "odluka",
+     "decision"
+    ],
+    [
+     "poslodavac",
+     "employer"
+    ],
+    [
+     "zaliha",
+     "stock, supply"
+    ],
+    [
+     "rok trajanja",
+     "shelf life"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "praznik",
+     "holiday"
+    ]
+   ]
+  },
+  {
+   "id": "261225212",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/investicije/turski-opozicionar-o-hotelu-ruza-u-mostaru-ziraat-banka-nije-naplatila-milionski-kredit-prozvao-i-bakira-izetbegovica/261225212",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225212.jpg",
+   "published": "2026-12-25T18:25:00+01:00",
+   "title": [
+    "Turski političar tvrdi da kredit za mostarski hotel nije vraćen",
+    "Turkish politician claims loan for Mostar hotel has not been repaid"
+   ],
+   "body": [
+    [
+     [
+      "Turski opozicioni političar Murat Emir kritikovao je veliki kredit za hotel Ruža u Mostaru.",
+      "Turkish opposition politician Murat Emir has criticised a large loan for the Hotel Ruža in Mostar."
+     ],
+     [
+      "On tvrdi da je državna Ziraat banka odobrila 25 miliona eura firmi koja stoji iza hotela.",
+      "He claims that the state-owned Ziraat bank approved 25 million euros for the company behind the hotel."
+     ],
+     [
+      "Prema njegovim riječima, banka od kraja 2019. godine nije naplatila ništa.",
+      "According to him, the bank has not collected anything since the end of 2019."
+     ]
+    ],
+    [
+     [
+      "Emir kaže da je firma zarađivala samo od parkinga, oko 12.000 eura godišnje.",
+      "Emir says that the company earned money only from parking, about 12,000 euros a year."
+     ],
+     [
+      "S tim prihodom kredit bi vraćala oko 2.100 godina.",
+      "With that income, it would take about 2,100 years to repay the loan."
+     ],
+     [
+      "On se poziva na izvještaje turske državne revizije, ali u njima nema imena firme.",
+      "He refers to reports by the Turkish state audit office, but they do not name the company."
+     ],
+     [
+      "Emir tvrdi da je njegova stranka sama otkrila da se radi o hotelu Ruža.",
+      "Emir claims that his party found out by itself that it was the Hotel Ruža."
+     ]
+    ],
+    [
+     [
+      "Ugovor o kreditu potpisan je u septembru 2014, prije izbora u BiH.",
+      "The loan agreement was signed in September 2014, before the elections in BiH."
+     ],
+     [
+      "Na potpisivanju je bio i Bakir Izetbegović, a njegova stranka SDA tada je objavila da je novac osiguran.",
+      "Bakir Izetbegović was also at the signing, and his party, the SDA, announced then that the money was secured."
+     ],
+     [
+      "Emir je poručio da banka ne smije služiti za predizborna obećanja.",
+      "Emir said that the bank must not be used for pre-election promises."
+     ],
+     [
+      "Vlasnik Emir Kečo više puta je dobio nove rokove, ali hotel još nije završen.",
+      "The owner, Emir Kečo, was given new deadlines several times, but the hotel is still not finished."
+     ],
+     [
+      "U članku nema odgovora banke, Keče i Izetbegovića na ove tvrdnje.",
+      "The article contains no response to these claims from the bank, Kečo or Izetbegović."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kredit",
+     "loan"
+    ],
+    [
+     "banka",
+     "bank"
+    ],
+    [
+     "tvrditi",
+     "to claim"
+    ],
+    [
+     "prihod",
+     "income"
+    ],
+    [
+     "izvještaj",
+     "report"
+    ],
+    [
+     "ugovor",
+     "contract, agreement"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "rok",
+     "deadline"
+    ]
+   ]
+  },
+  {
+   "id": "261225215",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/bosna-u-dubaiju-pretrpjela-prvi-gostujuci-poraz-u-aba-ligi-ove-sezone/261225215",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225215.jpg",
+   "published": "2026-12-25T18:24:00+01:00",
+   "title": [
+    "Košarkaši Bosne prvi put ove sezone izgubili u gostima",
+    "Bosna basketball players lose away for the first time this season"
+   ],
+   "body": [
+    [
+     [
+      "Košarkaši Bosne izgubili su od Dubaija 100:70 u 13. kolu ABA lige.",
+      "Bosna's basketball players lost 100:70 to Dubai in round 13 of the ABA League."
+     ],
+     [
+      "Bosni je to prvi poraz u gostima ove sezone, nakon četiri pobjede.",
+      "It is Bosna's first away defeat this season, after four wins."
+     ],
+     [
+      "Utakmica je igrana u Coca-Cola Areni u Dubaiju.",
+      "The game was played at the Coca-Cola Arena in Dubai."
+     ]
+    ],
+    [
+     [
+      "Bosna je dobro počela i nakon prve četvrtine gubila je samo 21:18.",
+      "Bosna started well and was only 21:18 down after the first quarter."
+     ],
+     [
+      "Dubai je onda u drugoj četvrtini postigao 34 poena, a gosti samo 14.",
+      "Dubai then scored 34 points in the second quarter, and the visitors only 14."
+     ],
+     [
+      "Na poluvremenu je bilo 55:32, pa je domaćin već imao veliku prednost.",
+      "It was 55:32 at half-time, so the hosts already had a big lead."
+     ],
+     [
+      "Bosna se nije uspjela vratiti u utakmicu, a na kraju je razlika bila 30 poena.",
+      "Bosna did not manage to get back into the game, and in the end the difference was 30 points."
+     ]
+    ],
+    [
+     [
+      "Najbolji igrač Bosne bio je Popović, koji je postigao 21 poen.",
+      "Bosna's best player was Popović, who scored 21 points."
+     ],
+     [
+      "Kod Dubaija je Kabengele dao 18 poena.",
+      "For Dubai, Kabengele scored 18 points."
+     ],
+     [
+      "Dubai je prvi u grupi B sa 11 pobjeda i jednim porazom, a kod kuće još nije izgubio.",
+      "Dubai is first in Group B with 11 wins and one defeat, and it has not yet lost at home."
+     ],
+     [
+      "Bosna ima sedam pobjeda i četiri poraza.",
+      "Bosna has seven wins and four defeats."
+     ],
+     [
+      "Dubai je bio bolji i u oktobru, kada je u Sarajevu pobijedio 93:83.",
+      "Dubai was also better in October, when it won 93:83 in Sarajevo."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarkaš",
+     "basketball player"
+    ],
+    [
+     "poraz",
+     "defeat"
+    ],
+    [
+     "pobjeda",
+     "win, victory"
+    ],
+    [
+     "četvrtina",
+     "quarter"
+    ],
+    [
+     "poen",
+     "point"
+    ],
+    [
+     "prednost",
+     "lead, advantage"
+    ],
+    [
+     "domaćin",
+     "host"
+    ],
+    [
+     "u gostima",
+     "away (game)"
+    ]
+   ]
+  },
+  {
+   "id": "261225202",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/dok-svjedocimo-femicidima-iz-budzeta-se-finansiraju-pjesme-pratim-te-ko-osa-hapsim-te-ko-sipa-gdje-je-granica-umjetnicke-slobode/261225202",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225202.jpg",
+   "published": "2026-12-25T18:04:00+01:00",
+   "title": [
+    "Nova pjesma otvorila raspravu o granicama umjetničke slobode",
+    "New song opens a debate about the limits of artistic freedom"
+   ],
+   "body": [
+    [
+     [
+      "Nova pjesma Elvisa J. Kurtovića i Branka Đurića Đure izazvala je mnogo kritika u BiH.",
+      "A new song by Elvis J. Kurtović and Branko Đurić Đuro has caused a lot of criticism in BiH."
+     ],
+     [
+      "Pjesma se zove \"Vogošća i Bare\", a kritičari kažu da njen tekst ponižava žene.",
+      "The song is called \"Vogošća i Bare\", and critics say that its lyrics humiliate women."
+     ],
+     [
+      "Na kraju spota piše da je projekt podržalo Federalno ministarstvo okoliša i turizma.",
+      "At the end of the video it says that the project was supported by the Federal Ministry of Environment and Tourism."
+     ]
+    ],
+    [
+     [
+      "Ministrica Nasiha Pozder kritikovala je pjesmu i rekla da je uvredljiva za žene.",
+      "Minister Nasiha Pozder criticised the song and said that it is offensive to women."
+     ],
+     [
+      "Ona tvrdi da ranije nije vidjela tekst i da Ministarstvo nije platilo snimanje ove pjesme.",
+      "She claims that she had not seen the lyrics before and that the ministry did not pay for the recording of this song."
+     ],
+     [
+      "Prema njenim riječima, novac je bio za muzičko-turistički projekt.",
+      "According to her, the money was for a music and tourism project."
+     ],
+     [
+      "Zato je tražila hitnu provjeru dokumenata.",
+      "That is why she asked for an urgent check of the documents."
+     ]
+    ],
+    [
+     [
+      "Klix piše da je tema posebno osjetljiva zbog nasilja nad ženama.",
+      "Klix writes that the topic is especially sensitive because of violence against women."
+     ],
+     [
+      "U BiH je ove godine zabilježeno 10 femicida, to jest ubistava žena zato što su žene.",
+      "This year 10 femicides, that is, killings of women because they are women, were recorded in BiH."
+     ],
+     [
+      "Umjetnička sloboda znači da umjetnik može stvarati bez cenzure i pritiska.",
+      "Artistic freedom means that an artist can create without censorship and pressure."
+     ],
+     [
+      "Autor članka ipak pita gdje je njena granica kada pjesma ponižava žene.",
+      "The author of the article still asks where its limit is when a song humiliates women."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "tekst",
+     "text, lyrics"
+    ],
+    [
+     "umjetnička sloboda",
+     "artistic freedom"
+    ],
+    [
+     "granica",
+     "limit, border"
+    ],
+    [
+     "kritika",
+     "criticism"
+    ],
+    [
+     "uvredljiv",
+     "offensive"
+    ],
+    [
+     "provjera",
+     "check"
+    ],
+    [
+     "nasilje",
+     "violence"
+    ]
+   ]
+  },
+  {
+   "id": "261225209",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/gastro/zasto-je-preporucljivo-u-aparat-za-filter-kafu-sipati-hladnu-a-ne-vrucu-vodu/261225209",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225209.jpg",
+   "published": "2026-12-25T17:57:00+01:00",
+   "title": [
+    "Zašto u aparat za filter-kafu treba sipati hladnu vodu",
+    "Why you should pour cold water into a filter coffee machine"
+   ],
+   "body": [
+    [
+     [
+      "Neki ljudi u aparat za filter-kafu sipaju vruću vodu jer žele da kafa bude brže gotova.",
+      "Some people pour hot water into a filter coffee machine because they want the coffee to be ready faster."
+     ],
+     [
+      "Američki magazin Southern Living piše da to nije dobra ideja.",
+      "The American magazine Southern Living writes that this is not a good idea."
+     ],
+     [
+      "Bolje je koristiti hladnu vodu ili vodu sobne temperature.",
+      "It is better to use cold water or water at room temperature."
+     ]
+    ],
+    [
+     [
+      "Za dobru kafu voda treba imati između 91 i 96 stepeni.",
+      "For good coffee, the water should be between 91 and 96 degrees."
+     ],
+     [
+      "Kvalitetni aparati sami zagriju vodu do te temperature.",
+      "Quality machines heat the water to that temperature by themselves."
+     ],
+     [
+      "Ako je voda prevruća, kafa može biti gorka, a ako je prehladna, ima slabiji ukus.",
+      "If the water is too hot, the coffee can be bitter, and if it is too cold, it has a weaker taste."
+     ],
+     [
+      "Vruća voda može i oštetiti aparat, jer se u njemu brže skuplja kamenac.",
+      "Hot water can also damage the machine, because limescale builds up in it faster."
+     ],
+     [
+      "Zato većina proizvođača ne preporučuje da je koristite.",
+      "That is why most manufacturers do not recommend that you use it."
+     ]
+    ],
+    [
+     [
+      "Magazin savjetuje i da voda bude filtrirana, jer filter uklanja hlor i loše ukuse.",
+      "The magazine also advises that the water be filtered, because a filter removes chlorine and bad tastes."
+     ],
+     [
+      "Važno je redovno čistiti aparat i svaki put izmjeriti količinu kafe.",
+      "It is important to clean the machine regularly and to measure the amount of coffee every time."
+     ],
+     [
+      "Kafa ne smije biti ni previše sitno ni previše krupno mljevena.",
+      "The coffee must not be ground either too finely or too coarsely."
+     ],
+     [
+      "Najbolji ukus daju svježe pržena zrna.",
+      "Freshly roasted beans give the best taste."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "aparat",
+     "machine, appliance"
+    ],
+    [
+     "sipati",
+     "to pour"
+    ],
+    [
+     "ukus",
+     "taste"
+    ],
+    [
+     "gorak",
+     "bitter"
+    ],
+    [
+     "zagrijati",
+     "to heat"
+    ],
+    [
+     "kamenac",
+     "limescale"
+    ],
+    [
+     "proizvođač",
+     "manufacturer"
+    ],
+    [
+     "zrno",
+     "bean, grain"
+    ]
+   ]
+  },
+  {
+   "id": "261225208",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/zeljeznicar-izabrao-delegate-u-skupstini-imena-ce-biti-potvrdena-tek-u-nedjelju/261225208",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225208.jpg",
+   "published": "2026-12-25T17:54:00+01:00",
+   "title": [
+    "Željezničar izabrao delegate, imena će objaviti u nedjelju",
+    "Željezničar elects delegates, will publish the names on Sunday"
+   ],
+   "body": [
+    [
+     [
+      "Fudbalski klub Željezničar izabrao je sve delegate za novu Skupštinu kluba.",
+      "Football club Željezničar has elected all the delegates for the club's new Assembly."
+     ],
+     [
+      "Njihova imena još nisu poznata.",
+      "Their names are not yet known."
+     ],
+     [
+      "Klub će ih objaviti nakon prve sjednice, koja je zakazana za nedjelju, 27. decembra.",
+      "The club will publish them after the first session, which is scheduled for Sunday, December 27."
+     ]
+    ],
+    [
+     [
+      "Članovi kluba glasali su preko interneta od utorka do četvrtka.",
+      "Club members voted online from Tuesday to Thursday."
+     ],
+     [
+      "To je prvi put da su delegate birali direktno, jer to omogućava novi statut kluba.",
+      "It is the first time that they chose delegates directly, because the club's new statute allows it."
+     ],
+     [
+      "Za šest mjesta bilo je samo pet kandidata.",
+      "There were only five candidates for six places."
+     ],
+     [
+      "Svaki kandidat morao je dobiti glasove najmanje 2 posto članova koji su glasali.",
+      "Each candidate had to get the votes of at least 2 percent of the members who voted."
+     ]
+    ],
+    [
+     [
+      "Ostale delegate izabrala je posebna komisija, koja se sastala u petak.",
+      "The other delegates were chosen by a special commission, which met on Friday."
+     ],
+     [
+      "Dva delegata predložilo je udruženje navijača TM 1987.",
+      "Two delegates were proposed by the fans' association TM 1987."
+     ],
+     [
+      "Izabrani ljudi sada moraju potvrditi da prihvataju ovu funkciju.",
+      "The people elected must now confirm that they accept this role."
+     ],
+     [
+      "Nova Skupština imat će 27 delegata, a ranije ih je bilo 54.",
+      "The new Assembly will have 27 delegates, while earlier there were 54."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "delegat",
+     "delegate"
+    ],
+    [
+     "skupština",
+     "assembly"
+    ],
+    [
+     "sjednica",
+     "session, meeting"
+    ],
+    [
+     "glasati",
+     "to vote"
+    ],
+    [
+     "član",
+     "member"
+    ],
+    [
+     "kandidat",
+     "candidate"
+    ],
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "komisija",
+     "commission"
+    ]
+   ]
+  },
+  {
+   "id": "261225198",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/vlada-rs-a-uvela-ogranicenja-nema-novih-investicija-na-jahorini-preduzece-hitno-mora-dostaviti-izvjestaj/261225198",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225198.jpg",
+   "published": "2026-12-25T17:38:00+01:00",
+   "title": [
+    "Vlada RS-a zaustavila nove investicije na Jahorini",
+    "RS government halts new investments on Jahorina"
+   ],
+   "body": [
+    [
+     [
+      "Olimpijski centar Jahorina ne smije potpisivati nove ugovore za velike investicije bez saglasnosti Vlade Republike Srpske.",
+      "The Jahorina Olympic Centre may not sign new contracts for major investments without the consent of the Government of Republika Srpska."
+     ],
+     [
+      "Uprava centra mora do 30. decembra poslati i detaljan izvještaj o finansijama.",
+      "The centre's management must also send a detailed financial report by December 30."
+     ],
+     [
+      "Izvještaj je tražio ministar trgovine i turizma Boris Egić.",
+      "The report was requested by the Minister of Trade and Tourism, Boris Egić."
+     ]
+    ],
+    [
+     [
+      "Vlada je ovaj zaključak usvojila 17. decembra, a uprava ga je dobila šest dana kasnije.",
+      "The government adopted this conclusion on December 17, and the management received it six days later."
+     ],
+     [
+      "Centar mora navesti sve svoje dugove i hitne ugovore.",
+      "The centre must list all its debts and urgent contracts."
+     ],
+     [
+      "Mora predložiti i kako će trošiti manje novca.",
+      "It must also propose how it will spend less money."
+     ],
+     [
+      "Raniji planovi za investicije čekaju dok se poslovanje ne stabilizuje.",
+      "Earlier investment plans are on hold until the business becomes stable."
+     ],
+     [
+      "Za novi novac iz budžeta centar će morati imati detaljan plan, koji Vlada prvo treba odobriti.",
+      "For new money from the budget, the centre will have to have a detailed plan, which the government must first approve."
+     ]
+    ],
+    [
+     [
+      "Ministarstvo tvrdi da centar nije dovoljno pazio na novac.",
+      "The ministry claims that the centre was not careful enough with money."
+     ],
+     [
+      "Najavilo je mjere, ali kaže da će centar normalno raditi tokom zimske sezone.",
+      "It announced measures, but says that the centre will work normally during the winter season."
+     ],
+     [
+      "Premijer Igor Dodik ranije je rekao da je Jahorina među preduzećima s najvećim finansijskim rizikom.",
+      "Prime Minister Igor Dodik said earlier that Jahorina is among the companies with the highest financial risk."
+     ],
+     [
+      "Centar je ove jeseni dao ugovor od 4,2 miliona KM za nove ski karte i parking.",
+      "This autumn the centre awarded a contract worth 4.2 million KM for new ski passes and parking."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "investicija",
+     "investment"
+    ],
+    [
+     "ugovor",
+     "contract"
+    ],
+    [
+     "saglasnost",
+     "consent, approval"
+    ],
+    [
+     "uprava",
+     "management"
+    ],
+    [
+     "dug",
+     "debt"
+    ],
+    [
+     "budžet",
+     "budget"
+    ],
+    [
+     "preduzeće",
+     "company"
+    ],
+    [
+     "rizik",
+     "risk"
+    ]
+   ]
+  },
+  {
+   "id": "261225136",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/za-nastavak-quo-vadis-aida-izdvojeno-553000-km-iz-budzeta-kantona-sarajevo/261225136",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225136.jpg",
+   "published": "2026-12-25T14:22:00+01:00",
+   "title": [
+    "Nastavak filma \"Quo Vadis, Aida?\" dobio 553.000 KM",
+    "Sequel to \"Quo Vadis, Aida?\" receives 553,000 KM"
+   ],
+   "body": [
+    [
+     [
+      "Kanton Sarajevo dao je 553.000 KM za nastavak filma \"Quo Vadis, Aida?\".",
+      "Sarajevo Canton has given 553,000 KM for the sequel to the film \"Quo Vadis, Aida?\"."
+     ],
+     [
+      "Novi film zove se \"Quo Vadis, Aida? - dio koji nedostaje\", a režira ga Jasmila Žbanić.",
+      "The new film is called \"Quo Vadis, Aida? - the missing part\", and it is directed by Jasmila Žbanić."
+     ],
+     [
+      "Novac će dobiti udruženje Deblokada, koje radi na filmu.",
+      "The money will go to the association Deblokada, which is working on the film."
+     ]
+    ],
+    [
+     [
+      "Ministarstvo kulture i sporta podijelilo je ukupno milion KM za tri filma.",
+      "The Ministry of Culture and Sport distributed a total of one million KM for three films."
+     ],
+     [
+      "Film \"Kad sam bio hodža\" dobio je 329.000 KM.",
+      "The film \"Kad sam bio hodža\" (\"When I Was a Hodja\") received 329,000 KM."
+     ],
+     [
+      "Režira ga Ademir Kenović, a priča dolazi iz romana Damira Ovčine.",
+      "It is directed by Ademir Kenović, and the story comes from a novel by Damir Ovčina."
+     ],
+     [
+      "Po istom romanu snima se i serija od osam epizoda.",
+      "A series of eight episodes is also being made from the same novel."
+     ],
+     [
+      "Kratki film \"Kćerka\" dobio je 118.000 KM.",
+      "The short film \"Kćerka\" (\"Daughter\") received 118,000 KM."
+     ]
+    ],
+    [
+     [
+      "Snimanje nastavka filma o Aidi počelo je u martu.",
+      "Filming of the sequel about Aida began in March."
+     ],
+     [
+      "Deblokada je tada rekla da joj za kraj rada treba još 215.000 KM i pozvala ljude da doniraju novac.",
+      "Deblokada said then that it needed another 215,000 KM to finish the work and called on people to donate money."
+     ],
+     [
+      "Ministarstvo će sada s autorima potpisati ugovore o isplati novca.",
+      "The ministry will now sign contracts with the filmmakers on the payment of the money."
+     ],
+     [
+      "Autori će morati pokazati kako su ga potrošili.",
+      "The filmmakers will have to show how they spent it."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "nastavak",
+     "sequel, continuation"
+    ],
+    [
+     "film",
+     "film"
+    ],
+    [
+     "režirati",
+     "to direct (a film)"
+    ],
+    [
+     "roman",
+     "novel"
+    ],
+    [
+     "serija",
+     "series"
+    ],
+    [
+     "snimanje",
+     "filming"
+    ],
+    [
+     "udruženje",
+     "association"
+    ],
+    [
+     "donirati",
+     "to donate"
+    ]
+   ]
+  },
+  {
+   "id": "261225133",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/znakovi-da-gusteraca-ne-luci-dovoljno-enzima-simptomi-koje-ne-biste-trebali-zanemarit/261225133",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225133.jpg",
+   "published": "2026-12-25T14:19:00+01:00",
+   "title": [
+    "Kako prepoznati da gušterača ne radi dobro",
+    "How to recognise that the pancreas is not working well"
+   ],
+   "body": [
+    [
+     [
+      "Gušterača je organ koji pravi enzime, a oni pomažu tijelu da razgradi hranu.",
+      "The pancreas is an organ that makes enzymes, and they help the body break down food."
+     ],
+     [
+      "Kada enzima nema dovoljno, hrana prolazi kroz crijeva uglavnom nesvarena.",
+      "When there are not enough enzymes, food passes through the intestines mostly undigested."
+     ],
+     [
+      "Tijelo tada ne dobija hranjive materije koje su mu potrebne.",
+      "The body then does not get the nutrients it needs."
+     ]
+    ],
+    [
+     [
+      "Česti simptomi su nadutost, plinovi, bol u stomaku i proljev.",
+      "Common symptoms are bloating, gas, stomach pain and diarrhoea."
+     ],
+     [
+      "Stolica može biti masna i blijeda, a neki ljudi gube kilograme.",
+      "The stool can be greasy and pale, and some people lose weight."
+     ],
+     [
+      "Ipak, slične probleme izazivaju i druge bolesti, pa jedan simptom nije dovoljan za dijagnozu.",
+      "Still, other illnesses cause similar problems too, so one symptom is not enough for a diagnosis."
+     ],
+     [
+      "Kod odraslih je glavni uzrok hronična upala gušterače.",
+      "In adults, the main cause is chronic inflammation of the pancreas."
+     ],
+     [
+      "Prema klinici Cleveland, ovaj problem dobije osam od deset odraslih s tom upalom.",
+      "According to the Cleveland Clinic, eight out of ten adults with that inflammation develop this problem."
+     ]
+    ],
+    [
+     [
+      "Ljekaru se treba javiti zbog masne stolice, naglog mršavljenja, jakog umora ili vrtoglavice.",
+      "You should see a doctor because of greasy stool, sudden weight loss, severe tiredness or dizziness."
+     ],
+     [
+      "On može tražiti analizu stolice, a po potrebi i ultrazvuk.",
+      "The doctor can ask for a stool test and, if needed, an ultrasound."
+     ],
+     [
+      "Pacijenti uz obrok uzimaju enzime na recept, najčešće do kraja života.",
+      "Patients take prescription enzymes with meals, usually for the rest of their lives."
+     ],
+     [
+      "Rizik je manji ako čovjek ne puši i ne pije alkohol.",
+      "The risk is lower if a person does not smoke and does not drink alcohol."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "gušterača",
+     "pancreas"
+    ],
+    [
+     "enzim",
+     "enzyme"
+    ],
+    [
+     "crijevo",
+     "intestine"
+    ],
+    [
+     "upala",
+     "inflammation"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "umor",
+     "tiredness"
+    ],
+    [
+     "vrtoglavica",
+     "dizziness"
+    ],
+    [
+     "recept",
+     "prescription"
+    ]
+   ]
+  },
   {
    "id": "261225117",
    "source": "Klix.ba",
@@ -5087,868 +5993,6 @@
     [
      "ulaz",
      "entrance"
-    ]
-   ]
-  },
-  {
-   "id": "261223224",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/teleskop-u-cileu-sa-146-ogledala-otkrivat-ce-tajne-velikog-praska/261223224",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223224.jpg",
-   "published": "2026-12-23T15:56:00+01:00",
-   "title": [
-    "Novi teleskop u Čileu uspješno prošao važan test ogledala",
-    "New telescope in Chile successfully passes important mirror test"
-   ],
-   "body": [
-    [
-     [
-      "Ogledala teleskopa Fred Young u Čileu rade onako kako je planirano, objavio je Univerzitet Cornell.",
-      "The mirrors of the Fred Young telescope in Chile work as planned, Cornell University announced."
-     ],
-     [
-      "Teleskop se nalazi u pustinji Atacama, na 5.600 metara nadmorske visine.",
-      "The telescope is located in the Atacama Desert, at 5,600 metres above sea level."
-     ],
-     [
-      "Naučnici pomoću njega žele istraživati prve trenutke nakon Velikog praska, početka svemira.",
-      "Scientists want to use it to study the first moments after the Big Bang, the beginning of the universe."
-     ]
-    ],
-    [
-     [
-      "Dva ogledala imaju prečnik od oko šest metara i sastavljena su od ukupno 146 dijelova.",
-      "The two mirrors have a diameter of about six metres and are made up of 146 parts in total."
-     ],
-     [
-      "Inženjeri za test nisu koristili zvijezde, nego vještački izvor svjetla na tornju udaljenom oko 300 metara.",
-      "For the test the engineers did not use stars, but an artificial light source on a tower about 300 metres away."
-     ],
-     [
-      "Mjerenja vodi Urs Graf s Univerziteta u Kelnu.",
-      "The measurements are led by Urs Graf from the University of Cologne."
-     ],
-     [
-      "On kaže da ovakva provjera nikada ranije nije urađena.",
-      "He says that this kind of check has never been done before."
-     ],
-     [
-      "Metoda je prvo potvrđena u laboratoriji, a tek onda na planini.",
-      "The method was first confirmed in the laboratory, and only then on the mountain."
-     ]
-    ],
-    [
-     [
-      "Teleskop će odjednom snimati velike dijelove neba.",
-      "The telescope will photograph large parts of the sky at once."
-     ],
-     [
-      "Očekuje se da će dati nove podatke o tamnoj materiji i razvoju galaksija.",
-      "It is expected to provide new data on dark matter and the development of galaxies."
-     ],
-     [
-      "Otvoren je 9. aprila, a prva naučna posmatranja trebala bi početi krajem proljeća.",
-      "It was opened on 9 April, and the first scientific observations should begin in late spring."
-     ],
-     [
-      "Od njega je viši samo jedan teleskop na svijetu, koji se nalazi na istoj planini.",
-      "Only one telescope in the world is higher, and it is located on the same mountain."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ogledalo",
-     "mirror"
-    ],
-    [
-     "svemir",
-     "universe, space"
-    ],
-    [
-     "pustinja",
-     "desert"
-    ],
-    [
-     "prečnik",
-     "diameter"
-    ],
-    [
-     "zvijezda",
-     "star"
-    ],
-    [
-     "mjerenje",
-     "measurement"
-    ],
-    [
-     "posmatranje",
-     "observation"
-    ],
-    [
-     "nadmorska visina",
-     "altitude"
-    ]
-   ]
-  },
-  {
-   "id": "261223162",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/spanija-se-povlaci-s-eurosonga-2027-zbog-ucesca-izraela/261223162",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223162.jpg",
-   "published": "2026-12-23T13:21:00+01:00",
-   "title": [
-    "Španija ni 2027. godine neće učestvovati na Eurosongu",
-    "Spain will not take part in Eurovision in 2027 either"
-   ],
-   "body": [
-    [
-     [
-      "Španija neće učestvovati na Eurosongu 2027. godine zbog učešća Izraela.",
-      "Spain will not take part in Eurovision in 2027 because of Israel's participation."
-     ],
-     [
-      "Odluku je donio upravni odbor španske javne televizije RTVE.",
-      "The decision was made by the board of the Spanish public broadcaster RTVE."
-     ],
-     [
-      "To je druga godina zaredom da ova zemlja bojkotuje takmičenje.",
-      "This is the second year in a row that this country is boycotting the contest."
-     ]
-    ],
-    [
-     [
-      "Za bojkot je glasalo 10 od 15 članova odbora, dok je pet članova htjelo povratak na Eurosong.",
-      "10 of the 15 board members voted for the boycott, while five members wanted a return to Eurovision."
-     ],
-     [
-      "Prijedlog je dao predsjednik RTVE-a José Pablo López.",
-      "The proposal was made by the president of RTVE, José Pablo López."
-     ],
-     [
-      "Organizatori su promijenili pravila da bi spriječili manipulaciju rezultatima.",
-      "The organisers changed the rules to prevent manipulation of the results."
-     ],
-     [
-      "López je ipak rekao da te promjene nisu riješile etičko pitanje.",
-      "López said, however, that those changes had not resolved the ethical question."
-     ]
-    ],
-    [
-     [
-      "Takmičenje će se održati od 11. do 15. maja u bugarskom gradu Burgasu.",
-      "The contest will be held from 11 to 15 May in the Bulgarian city of Burgas."
-     ],
-     [
-      "U oktobru su učešće potvrdile televizije iz 36 zemalja, među kojima je i Izrael.",
-      "In October, broadcasters from 36 countries confirmed their participation, including Israel."
-     ],
-     [
-      "Holandija, Irska i Island također neće doći, a Slovenija je kao razlog navela finansijske probleme.",
-      "The Netherlands, Ireland and Iceland will not come either, and Slovenia gave financial problems as its reason."
-     ],
-     [
-      "Evropska radiodifuzna unija, koja organizuje Eurosong, kaže da poštuje način na koji RTVE donosi odluke.",
-      "The European Broadcasting Union, which organises Eurovision, says that it respects the way RTVE makes its decisions."
-     ],
-     [
-      "Dodala je da bi bila razočarana bez Španije, koja na Eurosongu nastupa od 1961. godine.",
-      "It added that it would be disappointed without Spain, which has been competing at Eurovision since 1961."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "učestvovati",
-     "to take part"
-    ],
-    [
-     "takmičenje",
-     "contest"
-    ],
-    [
-     "odluka",
-     "decision"
-    ],
-    [
-     "odbor",
-     "board, committee"
-    ],
-    [
-     "glasati",
-     "to vote"
-    ],
-    [
-     "pravilo",
-     "rule"
-    ],
-    [
-     "potvrditi",
-     "to confirm"
-    ]
-   ]
-  },
-  {
-   "id": "261223164",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/menadzer-jove-lukica-o-transferu-zmaja-svi-bi-odustali-nakon-onoga-sto-mu-se-ljetos-desilo/261223164",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223164.jpg",
-   "published": "2026-12-23T13:16:00+01:00",
-   "title": [
-    "Jovo Lukić bi ove zime mogao promijeniti klub",
-    "Jovo Lukić could change clubs this winter"
-   ],
-   "body": [
-    [
-     [
-      "Napadač reprezentacije BiH Jovo Lukić mogao bi ove zime napustiti rumunski klub Universitatea Cluj.",
-      "BiH national team striker Jovo Lukić could leave the Romanian club Universitatea Cluj this winter."
-     ],
-     [
-      "O tome je za portal Cluj24 govorio njegov menadžer Vojislav Vranjković.",
-      "His manager Vojislav Vranjković spoke about this to the portal Cluj24."
-     ],
-     [
-      "Cluj za njega traži 3 miliona eura, ali tu cijenu još niko nije ponudio.",
-      "Cluj is asking 3 million euros for him, but nobody has offered that price yet."
-     ]
-    ],
-    [
-     [
-      "Za Lukića se zanima kineski klub Shandong Taishan, koji vodi trener Dragan Stojković.",
-      "The Chinese club Shandong Taishan, led by coach Dragan Stojković, is interested in Lukić."
-     ],
-     [
-      "Menadžer kaže da bi mnogi htjeli najboljeg napadača u Rumuniji za oko 1,5 miliona eura.",
-      "The manager says that many would like the best striker in Romania for about 1.5 million euros."
-     ],
-     [
-      "Po njegovom mišljenju, to nije realno.",
-      "In his opinion, that is not realistic."
-     ],
-     [
-      "Lukić je u novembru napunio 28 godina, a veći klubovi radije kupuju mlađe igrače.",
-      "Lukić turned 28 in November, and bigger clubs prefer to buy younger players."
-     ]
-    ],
-    [
-     [
-      "Ranije ove sezone propao je njegov prelazak u egipatski klub Pyramids.",
-      "Earlier this season, his move to the Egyptian club Pyramids fell through."
-     ],
-     [
-      "Lukić je već prošao ljekarski pregled, ali je klub u posljednjem trenutku izabrao drugog napadača.",
-      "Lukić had already passed the medical examination, but the club chose another striker at the last moment."
-     ],
-     [
-      "Vranjković kaže da bi neko drugi možda odustao od nogometa, a Lukić je nastavio davati golove.",
-      "Vranjković says that someone else might have given up football, but Lukić kept scoring goals."
-     ],
-     [
-      "Ove sezone ima 11 golova i dijeli prvo mjesto na listi strijelaca rumunske lige.",
-      "He has 11 goals this season and shares first place on the list of scorers in the Romanian league."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napadač",
-     "striker"
-    ],
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "napustiti",
-     "to leave"
-    ],
-    [
-     "ponuditi",
-     "to offer"
-    ],
-    [
-     "pregled",
-     "examination"
-    ],
-    [
-     "odustati",
-     "to give up"
-    ],
-    [
-     "strijelac",
-     "scorer"
-    ]
-   ]
-  },
-  {
-   "id": "261223146",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/sarajevo-ce-ovu-novu-godinu-docekati-uz-vatromet-namjera-je-da-gostima-ponudimo-autenticnu-domacu-pricu/261223146",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223146.jpg",
-   "published": "2026-12-23T13:05:00+01:00",
-   "title": [
-    "Sarajevo će Novu godinu dočekati uz koncert i vatromet",
-    "Sarajevo will welcome the New Year with a concert and fireworks"
-   ],
-   "body": [
-    [
-     [
-      "Sarajevo će Novu godinu dočekati na otvorenom, uz domaću muziku i vatromet u ponoć.",
-      "Sarajevo will welcome the New Year outdoors, with local music and fireworks at midnight."
-     ],
-     [
-      "Program počinje u 20:30 na glavnoj gradskoj ulici, između centra SCC i Parlamenta BiH.",
-      "The programme starts at 20:30 on the main city street, between the SCC centre and the Parliament of BiH."
-     ],
-     [
-      "Detalje su danas u Vijećnici predstavili gradonačelnik Samir Avdić i organizatori.",
-      "The details were presented today in the City Hall by Mayor Samir Avdić and the organisers."
-     ]
-    ],
-    [
-     [
-      "Nastupit će grupe Zabranjeno pušenje, Bombaj štampa i Helem Nejse.",
-      "The bands Zabranjeno pušenje, Bombaj štampa and Helem Nejse will perform."
-     ],
-     [
-      "Dio programa posvećen je pjevaču Halidu Bešliću.",
-      "Part of the programme is dedicated to the singer Halid Bešlić."
-     ],
-     [
-      "Njegove pjesme izvodit će Samir Kadirić i HB Bend, koji su dugo svirali s njim.",
-      "His songs will be performed by Samir Kadirić and HB Bend, who played with him for a long time."
-     ],
-     [
-      "Gradonačelnik je rekao da grad gostima želi ponuditi pravu bosansku i sarajevsku priču.",
-      "The mayor said that the city wants to offer its guests a real Bosnian and Sarajevo story."
-     ]
-    ],
-    [
-     [
-      "Prema njegovim riječima, za novogodišnju noć je već rezervisano oko 94 posto smještaja.",
-      "According to him, about 94 percent of accommodation is already booked for New Year's night."
-     ],
-     [
-      "Producent Nedim Srnja rekao je da vatromet imaju i veliki svjetski gradovi, kao što je Sydney.",
-      "Producer Nedim Srnja said that big world cities, such as Sydney, also have fireworks."
-     ],
-     [
-      "Pjevač Davor Sučić kaže da je posebno svirati u svom gradu.",
-      "Singer Davor Sučić says that it is special to play in your own city."
-     ],
-     [
-      "Dodao je da ljudi u Sarajevo dolaze i zbog njegove duše i gostoprimstva.",
-      "He added that people also come to Sarajevo for its soul and hospitality."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vatromet",
-     "fireworks"
-    ],
-    [
-     "ponoć",
-     "midnight"
-    ],
-    [
-     "dočekati",
-     "to welcome, to wait for"
-    ],
-    [
-     "nastupiti",
-     "to perform"
-    ],
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "smještaj",
-     "accommodation"
-    ],
-    [
-     "gostoprimstvo",
-     "hospitality"
-    ]
-   ]
-  },
-  {
-   "id": "261223067",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/gdje-se-najskuplje-a-gdje-najjeftinije-jede-na-balkanu-bih-medu-povoljnijima-ali-sve-bliza-prosjeku-eu/261223067",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223067.jpg",
-   "published": "2026-12-23T13:04:00+01:00",
-   "title": [
-    "Hrana u BiH sve bliža prosječnim cijenama u EU",
-    "Food in BiH ever closer to average prices in the EU"
-   ],
-   "body": [
-    [
-     [
-      "Hrana u BiH je i dalje jeftinija nego u Evropskoj uniji, ali razlika je sve manja.",
-      "Food in BiH is still cheaper than in the European Union, but the difference is getting smaller."
-     ],
-     [
-      "To pokazuju novi podaci Eurostata, evropske agencije za statistiku, za 2025. godinu.",
-      "This is shown by new data for 2025 from Eurostat, the European statistics agency."
-     ],
-     [
-      "Hrana i bezalkoholna pića koštali su 85,6 posto evropskog prosjeka, a dvije godine ranije 82,4 posto.",
-      "Food and non-alcoholic drinks cost 85.6 percent of the European average, and two years earlier 82.4 percent."
-     ]
-    ],
-    [
-     [
-      "To znači da je korpa hrane koja u EU košta 100 eura u BiH koštala oko 167 KM.",
-      "That means that a basket of food that costs 100 euros in the EU cost about 167 KM in BiH."
-     ],
-     [
-      "U regiji je hrana najskuplja u Hrvatskoj, gdje su cijene čak više od evropskog prosjeka.",
-      "In the region, food is most expensive in Croatia, where prices are even higher than the European average."
-     ],
-     [
-      "Iznad prosjeka su i Albanija i Slovenija, dok je Srbija malo ispod njega.",
-      "Albania and Slovenia are also above the average, while Serbia is slightly below it."
-     ],
-     [
-      "Najjeftinija je Sjeverna Makedonija, sa 74,6 posto prosjeka.",
-      "North Macedonia is the cheapest, at 74.6 percent of the average."
-     ]
-    ],
-    [
-     [
-      "Duhan je u BiH upola jeftiniji nego u EU.",
-      "Tobacco in BiH is half the price it is in the EU."
-     ],
-     [
-      "Stanovanje, voda i struja koštaju samo 30,2 posto evropskog prosjeka.",
-      "Housing, water and electricity cost only 30.2 percent of the European average."
-     ],
-     [
-      "S druge strane, informacije i komunikacije su skuplje nego u EU.",
-      "On the other hand, information and communications are more expensive than in the EU."
-     ],
-     [
-      "Eurostat upozorava da se podaci za 2024. i 2025. godinu još mogu promijeniti.",
-      "Eurostat warns that the data for 2024 and 2025 may still change."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "hrana",
-     "food"
-    ],
-    [
-     "cijena",
-     "price"
-    ],
-    [
-     "prosjek",
-     "average"
-    ],
-    [
-     "razlika",
-     "difference"
-    ],
-    [
-     "podatak",
-     "piece of data"
-    ],
-    [
-     "duhan",
-     "tobacco"
-    ],
-    [
-     "stanovanje",
-     "housing"
-    ]
-   ]
-  },
-  {
-   "id": "261223148",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/ko-su-sve-delegati-u-doma-naroda-fbih-hdz-i-sda-sami-predlazu-kandidate-za-rukovodstvo-sdp-u-u-klubu-srba-treba-partner/261223148",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223148.jpg",
-   "published": "2026-12-23T12:53:00+01:00",
-   "title": [
-    "Poznati svi delegati u Domu naroda FBiH",
-    "All delegates in the FBiH House of Peoples are known"
-   ],
-   "body": [
-    [
-     [
-      "Centralna izborna komisija BiH podijelila je posljednjih sedam mjesta u Domu naroda Parlamenta FBiH.",
-      "The Central Election Commission of BiH has assigned the last seven seats in the House of Peoples of the FBiH Parliament."
-     ],
-     [
-      "Tako su sada poznata imena svih 80 delegata.",
-      "So the names of all 80 delegates are now known."
-     ],
-     [
-      "O dva mjesta u Klubu Ostalih odlučio je žrijeb, a dobile su ih Ramila Mahmutović i Mia Pojskić.",
-      "Two seats in the Club of Others were decided by a draw, and they went to Ramila Mahmutović and Mia Pojskić."
-     ]
-    ],
-    [
-     [
-      "Najviše delegata ima HDZ, ukupno 17.",
-      "HDZ has the most delegates, 17 in total."
-     ],
-     [
-      "SDA ima 15, a SDP 13 mjesta.",
-      "SDA has 15 seats and SDP 13."
-     ],
-     [
-      "DF i Stranka za BiH imaju po šest delegata, dok ostale stranke imaju tri ili manje.",
-      "DF and the Party for BiH have six delegates each, while the other parties have three or fewer."
-     ]
-    ],
-    [
-     [
-      "Delegati sada trebaju predložiti kandidate za rukovodstvo Federacije.",
-      "The delegates now need to nominate candidates for the leadership of the Federation."
-     ],
-     [
-      "Za prijedlog je potrebna podrška 11 delegata iz kluba jednog naroda.",
-      "A nomination needs the support of 11 delegates from the club of one people."
-     ],
-     [
-      "HDZ to može uraditi sam u Klubu Hrvata, a SDA u Klubu Bošnjaka.",
-      "HDZ can do this alone in the Croat Club, and SDA in the Bosniak Club."
-     ],
-     [
-      "U Klubu Srba SDP ima osam delegata, pa mu treba partner.",
-      "In the Serb Club, SDP has eight delegates, so it needs a partner."
-     ],
-     [
-      "To bi mogao biti DF, jer bi zajedno imali 12 delegata.",
-      "That could be DF, because together they would have 12 delegates."
-     ],
-     [
-      "Odluke komisije još nisu konačne, a stranke se mogu žaliti sudu u roku od dva dana.",
-      "The commission's decisions are not final yet, and the parties can appeal to the court within two days."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "delegat",
-     "delegate"
-    ],
-    [
-     "komisija",
-     "commission"
-    ],
-    [
-     "žrijeb",
-     "draw, lottery"
-    ],
-    [
-     "stranka",
-     "political party"
-    ],
-    [
-     "podrška",
-     "support"
-    ],
-    [
-     "rukovodstvo",
-     "leadership"
-    ],
-    [
-     "žaliti se",
-     "to appeal, to complain"
-    ]
-   ]
-  },
-  {
-   "id": "261223050",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/kako-izgleda-dostava-hrane-na-50-pjesice-i-na-biciklu-kroz-ledenu-maglu-najhladnijeg-grada-na-svijetu/261223050",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223050.jpg",
-   "published": "2026-12-23T12:26:00+01:00",
-   "title": [
-    "Dostavljači hrane u Jakutsku rade i na minus 50",
-    "Food couriers in Yakutsk work even at minus 50"
-   ],
-   "body": [
-    [
-     [
-      "U ruskom gradu Jakutsku temperatura pada i do -50 stepeni, ali dostavljači hrane i dalje rade.",
-      "In the Russian city of Yakutsk the temperature drops to as low as -50 degrees, but food couriers keep working."
-     ],
-     [
-      "Hranu nose pješice ili na električnim biciklima kroz gustu ledenu maglu.",
-      "They carry the food on foot or on electric bikes through thick ice fog."
-     ],
-     [
-      "U utorak je tokom dana bilo -45 stepeni, što je oko 7 stepeni hladnije od prosjeka za decembar.",
-      "On Tuesday it was -45 degrees during the day, which is about 7 degrees colder than the December average."
-     ]
-    ],
-    [
-     [
-      "Daniil Tarasov ima 20 godina i već godinu dana dostavlja hranu biciklom.",
-      "Daniil Tarasov is 20 years old and has been delivering food by bike for a year."
-     ],
-     [
-      "Rekao je da je najteže održati ruke toplim, ali da mu je suha hladnoća draža od vlažnog vremena.",
-      "He said that the hardest thing is to keep his hands warm, but that he prefers dry cold to wet weather."
-     ],
-     [
-      "Baterija njegovog bicikla na toj hladnoći traje samo sat ili dva.",
-      "In that cold, the battery of his bike lasts only an hour or two."
-     ],
-     [
-      "Juri Nifontov ide pješice jer nema novca za bicikl, a želi i smršati.",
-      "Yuri Nifontov goes on foot because he does not have money for a bike, and he also wants to lose weight."
-     ]
-    ],
-    [
-     [
-      "Zbog opasnog vremena većina učenika ove sedmice uči od kuće.",
-      "Because of the dangerous weather, most pupils are studying from home this week."
-     ],
-     [
-      "Jedan stanovnik kaže da ovakva hladnoća dolazi svake godine, ali ne sredinom decembra.",
-      "One resident says that this kind of cold comes every year, but not in mid-December."
-     ],
-     [
-      "Savjetuje ljudima da pokriju lice i da nikada ne trljaju smrznut nos.",
-      "He advises people to cover their face and never to rub a frozen nose."
-     ],
-     [
-      "Neki turisti ipak uživaju, pa je gost iz Indije rekao da želi što više osjetiti hladnoću.",
-      "Some tourists enjoy it anyway, and a visitor from India said that he wants to feel the cold as much as possible."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "dostavljač",
-     "courier"
-    ],
-    [
-     "hladnoća",
-     "cold"
-    ],
-    [
-     "magla",
-     "fog"
-    ],
-    [
-     "pješice",
-     "on foot"
-    ],
-    [
-     "stepen",
-     "degree"
-    ],
-    [
-     "stanovnik",
-     "resident"
-    ],
-    [
-     "trljati",
-     "to rub"
-    ]
-   ]
-  },
-  {
-   "id": "261223132",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/dzeko-na-odmoru-u-sarajevu-uz-muziku-uzivao-na-bjelasnici/261223132",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223132.jpg",
-   "published": "2026-12-23T11:42:00+01:00",
-   "title": [
-    "Edin Džeko na odmoru u Sarajevu i na Bjelašnici",
-    "Edin Džeko on holiday in Sarajevo and on Bjelašnica"
-   ],
-   "body": [
-    [
-     [
-      "Bosanskohercegovački nogometaš Edin Džeko provodi zimsku pauzu u Sarajevu.",
-      "Bosnian footballer Edin Džeko is spending the winter break in Sarajevo."
-     ],
-     [
-      "Slobodne dane iskoristio je i za odlazak na planinu Bjelašnicu.",
-      "He also used his days off for a trip to Mount Bjelašnica."
-     ],
-     [
-      "Tamo se s prijateljima zabavljao u restoranu Katun.",
-      "There he had fun with friends in the restaurant Katun."
-     ]
-    ],
-    [
-     [
-      "Snimke iz restorana objavio je na Instagramu njegov prijatelj Adnan Baltić.",
-      "His friend Adnan Baltić posted videos from the restaurant on Instagram."
-     ],
-     [
-      "Na njima gosti pjevaju i plešu, dok jedan muzičar svira harmoniku.",
-      "In them, guests sing and dance while a musician plays the accordion."
-     ],
-     [
-      "Mnogi su slavlje snimali telefonima.",
-      "Many people filmed the celebration with their phones."
-     ],
-     [
-      "Između ostalog, čule su se pjesma \"Grbavica\", koju pjeva Tifa, i Halidova pjesma \"Ljiljani\".",
-      "Among other things, the song \"Grbavica\", sung by Tifa, and Halid's song \"Ljiljani\" could be heard."
-     ]
-    ],
-    [
-     [
-      "Džeko je na odmor došao nakon posljednje utakmice Schalkea u ovoj godini.",
-      "Džeko came on holiday after Schalke's last match of this year."
-     ],
-     [
-      "Njegov klub je u nedjelju pobijedio Borussiju Mönchengladbach 2:1, a on je utakmicu gledao s klupe.",
-      "His club beat Borussia Mönchengladbach 2:1 on Sunday, and he watched the match from the bench."
-     ],
-     [
-      "Ove sezone igrao je na 11 utakmica Bundeslige i dao dva gola u Kupu Njemačke.",
-      "This season he has played in 11 Bundesliga matches and scored two goals in the German Cup."
-     ],
-     [
-      "U ponedjeljak je dobio i nagradu za najboljeg sportistu BiH u 2026. godini.",
-      "On Monday he also received the award for the best athlete of BiH in 2026."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "odmor",
-     "holiday, rest"
-    ],
-    [
-     "planina",
-     "mountain"
-    ],
-    [
-     "prijatelj",
-     "friend"
-    ],
-    [
-     "harmonika",
-     "accordion"
-    ],
-    [
-     "klupa",
-     "bench"
-    ],
-    [
-     "utakmica",
-     "match"
-    ],
-    [
-     "nagrada",
-     "award"
-    ]
-   ]
-  },
-  {
-   "id": "261223081",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/putovanja/na-bjelasnici-se-od-danas-ponovo-skija-staze-sacuvane-zahvaljujuci-vjestackom-snijegu/261223081",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223081.jpg",
-   "published": "2026-12-23T09:37:00+01:00",
-   "title": [
-    "Na Bjelašnici se od danas ponovo skija",
-    "Skiing is possible again on Bjelašnica from today"
-   ],
-   "body": [
-    [
-     [
-      "Na Bjelašnici se od srijede ponovo može skijati.",
-      "It is possible to ski again on Bjelašnica from Wednesday."
-     ],
-     [
-      "Prethodnih dana planinu su pogodili jak južni vjetar, visoke temperature i kiša.",
-      "In the previous days, the mountain was hit by a strong south wind, high temperatures and rain."
-     ],
-     [
-      "Ipak, na stazama je ostalo između 40 i 80 centimetara snijega.",
-      "Still, between 40 and 80 centimetres of snow remained on the slopes."
-     ]
-    ],
-    [
-     [
-      "Staze su sačuvane jer je skijalište na vrijeme napravilo vještački snijeg.",
-      "The slopes were preserved because the ski resort made artificial snow in time."
-     ],
-     [
-      "Radnici su ih zatim ponovo pripremili za skijaše.",
-      "The workers then prepared them for skiers again."
-     ],
-     [
-      "Ako vrijeme dozvoli, vještački snijeg će se praviti i narednih dana.",
-      "If the weather allows, artificial snow will be made in the coming days as well."
-     ],
-     [
-      "Skijalište tako želi poboljšati staze i primiti više skijaša.",
-      "In this way the resort wants to improve the slopes and receive more skiers."
-     ]
-    ],
-    [
-     [
-      "U srijedu ujutro na Bjelašnici su bila -4 stepena.",
-      "On Wednesday morning it was -4 degrees on Bjelašnica."
-     ],
-     [
-      "Na planinama danas i sutra može pasti slab snijeg.",
-      "Light snow may fall in the mountains today and tomorrow."
-     ],
-     [
-      "U petak se u Bosni očekuje kiša, a na većim visinama snijeg.",
-      "On Friday, rain is expected in Bosnia, and snow at higher altitudes."
-     ],
-     [
-      "Olimpijski centar Bjelašnica kaže da će hladnije vrijeme pomoći u pripremama za novogodišnje praznike.",
-      "The Bjelašnica Olympic Centre says that the colder weather will help with preparations for the New Year holidays."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "skijati",
-     "to ski"
-    ],
-    [
-     "staza",
-     "slope, trail"
-    ],
-    [
-     "vještački",
-     "artificial"
-    ],
-    [
-     "skijalište",
-     "ski resort"
-    ],
-    [
-     "vjetar",
-     "wind"
-    ],
-    [
-     "pripremiti",
-     "to prepare"
-    ],
-    [
-     "visina",
-     "height, altitude"
     ]
    ]
   }
