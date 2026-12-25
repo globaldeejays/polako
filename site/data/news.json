@@ -1,17 +1,829 @@
 {
- "updated": "2026-12-25T07:43:46+01:00",
+ "updated": "2026-12-25T13:43:06+01:00",
  "front": [
-  "261225007",
-  "261225002",
-  "261225014",
-  "261225004",
-  "261225012",
-  "261225008",
-  "261224296",
+  "261225093",
+  "261225110",
+  "261225074",
+  "261225116",
+  "261225100",
+  "261225114",
+  "261225106",
   "261225016",
-  "261224284"
+  "261225117"
  ],
  "articles": [
+  {
+   "id": "261225117",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/nasa-objavila-novi-zapanjujuci-snimak-ovako-izgleda-bozicno-drvce-udaljeno-2500-svjetlosnih-godina-od-zemlje/261225117",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225117.jpg",
+   "published": "2026-12-25T13:39:00+01:00",
+   "title": [
+    "NASA pokazala \"božićno drvce\" od zvijezda u svemiru",
+    "NASA shows a \"Christmas tree\" made of stars in space"
+   ],
+   "body": [
+    [
+     [
+      "NASA je na Badnji dan objavila snimak zvijezda koje zajedno liče na božićno drvce.",
+      "On Christmas Eve, NASA published an image of stars that together look like a Christmas tree."
+     ],
+     [
+      "Agencija ga je izabrala za svoju astronomsku sliku dana.",
+      "The agency chose it as its astronomy picture of the day."
+     ],
+     [
+      "Ova grupa zvijezda zove se NGC 2264 i udaljena je 2.500 svjetlosnih godina od Zemlje.",
+      "This group of stars is called NGC 2264 and is 2,500 light-years away from Earth."
+     ]
+    ],
+    [
+     [
+      "Svjetla na drvcu su mlade zvijezde koje je snimio svemirski teleskop Chandra.",
+      "The lights on the tree are young stars that were recorded by the Chandra space telescope."
+     ],
+     [
+      "On snima rendgenske zrake, koje ljudsko oko ne može vidjeti, pa su boje dodane kasnije.",
+      "It records X-rays, which the human eye cannot see, so the colours were added later."
+     ],
+     [
+      "Grane su oblaci gasa i prašine, a snimio ih je sa Zemlje astrofotograf Bob Meincke.",
+      "The branches are clouds of gas and dust, and astrophotographer Bob Meincke photographed them from Earth."
+     ],
+     [
+      "Konačna slika spaja njegovu fotografiju i podatke teleskopa.",
+      "The final image combines his photograph and the telescope's data."
+     ]
+    ],
+    [
+     [
+      "Zvijezde u ovoj grupi stare su između 1 i 5 miliona godina.",
+      "The stars in this group are between 1 and 5 million years old."
+     ],
+     [
+      "To je veoma malo, jer je Sunce staro oko 4,5 milijardi godina.",
+      "That is very little, because the Sun is about 4.5 billion years old."
+     ],
+     [
+      "Neke od njih su toplije od 10.000 kelvina.",
+      "Some of them are hotter than 10,000 kelvins."
+     ],
+     [
+      "Sjaj nekih zvijezda mijenja se tokom nekoliko dana.",
+      "The brightness of some stars changes over several days."
+     ],
+     [
+      "Astronomi zahvaljujući tome mogu saznati od čega se zvijezda sastoji.",
+      "Thanks to this, astronomers can find out what a star is made of."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "zvijezda",
+     "star"
+    ],
+    [
+     "svemir",
+     "space, universe"
+    ],
+    [
+     "drvce",
+     "small tree"
+    ],
+    [
+     "snimak",
+     "image, recording"
+    ],
+    [
+     "svjetlosna godina",
+     "light-year"
+    ],
+    [
+     "grana",
+     "branch"
+    ],
+    [
+     "oblak",
+     "cloud"
+    ],
+    [
+     "prašina",
+     "dust"
+    ]
+   ]
+  },
+  {
+   "id": "261225110",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/vatrogasac-o-pozaru-na-bentbasi-temperatura-je-bila-tolika-da-su-vatrogasnom-kamionu-nagorjele-rotacije/261225110",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225110.jpg",
+   "published": "2026-12-25T13:11:00+01:00",
+   "title": [
+    "Vrućina na Bentbaši oštetila i vatrogasni kamion",
+    "Heat at Bentbaša damaged even a fire engine"
+   ],
+   "body": [
+    [
+     [
+      "Požar na Bentbaši bio je toliko jak da je vrućina oštetila svjetla na jednom vatrogasnom kamionu.",
+      "The fire at Bentbaša was so strong that the heat damaged the lights on one fire engine."
+     ],
+     [
+      "To je novinarima rekao Muhamed Duran iz Profesionalne vatrogasne brigade Sarajevo.",
+      "Muhamed Duran from the Sarajevo Professional Fire Brigade told this to reporters."
+     ],
+     [
+      "Kamion je stajao dosta daleko od vatre, ali su njegova rotaciona svjetla ipak malo nagorjela.",
+      "The engine was standing quite far from the fire, but its rotating lights were still slightly burned."
+     ]
+    ],
+    [
+     [
+      "Policija je dobila poziv u 2:05, a vatrogasci 5 minuta kasnije.",
+      "The police got the call at 2:05, and the firefighters 5 minutes later."
+     ],
+     [
+      "Kada su stigli, vatra se već bila proširila.",
+      "When they arrived, the fire had already spread."
+     ],
+     [
+      "Restoran je velikim dijelom bio od drveta, pa je temperatura bila veoma visoka.",
+      "The restaurant was largely made of wood, so the temperature was very high."
+     ],
+     [
+      "Kiša nije mnogo pomogla, jer je materijal gorio ispod srušenog plafona.",
+      "The rain did not help much, because the material was burning under the collapsed ceiling."
+     ],
+     [
+      "Oštećen je i dio krova na susjednoj zgradi.",
+      "Part of the roof of the neighbouring building was also damaged."
+     ]
+    ],
+    [
+     [
+      "Duran je požar nazvao katastrofalnim i pohvalio kolege koji su prvi došli na teren.",
+      "Duran called the fire catastrophic and praised the colleagues who came to the scene first."
+     ],
+     [
+      "Požar je sada pod kontrolom, ali se vatra na nekim mjestima ponovo pojavljuje.",
+      "The fire is now under control, but in some places the flames keep reappearing."
+     ],
+     [
+      "Zato bi vatrogasci mogli ostati tamo još dan ili dva.",
+      "That is why the firefighters could stay there for another day or two."
+     ],
+     [
+      "Uzrok i ukupna šteta bit će poznati nakon istrage.",
+      "The cause and the total damage will be known after the investigation."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vrućina",
+     "heat"
+    ],
+    [
+     "oštetiti",
+     "to damage"
+    ],
+    [
+     "svjetlo",
+     "light"
+    ],
+    [
+     "drvo",
+     "wood, tree"
+    ],
+    [
+     "plafon",
+     "ceiling"
+    ],
+    [
+     "susjedni",
+     "neighbouring"
+    ],
+    [
+     "pohvaliti",
+     "to praise"
+    ],
+    [
+     "šteta",
+     "damage"
+    ]
+   ]
+  },
+  {
+   "id": "261225114",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/vico-zeljkovic-se-oprostio-od-fuada-colpe-zahvalan-sam-mu-na-svemu-sto-je-dao-nasem-nogometu/261225114",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225114.jpg",
+   "published": "2026-12-25T13:07:00+01:00",
+   "title": [
+    "Predsjednik Nogometnog saveza oprostio se od Fuada Čolpe",
+    "President of the Football Association bids farewell to Fuad Čolpa"
+   ],
+   "body": [
+    [
+     [
+      "Vico Zeljković, predsjednik Nogometnog saveza BiH, oprostio se danas od Fuada Čolpe.",
+      "Vico Zeljković, president of the Football Association of BiH, said farewell to Fuad Čolpa today."
+     ],
+     [
+      "Čolpa je poginuo u požaru u svom restoranu \"Bazeni\" na Bentbaši u Sarajevu.",
+      "Čolpa died in a fire in his restaurant \"Bazeni\" at Bentbaša in Sarajevo."
+     ],
+     [
+      "Zeljković je na Instagramu napisao da je vijest o njegovoj smrti primio s velikom tugom.",
+      "Zeljković wrote on Instagram that he received the news of his death with great sadness."
+     ]
+    ],
+    [
+     [
+      "Zahvalio mu je na godinama zajedničkog rada i na svemu što je dao bosanskohercegovačkom nogometu.",
+      "He thanked him for the years of working together and for everything he gave to Bosnian-Herzegovinian football."
+     ],
+     [
+      "U svoje ime i u ime saveza izrazio je saučešće porodici, prijateljima i kolegama.",
+      "In his own name and in the name of the association, he expressed condolences to the family, friends and colleagues."
+     ],
+     [
+      "Čolpa je dugo bio jedan od najvažnijih ljudi u nogometu Kantona Sarajevo.",
+      "Čolpa was for a long time one of the most important people in the football of Sarajevo Canton."
+     ],
+     [
+      "Od 2021. do 2024. bio je član Izvršnog odbora Nogometnog saveza BiH.",
+      "From 2021 to 2024 he was a member of the Executive Committee of the Football Association of BiH."
+     ]
+    ],
+    [
+     [
+      "Rođen je 1. novembra 1954. u Sarajevu, a završio je Pravni fakultet.",
+      "He was born on 1 November 1954 in Sarajevo, and he graduated from the Faculty of Law."
+     ],
+     [
+      "Sportom se počeo baviti 1969. godine kao igrač, a kasnije je radio u klubovima i savezima.",
+      "He took up sport in 1969 as a player, and later he worked in clubs and associations."
+     ],
+     [
+      "Najviše je bio vezan za klub Hrid, gdje je mnogo godina imao važne funkcije.",
+      "He was most closely connected with the club Hrid, where he held important positions for many years."
+     ],
+     [
+      "Vodio je i nogometni savez Kantona Sarajevo.",
+      "He also led the football association of Sarajevo Canton."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "savez",
+     "association, federation"
+    ],
+    [
+     "oprostiti se",
+     "to say goodbye"
+    ],
+    [
+     "tuga",
+     "sadness"
+    ],
+    [
+     "zahvaliti",
+     "to thank"
+    ],
+    [
+     "član",
+     "member"
+    ],
+    [
+     "odbor",
+     "committee"
+    ],
+    [
+     "igrač",
+     "player"
+    ],
+    [
+     "nogomet",
+     "football"
+    ]
+   ]
+  },
+  {
+   "id": "261225116",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/irfan-cengic-o-uzroku-pozara-na-bentbasi-vjerujem-onome-sto-utvrde-vjestaci-a-ne-onome-sto-neko-kaze/261225116",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225116.jpg",
+   "published": "2026-12-25T13:03:00+01:00",
+   "title": [
+    "Čengić: Stručnjaci će utvrditi uzrok požara na Bentbaši",
+    "Čengić: Experts will establish the cause of the Bentbaša fire"
+   ],
+   "body": [
+    [
+     [
+      "O uzroku požara na Bentbaši može se govoriti tek kada institucije završe svoj posao.",
+      "The cause of the fire at Bentbaša can be discussed only when the institutions finish their work."
+     ],
+     [
+      "To je izjavio Irfan Čengić, načelnik sarajevske općine Stari Grad.",
+      "This was stated by Irfan Čengić, mayor of the Sarajevo municipality of Stari Grad."
+     ],
+     [
+      "Požar je noćas zahvatio restoran \"Bazeni\", a nezvanično su poginule najmanje tri osobe.",
+      "The fire hit the restaurant \"Bazeni\" last night, and unofficially at least three people died."
+     ],
+     [
+      "Čengić je prije svega izrazio saučešće njihovim porodicama.",
+      "Čengić first of all expressed his condolences to their families."
+     ]
+    ],
+    [
+     [
+      "Na mjestu događaja su dežurni tužioci i druge nadležne službe.",
+      "The duty prosecutors and other responsible services are at the scene."
+     ],
+     [
+      "Ulaz u zgradu trenutno nije dozvoljen, a saobraćaj u tom dijelu grada je zatvoren.",
+      "Entry to the building is currently not allowed, and traffic in that part of the city is closed."
+     ],
+     [
+      "Timovi će početi uviđaj kada to bude sigurno.",
+      "The teams will begin the on-site investigation when it is safe."
+     ],
+     [
+      "Istraga treba pokazati da li su uzrok bile električne instalacije ili nešto drugo.",
+      "The investigation should show whether the cause was the electrical installations or something else."
+     ]
+    ],
+    [
+     [
+      "Novinari su pitali Čengića da li očekuje da će slučaj biti potpuno razjašnjen.",
+      "Reporters asked Čengić whether he expects that the case will be fully clarified."
+     ],
+     [
+      "On je odgovorio da očekuje, jer institucije imaju dobre vještake.",
+      "He answered that he does, because the institutions have good forensic experts."
+     ],
+     [
+      "Vještaci su stručnjaci koji za sud istražuju ovakve slučajeve.",
+      "Forensic experts are specialists who examine cases like this for the court."
+     ],
+     [
+      "Čengić je rekao da vjeruje njihovim nalazima, a ne pričama drugih ljudi.",
+      "Čengić said that he believes their findings, and not other people's stories."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "stručnjak",
+     "expert"
+    ],
+    [
+     "utvrditi",
+     "to establish, to determine"
+    ],
+    [
+     "načelnik",
+     "mayor (of a municipality)"
+    ],
+    [
+     "saučešće",
+     "condolences"
+    ],
+    [
+     "tužilac",
+     "prosecutor"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ],
+    [
+     "vještak",
+     "forensic expert"
+    ],
+    [
+     "nalaz",
+     "finding"
+    ]
+   ]
+  },
+  {
+   "id": "261225106",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/film-tv/od-sam-u-kuci-do-novih-netflixovih-romansi-12-filmova-za-praznicne-dane-pred-ekranom/261225106",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225106.jpg",
+   "published": "2026-12-25T12:43:00+01:00",
+   "title": [
+    "Koje filmove gledati kod kuće za božićne praznike",
+    "Which films to watch at home over the Christmas holidays"
+   ],
+   "body": [
+    [
+     [
+      "Klix.ba je izabrao 12 filmova za praznične dane, od starih klasika do novih romansi.",
+      "Klix.ba has chosen 12 films for the holidays, from old classics to new romances."
+     ],
+     [
+      "Na listi su i novi božićni filmovi koje je Netflix objavio ove sezone.",
+      "The list also includes new Christmas films that Netflix released this season."
+     ],
+     [
+      "U jednom od njih Leighton Meester glumi tjelohraniteljicu koja štiti filmsku zvijezdu na ranču u Montani.",
+      "In one of them, Leighton Meester plays a bodyguard who protects a film star on a ranch in Montana."
+     ]
+    ],
+    [
+     [
+      "Za cijelu porodicu tu je \"Sam u kući\" iz 1990. godine, u kojem Macaulay Culkin glumi dječaka Kevina.",
+      "For the whole family there is \"Home Alone\" from 1990, in which Macaulay Culkin plays the boy Kevin."
+     ],
+     [
+      "Animirani film \"Grinch\" iz 2018. zaradio je 514,6 miliona dolara, najviše od svih božićnih filmova.",
+      "The animated film \"The Grinch\" from 2018 earned 514.6 million dollars, the most of all Christmas films."
+     ],
+     [
+      "Na listi je i animirani film \"Klaus\", koji je bio nominovan za Oscara.",
+      "The list also includes the animated film \"Klaus\", which was nominated for an Oscar."
+     ],
+     [
+      "On priča kako je nastala legenda o Djedu Mrazu.",
+      "It tells how the legend of Santa Claus came about."
+     ]
+    ],
+    [
+     [
+      "Za romantično veče preporučuje se \"The Holiday\" iz 2006. godine.",
+      "For a romantic evening, \"The Holiday\" from 2006 is recommended."
+     ],
+     [
+      "Kate Winslet i Cameron Diaz glume žene koje za praznike zamijene kuće u Engleskoj i Los Angelesu.",
+      "Kate Winslet and Cameron Diaz play women who swap houses in England and Los Angeles for the holidays."
+     ],
+     [
+      "Najstariji film na listi snimio je Frank Capra 1946. godine.",
+      "The oldest film on the list was made by Frank Capra in 1946."
+     ],
+     [
+      "U njemu anđeo pokazuje jednom čovjeku kako bi svijet izgledao bez njega.",
+      "In it, an angel shows a man what the world would look like without him."
+     ],
+     [
+      "Ko više voli napetost, može gledati triler \"Carry-On\", čija se radnja događa na aerodromu.",
+      "Anyone who prefers suspense can watch the thriller \"Carry-On\", whose plot takes place at an airport."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "praznik",
+     "holiday"
+    ],
+    [
+     "božićni",
+     "Christmas (adj.)"
+    ],
+    [
+     "glumiti",
+     "to act, to play a role"
+    ],
+    [
+     "zvijezda",
+     "star"
+    ],
+    [
+     "zaraditi",
+     "to earn"
+    ],
+    [
+     "animirani film",
+     "animated film"
+    ],
+    [
+     "anđeo",
+     "angel"
+    ],
+    [
+     "radnja",
+     "plot"
+    ]
+   ]
+  },
+  {
+   "id": "261225074",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/vozac-hitne-pomoci-u-sarajevu-osuden-na-tri-godine-zatvora-zbog-nesrece-u-kojoj-je-poginula-lejla-dedovic/261225074",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225074.jpg",
+   "published": "2026-12-25T12:28:00+01:00",
+   "title": [
+    "Vozač Hitne pomoći osuđen na 3 godine zatvora",
+    "Ambulance driver sentenced to 3 years in prison"
+   ],
+   "body": [
+    [
+     [
+      "Sud u Sarajevu osudio je danas vozača Hitne pomoći na 3 godine zatvora.",
+      "A court in Sarajevo today sentenced an ambulance driver to 3 years in prison."
+     ],
+     [
+      "On je vozio vozilo koje se u junu 2025. sudarilo s motociklom Lejle Dedović.",
+      "He was driving the vehicle that collided with Lejla Dedović's motorcycle in June 2025."
+     ],
+     [
+      "Presuda nije konačna, pa je žalba još moguća.",
+      "The verdict is not final, so an appeal is still possible."
+     ]
+    ],
+    [
+     [
+      "Nesreća se dogodila 7. juna 2025. na raskrsnici u sarajevskom naselju Pofalići.",
+      "The accident happened on 7 June 2025 at an intersection in the Sarajevo neighbourhood of Pofalići."
+     ],
+     [
+      "Lejla Dedović je teško povrijeđena i umrla je u bolnici mjesec dana kasnije.",
+      "Lejla Dedović was seriously injured and died in hospital a month later."
+     ],
+     [
+      "Imala je 30 godina, a radila je kao profesionalni vozač i učila druge da voze autobus.",
+      "She was 30 years old, and she worked as a professional driver and taught others to drive a bus."
+     ],
+     [
+      "Bila je i instruktorica skijanja.",
+      "She was also a ski instructor."
+     ],
+     [
+      "Dvije osobe iz vozila Hitne pomoći lakše su povrijeđene.",
+      "Two people from the ambulance were slightly injured."
+     ]
+    ],
+    [
+     [
+      "Njena majka nije zadovoljna presudom i izašla je iz sudnice nakon čitanja.",
+      "Her mother is not satisfied with the verdict and left the courtroom after it was read."
+     ],
+     [
+      "Rekla je da će se žaliti i tražiti veću kaznu dok god je živa.",
+      "She said that she will appeal and ask for a higher sentence as long as she lives."
+     ],
+     [
+      "Tvrdi da je njena kćerka imala zeleno svjetlo, a da je vozač prošao kroz crveno.",
+      "She claims that her daughter had a green light and that the driver went through a red one."
+     ],
+     [
+      "Prema njenim riječima, u vozilu tada nije bilo pacijenata.",
+      "According to her, there were no patients in the vehicle at the time."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "osuditi",
+     "to sentence, to convict"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "presuda",
+     "verdict"
+    ],
+    [
+     "žalba",
+     "appeal"
+    ],
+    [
+     "nesreća",
+     "accident"
+    ],
+    [
+     "raskrsnica",
+     "intersection"
+    ],
+    [
+     "kazna",
+     "sentence, punishment"
+    ],
+    [
+     "sud",
+     "court"
+    ]
+   ]
+  },
+  {
+   "id": "261225093",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/pozar-na-bentbasi-gasilo-50-vatrogasaca-na-terenu-bilo-13-vozila-radi-se-na-rasciscavanju/261225093",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225093.jpg",
+   "published": "2026-12-25T12:22:00+01:00",
+   "title": [
+    "Oko 50 vatrogasaca gasilo požar na Bentbaši u Sarajevu",
+    "About 50 firefighters fought the fire at Bentbaša in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Između 45 i 50 vatrogasaca gasilo je noćas veliki požar u restoranu \"Bazeni\" na Bentbaši.",
+      "Between 45 and 50 firefighters fought a large fire last night in the restaurant \"Bazeni\" at Bentbaša."
+     ],
+     [
+      "Prema nezvaničnim informacijama, u požaru su poginule najmanje tri osobe.",
+      "According to unofficial information, at least three people died in the fire."
+     ],
+     [
+      "Među njima je vlasnik restorana Fuad Čolpa, a njegovu smrt je za Klix.ba potvrdila porodica.",
+      "Among them is the restaurant owner Fuad Čolpa, and his family confirmed his death to Klix.ba."
+     ],
+     [
+      "Nezvanično se navodi da su poginula i dva državljanina Turske.",
+      "It is unofficially reported that two Turkish citizens also died."
+     ]
+    ],
+    [
+     [
+      "Dženan Brkanić, direktor Kantonalne uprave civilne zaštite, rekao je da je poziv stigao u 2:10.",
+      "Dženan Brkanić, director of the Cantonal Civil Protection Administration, said that the call came at 2:10."
+     ],
+     [
+      "Na teren je prvo poslano 6 vatrogasnih vozila.",
+      "First, 6 fire engines were sent to the scene."
+     ],
+     [
+      "Kada su vatrogasci vidjeli koliko je požar velik, pozvali su dodatnu pomoć.",
+      "When the firefighters saw how big the fire was, they called for additional help."
+     ],
+     [
+      "Na kraju je u akciji učestvovalo 13 vozila.",
+      "In the end, 13 vehicles took part in the operation."
+     ]
+    ],
+    [
+     [
+      "Zgrada pored rijeke Miljacke gotovo je potpuno izgorjela, a krov se srušio.",
+      "The building next to the river Miljacka burned down almost completely, and the roof collapsed."
+     ],
+     [
+      "Vatrogasci sada raščišćavaju ostatke i traže mjesta gdje vatra još gori.",
+      "The firefighters are now clearing the remains and looking for places where the fire is still burning."
+     ],
+     [
+      "Uzrok požara još nije poznat.",
+      "The cause of the fire is not yet known."
+     ],
+     [
+      "Uviđaj može početi tek kada se vatra potpuno ugasi i kada zgrada bude sigurna.",
+      "The on-site investigation can begin only when the fire is completely out and the building is safe."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vatrogasac",
+     "firefighter"
+    ],
+    [
+     "požar",
+     "fire"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "poginuti",
+     "to die, to be killed"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "krov",
+     "roof"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "uviđaj",
+     "on-site investigation"
+    ]
+   ]
+  },
+  {
+   "id": "261225100",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/potvrdena-optuznica-protiv-seada-masle-skinut-s-liste-za-let-na-sarajevskom-aerodromu-pa-poceo-tuci-granicne-policajce/261225100",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225100.jpg",
+   "published": "2026-12-25T12:12:00+01:00",
+   "title": [
+    "Putnik optužen za napad na policajce na sarajevskom aerodromu",
+    "Passenger charged with attacking police officers at Sarajevo airport"
+   ],
+   "body": [
+    [
+     [
+      "Sud BiH potvrdio je optužnicu protiv muškarca koji je navodno udarao policajce na Aerodromu Sarajevo.",
+      "The Court of BiH has confirmed the indictment against a man who allegedly hit police officers at Sarajevo Airport."
+     ],
+     [
+      "Riječ je o državljaninu BiH koji je rođen 1967. godine u Nevesinju.",
+      "He is a citizen of BiH who was born in Nevesinje in 1967."
+     ],
+     [
+      "Optužnicu je podiglo Tužilaštvo BiH.",
+      "The indictment was filed by the Prosecutor's Office of BiH."
+     ]
+    ],
+    [
+     [
+      "Prema optužnici, sve se dogodilo tokom granične kontrole i ukrcavanja u avion.",
+      "According to the indictment, everything happened during border control and boarding of the plane."
+     ],
+     [
+      "Muškarac je bio skinut s liste putnika, pa više nije mogao putovati.",
+      "The man had been removed from the passenger list, so he could no longer travel."
+     ],
+     [
+      "Službenik Granične policije naredio mu je da napusti prostor za ukrcavanje, ali je on to odbio.",
+      "A Border Police officer ordered him to leave the boarding area, but he refused."
+     ],
+     [
+      "Tada je došlo još nekoliko policajaca.",
+      "Then several more police officers came."
+     ],
+     [
+      "Tužilaštvo tvrdi da se on opirao i udarao ih, a policajci su ga na kraju savladali.",
+      "The Prosecutor's Office claims that he resisted and hit them, and the officers overpowered him in the end."
+     ]
+    ],
+    [
+     [
+      "Optužen je da je spriječio službenu osobu da radi svoj posao.",
+      "He is charged with preventing an official from doing their job."
+     ],
+     [
+      "To je krivično djelo prema Krivičnom zakonu BiH.",
+      "That is a criminal offence under the Criminal Code of BiH."
+     ],
+     [
+      "Optužnica ne znači da je neko kriv, jer o tome odlučuje sud.",
+      "An indictment does not mean that someone is guilty, because the court decides on that."
+     ],
+     [
+      "U članku se ne navodi da li je muškarac odgovorio na optužbe.",
+      "The article does not say whether the man has responded to the accusations."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "optužnica",
+     "indictment"
+    ],
+    [
+     "putnik",
+     "passenger"
+    ],
+    [
+     "policajac",
+     "police officer"
+    ],
+    [
+     "granica",
+     "border"
+    ],
+    [
+     "ukrcavanje",
+     "boarding"
+    ],
+    [
+     "odbiti",
+     "to refuse"
+    ],
+    [
+     "napustiti",
+     "to leave"
+    ],
+    [
+     "kriv",
+     "guilty"
+    ]
+   ]
+  },
   {
    "id": "261225016",
    "source": "Klix.ba",
@@ -5137,794 +5949,6 @@
     [
      "visina",
      "height, altitude"
-    ]
-   ]
-  },
-  {
-   "id": "261223032",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/kardiolozi-savjetuju-koliko-vode-trebate-piti-dnevno-za-odrzavanje-normalnog-krvnog-pritiska/261223032",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223032.jpg",
-   "published": "2026-12-23T08:09:00+01:00",
-   "title": [
-    "Koliko vode treba piti za normalan krvni pritisak",
-    "How much water you should drink for normal blood pressure"
-   ],
-   "body": [
-    [
-     [
-      "Za normalan krvni pritisak važno je piti dovoljno vode, ali ni previše vode nije dobro.",
-      "For normal blood pressure it is important to drink enough water, but too much water is not good either."
-     ],
-     [
-      "Kardiolozi, ljekari za srce, za portal Health.com objasnili su koliko tečnosti treba tijelu.",
-      "Cardiologists, doctors for the heart, explained to the website Health.com how much fluid the body needs."
-     ],
-     [
-      "Ženama preporučuju oko 2,1 litar dnevno, a muškarcima oko 3,1 litar.",
-      "They recommend about 2.1 litres a day for women and about 3.1 litres for men."
-     ]
-    ],
-    [
-     [
-      "Kada čovjek pije premalo, u tijelu ima manje krvi i pritisak može pasti.",
-      "When a person drinks too little, there is less blood in the body and the pressure can fall."
-     ],
-     [
-      "Neki ljudi tada osjete vrtoglavicu, posebno kada ustanu.",
-      "Some people then feel dizzy, especially when they stand up."
-     ],
-     [
-      "Nedostatak vode može i suziti krvne sudove, pa pritisak nekada raste.",
-      "A lack of water can also narrow the blood vessels, so the pressure sometimes rises."
-     ],
-     [
-      "Kardiolog Ethan Korngold upozorava da previše tečnosti također može malo povisiti pritisak.",
-      "Cardiologist Ethan Korngold warns that too much fluid can also raise the pressure slightly."
-     ]
-    ],
-    [
-     [
-      "Količina zavisi i od vremena, zdravlja i fizičke aktivnosti.",
-      "The amount also depends on the weather, health and physical activity."
-     ],
-     [
-      "Dobar znak je kada čovjek rijetko osjeća žeđ, a dio vode dobijamo i iz voća i povrća.",
-      "A good sign is when a person rarely feels thirsty, and we also get part of our water from fruit and vegetables."
-     ],
-     [
-      "Osobe s bolesnim srcem ili bubrezima trebaju pitati ljekara koliko smiju piti.",
-      "People with a diseased heart or kidneys should ask a doctor how much they may drink."
-     ],
-     [
-      "Za zdrav pritisak važni su i manje soli, redovno kretanje i normalna težina.",
-      "Less salt, regular movement and a normal weight are also important for healthy blood pressure."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "krvni pritisak",
-     "blood pressure"
-    ],
-    [
-     "tečnost",
-     "fluid, liquid"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "vrtoglavica",
-     "dizziness"
-    ],
-    [
-     "žeđ",
-     "thirst"
-    ],
-    [
-     "bubreg",
-     "kidney"
-    ],
-    [
-     "so",
-     "salt"
-    ]
-   ]
-  },
-  {
-   "id": "261223020",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/clint-eastwood-je-1969-godine-u-jugoslaviji-snimao-kellys-heroes-tenkove-za-snimanje-ustupila-jna/261223020",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223020.jpg",
-   "published": "2026-12-23T07:33:00+01:00",
-   "title": [
-    "Clint Eastwood je 1969. godine snimao film u Jugoslaviji",
-    "Clint Eastwood shot a film in Yugoslavia in 1969"
-   ],
-   "body": [
-    [
-     [
-      "Clint Eastwood je 1969. godine proveo nekoliko mjeseci u Jugoslaviji, gdje je snimao ratnu komediju \"Zlato za odvažne\".",
-      "In 1969 Clint Eastwood spent several months in Yugoslavia, where he was shooting the war comedy \"Kelly's Heroes\"."
-     ],
-     [
-      "Glumio je Kellyja, koji 1944. godine u Francuskoj vodi američke vojnike do nacističkog zlata.",
-      "He played Kelly, who in 1944 in France leads American soldiers to Nazi gold."
-     ],
-     [
-      "Zlato u filmu vrijedi 16 miliona dolara.",
-      "The gold in the film is worth 16 million dollars."
-     ]
-    ],
-    [
-     [
-      "Film su zajedno napravili američki studio MGM i beogradski Avala film.",
-      "The film was made jointly by the American studio MGM and Belgrade's Avala Film."
-     ],
-     [
-      "Jugoslavenska narodna armija dala je tenkove, vozila i vojnike, koji su radili kao statisti.",
-      "The Yugoslav People's Army provided tanks, vehicles and soldiers, who worked as extras."
-     ],
-     [
-      "Pravih njemačkih tenkova \"Tiger\" gotovo više nije bilo, pa su za film prepravili sovjetske tenkove T-34.",
-      "There were almost no real German \"Tiger\" tanks left, so Soviet T-34 tanks were modified for the film."
-     ],
-     [
-      "Istarsko mjesto Vižinada u filmu je postalo francuski grad.",
-      "The Istrian town of Vižinada became a French town in the film."
-     ],
-     [
-      "Za jednu scenu srušili su i pravi željeznički most na rijeci Kolubari, koji se više nije koristio.",
-      "For one scene they also blew up a real railway bridge on the Kolubara river, which was no longer in use."
-     ]
-    ],
-    [
-     [
-      "Tokom snimanja se teško razbolio glumac Donald Sutherland, koji je pao u komu.",
-      "During filming the actor Donald Sutherland became seriously ill and fell into a coma."
-     ],
-     [
-      "Oporavio se nakon šest sedmica i završio svoju ulogu.",
-      "He recovered after six weeks and finished his role."
-     ],
-     [
-      "Studio je prije premijere izrezao oko 20 minuta filma, pa je Eastwood kasnije rekao da je bio razočaran.",
-      "Before the premiere the studio cut about 20 minutes of the film, and Eastwood later said he was disappointed."
-     ],
-     [
-      "Jedan tenk iz filma danas stoji u Novom Sadu.",
-      "One tank from the film stands in Novi Sad today."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "snimati",
-     "to film, to shoot"
-    ],
-    [
-     "vojnik",
-     "soldier"
-    ],
-    [
-     "tenk",
-     "tank"
-    ],
-    [
-     "zlato",
-     "gold"
-    ],
-    [
-     "statist",
-     "extra (in a film)"
-    ],
-    [
-     "most",
-     "bridge"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "razočaran",
-     "disappointed"
-    ]
-   ]
-  },
-  {
-   "id": "261223013",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/ovih-pet-filmova-je-obiljezilo-karijeru-clinta-eastwooda-za-neke-od-njih-osvojio-je-i-oscara/261223013",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223013.jpg",
-   "published": "2026-12-23T07:07:00+01:00",
-   "title": [
-    "Pet važnih filmova u karijeri Clinta Eastwooda",
-    "Five important films in Clint Eastwood's career"
-   ],
-   "body": [
-    [
-     [
-      "Clint Eastwood je tokom sedam decenija karijere često bio i glumac i reditelj istog filma.",
-      "During his seven-decade career Clint Eastwood was often both the actor and the director of the same film."
-     ],
-     [
-      "Portal FandomWire izabrao je pet njegovih najboljih filmova te vrste.",
-      "The website FandomWire chose five of his best films of that kind."
-     ],
-     [
-      "Na prvom mjestu je vestern \"Unforgiven\" iz 1992. godine.",
-      "In first place is the western \"Unforgiven\" from 1992."
-     ]
-    ],
-    [
-     [
-      "Eastwood u njemu glumi bivšeg kriminalca koji se nerado vraća nasilju.",
-      "In it Eastwood plays a former outlaw who returns to violence unwillingly."
-     ],
-     [
-      "Scenarij je prvi put pročitao 1980. godine, ali je čekao da bude stariji za tu ulogu.",
-      "He first read the script in 1980, but he waited until he was older for the role."
-     ],
-     [
-      "Film je osvojio četiri Oscara, a isto toliko ih je dobio i \"Million Dollar Baby\" iz 2004. godine.",
-      "The film won four Oscars, and \"Million Dollar Baby\" from 2004 got just as many."
-     ],
-     [
-      "To je priča o bokserskom treneru i mladoj bokserki, koju glumi Hilary Swank.",
-      "It is a story about a boxing trainer and a young boxer, played by Hilary Swank."
-     ],
-     [
-      "Eastwood je tada imao 74 godine i postao je najstariji dobitnik Oscara za režiju.",
-      "Eastwood was 74 at the time and became the oldest winner of the Oscar for directing."
-     ]
-    ],
-    [
-     [
-      "Na listi je i ljubavni film \"The Bridges of Madison County\", u kojem glumi s Meryl Streep.",
-      "Also on the list is the love story \"The Bridges of Madison County\", in which he stars with Meryl Streep."
-     ],
-     [
-      "Vestern \"The Outlaw Josey Wales\" iz 1976. godine govori o farmeru kojem su u ratu ubili porodicu.",
-      "The western \"The Outlaw Josey Wales\" from 1976 is about a farmer whose family was killed in the war."
-     ],
-     [
-      "Peti film je \"Gran Torino\", priča o starom vojniku koji ne voli svoje susjede.",
-      "The fifth film is \"Gran Torino\", the story of an old soldier who does not like his neighbours."
-     ],
-     [
-      "On se ipak promijeni kada bolje upozna tinejdžera Thaoa.",
-      "Still, he changes when he gets to know the teenager Thao better."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "karijera",
-     "career"
-    ],
-    [
-     "reditelj",
-     "director"
-    ],
-    [
-     "scenarij",
-     "script"
-    ],
-    [
-     "nasilje",
-     "violence"
-    ],
-    [
-     "dobitnik",
-     "winner (of a prize)"
-    ],
-    [
-     "režija",
-     "directing"
-    ],
-    [
-     "susjed",
-     "neighbour"
-    ]
-   ]
-  },
-  {
-   "id": "261223006",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/svijet/led-okovao-dijelove-sad-a-temperature-pale-ispod-nule-desetine-hiljada-ljudi-bez-struje/261223006",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223006.jpg",
-   "published": "2026-12-23T07:02:00+01:00",
-   "title": [
-    "Snijeg i led ostavili hiljade Amerikanaca bez struje",
-    "Snow and ice leave thousands of Americans without power"
-   ],
-   "body": [
-    [
-     [
-      "Snježna oluja je u nedjelju pogodila saveznu državu Washington na sjeverozapadu SAD-a.",
-      "A snowstorm hit the state of Washington in the northwest of the USA on Sunday."
-     ],
-     [
-      "Temperature su pale ispod nule, a ceste su postale opasne zbog leda.",
-      "Temperatures fell below zero, and the roads became dangerous because of ice."
-     ],
-     [
-      "Vlasti su pozvale vozače da ne putuju ako ne moraju.",
-      "The authorities called on drivers not to travel if they do not have to."
-     ]
-    ],
-    [
-     [
-      "Na aerodromu Seattle-Tacoma palo je oko 13 centimetara snijega.",
-      "About 13 centimetres of snow fell at Seattle-Tacoma airport."
-     ],
-     [
-      "U gradu Snoqualmieju su u utorak ujutro izmjerena četiri stepena ispod nule.",
-      "In the town of Snoqualmie four degrees below zero were measured on Tuesday morning."
-     ],
-     [
-      "Mokar i težak snijeg rušio je drveće na električne vodove.",
-      "Wet and heavy snow brought trees down onto power lines."
-     ],
-     [
-      "U najtežem trenutku bez struje je bilo skoro 300.000 korisnika.",
-      "At the worst moment almost 300,000 customers were without power."
-     ],
-     [
-      "U utorak uveče struju je još čekalo više od 70.000 korisnika.",
-      "On Tuesday evening more than 70,000 customers were still waiting for power."
-     ]
-    ],
-    [
-     [
-      "Elektroenergetska kompanija je upozorila da bi neki mogli čekati još nekoliko dana.",
-      "The power company warned that some could wait several more days."
-     ],
-     [
-      "Oko 1.500 radnika danonoćno čisti snijeg i led s cesta.",
-      "About 1,500 workers are clearing snow and ice from the roads day and night."
-     ],
-     [
-      "Portparol službe za ceste rekao je da saobraćaj stoji jer vozila kližu, a kamioni blokiraju put.",
-      "A spokesperson for the road service said that traffic is at a standstill because vehicles are sliding and trucks are blocking the road."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oluja",
-     "storm"
-    ],
-    [
-     "snijeg",
-     "snow"
-    ],
-    [
-     "led",
-     "ice"
-    ],
-    [
-     "struja",
-     "electricity, power"
-    ],
-    [
-     "cesta",
-     "road"
-    ],
-    [
-     "vozač",
-     "driver"
-    ],
-    [
-     "stepen",
-     "degree"
-    ],
-    [
-     "upozoriti",
-     "to warn"
-    ]
-   ]
-  },
-  {
-   "id": "261223002",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/eksplozije-odjekuju-afganistanom-pakistan-izveo-zestoke-zracne-napade-ubijeno-12-ljudi-medu-njima-zene-i-djeca/261223002",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223002.jpg",
-   "published": "2026-12-23T06:45:00+01:00",
-   "title": [
-    "Afganistan: U zračnom napadu Pakistana ubijeno 12 ljudi",
-    "Afghanistan: 12 people killed in a Pakistani air strike"
-   ],
-   "body": [
-    [
-     [
-      "Pakistanska vojska je u srijedu rano ujutro napala kuće na istoku Afganistana, tvrde afganistanske vlasti.",
-      "The Pakistani army attacked houses in eastern Afghanistan early on Wednesday morning, Afghan authorities claim."
-     ],
-     [
-      "Ubijeno je 12 ljudi, većinom žena i djece.",
-      "12 people were killed, mostly women and children."
-     ],
-     [
-      "Oko 20 civila je povrijeđeno u napadu u provinciji Paktika.",
-      "About 20 civilians were injured in the attack in Paktika province."
-     ]
-    ],
-    [
-     [
-      "Portparol afganistanske vlade Hamdullah Fitrat nazvao je napad zločinom.",
-      "Afghan government spokesperson Hamdullah Fitrat called the attack a crime."
-     ],
-     [
-      "Pakistan još nije komentarisao ove tvrdnje.",
-      "Pakistan has not yet commented on these claims."
-     ],
-     [
-      "To je drugi takav napad u decembru.",
-      "It is the second such attack in December."
-     ],
-     [
-      "Ranije ovog mjeseca Pakistan je napao provinciju Nimroz i objavio da je ubio više od 30 militanata.",
-      "Earlier this month Pakistan attacked Nimroz province and announced that it had killed more than 30 militants."
-     ],
-     [
-      "Afganistanska policija je tada rekla da su poginula tri policajca.",
-      "Afghan police said then that three police officers had been killed."
-     ]
-    ],
-    [
-     [
-      "Pakistan tvrdi da Afganistan krije naoružane grupe koje napadaju ljude u Pakistanu.",
-      "Pakistan claims that Afghanistan is hiding armed groups that attack people in Pakistan."
-     ],
-     [
-      "Vlasti u Kabulu to odbacuju.",
-      "The authorities in Kabul reject this."
-     ],
-     [
-      "Sukob dvije zemlje traje oko godinu dana, a u njemu su poginule stotine ljudi.",
-      "The conflict between the two countries has lasted about a year, and hundreds of people have been killed in it."
-     ],
-     [
-      "Ujedinjene nacije su u septembru objavile da je ove godine ubijeno ili povrijeđeno više od 1.100 civila.",
-      "The United Nations announced in September that more than 1,100 civilians had been killed or injured this year."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "vojska",
-     "army"
-    ],
-    [
-     "vlasti",
-     "authorities"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "zločin",
-     "crime"
-    ],
-    [
-     "sukob",
-     "conflict"
-    ],
-    [
-     "tvrditi",
-     "to claim"
-    ]
-   ]
-  },
-  {
-   "id": "261223005",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/donald-trump-se-prvi-put-sastao-s-novim-premijerom-izraela-gadijem-eisenkotom-nemamo-plan-za-skori-napad-na-iran/261223005",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223005.jpg",
-   "published": "2026-12-23T06:40:00+01:00",
-   "title": [
-    "Trump se prvi put sastao s novim premijerom Izraela",
-    "Trump met the new prime minister of Israel for the first time"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump sastao se u utorak na Floridi s novim izraelskim premijerom Gadijem Eisenkotom.",
-      "US President Donald Trump met the new Israeli Prime Minister Gadi Eisenkot in Florida on Tuesday."
-     ],
-     [
-      "To je bio njihov prvi susret otkako je Eisenkot 10. decembra postao premijer.",
-      "It was their first meeting since Eisenkot became prime minister on 10 December."
-     ],
-     [
-      "Prvo su oko 30 minuta razgovarali sami, a zatim još jedan sat sa saradnicima.",
-      "First they talked alone for about 30 minutes, and then for another hour with their aides."
-     ]
-    ],
-    [
-     [
-      "Trump je novinarima rekao da nema plana za skori napad na Iran.",
-      "Trump told reporters that there is no plan for an attack on Iran soon."
-     ],
-     [
-      "Dodao je da Iran nikada ne smije imati nuklearno oružje.",
-      "He added that Iran must never have nuclear weapons."
-     ],
-     [
-      "Govorio je i o Gazi, gdje Hamas još nije predao oružje.",
-      "He also spoke about Gaza, where Hamas has not yet handed over its weapons."
-     ],
-     [
-      "Ako Hamas to ne uradi, Trump će podržati novu izraelsku ofanzivu.",
-      "If Hamas does not do that, Trump will support a new Israeli offensive."
-     ],
-     [
-      "Rekao je i da će Izrael vratiti teritoriju u Siriji, ali nije jasno da li se Eisenkot slaže.",
-      "He also said that Israel will return territory in Syria, but it is not clear whether Eisenkot agrees."
-     ]
-    ],
-    [
-     [
-      "Trump vjeruje da je Saudijska Arabija blizu normalnih odnosa s Izraelom.",
-      "Trump believes that Saudi Arabia is close to normal relations with Israel."
-     ],
-     [
-      "Ta zemlja, međutim, traži jasan put prema palestinskoj državi, a Eisenkot to sada odbija.",
-      "That country, however, wants a clear path towards a Palestinian state, and Eisenkot currently rejects that."
-     ],
-     [
-      "Američka vojna pomoć Izraelu dogovorena je do kraja 2028. godine.",
-      "American military aid to Israel is agreed until the end of 2028."
-     ],
-     [
-      "Eisenkot je Trumpa nazvao najboljim prijateljem Izraela, ali nije odgovarao na pitanja novinara.",
-      "Eisenkot called Trump Israel's best friend, but he did not answer reporters' questions."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sastati se",
-     "to meet"
-    ],
-    [
-     "premijer",
-     "prime minister"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "oružje",
-     "weapons"
-    ],
-    [
-     "podržati",
-     "to support"
-    ],
-    [
-     "odnos",
-     "relation"
-    ],
-    [
-     "pomoć",
-     "aid, help"
-    ]
-   ]
-  },
-  {
-   "id": "261223004",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/dejan-soskic-ce-biti-mandatar-studentske-liste-za-sastav-nove-vlade-srbije/261223004",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223004.jpg",
-   "published": "2026-12-23T06:26:00+01:00",
-   "title": [
-    "Studentska lista izabrala Dejana Šoškića za mandatara u Srbiji",
-    "Student List chooses Dejan Šoškić to form the government in Serbia"
-   ],
-   "body": [
-    [
-     [
-      "Studentska lista u Srbiji izabrala je Dejana Šoškića za svog mandatara, odnosno osobu koja treba sastaviti novu vladu.",
-      "The Student List in Serbia has chosen Dejan Šoškić as its nominee, that is, the person who should form the new government."
-     ],
-     [
-      "Glasanje je završeno u utorak u ponoć, a Šoškić je pobijedio već u prvom krugu.",
-      "Voting ended on Tuesday at midnight, and Šoškić won already in the first round."
-     ],
-     [
-      "Glasali su kandidati s liste i studentski plenum.",
-      "The candidates on the list and the student plenum voted."
-     ]
-    ],
-    [
-     [
-      "Šoškić je dobio 133 glasa kandidata i 48 glasova plenuma.",
-      "Šoškić got 133 votes from the candidates and 48 votes from the plenum."
-     ],
-     [
-      "Glas plenuma vrijedi tri boda, pa je ukupno imao 277 bodova, više od polovine.",
-      "A plenum vote is worth three points, so he had 277 points in total, more than half."
-     ],
-     [
-      "Drugi je bio ljekar Jugoslav Gašić, koji je dobio 42 glasa kandidata i 24 glasa plenuma.",
-      "Second was the doctor Jugoslav Gašić, who got 42 votes from the candidates and 24 from the plenum."
-     ],
-     [
-      "Šoškić je profesor na Ekonomskom fakultetu u Beogradu.",
-      "Šoškić is a professor at the Faculty of Economics in Belgrade."
-     ],
-     [
-      "Od 2010. do 2012. godine bio je guverner Narodne banke Srbije.",
-      "From 2010 to 2012 he was the governor of the National Bank of Serbia."
-     ]
-    ],
-    [
-     [
-      "Sada Aleksandar Čupić, koji privremeno vodi državu, treba razgovarati s predstavnicima liste i predložiti mandatara Skupštini.",
-      "Now Aleksandar Čupić, who is temporarily leading the country, should talk to the list's representatives and propose the nominee to the Assembly."
-     ],
-     [
-      "Studentska lista želi smanjiti broj ministarstava s 30 na oko 20.",
-      "The Student List wants to reduce the number of ministries from 30 to about 20."
-     ],
-     [
-      "Ne očekuje se da će nova vlada biti izabrana do kraja godine.",
-      "The new government is not expected to be elected by the end of the year."
-     ],
-     [
-      "Posljednji rok je 15. februar 2027. godine.",
-      "The final deadline is 15 February 2027."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "mandatar",
-     "prime minister-designate"
-    ],
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "glas",
-     "vote"
-    ],
-    [
-     "glasanje",
-     "voting"
-    ],
-    [
-     "krug",
-     "round"
-    ],
-    [
-     "predložiti",
-     "to propose"
-    ],
-    [
-     "ministarstvo",
-     "ministry"
-    ],
-    [
-     "rok",
-     "deadline"
-    ]
-   ]
-  },
-  {
-   "id": "261223001",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/preminuo-clint-eastwood-legendarni-holivudski-glumac-i-reditelj/261223001",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223001.jpg",
-   "published": "2026-12-23T06:03:00+01:00",
-   "title": [
-    "Umro Clint Eastwood, legenda američkog filma",
-    "Clint Eastwood, a legend of American film, has died"
-   ],
-   "body": [
-    [
-     [
-      "Američki glumac i reditelj Clint Eastwood umro je u utorak u 96. godini.",
-      "American actor and director Clint Eastwood died on Tuesday at the age of 96."
-     ],
-     [
-      "Umro je na svom ranču u gradu Carmelu u Kaliforniji.",
-      "He died at his ranch in the town of Carmel in California."
-     ],
-     [
-      "Publika ga najviše pamti po filmovima \"Dobar, loš, zao\" i \"Prljavi Harry\".",
-      "Audiences remember him most for the films \"The Good, the Bad and the Ugly\" and \"Dirty Harry\"."
-     ]
-    ],
-    [
-     [
-      "Eastwood je rođen 1930. godine u San Franciscu, a kao dječak se često selio jer je njegov otac tražio posao.",
-      "Eastwood was born in San Francisco in 1930, and as a boy he moved often because his father was looking for work."
-     ],
-     [
-      "Prvi veliki uspjeh imao je 1958. godine u seriji \"Rawhide\".",
-      "He had his first big success in 1958 in the series \"Rawhide\"."
-     ],
-     [
-      "Nakon toga je snimio tri poznata vesterna s rediteljem Sergiom Leoneom.",
-      "After that he made three famous westerns with the director Sergio Leone."
-     ],
-     [
-      "Kao reditelj je snimio oko 40 filmova i osvojio četiri Oscara.",
-      "As a director he made about 40 films and won four Oscars."
-     ],
-     [
-      "Dobio ih je za filmove \"Unforgiven\" i \"Million Dollar Baby\", ali nikada nije dobio Oscara za glumu.",
-      "He got them for the films \"Unforgiven\" and \"Million Dollar Baby\", but he never got an Oscar for acting."
-     ]
-    ],
-    [
-     [
-      "Osamdesetih godina bio je i gradonačelnik Carmela.",
-      "In the 1980s he was also the mayor of Carmel."
-     ],
-     [
-      "Svoj posljednji film \"Juror #2\" režirao je 2024. godine, kada je imao više od 90 godina.",
-      "He directed his last film, \"Juror #2\", in 2024, when he was over 90 years old."
-     ],
-     [
-      "Od njega se oprostio i Arnold Schwarzenegger, koji je kao tinejdžer želio biti \"novi Clint Eastwood\".",
-      "Arnold Schwarzenegger, who as a teenager wanted to be \"the new Clint Eastwood\", also said goodbye to him."
-     ],
-     [
-      "Napisao je da je svog idola na neki način pretvorio u prijatelja.",
-      "He wrote that he had in a way turned his idol into a friend."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "reditelj",
-     "director"
-    ],
-    [
-     "umrijeti",
-     "to die"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "osvojiti",
-     "to win"
-    ],
-    [
-     "gluma",
-     "acting"
-    ],
-    [
-     "gradonačelnik",
-     "mayor"
     ]
    ]
   }
