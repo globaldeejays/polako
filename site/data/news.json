@@ -1,17 +1,809 @@
 {
- "updated": "2026-12-25T18:43:33+01:00",
+ "updated": "2026-12-26T07:43:15+01:00",
  "front": [
-  "261225221",
-  "261225212",
-  "261225215",
-  "261225202",
-  "261225198",
-  "261225208",
-  "261225136",
+  "261226003",
+  "261226004",
+  "261226007",
+  "261226006",
+  "261226008",
+  "261226002",
+  "261224092",
   "261225133",
-  "261225209"
+  "261225228"
  ],
  "articles": [
+  {
+   "id": "261226008",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/danas-je-cuveni-boxing-day-u-engleskoj-muharemovic-prvi-izlazi-na-teren-jakirovic-docekuje-liverpool/261226008",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261226008.jpg",
+   "published": "2026-12-26T07:38:00+01:00",
+   "title": [
+    "Muharemović i Jakirović danas igraju na Boxing Day",
+    "Muharemović and Jakirović play today on Boxing Day"
+   ],
+   "body": [
+    [
+     [
+      "U engleskoj Premier ligi danas se igra sedam utakmica, jer je 26. decembar poznati Boxing Day.",
+      "Seven matches are being played in the English Premier League today, because December 26 is the famous Boxing Day."
+     ],
+     [
+      "Navijače iz BiH najviše zanimaju dvije utakmice.",
+      "Fans from BiH are most interested in two matches."
+     ],
+     [
+      "Leeds, za koji igra Tarik Muharemović, gostuje kod Aston Ville u 13:30.",
+      "Leeds, for whom Tarik Muharemović plays, visit Aston Villa at 13:30."
+     ],
+     [
+      "Hull trenera Sergeja Jakirovića dočekuje Liverpool u 18:30.",
+      "Coach Sergej Jakirović's Hull host Liverpool at 18:30."
+     ]
+    ],
+    [
+     [
+      "Leeds je peti na tabeli sa 27 bodova, dva više od Aston Ville.",
+      "Leeds are fifth in the table with 27 points, two more than Aston Villa."
+     ],
+     [
+      "Muharemović je ove sezone igrao svaku minutu u ligi, a njegov tim je primio samo 12 golova.",
+      "Muharemović has played every minute in the league this season, and his team has conceded only 12 goals."
+     ],
+     [
+      "Hull je deveti sa 24 boda i kod kuće još nije izgubio nijednu ligašku utakmicu.",
+      "Hull are ninth with 24 points and have not yet lost a league match at home."
+     ],
+     [
+      "Ipak, Jakirović ima mnogo problema, jer su povrijeđeni najbolji strijelac Oli McBurnie i kapiten Lewie Coyle.",
+      "However, Jakirović has many problems, because top scorer Oli McBurnie and captain Lewie Coyle are injured."
+     ]
+    ],
+    [
+     [
+      "Boxing Day se slavi dan nakon Božića u Velikoj Britaniji i još nekim zemljama, na primjer u Australiji i Kanadi.",
+      "Boxing Day is celebrated the day after Christmas in Great Britain and some other countries, for example in Australia and Canada."
+     ],
+     [
+      "Ime se najčešće povezuje s božićnim kutijama, odnosno poklonima ili novcem koje su poslodavci davali radnicima.",
+      "The name is most often linked to Christmas boxes, that is, gifts or money that employers gave to workers."
+     ],
+     [
+      "Fudbal se na ovaj dan igra još od 19. vijeka.",
+      "Football has been played on this day since the 19th century."
+     ],
+     [
+      "Dok Engleska igra, većina drugih velikih evropskih liga ima zimsku pauzu.",
+      "While England plays, most other big European leagues have a winter break."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "utakmica",
+     "match"
+    ],
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "gostovati",
+     "to play away"
+    ],
+    [
+     "dočekati",
+     "to host, to welcome"
+    ],
+    [
+     "bod",
+     "point"
+    ],
+    [
+     "strijelac",
+     "scorer"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "poklon",
+     "gift"
+    ]
+   ]
+  },
+  {
+   "id": "261226007",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/bivsi-sef-mossada-nismo-stizali-praviti-dovoljno-pejdzera-za-hezbolah-narucivali-su-hiljade-komada/261226007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261226007.jpg",
+   "published": "2026-12-26T07:35:00+01:00",
+   "title": [
+    "Bivši šef Mossada otkrio detalje operacije s pejdžerima",
+    "Former Mossad chief revealed details of the pager operation"
+   ],
+   "body": [
+    [
+     [
+      "Bivši direktor Mossada David Barnea govorio je za izraelsku televiziju o tajnoj operaciji protiv Hezbolaha.",
+      "Former Mossad director David Barnea spoke to Israeli television about the secret operation against Hezbollah."
+     ],
+     [
+      "Izraelska obavještajna služba je Hezbolahu prodavala pejdžere, male uređaje za poruke, u kojima je bio eksploziv.",
+      "The Israeli intelligence service sold Hezbollah pagers, small devices for messages, which had explosives inside."
+     ],
+     [
+      "Barnea kaže da je prvih 500 komada poslano dva mjeseca prije napada Hamasa na Izrael.",
+      "Barnea says that the first 500 pieces were sent two months before the Hamas attack on Israel."
+     ]
+    ],
+    [
+     [
+      "Kada je počeo rat, Hezbolah je naručivao hiljade uređaja, a Mossad ih nije mogao napraviti dovoljno.",
+      "When the war began, Hezbollah was ordering thousands of devices, and Mossad could not make enough of them."
+     ],
+     [
+      "Barnea je priznao da u početku nije vjerovao u ovu ideju, jer je prvi model bio prevelik.",
+      "Barnea admitted that he did not believe in this idea at first, because the first model was too big."
+     ],
+     [
+      "Zato su uređaj predstavili kao posebno jak i otporan na vodu i prašinu.",
+      "That is why they presented the device as especially strong and resistant to water and dust."
+     ],
+     [
+      "Prema njegovim riječima, premijer Benjamin Netanyahu bacio je pejdžer u zid, ali uređaj se nije pokvario.",
+      "According to him, Prime Minister Benjamin Netanyahu threw the pager at a wall, but the device did not break."
+     ]
+    ],
+    [
+     [
+      "Pejdžeri su eksplodirali širom Libana 17. septembra 2024, a dan kasnije eksplodirali su i ručni radio-uređaji.",
+      "The pagers exploded across Lebanon on September 17, 2024, and a day later hand-held radios exploded too."
+     ],
+     [
+      "Libanski ministar zdravstva tada je rekao da je u prvom napadu poginulo 12 osoba, među njima i dvoje djece.",
+      "The Lebanese health minister said at the time that 12 people were killed in the first attack, among them two children."
+     ],
+     [
+      "U drugom napadu poginulo je 25 osoba, a ukupno je povrijeđeno više od 2.900 ljudi.",
+      "In the second attack 25 people were killed, and in total more than 2,900 people were injured."
+     ],
+     [
+      "Barnea tvrdi da je izraelska vojska bila protiv aktiviranja pejdžera, dok ga je Netanyahu podržao.",
+      "Barnea claims that the Israeli army was against activating the pagers, while Netanyahu supported him."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "bivši",
+     "former"
+    ],
+    [
+     "tajni",
+     "secret"
+    ],
+    [
+     "obavještajna služba",
+     "intelligence service"
+    ],
+    [
+     "uređaj",
+     "device"
+    ],
+    [
+     "naručivati",
+     "to order"
+    ],
+    [
+     "priznati",
+     "to admit"
+    ],
+    [
+     "otporan",
+     "resistant"
+    ],
+    [
+     "poginuti",
+     "to be killed"
+    ]
+   ]
+  },
+  {
+   "id": "261226006",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/policijsko-vozilo-u-potjeri-se-sudarilo-s-motociklom-u-baru-preminuo-mladic-16-policajac-uhapsen/261226006",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261226006.jpg",
+   "published": "2026-12-26T07:30:00+01:00",
+   "title": [
+    "Mladić (16) umro nakon sudara s policijskim vozilom u Baru",
+    "Boy (16) died after a collision with a police vehicle in Bar"
+   ],
+   "body": [
+    [
+     [
+      "Mladić od 16 godina umro je u petak navečer u Kliničkom centru Crne Gore u Podgorici.",
+      "A 16-year-old boy died on Friday evening in the Clinical Centre of Montenegro in Podgorica."
+     ],
+     [
+      "Povrijeđen je kada su se u Baru sudarili motocikl koji je vozio i policijsko vozilo.",
+      "He was injured when the motorcycle he was riding and a police vehicle collided in Bar."
+     ],
+     [
+      "Nesreća se dogodila oko ponoći između četvrtka i petka na jednoj raskrsnici u gradu.",
+      "The accident happened around midnight between Thursday and Friday at an intersection in the town."
+     ]
+    ],
+    [
+     [
+      "Na motociklu je bio i mladić od 17 godina, a njegovo stanje je kritično.",
+      "A 17-year-old boy was also on the motorcycle, and his condition is critical."
+     ],
+     [
+      "U policijskom vozilu je bilo pet policajaca, a jedan od njih je povrijeđen.",
+      "There were five police officers in the police vehicle, and one of them was injured."
+     ],
+     [
+      "Policija kaže da su policajci pratili treću osobu i da su svjetla i sirena bili uključeni.",
+      "The police say that the officers were chasing a third person and that the lights and siren were on."
+     ],
+     [
+      "Test je pokazao da vozač nije pio alkohol.",
+      "A test showed that the driver had not been drinking alcohol."
+     ]
+    ],
+    [
+     [
+      "Policajac koji je vozio uhapšen je po nalogu tužioca.",
+      "The police officer who was driving was arrested on the prosecutor's order."
+     ],
+     [
+      "Tužilaštvo u Baru odredilo mu je zadržavanje do 72 sata.",
+      "The prosecutor's office in Bar ordered him to be held for up to 72 hours."
+     ],
+     [
+      "Sumnja se da je ugrozio javni saobraćaj, što je krivično djelo.",
+      "He is suspected of endangering public traffic, which is a criminal offence."
+     ],
+     [
+      "Tužilac je pregledao mjesto nesreće zajedno s policijom i stručnjakom za saobraćaj.",
+      "The prosecutor examined the scene of the accident together with the police and a traffic expert."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sudar",
+     "collision"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "nesreća",
+     "accident"
+    ],
+    [
+     "raskrsnica",
+     "intersection"
+    ],
+    [
+     "stanje",
+     "condition"
+    ],
+    [
+     "uhapsiti",
+     "to arrest"
+    ],
+    [
+     "tužilac",
+     "prosecutor"
+    ],
+    [
+     "saobraćaj",
+     "traffic"
+    ]
+   ]
+  },
+  {
+   "id": "261226004",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/rusija-napala-kijev-sat-nakon-isteka-bozicnog-primirja-veci-dijelovi-glavnog-grada-ostali-bez-vode/261226004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261226004.jpg",
+   "published": "2026-12-26T07:25:00+01:00",
+   "title": [
+    "Rusija napala Kijev sat nakon kraja božićnog primirja",
+    "Russia attacked Kyiv an hour after the end of the Christmas truce"
+   ],
+   "body": [
+    [
+     [
+      "Rusija je u noći na subotu napala Kijev balističkim raketama, a povrijeđeno je 11 osoba.",
+      "Russia attacked Kyiv with ballistic missiles in the night before Saturday, and 11 people were injured."
+     ],
+     [
+      "Napad je počeo oko sat vremena nakon što je završilo dvodnevno božićno primirje.",
+      "The attack began about an hour after the two-day Christmas truce ended."
+     ],
+     [
+      "Grad je tokom noći napadnut najmanje dva puta.",
+      "The city was attacked at least twice during the night."
+     ]
+    ],
+    [
+     [
+      "Gradonačelnik Vitalij Kličko rekao je da je pogođen jedan infrastrukturni objekat.",
+      "Mayor Vitali Klitschko said that an infrastructure facility was hit."
+     ],
+     [
+      "Zbog toga su lijeva obala Dnjepra i dio desne obale ostali bez vode.",
+      "Because of that, the left bank of the Dnipro and part of the right bank were left without water."
+     ],
+     [
+      "Na lijevoj obali živi skoro 40 posto od oko 3 miliona stanovnika Kijeva.",
+      "Almost 40 percent of Kyiv's approximately 3 million residents live on the left bank."
+     ],
+     [
+      "Stručnjaci rade na popravci, ali Kličko nije rekao kada će se voda vratiti.",
+      "Experts are working on repairs, but Klitschko did not say when the water would return."
+     ],
+     [
+      "Oštećena je i jedna stambena zgrada od 5 spratova.",
+      "A 5-storey residential building was also damaged."
+     ]
+    ],
+    [
+     [
+      "Rusija i Ukrajina optužile su jedna drugu da su kršile primirje, ali tada nije bilo velikih napada.",
+      "Russia and Ukraine accused each other of breaking the truce, but there were no major attacks at that time."
+     ],
+     [
+      "Ovo je bilo prvo od tri kratka primirja koja su dogovorena uz pomoć SAD-a.",
+      "This was the first of three short truces that were agreed with the help of the USA."
+     ],
+     [
+      "Druga dva su planirana za Novu godinu i pravoslavni Božić.",
+      "The other two are planned for New Year and Orthodox Christmas."
+     ],
+     [
+      "Predsjednik Volodimir Zelenski predložio je jedno primirje bez prekida do 7. januara, ali dogovora još nema.",
+      "President Volodymyr Zelensky proposed one truce without a break until January 7, but there is no agreement yet."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "primirje",
+     "truce, ceasefire"
+    ],
+    [
+     "raketa",
+     "missile, rocket"
+    ],
+    [
+     "povrijeđen",
+     "injured"
+    ],
+    [
+     "gradonačelnik",
+     "mayor"
+    ],
+    [
+     "obala",
+     "bank, coast"
+    ],
+    [
+     "popravka",
+     "repair"
+    ],
+    [
+     "dogovor",
+     "agreement"
+    ],
+    [
+     "predložiti",
+     "to propose"
+    ]
+   ]
+  },
+  {
+   "id": "261226003",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/sve-mirise-na-rat-americki-avioni-i-helikopteri-sve-blize-kubi-havana-rasporedila-snajperiste-i-raketne-bacace/261226003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261226003.jpg",
+   "published": "2026-12-26T07:17:00+01:00",
+   "title": [
+    "Američki avioni i brodovi sve su bliže Kubi",
+    "American planes and ships are getting closer and closer to Cuba"
+   ],
+   "body": [
+    [
+     [
+      "Do 19 američkih vojnih aviona za gorivo krenulo je prema Floridi ili se pripremalo za let 25. i 26. decembra.",
+      "Up to 19 American military fuel planes headed for Florida or were preparing to fly on December 25 and 26."
+     ],
+     [
+      "Američka vojska nije objasnila ove letove, a analitičari ih povezuju s Kubom.",
+      "The American military has not explained these flights, and analysts link them to Cuba."
+     ],
+     [
+      "Moguće je i da se radi o vježbi ili o pokazivanju sile.",
+      "It is also possible that this is an exercise or a show of force."
+     ]
+    ],
+    [
+     [
+      "Putnici s kruzera su 24. decembra snimili američki vojni brod oko 12 kilometara od kubanske obale.",
+      "Passengers on a cruise ship filmed an American military ship about 12 kilometres from the Cuban coast on December 24."
+     ],
+     [
+      "Na brodu su helikopteri američkih marinaca.",
+      "There are US Marine helicopters on the ship."
+     ],
+     [
+      "Kubanska vojska kaže da je u sve općine poslala snajperiste i raketne bacače.",
+      "The Cuban army says it has sent snipers and rocket launchers to all municipalities."
+     ],
+     [
+      "Kuba ima oko 45.000 aktivnih vojnika, ali nema dovoljno goriva.",
+      "Cuba has about 45,000 active soldiers, but it does not have enough fuel."
+     ]
+    ],
+    [
+     [
+      "Predsjednik Donald Trump rekao je da će o vojnoj akciji odlučiti u narednim sedmicama, a možda i ranije.",
+      "President Donald Trump said he would decide on military action in the coming weeks, and maybe even sooner."
+     ],
+     [
+      "Dodao je da državni sekretar Marco Rubio razgovara s kubanskom stranom.",
+      "He added that Secretary of State Marco Rubio is talking with the Cuban side."
+     ],
+     [
+      "Zvaničnici u Washingtonu tvrde da napad nije naređen.",
+      "Officials in Washington claim that an attack has not been ordered."
+     ],
+     [
+      "Kubanski ambasador u UN-u rekao je da bi takva operacija ozbiljno prekršila međunarodno pravo.",
+      "The Cuban ambassador to the UN said that such an operation would seriously violate international law."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "gorivo",
+     "fuel"
+    ],
+    [
+     "vojska",
+     "army, military"
+    ],
+    [
+     "vježba",
+     "exercise"
+    ],
+    [
+     "obala",
+     "coast"
+    ],
+    [
+     "brod",
+     "ship"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "odlučiti",
+     "to decide"
+    ],
+    [
+     "međunarodno pravo",
+     "international law"
+    ]
+   ]
+  },
+  {
+   "id": "261226002",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/kosarka/lebron-zaigrao-protiv-sina-i-usao-u-historiju-srusio-je-lakerse-u-bozicnom-spektaklu/261226002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261226002.jpg",
+   "published": "2026-12-26T07:16:00+01:00",
+   "title": [
+    "LeBron James prvi put igrao protiv svog sina",
+    "LeBron James played against his son for the first time"
+   ],
+   "body": [
+    [
+     [
+      "Košarkaši Philadelphije pobijedili su Lakerse u Los Angelesu na Božić rezultatom 126:104.",
+      "The Philadelphia basketball players beat the Lakers in Los Angeles on Christmas Day by 126:104."
+     ],
+     [
+      "LeBron James se vratio u dvoranu svog bivšeg kluba i postigao 24 poena.",
+      "LeBron James returned to the arena of his former club and scored 24 points."
+     ],
+     [
+      "U posljednjim minutama igrao je protiv svog sina Bronnyja, što je prvi takav duel u historiji NBA lige.",
+      "In the final minutes he played against his son Bronny, which is the first such duel in the history of the NBA."
+     ]
+    ],
+    [
+     [
+      "Bronny je ušao u igru manje od 6 minuta prije kraja, kada je pobjednik već bio poznat.",
+      "Bronny entered the game less than 6 minutes before the end, when the winner was already known."
+     ],
+     [
+      "Odmah je blokirao očev šut, a do kraja je postigao 7 poena bez promašaja iz igre.",
+      "He immediately blocked his father's shot, and by the end he scored 7 points without missing a field goal."
+     ],
+     [
+      "Nakon utakmice otac i sin su se zagrlili, a porodica ih je gledala s tribina.",
+      "After the match father and son hugged, and the family watched them from the stands."
+     ],
+     [
+      "LeBron je rekao da je sin dobio taj duel i da je to bilo prilično posebno.",
+      "LeBron said that his son won that duel and that it was quite special."
+     ]
+    ],
+    [
+     [
+      "Lakersi su u jednom trenutku vodili 15 poena razlike, ali je Philadelphia bila mnogo bolja u posljednjoj četvrtini.",
+      "The Lakers led by 15 points at one moment, but Philadelphia were much better in the last quarter."
+     ],
+     [
+      "Najbolji strijelac bio je Tyrese Maxey sa 29 poena.",
+      "The top scorer was Tyrese Maxey with 29 points."
+     ],
+     [
+      "Za Lakerse nije igrao povrijeđeni Luka Dončić, a za Philadelphiju Joel Embiid.",
+      "The injured Luka Dončić did not play for the Lakers, nor did Joel Embiid for Philadelphia."
+     ],
+     [
+      "Ovo je bila LeBronova 21. božićna utakmica, što je rekord lige.",
+      "This was LeBron's 21st Christmas game, which is a league record."
+     ],
+     [
+      "U srijedu će napuniti 42 godine.",
+      "On Wednesday he will turn 42."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "košarkaš",
+     "basketball player"
+    ],
+    [
+     "pobijediti",
+     "to beat, to win"
+    ],
+    [
+     "dvorana",
+     "arena, hall"
+    ],
+    [
+     "poen",
+     "point"
+    ],
+    [
+     "šut",
+     "shot"
+    ],
+    [
+     "zagrliti se",
+     "to hug each other"
+    ],
+    [
+     "četvrtina",
+     "quarter"
+    ],
+    [
+     "tribina",
+     "stand"
+    ]
+   ]
+  },
+  {
+   "id": "261224092",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/faruk-hajdarevic-pozoriste-je-dom-svakog-glumca-vise-se-bavimo-odrzavanjem-trauma-nego-prevazilazenjem/261224092",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261224092.jpg",
+   "published": "2026-12-25T22:05:00+01:00",
+   "title": [
+    "Glumac Faruk Hajdarević: Pozorište je postalo moj dom",
+    "Actor Faruk Hajdarević: The theatre has become my home"
+   ],
+   "body": [
+    [
+     [
+      "Mladi glumac Faruk Hajdarević igra 26. i 27. decembra u predstavi \"Dva sa dva\" u sarajevskom Teatru 071.",
+      "Young actor Faruk Hajdarević is performing on December 26 and 27 in the play \"Dva sa dva\" at Sarajevo's Teatar 071."
+     ],
+     [
+      "Ulaznice za obje večeri su prodane.",
+      "The tickets for both evenings are sold out."
+     ],
+     [
+      "Ovo je njegov prvi autorski projekat, a tekst je napisao zajedno s glumicom Hanom Zrno.",
+      "This is his first project as an author, and he wrote the text together with actress Hana Zrno."
+     ]
+    ],
+    [
+     [
+      "U razgovoru za Klix.ba rekao je da u predstavi ne glumi izmišljeni lik, nego jednu verziju sebe.",
+      "In an interview with Klix.ba he said that in the play he does not act a fictional character, but a version of himself."
+     ],
+     [
+      "Glumci razgovaraju s publikom i žele da se ljudi osjećaju kao kod kuće.",
+      "The actors talk with the audience and want people to feel at home."
+     ],
+     [
+      "Predstava govori o domu i o generaciji koja ne zna da li će ikada imati svoj stan ili kuću.",
+      "The play is about home and about a generation that does not know whether it will ever have its own flat or house."
+     ],
+     [
+      "Hajdarević kaže da je dom za njega osoba, a ne mjesto, ali da je i pozorište postalo neka vrsta doma.",
+      "Hajdarević says that for him home is a person, not a place, but that the theatre has also become a kind of home."
+     ]
+    ],
+    [
+     [
+      "Akademiju scenskih umjetnosti u Sarajevu završio je 2023. godine kao najbolji student svoje generacije.",
+      "He finished the Academy of Performing Arts in Sarajevo in 2023 as the best student of his generation."
+     ],
+     [
+      "Rođen je pet godina nakon rata, ali smatra da se o ratu i danas mnogo govori u javnosti.",
+      "He was born five years after the war, but he thinks that the war is still talked about a lot in public today."
+     ],
+     [
+      "Prema njegovom mišljenju, društvo često održava strah i traume umjesto da ih prevaziđe.",
+      "In his opinion, society often maintains fear and traumas instead of overcoming them."
+     ],
+     [
+      "Sada priprema novu predstavu u Narodnom pozorištu Sarajevo, a premijera će biti krajem februara.",
+      "He is now preparing a new play at the Sarajevo National Theatre, and the premiere will be at the end of February."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "pozorište",
+     "theatre"
+    ],
+    [
+     "predstava",
+     "play, show"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "ulaznica",
+     "ticket"
+    ],
+    [
+     "dom",
+     "home"
+    ],
+    [
+     "društvo",
+     "society"
+    ],
+    [
+     "strah",
+     "fear"
+    ]
+   ]
+  },
+  {
+   "id": "261225228",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/kineski-astronaut-zhu-yangzhu-proveo-rekordnih-215-dana-u-orbiti/261225228",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261225228.jpg",
+   "published": "2026-12-25T19:14:00+01:00",
+   "title": [
+    "Kineski astronaut proveo rekordnih 215 dana u svemiru",
+    "Chinese astronaut spent a record 215 days in space"
+   ],
+   "body": [
+    [
+     [
+      "Kineski astronaut Zhu Yangzhu proveo je 215 dana u svemiru, objavili su kineski mediji.",
+      "Chinese astronaut Zhu Yangzhu has spent 215 days in space, Chinese media reported."
+     ],
+     [
+      "To je najduži period koji je neki Kinez proveo u orbiti.",
+      "That is the longest period that any Chinese person has spent in orbit."
+     ],
+     [
+      "Zhu je komandant misije Shenzhou-23, a u svemir je otišao 24. maja.",
+      "Zhu is the commander of the Shenzhou-23 mission, and he went to space on May 24."
+     ]
+    ],
+    [
+     [
+      "Dio astronauta vratio se na Zemlju 30. novembra, ali je on ostao u orbiti.",
+      "Some of the astronauts returned to Earth on November 30, but he stayed in orbit."
+     ],
+     [
+      "Kineski mediji pišu da je on prvi astronaut iz te zemlje koji učestvuje u eksperimentu dugom godinu dana.",
+      "Chinese media write that he is the first astronaut from that country to take part in a year-long experiment."
+     ],
+     [
+      "Ako sve bude po planu, u svemiru će ostati mnogo duže nego svi kineski astronauti prije njega.",
+      "If everything goes to plan, he will stay in space much longer than all Chinese astronauts before him."
+     ]
+    ],
+    [
+     [
+      "Kineska svemirska agencija želi bolje razumjeti šta se dešava s ljudskim tijelom u svemiru.",
+      "The Chinese space agency wants to understand better what happens to the human body in space."
+     ],
+     [
+      "Naučnici će istraživati kako se tijelo navikava na uslove tokom leta.",
+      "Scientists will study how the body gets used to the conditions during the flight."
+     ],
+     [
+      "Agencija je ranije najavila da će Kina u narednih godinu dana imati više velikih misija.",
+      "The agency announced earlier that China will have several big missions in the next year."
+     ],
+     [
+      "Te misije su priprema za let kineskih astronauta na Mjesec.",
+      "Those missions are preparation for a flight of Chinese astronauts to the Moon."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "svemir",
+     "space"
+    ],
+    [
+     "Zemlja",
+     "Earth"
+    ],
+    [
+     "učestvovati",
+     "to take part"
+    ],
+    [
+     "ljudsko tijelo",
+     "human body"
+    ],
+    [
+     "istraživati",
+     "to research, to study"
+    ],
+    [
+     "uslov",
+     "condition"
+    ],
+    [
+     "priprema",
+     "preparation"
+    ],
+    [
+     "Mjesec",
+     "Moon"
+    ]
+   ]
+  },
   {
    "id": "261225221",
    "source": "Klix.ba",
@@ -5205,794 +5997,6 @@
     [
      "kritičar",
      "critic"
-    ]
-   ]
-  },
-  {
-   "id": "261223129",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/uzeo-1000-eura-mita-da-ne-podigne-optuznicu-koju-je-vec-odbacio-tuzilac-meho-bradic-osuden-na-tri-godine-zatvora/261223129",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223129.jpg",
-   "published": "2026-12-23T18:39:00+01:00",
-   "title": [
-    "Tužilac Meho Bradić osuđen na tri godine zatvora zbog mita",
-    "Prosecutor Meho Bradić sentenced to three years in prison over a bribe"
-   ],
-   "body": [
-    [
-     [
-      "Tužilac iz Srednjobosanskog kantona Meho Bradić osuđen je na tri godine zatvora jer je uzeo mito.",
-      "Meho Bradić, a prosecutor from the Central Bosnia Canton, was sentenced to three years in prison because he took a bribe."
-     ],
-     [
-      "Presudu je izrekao Vrhovni sud Federacije BiH, ali ona još nije konačna.",
-      "The verdict was delivered by the Supreme Court of the Federation of BiH, but it is not final yet."
-     ],
-     [
-      "Kada presuda postane konačna, Bradić pet godina neće smjeti raditi u pravosuđu.",
-      "Once the verdict becomes final, Bradić will not be allowed to work in the judiciary for five years."
-     ]
-    ],
-    [
-     [
-      "Prema optužnici, Bradić je u maju tražio 2.000 eura od jednog svjedoka, a zatim pristao na 1.000.",
-      "According to the indictment, in May Bradić asked a witness for 2,000 euros and then agreed to 1,000."
-     ],
-     [
-      "Zauzvrat je obećao da ga neće optužiti i da će mu biti vraćeni mobitel i pištolj.",
-      "In return he promised not to charge him and that his mobile phone and pistol would be returned."
-     ],
-     [
-      "Svjedok nije znao da je tužilac već ranije odlučio da protiv njega nema istrage.",
-      "The witness did not know that the prosecutor had already decided earlier that there would be no investigation against him."
-     ],
-     [
-      "Prijavio ga je SIPA-i, državnoj agenciji za istrage, i ona je organizovala kontrolisanu predaju novca.",
-      "He reported him to SIPA, the state investigation agency, and it organised a controlled handover of the money."
-     ],
-     [
-      "Bradić je uhapšen 11. maja, a novac je pronađen kod njega.",
-      "Bradić was arrested on 11 May, and the money was found on him."
-     ]
-    ],
-    [
-     [
-      "Na sudu je rekao da nije tražio novac i da mu je žao što je pristao na sastanak.",
-      "In court he said that he had not asked for money and that he was sorry he had agreed to the meeting."
-     ],
-     [
-      "Njegov advokat tražio je oslobađajuću presudu i tvrdio da svjedoku ne treba vjerovati.",
-      "His lawyer asked for an acquittal and claimed that the witness should not be believed."
-     ],
-     [
-      "Tužiteljica Aida Bešlija rekla je da je ovaj slučaj naštetio ugledu pravosuđa.",
-      "Prosecutor Aida Bešlija said that this case had damaged the reputation of the judiciary."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "tužilac",
-     "prosecutor"
-    ],
-    [
-     "mito",
-     "bribe"
-    ],
-    [
-     "presuda",
-     "verdict"
-    ],
-    [
-     "svjedok",
-     "witness"
-    ],
-    [
-     "optužnica",
-     "indictment"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "pravosuđe",
-     "judiciary"
-    ],
-    [
-     "ugled",
-     "reputation"
-    ]
-   ]
-  },
-  {
-   "id": "261223276",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/carl-cox-stize-u-hrvatsku-30-jula-nastupa-u-pulskoj-areni/261223276",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223276.jpg",
-   "published": "2026-12-23T18:35:00+01:00",
-   "title": [
-    "DJ Carl Cox na ljeto nastupa u pulskoj Areni",
-    "DJ Carl Cox will perform at the Pula Arena in the summer"
-   ],
-   "body": [
-    [
-     [
-      "Poznati DJ Carl Cox nastupit će 30. jula 2027. godine u Areni u Puli.",
-      "The famous DJ Carl Cox will perform on 30 July 2027 at the Arena in Pula."
-     ],
-     [
-      "Bit će glavna zvijezda muzičkog događaja u ovom hrvatskom gradu.",
-      "He will be the main star of a music event in this Croatian city."
-     ],
-     [
-      "Organizatori kažu da je Cox jedan od najvećih DJ-eva svih vremena i važan za historiju elektronske muzike.",
-      "The organisers say that Cox is one of the greatest DJs of all time and important for the history of electronic music."
-     ]
-    ],
-    [
-     [
-      "Pulska Arena je rimski amfiteatar star skoro 2.000 godina i jedan je od najbolje sačuvanih na svijetu.",
-      "The Pula Arena is a Roman amphitheatre almost 2,000 years old and one of the best preserved in the world."
-     ],
-     [
-      "Publika će muziku slušati pod otvorenim nebom, između starih kamenih zidova.",
-      "The audience will listen to the music under the open sky, between old stone walls."
-     ],
-     [
-      "Ulaznice će moći kupiti oni koji se prije toga prijave na internetu, a cijene još nisu objavljene.",
-      "Tickets will be available to those who register online beforehand, and the prices have not been published yet."
-     ]
-    ],
-    [
-     [
-      "Cox je i ovog ljeta nastupio u Istri, u starom kamenolomu Cave Romane.",
-      "Cox also performed in Istria this summer, in the old quarry Cave Romane."
-     ],
-     [
-      "Prema riječima organizatora, tada je došlo više od 5.000 ljudi.",
-      "According to the organisers, more than 5,000 people came then."
-     ],
-     [
-      "Snimak tog nastupa na YouTubeu ima više od 600.000 pregleda.",
-      "The recording of that performance has more than 600,000 views on YouTube."
-     ],
-     [
-      "Publika u BiH ga također poznaje, jer je u julu 2010. godine nastupio u sarajevskoj Skenderiji.",
-      "Audiences in BiH know him too, because he performed at Skenderija in Sarajevo in July 2010."
-     ],
-     [
-      "Organizatori očekuju goste iz cijelog svijeta i nadaju se da će događaj pomoći turizmu.",
-      "The organisers expect guests from all over the world and hope that the event will help tourism."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "nastupiti",
-     "to perform"
-    ],
-    [
-     "događaj",
-     "event"
-    ],
-    [
-     "zvijezda",
-     "star"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "ulaznica",
-     "ticket"
-    ],
-    [
-     "kamen",
-     "stone"
-    ],
-    [
-     "snimak",
-     "recording"
-    ],
-    [
-     "nebo",
-     "sky"
-    ]
-   ]
-  },
-  {
-   "id": "261223273",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/izetbegovic-i-dodik-srdacno-se-rastali-lider-snsd-a-porucio-ramicu-cuvaj-se-svojih-nas-znas/261223273",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223273.jpg",
-   "published": "2026-12-23T18:23:00+01:00",
-   "title": [
-    "Zagrljaji i šale nakon sastanka Izetbegovića i Dodika",
-    "Hugs and jokes after the meeting of Izetbegović and Dodik"
-   ],
-   "body": [
-    [
-     [
-      "Bakir Izetbegović i Milorad Dodik srdačno su se rastali nakon sastanka u Tešnju.",
-      "Bakir Izetbegović and Milorad Dodik parted warmly after their meeting in Tešanj."
-     ],
-     [
-      "Lideri SDA i SNSD-a prvo su zajedno govorili pred novinarima.",
-      "The leaders of the SDA and the SNSD first spoke to journalists together."
-     ],
-     [
-      "Zatim su nastavili razgovor na putu do automobila, a novinar Klixa snimio je i zagrljaje.",
-      "Then they continued talking on the way to their cars, and a Klix journalist also filmed the hugs."
-     ]
-    ],
-    [
-     [
-      "Dodik se pozdravio i s Edinom Ramićem, kojeg SDA želi na čelu Vijeća ministara BiH.",
-      "Dodik also said goodbye to Edin Ramić, whom the SDA wants at the head of the Council of Ministers of BiH."
-     ],
-     [
-      "Kroz smijeh mu je poručio da se čuva svojih ljudi, jer SNSD već poznaje.",
-      "Laughing, he told him to watch out for his own people, because he already knows the SNSD."
-     ],
-     [
-      "Klix piše da je to bila šala i da je raspoloženje bilo dobro.",
-      "Klix writes that it was a joke and that the mood was good."
-     ]
-    ],
-    [
-     [
-      "Političari su pred automobilima razgovarali i o terminu novog sastanka.",
-      "In front of the cars, the politicians also talked about the date of a new meeting."
-     ],
-     [
-      "U tom razgovoru bili su i Željka Cvijanović i Staša Košarac iz SNSD-a.",
-      "Željka Cvijanović and Staša Košarac from the SNSD also took part in that conversation."
-     ],
-     [
-      "Prema onome što se moglo čuti, lideri tri stranke trebali bi se sastati u nedjelju, 27. decembra.",
-      "From what could be heard, the leaders of the three parties should meet on Sunday, 27 December."
-     ],
-     [
-      "Tada bi im se pridružio i Dragan Čović, predsjednik HDZ-a BiH.",
-      "Dragan Čović, president of the HDZ BiH, would then join them as well."
-     ],
-     [
-      "Izetbegović je ranije rekao da bi novo Vijeće ministara moglo biti formirano u januaru.",
-      "Izetbegović said earlier that the new Council of Ministers could be formed in January."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zagrljaj",
-     "hug"
-    ],
-    [
-     "šala",
-     "joke"
-    ],
-    [
-     "rastati se",
-     "to part, to say goodbye"
-    ],
-    [
-     "novinar",
-     "journalist"
-    ],
-    [
-     "raspoloženje",
-     "mood"
-    ],
-    [
-     "čuvati se",
-     "to watch out, to take care"
-    ],
-    [
-     "pridružiti se",
-     "to join"
-    ]
-   ]
-  },
-  {
-   "id": "261223270",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/dodik-svida-mi-se-sto-bakir-kaze-da-popravimo-ekonomiju-ne-pristajem-da-neki-stranac-vise-voli-ovaj-prostor-od-mene/261223270",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223270.jpg",
-   "published": "2026-12-23T18:08:00+01:00",
-   "title": [
-    "Dodik u Tešnju podržao Izetbegovićev poziv za jaču ekonomiju",
-    "Dodik in Tešanj backs Izetbegović's call for a stronger economy"
-   ],
-   "body": [
-    [
-     [
-      "Predsjednik SNSD-a Milorad Dodik rekao je da je sastanak sa SDA u Tešnju bio korektan.",
-      "SNSD president Milorad Dodik said that the meeting with the SDA in Tešanj had been fair."
-     ],
-     [
-      "SNSD, SDA i HDZ žele da se Vijeće ministara BiH formira što prije.",
-      "The SNSD, the SDA and the HDZ want the Council of Ministers of BiH to be formed as soon as possible."
-     ],
-     [
-      "Dodik je ipak priznao da na sastanku nije dogovoreno gotovo ništa konkretno.",
-      "Dodik nevertheless admitted that almost nothing concrete had been agreed at the meeting."
-     ]
-    ],
-    [
-     [
-      "Stranke imaju slične stavove o investicijama i o različitim stopama PDV-a, poreza koji plaćaju kupci.",
-      "The parties have similar views on investments and on different rates of VAT, the tax that customers pay."
-     ],
-     [
-      "Dodik kaže da mu se sviđa što Izetbegović želi popraviti ekonomiju.",
-      "Dodik says he likes that Izetbegović wants to fix the economy."
-     ],
-     [
-      "Tvrdi da se 18,5 milijardi KM iz BiH nalazi na računima u inostranstvu.",
-      "He claims that 18.5 billion KM from BiH is held in accounts abroad."
-     ],
-     [
-      "Smatra i da treba zaštititi domaću proizvodnju i privući fabrike sigurnom cijenom plina.",
-      "He also believes that domestic production should be protected and factories attracted with a guaranteed gas price."
-     ]
-    ],
-    [
-     [
-      "Dodik i dalje traži da se zatvori OHR, ured visokog predstavnika u BiH.",
-      "Dodik still demands the closure of the OHR, the office of the High Representative in BiH."
-     ],
-     [
-      "Najavio je da će SNSD to predložiti u parlamentu kada se formira Vijeće ministara.",
-      "He announced that the SNSD would propose this in parliament once the Council of Ministers is formed."
-     ],
-     [
-      "Od SDA će tražiti podršku, ali kaže da to nije uslov za saradnju.",
-      "He will ask the SDA for support, but says that this is not a condition for cooperation."
-     ],
-     [
-      "Protivi se i stranim sudijama u Ustavnom sudu, jer misli da o BiH trebaju odlučivati domaći političari.",
-      "He also opposes foreign judges in the Constitutional Court, because he thinks that domestic politicians should decide about BiH."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ekonomija",
-     "economy"
-    ],
-    [
-     "porez",
-     "tax"
-    ],
-    [
-     "račun",
-     "account; bill"
-    ],
-    [
-     "inostranstvo",
-     "foreign countries, abroad"
-    ],
-    [
-     "domaći",
-     "domestic"
-    ],
-    [
-     "podrška",
-     "support"
-    ],
-    [
-     "saradnja",
-     "cooperation"
-    ],
-    [
-     "sudija",
-     "judge"
-    ]
-   ]
-  },
-  {
-   "id": "261223264",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/izetbegovic-nakon-sastanka-s-dodikom-dogovor-je-da-nema-uslovljavanja-ocekujem-razgovore-o-distriktu-srebrenica/261223264",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223264.jpg",
-   "published": "2026-12-23T18:03:00+01:00",
-   "title": [
-    "Izetbegović očekuje novo Vijeće ministara u januaru",
-    "Izetbegović expects a new Council of Ministers in January"
-   ],
-   "body": [
-    [
-     [
-      "Lideri SDA i SNSD-a, Bakir Izetbegović i Milorad Dodik, sastali su se u srijedu u Tešnju.",
-      "The leaders of the SDA and the SNSD, Bakir Izetbegović and Milorad Dodik, met in Tešanj on Wednesday."
-     ],
-     [
-      "Glavna tema bila je formiranje vlasti nakon izbora u oktobru.",
-      "The main topic was forming the government after the October elections."
-     ],
-     [
-      "Izetbegović je rekao da su razgovori bili konstruktivni i da nijedna strana ne postavlja uslove.",
-      "Izetbegović said that the talks had been constructive and that neither side was setting conditions."
-     ]
-    ],
-    [
-     [
-      "U narednih pet dana očekuje novi sastanak, na kojem bi bio i HDZ BiH.",
-      "In the next five days he expects a new meeting, which the HDZ BiH would also attend."
-     ],
-     [
-      "Za predsjedavajućeg Vijeća ministara SDA će predložiti Edina Ramića.",
-      "The SDA will propose Edin Ramić as chair of the Council of Ministers."
-     ],
-     [
-      "Izetbegović se nada da će novo Vijeće biti formirano u januaru.",
-      "Izetbegović hopes that the new Council will be formed in January."
-     ],
-     [
-      "Predsjedništvo BiH još nije predložilo kandidata, iako je zakonski rok istekao 16. decembra.",
-      "The Presidency of BiH has not yet proposed a candidate, although the legal deadline expired on 16 December."
-     ]
-    ],
-    [
-     [
-      "SNSD želi da svaki ministar ima dva zamjenika, a SDA je spremna da razgovara o tome.",
-      "The SNSD wants every minister to have two deputies, and the SDA is ready to talk about it."
-     ],
-     [
-      "Izetbegović misli da bi to možda moglo važiti samo za tri najvažnija ministarstva.",
-      "Izetbegović thinks this could perhaps apply only to the three most important ministries."
-     ],
-     [
-      "Njegova stranka traži da se prvo provedu stari dogovori, na primjer o bosanskom jeziku.",
-      "His party asks that old agreements be carried out first, for example on the Bosnian language."
-     ],
-     [
-      "Očekuje i ozbiljne razgovore o posebnom distriktu Srebrenica, po uzoru na Brčko ili Mostar.",
-      "He also expects serious talks about a special Srebrenica district, modelled on Brčko or Mostar."
-     ],
-     [
-      "Dodao je da je u zemlji bilo dovoljno svađe i da se treba baviti ekonomijom.",
-      "He added that there had been enough quarrelling in the country and that the focus should be on the economy."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sastanak",
-     "meeting"
-    ],
-    [
-     "vlast",
-     "government, authority"
-    ],
-    [
-     "uslov",
-     "condition"
-    ],
-    [
-     "predložiti",
-     "to propose"
-    ],
-    [
-     "zamjenik",
-     "deputy"
-    ],
-    [
-     "rok",
-     "deadline"
-    ],
-    [
-     "dogovor",
-     "agreement"
-    ],
-    [
-     "svađa",
-     "quarrel"
-    ]
-   ]
-  },
-  {
-   "id": "261223260",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/nijedna-evropska-reprezentacija-u-2026-nije-napredovala-vise-od-bih-na-fifa-rang-listi/261223260",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223260.jpg",
-   "published": "2026-12-23T17:24:00+01:00",
-   "title": [
-    "BiH u 2026. napredovala više od svih evropskih reprezentacija",
-    "BiH climbed more than any other European national team in 2026"
-   ],
-   "body": [
-    [
-     [
-      "Fudbalska reprezentacija BiH napredovala je u 2026. godini za 14 mjesta na FIFA rang-listi.",
-      "The BiH national football team moved up 14 places in the FIFA rankings in 2026."
-     ],
-     [
-      "Nijedna druga evropska reprezentacija nije imala tako veliki skok.",
-      "No other European national team made such a big jump."
-     ],
-     [
-      "Zmajevi su prošlu godinu završili na 71. mjestu, a ovu završavaju na 57. mjestu.",
-      "The Dragons finished last year in 71st place, and are finishing this one in 57th place."
-     ]
-    ],
-    [
-     [
-      "Najbliža im je bila Estonija, koja je napredovala za 13 mjesta, dok je Norveška skočila za 10.",
-      "The closest to them was Estonia, which moved up 13 places, while Norway jumped 10."
-     ],
-     [
-      "U svijetu su više mjesta dobili samo DR Kongo i Kamerun.",
-      "In the world, only DR Congo and Cameroon gained more places."
-     ],
-     [
-      "BiH je za godinu dana osvojila skoro 69 bodova, što je deveti najbolji rezultat na svijetu.",
-      "In one year BiH gained almost 69 points, which is the ninth-best result in the world."
-     ],
-     [
-      "Najviše bodova dobila je Španija, svjetski prvak i prva ekipa na listi.",
-      "Spain, the world champion and the top team in the rankings, gained the most points."
-     ]
-    ],
-    [
-     [
-      "Prvi veliki skok došao je u martu, kada je BiH u baražu pobijedila Vels i Italiju.",
-      "The first big jump came in March, when BiH beat Wales and Italy in the play-offs."
-     ],
-     [
-      "Na Svjetskom prvenstvu igrala je neriješeno s Kanadom, izgubila od Švicarske i pobijedila Katar.",
-      "At the World Cup it drew with Canada, lost to Switzerland and beat Qatar."
-     ],
-     [
-      "U šesnaestini finala, prvoj rundi nakon grupa, bolji je bio SAD.",
-      "In the round of 32, the first round after the groups, the USA was better."
-     ],
-     [
-      "U oktobru je ekipa u Ligi nacija pobijedila Rumuniju i Poljsku i popela se na 57. mjesto.",
-      "In October the team beat Romania and Poland in the Nations League and climbed to 57th place."
-     ],
-     [
-      "Nova prilika dolazi 25. marta, kada BiH u Zenici igra prvu utakmicu baraža protiv Danske.",
-      "A new opportunity comes on 25 March, when BiH plays the first play-off match against Denmark in Zenica."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "reprezentacija",
-     "national team"
-    ],
-    [
-     "napredovati",
-     "to advance, to move up"
-    ],
-    [
-     "mjesto",
-     "place"
-    ],
-    [
-     "skok",
-     "jump"
-    ],
-    [
-     "bod",
-     "point"
-    ],
-    [
-     "baraž",
-     "play-off"
-    ],
-    [
-     "pobijediti",
-     "to beat, to win"
-    ],
-    [
-     "neriješeno",
-     "drawn, a draw"
-    ]
-   ]
-  },
-  {
-   "id": "261223253",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/konakovic-pisao-clanovima-predstavnickog-doma-sad-a-tvrdnje-cvijanovic-su-obmanjujuce/261223253",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223253.jpg",
-   "published": "2026-12-23T17:05:00+01:00",
-   "title": [
-    "Konaković pisao američkim kongresmenima o zakonu o Srebrenici",
-    "Konaković writes to US members of Congress about the Srebrenica bill"
-   ],
-   "body": [
-    [
-     [
-      "Ministar vanjskih poslova BiH Elmedin Konaković poslao je pisma za četiri člana Predstavničkog doma SAD-a.",
-      "BiH Foreign Minister Elmedin Konaković sent letters to four members of the US House of Representatives."
-     ],
-     [
-      "U njima odgovara na tvrdnje Željke Cvijanović, predsjedavajuće Predsjedništva BiH.",
-      "In them he responds to claims by Željka Cvijanović, chair of the Presidency of BiH."
-     ],
-     [
-      "Ona je od kongresmenke Celeste Maloy tražila da pomogne da se zaustavi zakon o sjećanju na genocid u Srebrenici.",
-      "She had asked Congresswoman Celeste Maloy to help stop a bill on remembrance of the Srebrenica genocide."
-     ]
-    ],
-    [
-     [
-      "Konaković piše da su sudske presude potvrdile da je u Srebrenici u julu 1995. godine počinjen genocid.",
-      "Konaković writes that court judgments have confirmed that genocide was committed in Srebrenica in July 1995."
-     ],
-     [
-      "Zato to za njega nije političko mišljenje, nego pravna činjenica.",
-      "For him, therefore, this is not a political opinion but a legal fact."
-     ],
-     [
-      "Smatra da zakon nije protiv srpskog naroda i da pomirenje ne sprečava istina, nego negiranje genocida.",
-      "He believes that the law is not against the Serb people and that it is not the truth that prevents reconciliation, but genocide denial."
-     ],
-     [
-      "Podsjetio je i da je Cvijanović 2019. godine odlikovala Slavka Lisicu, koji je bio osuđen za ratne zločine.",
-      "He also recalled that in 2019 Cvijanović decorated Slavko Lisica, who had been convicted of war crimes."
-     ]
-    ],
-    [
-     [
-      "Cvijanović u svom pismu tvrdi da bi zakon produbio podjele u BiH i bio pritisak na Srbe.",
-      "In her letter, Cvijanović claims that the law would deepen divisions in BiH and put pressure on Serbs."
-     ],
-     [
-      "Senat SAD-a jednoglasno je usvojio prijedlog 15. decembra.",
-      "The US Senate passed the bill unanimously on 15 December."
-     ],
-     [
-      "Po njemu bi 11. juli bio dan sjećanja na žrtve genocida u Srebrenici.",
-      "Under it, 11 July would be a day of remembrance for the victims of the Srebrenica genocide."
-     ],
-     [
-      "Da bi zakon važio, mora ga usvojiti i Predstavnički dom, a zatim potpisati predsjednik SAD-a.",
-      "For the law to take effect, the House of Representatives must also pass it, and then the US president must sign it."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pismo",
-     "letter"
-    ],
-    [
-     "zakon",
-     "law"
-    ],
-    [
-     "sjećanje",
-     "remembrance, memory"
-    ],
-    [
-     "presuda",
-     "judgment, verdict"
-    ],
-    [
-     "činjenica",
-     "fact"
-    ],
-    [
-     "pomirenje",
-     "reconciliation"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ],
-    [
-     "usvojiti",
-     "to adopt, to pass"
-    ]
-   ]
-  },
-  {
-   "id": "261223225",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/ljubimci/macke-kod-dzamije-ferhadija-dio-su-sarajevske-svakodnevice-omiljene-stanovnice-centra-grada/261223225",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261223225.jpg",
-   "published": "2026-12-23T16:04:00+01:00",
-   "title": [
-    "Mačke kod džamije Ferhadija dio su života u Sarajevu",
-    "Cats by the Ferhadija Mosque are part of life in Sarajevo"
-   ],
-   "body": [
-    [
-     [
-      "Mačke kod džamije Ferhadija postale su poznate stanovnice centra Sarajeva.",
-      "The cats by the Ferhadija Mosque have become well-known residents of the centre of Sarajevo."
-     ],
-     [
-      "Često sjede na stolicama ispred kafića ili hodaju između stolova i čekaju hranu.",
-      "They often sit on chairs outside the cafés or walk between the tables and wait for food."
-     ],
-     [
-      "Fotoreporter Armin Durgut fotografisao ih je u srijedu, 23. decembra.",
-      "Photojournalist Armin Durgut photographed them on Wednesday, 23 December."
-     ]
-    ],
-    [
-     [
-      "Na jednoj fotografiji mačka sjedi pored praznog stola, a na drugoj se odmara među složenim stolicama.",
-      "In one photo a cat sits next to an empty table, and in another one is resting among stacked chairs."
-     ],
-     [
-      "Nekoliko mačaka se okupilo oko hrane na pločniku.",
-      "Several cats gathered around food on the pavement."
-     ],
-     [
-      "O njima brinu i ljudi koji žive u ovom dijelu grada.",
-      "People who live in this part of the city also look after them."
-     ]
-    ],
-    [
-     [
-      "U maju 2024. godine volonteri su u dvorištu džamije postavili dvije cijevi, jednu za hranu i drugu za vodu.",
-      "In May 2024 volunteers installed two pipes in the mosque courtyard, one for food and the other for water."
-     ],
-     [
-      "O tome je na društvenim mrežama pisao efendija Muhamed Velić.",
-      "Efendi Muhamed Velić wrote about it on social media."
-     ],
-     [
-      "Zamolio je građane da više ne bacaju hranu na pločnik ispred ulaza.",
-      "He asked people to stop throwing food on the pavement in front of the entrance."
-     ],
-     [
-      "Rekao je i da bi ovakvo rješenje moglo biti primjer za druge dijelove grada.",
-      "He also said that a solution like this could be an example for other parts of the city."
-     ],
-     [
-      "Pažnju javnosti ranije je privukla i jedna sivo-bijela mačka, koja je često boravila pored groba Abdulaha Sidrana.",
-      "A grey-and-white cat that often stayed beside the grave of Abdulah Sidran also attracted public attention earlier."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "mačka",
-     "cat"
-    ],
-    [
-     "džamija",
-     "mosque"
-    ],
-    [
-     "stolica",
-     "chair"
-    ],
-    [
-     "pločnik",
-     "pavement"
-    ],
-    [
-     "dvorište",
-     "courtyard"
-    ],
-    [
-     "cijev",
-     "pipe"
-    ],
-    [
-     "brinuti",
-     "to look after, to worry"
-    ],
-    [
-     "ulaz",
-     "entrance"
     ]
    ]
   }
