@@ -1,17 +1,879 @@
 {
- "updated": "2026-12-28T13:43:14+01:00",
+ "updated": "2026-12-28T18:43:34+01:00",
  "front": [
-  "261228140",
-  "261228097",
-  "261227090",
-  "261228160",
-  "261228147",
-  "261228154",
-  "261228114",
-  "261228060",
-  "261228096"
+  "261228225",
+  "261228241",
+  "261228244",
+  "261228251",
+  "261228242",
+  "261228246",
+  "261228228",
+  "261228222",
+  "261228249"
  ],
  "articles": [
+  {
+   "id": "261228225",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/novi-zaplet-s-helikopterom-mup-a-ks-ponisten-izbor-shota-za-obuku-pilota-procedura-ide-ispocetka/261228225",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228225.jpg",
+   "published": "2026-12-28T18:21:00+01:00",
+   "title": [
+    "Policija u Sarajevu ponovo traži pilote za svoj helikopter",
+    "Police in Sarajevo are again looking for pilots for their helicopter"
+   ],
+   "body": [
+    [
+     [
+      "Ministarstvo unutrašnjih poslova Kantona Sarajevo mora ponovo tražiti pilote i servis za svoj helikopter Bell 412 EPX.",
+      "The Sarajevo Canton Ministry of the Interior must again look for pilots and maintenance for its Bell 412 EPX helicopter."
+     ],
+     [
+      "Ured za razmatranje žalbi BiH poništio je prvi tender, na kojem je izabrana firma Shot iz Zenice.",
+      "The Appeals Office of BiH has annulled the first tender, in which the company Shot from Zenica was chosen."
+     ],
+     [
+      "Ured smatra da uslovi za firme nisu bili jasni.",
+      "The Office believes that the conditions for the companies were not clear."
+     ]
+    ],
+    [
+     [
+      "Tender je objavljen 24. jula, a vrijednost posla bila je oko milion maraka bez PDV-a.",
+      "The tender was published on July 24, and the value of the job was about one million marks without VAT."
+     ],
+     [
+      "Od pilota se tražilo 1.500 sati leta, ali nije bilo jasno na kojoj verziji helikoptera.",
+      "The pilots were required to have 1,500 flight hours, but it was not clear on which version of the helicopter."
+     ],
+     [
+      "Žalile su se firma Danial's iz Tešnja i grupa koju čine jedna slovenska i jedna austrijska kompanija.",
+      "The company Danial's from Tešanj and a group made up of one Slovenian and one Austrian company appealed."
+     ],
+     [
+      "Danial's je tvrdio da pilot firme Shot nema dovoljno sati leta, ali je ministarstvo to odbacilo.",
+      "Danial's claimed that the pilot of the company Shot does not have enough flight hours, but the ministry rejected that."
+     ]
+    ],
+    [
+     [
+      "Emir Jesenković, koji vodi komisiju za ovu nabavku, rekao je da slijedi novi tender.",
+      "Emir Jesenković, who heads the commission for this purchase, said that a new tender will follow."
+     ],
+     [
+      "Ministarstvo je već promijenilo neke uslove kako bi bili jasniji.",
+      "The ministry has already changed some of the conditions so that they would be clearer."
+     ],
+     [
+      "Protiv odluke Ureda može se pokrenuti spor pred Sudom BiH u roku od 30 dana.",
+      "A dispute against the Office's decision can be started before the Court of BiH within 30 days."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "tender",
+     "tender, public call for offers"
+    ],
+    [
+     "poništiti",
+     "to annul, to cancel"
+    ],
+    [
+     "uslov",
+     "condition"
+    ],
+    [
+     "žaliti se",
+     "to complain, to appeal"
+    ],
+    [
+     "let",
+     "flight"
+    ],
+    [
+     "nabavka",
+     "purchase, procurement"
+    ],
+    [
+     "spor",
+     "dispute"
+    ]
+   ]
+  },
+  {
+   "id": "261228251",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/zlocinac-stanislav-galic-mogao-bi-na-slobodu-njemacka-se-obratila-mehanizmu-odluka-se-ceka/261228251",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228251.jpg",
+   "published": "2026-12-28T17:52:00+01:00",
+   "title": [
+    "Njemačka pita Haag o mogućem puštanju Stanislava Galića",
+    "Germany asks The Hague about the possible release of Stanislav Galić"
+   ],
+   "body": [
+    [
+     [
+      "Ratni zločinac Stanislav Galić možda ispunjava uslove njemačkog zakona da ranije izađe iz zatvora.",
+      "War criminal Stanislav Galić may meet the conditions of German law to leave prison early."
+     ],
+     [
+      "Njemačka je o tome obavijestila Mehanizam u Haagu, sud koji završava poslove bivšeg Haškog tribunala.",
+      "Germany has informed the Mechanism in The Hague about this, the court that is finishing the work of the former Hague tribunal."
+     ],
+     [
+      "Odluka o njegovom puštanju još nije donesena.",
+      "The decision on his release has not been made yet."
+     ]
+    ],
+    [
+     [
+      "Galić je na doživotnoj kazni zbog terora nad civilima u Sarajevu pod opsadom.",
+      "Galić is serving a life sentence for terror against civilians in Sarajevo under siege."
+     ],
+     [
+      "Njemačka ambasada poslala je pismo 22. decembra i želi što prije saznati stav Mehanizma.",
+      "The German embassy sent a letter on December 22 and wants to learn the Mechanism's position as soon as possible."
+     ],
+     [
+      "Zatvor u Freiburgu razmatra i da ga premjesti u ustanovu koja više odgovara njegovim godinama.",
+      "The prison in Freiburg is also considering moving him to an institution that better suits his age."
+     ],
+     [
+      "Ipak, njemački uslovi ne znače da će Galić izaći na slobodu, jer o tome odlučuje predsjednik Mehanizma.",
+      "Still, the German conditions do not mean that Galić will go free, because the president of the Mechanism decides on that."
+     ]
+    ],
+    [
+     [
+      "Kod doživotne kazne zahtjev se obično razmatra tek nakon više od 30 godina zatvora.",
+      "With a life sentence, a request is usually considered only after more than 30 years in prison."
+     ],
+     [
+      "Galić je uhapšen u decembru 1999, pa bi taj uslov ispunio tek krajem 2029. godine.",
+      "Galić was arrested in December 1999, so he would meet that condition only at the end of 2029."
+     ],
+     [
+      "Njegov prethodni zahtjev, u kojem je naveo starost i dijabetes, odbijen je u decembru 2024. godine.",
+      "His previous request, in which he cited old age and diabetes, was rejected in December 2024."
+     ],
+     [
+      "Njemačka je slična pisma slala i 2014. i 2020. godine, ali je Galić oba puta ostao u zatvoru.",
+      "Germany also sent similar letters in 2014 and 2020, but Galić stayed in prison both times."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ratni zločinac",
+     "war criminal"
+    ],
+    [
+     "doživotna kazna",
+     "life sentence"
+    ],
+    [
+     "opsada",
+     "siege"
+    ],
+    [
+     "puštanje",
+     "release"
+    ],
+    [
+     "zahtjev",
+     "request"
+    ],
+    [
+     "ispuniti uslov",
+     "to meet a condition"
+    ],
+    [
+     "odluka",
+     "decision"
+    ]
+   ]
+  },
+  {
+   "id": "261228249",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/kucaiured/sobne-biljke-ne-ciste-zrak-u-stanu-vise-vrijedi-otvoren-prozor/261228249",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228249.jpg",
+   "published": "2026-12-28T17:45:00+01:00",
+   "title": [
+    "Sobne biljke ne čiste zrak, bolje je otvoriti prozor",
+    "Houseplants do not clean the air, it is better to open a window"
+   ],
+   "body": [
+    [
+     [
+      "Mnogi vjeruju da sobne biljke čiste zrak u stanu, ali naučnici kažu da to nije tačno.",
+      "Many people believe that houseplants clean the air in a flat, but scientists say that is not true."
+     ],
+     [
+      "Istraživači s Univerziteta Drexel pregledali su studije objavljene tokom 30 godina.",
+      "Researchers from Drexel University reviewed studies published over 30 years."
+     ],
+     [
+      "Zaključili su da obično provjetravanje mnogo brže donosi svjež zrak.",
+      "They concluded that ordinary airing brings fresh air much faster."
+     ]
+    ],
+    [
+     [
+      "Ideja uglavnom dolazi iz eksperimenta koji je NASA objavila 1989. godine.",
+      "The idea mostly comes from an experiment that NASA published in 1989."
+     ],
+     [
+      "NASA je tada tražila način da očisti zrak u svemirskim stanicama.",
+      "NASA was then looking for a way to clean the air in space stations."
+     ],
+     [
+      "Biljke zaista mogu ukloniti neke štetne materije, ali su mjerenja rađena u malim zatvorenim komorama.",
+      "Plants really can remove some harmful substances, but the measurements were done in small closed chambers."
+     ],
+     [
+      "U stanu zrak stalno ulazi i izlazi, pa biljke nemaju dovoljno vremena za to.",
+      "In a flat, air constantly comes in and goes out, so plants do not have enough time for that."
+     ],
+     [
+      "Za stan od 50 kvadrata trebalo bi najmanje 500 saksija.",
+      "For a flat of 50 square metres, at least 500 pots would be needed."
+     ]
+    ],
+    [
+     [
+      "Profesor Michael Waring, jedan od autora, kaže da su biljke odlične, ali prespore za ovaj posao.",
+      "Professor Michael Waring, one of the authors, says that plants are great but too slow for this job."
+     ],
+     [
+      "Najbolje je ukloniti ono što zagađuje zrak, naprimjer ne pušiti u stanu.",
+      "It is best to remove what pollutes the air, for example not to smoke in the flat."
+     ],
+     [
+      "Boje i jaka sredstva za čišćenje treba držati dobro zatvorene.",
+      "Paints and strong cleaning products should be kept tightly closed."
+     ],
+     [
+      "Biljke ne morate izbaciti, ali za bolji zrak otvorite prozor.",
+      "You do not have to throw out your plants, but for better air, open a window."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "biljka",
+     "plant"
+    ],
+    [
+     "zrak",
+     "air"
+    ],
+    [
+     "prozor",
+     "window"
+    ],
+    [
+     "provjetravanje",
+     "airing, ventilation"
+    ],
+    [
+     "štetan",
+     "harmful"
+    ],
+    [
+     "saksija",
+     "flower pot"
+    ],
+    [
+     "zagađivati",
+     "to pollute"
+    ]
+   ]
+  },
+  {
+   "id": "261228246",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/izabrao-je-njemacku-ali-poziv-bih-jos-ceka-dzenan-pejcinovic-stigao-u-sarajevo/261228246",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228246.jpg",
+   "published": "2026-12-28T17:18:00+01:00",
+   "title": [
+    "Napadač Stuttgarta Dženan Pejčinović stigao u Sarajevo",
+    "Stuttgart striker Dženan Pejčinović has arrived in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Napadač Stuttgarta Dženan Pejčinović stigao je u Sarajevo.",
+      "Stuttgart striker Dženan Pejčinović has arrived in Sarajevo."
+     ],
+     [
+      "To je otkrio na Instagramu, gdje je objavio fotografiju Sebilja na Baščaršiji.",
+      "He revealed this on Instagram, where he posted a photo of the Sebilj fountain in Baščaršija."
+     ],
+     [
+      "Nije napisao zašto je došao, a navijače zanima jer ima i državljanstvo BiH.",
+      "He did not write why he came, and fans are interested because he also has BiH citizenship."
+     ]
+    ],
+    [
+     [
+      "Pejčinović je rođen u Minhenu, a njegova porodica je porijeklom iz Plava.",
+      "Pejčinović was born in Munich, and his family comes originally from Plav."
+     ],
+     [
+      "Za sada je izabrao da igra za Njemačku.",
+      "For now he has chosen to play for Germany."
+     ],
+     [
+      "U oktobru je za njemačku reprezentaciju do 21 godine postigao oba gola u pobjedi protiv Gruzije.",
+      "In October he scored both goals for Germany's under-21 national team in the win against Georgia."
+     ],
+     [
+      "Ipak, selektor Jürgen Klopp nije ga pozvao u prvi tim za utakmice u novembru.",
+      "However, coach Jürgen Klopp did not call him up to the first team for the matches in November."
+     ],
+     [
+      "Pošto za prvi tim nije odigrao takmičarsku utakmicu, još može promijeniti reprezentaciju.",
+      "Since he has not played a competitive match for the first team, he can still change national teams."
+     ]
+    ],
+    [
+     [
+      "Pejčinović je prošle godine rekao da mu je cilj igrati za Njemačku.",
+      "Last year Pejčinović said that his goal is to play for Germany."
+     ],
+     [
+      "Crnu Goru i BiH tada je spomenuo samo kao drugu mogućnost.",
+      "At that time he mentioned Montenegro and BiH only as a second option."
+     ],
+     [
+      "U Stuttgart je prešao u augustu iz Wolfsburga, a tamo igra s reprezentativcem BiH Ermedinom Demirovićem.",
+      "He moved to Stuttgart from Wolfsburg in August, and there he plays with BiH international Ermedin Demirović."
+     ],
+     [
+      "Ove sezone ima jedan gol u 13 utakmica Bundeslige i tri gola u Kupu Njemačke.",
+      "This season he has one goal in 13 Bundesliga matches and three goals in the German Cup."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "napadač",
+     "striker"
+    ],
+    [
+     "državljanstvo",
+     "citizenship"
+    ],
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "porijeklo",
+     "origin"
+    ],
+    [
+     "selektor",
+     "national team coach"
+    ],
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "utakmica",
+     "match"
+    ]
+   ]
+  },
+  {
+   "id": "261228244",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/bivsi-generalni-sekretar-sda-amir-zukic-pravosnazno-osuden-na-godinu-dana-zatvora-safet-bibic-na-tri/261228244",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228244.jpg",
+   "published": "2026-12-28T17:17:00+01:00",
+   "title": [
+    "Amir Zukić osuđen na godinu dana zatvora zbog zapošljavanja",
+    "Amir Zukić sentenced to one year in prison over hiring"
+   ],
+   "body": [
+    [
+     [
+      "Bivši generalni sekretar SDA Amir Zukić osuđen je na godinu dana zatvora u predmetu \"Bosna\".",
+      "Former SDA secretary general Amir Zukić has been sentenced to one year in prison in the \"Bosna\" case."
+     ],
+     [
+      "Safet Bibić dobio je tri godine, a Ramiz Karavdić uslovnu kaznu.",
+      "Safet Bibić got three years, and Ramiz Karavdić a suspended sentence."
+     ],
+     [
+      "Presuda je pravosnažna, što znači da je postupak protiv njih završen.",
+      "The verdict is final, which means that the proceedings against them are over."
+     ]
+    ],
+    [
+     [
+      "Prema optužnici, Zukić i Bibić su 2016. godine organizovali grupu koja je tražila ljude spremne da plate za posao.",
+      "According to the indictment, in 2016 Zukić and Bibić organised a group that looked for people ready to pay for a job."
+     ],
+     [
+      "Radilo se o poslovima u kompaniji Elektroprivreda BiH.",
+      "The jobs were in the company Elektroprivreda BiH."
+     ],
+     [
+      "Tužilaštvo tvrdi da je Zukić koristio svoj uticaj kako bi ti ljudi bili nezakonito zaposleni.",
+      "The prosecutor's office claims that Zukić used his influence so that these people would be hired illegally."
+     ],
+     [
+      "Sud je od osuđenih oduzeo telefone, a Bibić mora predati i skoro 56.000 maraka i 8.800 eura.",
+      "The court took phones from the convicted men, and Bibić must also hand over almost 56,000 marks and 8,800 euros."
+     ],
+     [
+      "Karavdić neće ići u zatvor ako tri godine ne počini novo krivično djelo.",
+      "Karavdić will not go to prison if he does not commit a new crime for three years."
+     ]
+    ],
+    [
+     [
+      "Ovaj slučaj traje godinama i imao je više presuda.",
+      "This case has lasted for years and has had several verdicts."
+     ],
+     [
+      "Zukić je 2022. godine prvo osuđen na tri godine zatvora, ali je ta presuda kasnije ukinuta.",
+      "In 2022 Zukić was first sentenced to three years in prison, but that verdict was later overturned."
+     ],
+     [
+      "Bivši direktor u Elektroprivredi Esed Džananović i Nedžad Trako oslobođeni su optužbi.",
+      "Former Elektroprivreda director Esed Džananović and Nedžad Trako were cleared of the charges."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "presuda",
+     "verdict"
+    ],
+    [
+     "zatvor",
+     "prison"
+    ],
+    [
+     "pravosnažan",
+     "final (legally binding)"
+    ],
+    [
+     "uslovna kazna",
+     "suspended sentence"
+    ],
+    [
+     "optužnica",
+     "indictment"
+    ],
+    [
+     "uticaj",
+     "influence"
+    ],
+    [
+     "oduzeti",
+     "to take away, to confiscate"
+    ]
+   ]
+  },
+  {
+   "id": "261228242",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/od-trumpove-naredbe-do-bombi-na-havanu-prosle-32-minute-general-caine-otkrio-kako-je-izveden-udar/261228242",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228242.jpg",
+   "published": "2026-12-28T16:58:00+01:00",
+   "title": [
+    "Američki general objasnio kako je izveden napad na Havanu",
+    "US general explains how the attack on Havana was carried out"
+   ],
+   "body": [
+    [
+     [
+      "Američki general Dan Caine objasnio je kako je izveden napad na vojni objekat u Havani.",
+      "US general Dan Caine has explained how the attack on a military facility in Havana was carried out."
+     ],
+     [
+      "Predsjednik Donald Trump dao je naredbu u 7:25 po bosanskom vremenu.",
+      "President Donald Trump gave the order at 7:25 Bosnian time."
+     ],
+     [
+      "Samo 32 minute kasnije četiri aviona F-35A bacila su bombe na cilj.",
+      "Only 32 minutes later, four F-35A planes dropped bombs on the target."
+     ]
+    ],
+    [
+     [
+      "U Havani je tada bilo skoro 3 sata ujutro.",
+      "In Havana it was almost 3 in the morning at that time."
+     ],
+     [
+      "Caine je rekao da su izabrali noć i loše vrijeme kako bi rizik za civile bio manji.",
+      "Caine said that they chose the night and bad weather so that the risk to civilians would be smaller."
+     ],
+     [
+      "Prije napada poletjeli su avioni koji su prikupljali nove podatke o cilju.",
+      "Before the attack, planes that collected new data about the target took off."
+     ],
+     [
+      "Prema njegovim riječima, niko nije pucao na američke avione i svi su se vratili u baze.",
+      "According to him, nobody fired at the American planes and all of them returned to their bases."
+     ],
+     [
+      "SAD su prije toga poslale dodatne snage u svoju bazu Guantanamo na Kubi.",
+      "Before that, the USA sent additional forces to its Guantanamo base in Cuba."
+     ]
+    ],
+    [
+     [
+      "Washington tvrdi da su se u tom objektu pravili i testirali dronovi za napad.",
+      "Washington claims that attack drones were made and tested in that facility."
+     ],
+     [
+      "Kubanski predsjednik Miguel Diaz-Canel to odbacuje i kaže da je napad bio potpuno neopravdan.",
+      "Cuban President Miguel Diaz-Canel rejects this and says that the attack was completely unjustified."
+     ],
+     [
+      "Američke tvrdnje o oružju i šteti još nisu nezavisno potvrđene.",
+      "The American claims about weapons and damage have not yet been independently confirmed."
+     ],
+     [
+      "Kuba je nakon napada prekinula diplomatske odnose sa SAD-om.",
+      "After the attack, Cuba broke off diplomatic relations with the USA."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "naredba",
+     "order, command"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "cilj",
+     "target, goal"
+    ],
+    [
+     "poletjeti",
+     "to take off"
+    ],
+    [
+     "snage",
+     "forces"
+    ],
+    [
+     "podatak",
+     "piece of data"
+    ],
+    [
+     "odnosi",
+     "relations"
+    ]
+   ]
+  },
+  {
+   "id": "261228241",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/bajraktarevic-priznao-da-je-zapalio-bazene-njegov-advokat-trazi-pustanje-na-slobodu-jer-je-nepoznata-osoba/261228241",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228241.jpg",
+   "published": "2026-12-28T16:46:00+01:00",
+   "title": [
+    "Osumnjičeni priznao požar u \"Bazenima\", tužilaštvo traži pritvor",
+    "Suspect admits to the \"Bazeni\" fire, prosecutors ask for detention"
+   ],
+   "body": [
+    [
+     [
+      "Armin Bajraktarević priznao je da je zapalio objekat \"Bazeni\" u Sarajevu, potvrdio je njegov advokat.",
+      "Armin Bajraktarević has admitted that he set fire to the \"Bazeni\" venue in Sarajevo, his lawyer confirmed."
+     ],
+     [
+      "U tom požaru poginule su tri osobe.",
+      "Three people died in that fire."
+     ],
+     [
+      "Kantonalni sud je u ponedjeljak održao ročište o pritvoru za osumnjičenog.",
+      "On Monday the Cantonal Court held a hearing on detention for the suspect."
+     ]
+    ],
+    [
+     [
+      "Tužiteljica Nedžida Kunić traži pritvor jer smatra da bi Bajraktarević mogao pobjeći ili uticati na svjedoke.",
+      "Prosecutor Nedžida Kunić is asking for detention because she believes that Bajraktarević could escape or influence witnesses."
+     ],
+     [
+      "Rekla je da tužilaštvo ima njegovo priznanje, izjave svjedoka i snimke kamera.",
+      "She said that the prosecutor's office has his confession, witness statements and camera footage."
+     ],
+     [
+      "Tužilaštvo još nema službenu potvrdu o identitetu žrtava.",
+      "The prosecutor's office does not yet have official confirmation of the identity of the victims."
+     ],
+     [
+      "Prema prvim informacijama, to su vlasnik objekta Fuad Čolpa i dvoje državljana Turske.",
+      "According to the first information, they are the owner of the venue, Fuad Čolpa, and two citizens of Turkey."
+     ]
+    ],
+    [
+     [
+      "Advokat Amir Hadžić protivi se pritvoru i traži da njegov klijent bude na slobodi.",
+      "Lawyer Amir Hadžić opposes detention and wants his client to be free."
+     ],
+     [
+      "Kaže da Bajraktarević ranije nije osuđivan i da nema porodicu ni posao u inostranstvu.",
+      "He says that Bajraktarević has no earlier convictions and has no family or work abroad."
+     ],
+     [
+      "Dodao je da je njegov klijent prije ovog slučaja bio potpuno nepoznat javnosti.",
+      "He added that his client was completely unknown to the public before this case."
+     ],
+     [
+      "Zato, prema njegovom mišljenju, puštanje na slobodu ne bi uznemirilo građane.",
+      "That is why, in his opinion, his release would not upset citizens."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "priznati",
+     "to admit, to confess"
+    ],
+    [
+     "požar",
+     "fire"
+    ],
+    [
+     "pritvor",
+     "detention"
+    ],
+    [
+     "advokat",
+     "lawyer"
+    ],
+    [
+     "svjedok",
+     "witness"
+    ],
+    [
+     "osumnjičeni",
+     "suspect"
+    ],
+    [
+     "žrtva",
+     "victim"
+    ]
+   ]
+  },
+  {
+   "id": "261228228",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/elvis-j-kurtovic-i-muharem-serbezovski-objavili-novu-pjesmu-dusmani-moji-oprastam-vam-sve/261228228",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228228.jpg",
+   "published": "2026-12-28T15:51:00+01:00",
+   "title": [
+    "Elvis J. Kurtović i Muharem Serbezovski objavili zajedničku pjesmu",
+    "Elvis J. Kurtović and Muharem Serbezovski release a song together"
+   ],
+   "body": [
+    [
+     [
+      "Elvis J. Kurtović i Muharem Serbezovski objavili su novu pjesmu \"Dušmani moji, opraštam vam sve\".",
+      "Elvis J. Kurtović and Muharem Serbezovski have released a new song, \"My enemies, I forgive you everything\"."
+     ],
+     [
+      "S njima nastupa i novi bend Modern Primitivs.",
+      "The new band Modern Primitivs performs with them."
+     ],
+     [
+      "Pjesma i video mogu se pogledati na YouTube kanalu kuće Tempo Digital.",
+      "The song and video can be seen on the YouTube channel of the label Tempo Digital."
+     ]
+    ],
+    [
+     [
+      "Pjevač novog benda koristi ime Mustafa Skandal, jer želi ostati anoniman.",
+      "The singer of the new band uses the name Mustafa Skandal because he wants to remain anonymous."
+     ],
+     [
+      "Autori kažu da će gledaoci u videu saznati ko je on.",
+      "The authors say that viewers will find out in the video who he is."
+     ],
+     [
+      "Kurtović je napisao tekst, a muziku je radio zajedno s Almirom Ajanovićem.",
+      "Kurtović wrote the lyrics, and he made the music together with Almir Ajanović."
+     ],
+     [
+      "U pjesmi se, pored gitare i basa, čuju harmonika i klavir.",
+      "Besides guitar and bass, an accordion and a piano can be heard in the song."
+     ],
+     [
+      "Video je režirao Dino Kadragić, koji je bio i kamerman.",
+      "The video was directed by Dino Kadragić, who was also the cameraman."
+     ]
+    ],
+    [
+     [
+      "Ovo je druga pjesma s albuma \"Elvis J. Kurtović i prijatelji\".",
+      "This is the second song from the album \"Elvis J. Kurtović and Friends\"."
+     ],
+     [
+      "Prva je bila \"Vogošća i Bare\", u kojoj je pjevao i Branko Đurić Đuro.",
+      "The first was \"Vogošća i Bare\", in which Branko Đurić Đuro also sang."
+     ],
+     [
+      "Ona je izazvala jake reakcije, jer su neki smatrali da njen tekst vrijeđa žene.",
+      "It caused strong reactions, because some people felt that its lyrics insult women."
+     ],
+     [
+      "Izdavač je tada rekao da je to parodija, a novu pjesmu predstavlja kao odgovor na te kritike.",
+      "The publisher said then that it was a parody, and presents the new song as an answer to that criticism."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjesma",
+     "song"
+    ],
+    [
+     "dušman",
+     "enemy (old word)"
+    ],
+    [
+     "opraštati",
+     "to forgive"
+    ],
+    [
+     "pjevač",
+     "singer"
+    ],
+    [
+     "tekst",
+     "lyrics, text"
+    ],
+    [
+     "harmonika",
+     "accordion"
+    ],
+    [
+     "izdavač",
+     "publisher, label"
+    ]
+   ]
+  },
+  {
+   "id": "261228222",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/vjezbanje-skratilo-trajanje-aritmije-za-45-posto-kod-pacijenata/261228222",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228222.jpg",
+   "published": "2026-12-28T15:43:00+01:00",
+   "title": [
+    "Vježbanje može pomoći ljudima koji imaju aritmiju srca",
+    "Exercise can help people who have heart arrhythmia"
+   ],
+   "body": [
+    [
+     [
+      "Redovno vježbanje može smanjiti vrijeme koje pacijenti provode u aritmiji, pokazuje istraživanje iz Norveške.",
+      "Regular exercise can reduce the time that patients spend in arrhythmia, research from Norway shows."
+     ],
+     [
+      "Radi se o atrijalnoj fibrilaciji, čestom poremećaju srčanog ritma.",
+      "It is about atrial fibrillation, a common heart rhythm disorder."
+     ],
+     [
+      "Rezultate je objavio medicinski časopis The BMJ.",
+      "The results were published by the medical journal The BMJ."
+     ]
+    ],
+    [
+     [
+      "U istraživanju je učestvovalo 295 pacijenata, koji su u prosjeku imali 64 godine.",
+      "295 patients took part in the research, and they were 64 years old on average."
+     ],
+     [
+      "Svi su prije toga premalo vježbali.",
+      "All of them had exercised too little before that."
+     ],
+     [
+      "Jedna grupa je uz terapiju vježbala 12 mjeseci, a druga je imala samo uobičajenu terapiju.",
+      "One group exercised for 12 months along with therapy, and the other had only the usual therapy."
+     ],
+     [
+      "Oni koji su vježbali bili su u aritmiji 3,9 posto vremena, a ostali 7,1 posto.",
+      "Those who exercised were in arrhythmia 3.9 percent of the time, and the others 7.1 percent."
+     ],
+     [
+      "To je oko 14 dana godišnje umjesto 26 dana.",
+      "That is about 14 days a year instead of 26 days."
+     ]
+    ],
+    [
+     [
+      "Grupa koja je vježbala imala je bolju kondiciju i rjeđe je išla u bolnicu zbog ovog problema.",
+      "The group that exercised had better fitness and went to hospital less often because of this problem."
+     ],
+     [
+      "Kvalitet života se, prema ocjeni pacijenata, jednako popravio u obje grupe.",
+      "The quality of life, according to the patients' assessment, improved equally in both groups."
+     ],
+     [
+      "Autori upozoravaju da rezultati možda ne vrijede za sve pacijente.",
+      "The authors warn that the results may not apply to all patients."
+     ],
+     [
+      "Ova bolest bez liječenja može izazvati moždani udar, pa prije vježbanja treba razgovarati s ljekarom.",
+      "Without treatment this illness can cause a stroke, so one should talk to a doctor before exercising."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vježbanje",
+     "exercise"
+    ],
+    [
+     "srce",
+     "heart"
+    ],
+    [
+     "poremećaj",
+     "disorder"
+    ],
+    [
+     "istraživanje",
+     "research"
+    ],
+    [
+     "liječenje",
+     "treatment"
+    ],
+    [
+     "kondicija",
+     "fitness"
+    ],
+    [
+     "moždani udar",
+     "stroke"
+    ]
+   ]
+  },
   {
    "id": "261228160",
    "source": "Klix.ba",
@@ -5039,900 +5901,6 @@
     [
      "ponoć",
      "midnight"
-    ]
-   ]
-  },
-  {
-   "id": "261226108",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/haos-na-ulicama-bejruta-hezbolah-blokirao-puteve-do-aerodroma-putnici-moraju-ici-pjeske-cuju-se-i-pucnji/261226108",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226108.jpg",
-   "published": "2026-12-26T16:05:00+01:00",
-   "title": [
-    "Demonstranti blokirali put do aerodroma u Bejrutu",
-    "Demonstrators block the road to Beirut airport"
-   ],
-   "body": [
-    [
-     [
-      "Pristalice Hezbolaha blokirale su u subotu put do aerodroma u Bejrutu, glavnom gradu Libana.",
-      "Hezbollah supporters on Saturday blocked the road to the airport in Beirut, the capital of Lebanon."
-     ],
-     [
-      "Na cestu su stavili zemlju i zapalili gume, pa su putnici morali ići pješke s koferima.",
-      "They put earth on the road and set tires on fire, so passengers had to walk with their suitcases."
-     ],
-     [
-      "Protest je bio zakazan za 12:30 po lokalnom vremenu.",
-      "The protest was scheduled for 12:30 local time."
-     ]
-    ],
-    [
-     [
-      "Jedna televizija je javila da su svi putevi do aerodroma potpuno zatvoreni.",
-      "One TV station reported that all roads to the airport were completely closed."
-     ],
-     [
-      "Kod sporednog ulaza nepoznati ljudi su pucali na demonstrante.",
-      "At a side entrance, unknown people shot at the demonstrators."
-     ],
-     [
-      "Libanski mediji pišu da vojska pokušava polako očistiti prolaz.",
-      "Lebanese media write that the army is trying to slowly clear the passage."
-     ],
-     [
-      "U noći prije toga bilo je i sukoba blizu sjedišta vlade.",
-      "The night before, there were also clashes near the government headquarters."
-     ]
-    ],
-    [
-     [
-      "Protesti traju više od 3 sedmice, a počeli su zbog oko pola tone eksploziva.",
-      "The protests have lasted more than 3 weeks, and they began because of about half a tonne of explosives."
-     ],
-     [
-      "Vlasti su eksploziv oduzele, a slučaj poslale posebnom sudu za sigurnost države.",
-      "The authorities seized the explosives and sent the case to a special court for state security."
-     ],
-     [
-      "Hezbolah tvrdi da je eksploziv bio za borbu protiv Izraela i traži da se uhapšeni ljudi puste.",
-      "Hezbollah claims that the explosives were for the fight against Israel and demands that the arrested people be released."
-     ],
-     [
-      "Predsjednik Joseph Aoun rekao je u petak da vlada neće promijeniti svoje odluke.",
-      "President Joseph Aoun said on Friday that the government will not change its decisions."
-     ],
-     [
-      "Dodao je da je spreman za razgovor, ali da su događaji na ulicama neprihvatljivi.",
-      "He added that he is ready for talks, but that the events on the streets are unacceptable."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pristalica",
-     "supporter"
-    ],
-    [
-     "guma",
-     "tire"
-    ],
-    [
-     "pješke",
-     "on foot"
-    ],
-    [
-     "prolaz",
-     "passage"
-    ],
-    [
-     "sukob",
-     "clash, conflict"
-    ],
-    [
-     "sjedište",
-     "headquarters, seat"
-    ],
-    [
-     "eksploziv",
-     "explosives"
-    ],
-    [
-     "neprihvatljiv",
-     "unacceptable"
-    ]
-   ]
-  },
-  {
-   "id": "261226062",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/haos-kod-berlina-muskarci-u-bademantilima-pucali-u-terme-sa-vise-od-100-ljudi-muskarac-tesko-ranjen/261226062",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226062.jpg",
-   "published": "2026-12-26T13:32:00+01:00",
-   "title": [
-    "Muškarac teško ranjen u pucnjavi u termama kod Berlina",
-    "Man seriously wounded in a shooting at a spa near Berlin"
-   ],
-   "body": [
-    [
-     [
-      "Muškarac od 25 godina teško je ranjen u petak kasno navečer u termama kod Berlina.",
-      "A 25-year-old man was seriously wounded late on Friday evening at a spa near Berlin."
-     ],
-     [
-      "Pucnjava se dogodila u mjestu Bad Saarow, jugoistočno od glavnog grada Njemačke.",
-      "The shooting happened in the town of Bad Saarow, southeast of the German capital."
-     ],
-     [
-      "Policija i Hitna pomoć su pozvane malo prije ponoći.",
-      "The police and an ambulance were called shortly before midnight."
-     ]
-    ],
-    [
-     [
-      "Neko je pucao u vanjskom dijelu termi, gdje je bilo oko 125 ljudi.",
-      "Someone fired in the outdoor part of the spa, where there were about 125 people."
-     ],
-     [
-      "Nakon toga je pobjeglo nekoliko muškaraca u bademantilima, ogrtačima koji se nose poslije kupanja.",
-      "After that, several men fled in bathrobes, robes that are worn after bathing."
-     ],
-     [
-      "Policija sumnja da su oni povezani s napadom, ali ih još nije pronašla.",
-      "The police suspect that they are connected to the attack, but have not found them yet."
-     ],
-     [
-      "Goste i radnike je odvela na sigurno, a napadače je tražila i uz pomoć psa.",
-      "They took the guests and staff to safety and also searched for the attackers with the help of a dog."
-     ]
-    ],
-    [
-     [
-      "Ranjeni muškarac je iz Berlina i ljekari su ga operisali.",
-      "The wounded man is from Berlin, and doctors operated on him."
-     ],
-     [
-      "Još nije jasno da li su napadači htjeli pucati baš na njega.",
-      "It is not yet clear whether the attackers wanted to shoot at him in particular."
-     ],
-     [
-      "Policija istražuje slučaj kao pokušaj ubistva i već je razgovarala s prvim svjedocima.",
-      "The police are investigating the case as attempted murder and have already talked to the first witnesses."
-     ],
-     [
-      "Zamolila je sve koji su nešto vidjeli da se jave.",
-      "They asked everyone who saw something to come forward."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ranjen",
-     "wounded"
-    ],
-    [
-     "pucnjava",
-     "shooting"
-    ],
-    [
-     "terme",
-     "spa, thermal baths"
-    ],
-    [
-     "bademantil",
-     "bathrobe"
-    ],
-    [
-     "pobjeći",
-     "to flee, to escape"
-    ],
-    [
-     "napadač",
-     "attacker"
-    ],
-    [
-     "pokušaj",
-     "attempt"
-    ],
-    [
-     "svjedok",
-     "witness"
-    ]
-   ]
-  },
-  {
-   "id": "261226024",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/putovanja/nova-godina-u-banjoj-luci-smjestaj-od-300-docek-od-40-do-200-km/261226024",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226024.jpg",
-   "published": "2026-12-26T13:27:00+01:00",
-   "title": [
-    "Koliko košta doček Nove godine u Banjoj Luci",
-    "How much a New Year's celebration in Banja Luka costs"
-   ],
-   "body": [
-    [
-     [
-      "Banja Luka se priprema za novogodišnje praznike, a cijene su veoma različite.",
-      "Banja Luka is preparing for the New Year holidays, and prices vary a lot."
-     ],
-     [
-      "Jedan apartman za dvije osobe nudi se za 300 KM za dvije noći.",
-      "One apartment for two people is offered for 300 KM for two nights."
-     ],
-     [
-      "U nekim hotelima dvije noći za dvoje koštaju od 320 KM, a paketi s dodatnim uslugama su mnogo skuplji.",
-      "In some hotels two nights for two cost from 320 KM, and packages with extra services are much more expensive."
-     ]
-    ],
-    [
-     [
-      "Za doček u restoranu treba platiti oko 90 do 200 KM po osobi.",
-      "A celebration in a restaurant costs about 90 to 200 KM per person."
-     ],
-     [
-      "Negdje su u cijeni večera, muzika i piće, a negdje se hrana i piće plaćaju posebno.",
-      "In some places dinner, music and drinks are included in the price, and in others food and drinks are paid for separately."
-     ],
-     [
-      "Najjeftinije ulaznice koštaju 40 KM, ali neka mjesta su već rasprodana.",
-      "The cheapest tickets cost 40 KM, but some places are already sold out."
-     ],
-     [
-      "U parku \"Petar Kočić\" radi zimski sajam Zimzobal, gdje kuhano vino košta oko 5 KM, a ćevapi oko 12 KM.",
-      "In the \"Petar Kočić\" park there is the winter fair Zimzobal, where mulled wine costs about 5 KM and ćevapi about 12 KM."
-     ]
-    ],
-    [
-     [
-      "Grad je otkazao javni doček na Trgu Krajine, na kojem je trebala pjevati Neda Ukraden.",
-      "The city cancelled the public celebration on Krajina Square, where Neda Ukraden was supposed to sing."
-     ],
-     [
-      "Taj novac će dobiti Barič i Obrenovac kao pomoć.",
-      "That money will go to Barič and Obrenovac as aid."
-     ],
-     [
-      "Prvog januara većina prodavnica neće raditi, ali će pekare biti otvorene 24 sata.",
-      "On January 1 most shops will be closed, but bakeries will be open 24 hours."
-     ],
-     [
-      "Dan kasnije prodavnice rade od 8 do 16 sati, a tržni centri do 22 sata.",
-      "A day later shops are open from 8:00 to 16:00, and shopping centres until 22:00."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "cijena",
-     "price"
-    ],
-    [
-     "apartman",
-     "apartment (for guests)"
-    ],
-    [
-     "usluga",
-     "service"
-    ],
-    [
-     "ulaznica",
-     "ticket"
-    ],
-    [
-     "rasprodan",
-     "sold out"
-    ],
-    [
-     "sajam",
-     "fair"
-    ],
-    [
-     "otkazati",
-     "to cancel"
-    ],
-    [
-     "pekara",
-     "bakery"
-    ]
-   ]
-  },
-  {
-   "id": "261226071",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/sabor-islamske-zajednice-potvrdio-pitica-hodzica-i-kozlica-za-muftije-evo-ko-ce-voditi-uprave-rijaseta/261226071",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226071.jpg",
-   "published": "2026-12-26T13:25:00+01:00",
-   "title": [
-    "Sarajevo, Tuzla i Goražde dobili nove muftije",
-    "Sarajevo, Tuzla and Goražde get new muftis"
-   ],
-   "body": [
-    [
-     [
-      "Sabor Islamske zajednice u BiH danas je u Sarajevu potvrdio tri nova muftije.",
-      "The Assembly of the Islamic Community in BiH today confirmed three new muftis in Sarajevo."
-     ],
-     [
-      "Muftija je vjerski vođa muslimana u jednoj regiji.",
-      "A mufti is the religious leader of Muslims in a region."
-     ],
-     [
-      "Remzija Pitić će voditi Sarajevo, Elvir Hodžić Tuzlu, a Amel Kozlić Goražde.",
-      "Remzija Pitić will lead Sarajevo, Elvir Hodžić Tuzla, and Amel Kozlić Goražde."
-     ]
-    ],
-    [
-     [
-      "Pitić je rođen 1969. godine i od 2014. bio je muftija u Goraždu.",
-      "Pitić was born in 1969 and had been mufti in Goražde since 2014."
-     ],
-     [
-      "Novi posao počinje 1. januara 2027, a mandat mu traje do aprila 2029. godine.",
-      "He starts his new job on January 1, 2027, and his term lasts until April 2029."
-     ],
-     [
-      "Hodžić je sada glavni imam u Bratuncu, gdje je pomagao porodicama povratnika.",
-      "Hodžić is now the chief imam in Bratunac, where he helped families of returnees."
-     ],
-     [
-      "U Tuzli će zamijeniti Vahida Fazlovića, kojem je istekao mandat.",
-      "In Tuzla he will replace Vahid Fazlović, whose term has expired."
-     ],
-     [
-      "Kozlić je od 2010. godine glavni imam u Rogatici.",
-      "Kozlić has been the chief imam in Rogatica since 2010."
-     ]
-    ],
-    [
-     [
-      "Sabor je izabrao i Mehu Šljivu za zamjenika reisa Nedžada Grabusa, koji vodi Islamsku zajednicu.",
-      "The Assembly also elected Meho Šljivo as deputy to Reis Nedžad Grabus, who leads the Islamic Community."
-     ],
-     [
-      "Izabrano je i pet direktora uprava, a njihov mandat traje četiri godine.",
-      "Five directors of administrations were also elected, and their term lasts four years."
-     ],
-     [
-      "Grabus je zahvalio bivšim muftijama i rekao da želi dati priliku mlađim ljudima.",
-      "Grabus thanked the former muftis and said that he wants to give younger people a chance."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vjerski",
-     "religious"
-    ],
-    [
-     "vođa",
-     "leader"
-    ],
-    [
-     "potvrditi",
-     "to confirm"
-    ],
-    [
-     "mandat",
-     "term of office"
-    ],
-    [
-     "povratnik",
-     "returnee"
-    ],
-    [
-     "zamijeniti",
-     "to replace"
-    ],
-    [
-     "zamjenik",
-     "deputy"
-    ],
-    [
-     "prilika",
-     "chance, opportunity"
-    ]
-   ]
-  },
-  {
-   "id": "261226066",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/denver-potresa-veliki-skandal-derozan-usred-utakmice-napustio-dvoranu-jokic-zatecen/261226066",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226066.jpg",
-   "published": "2026-12-26T13:03:00+01:00",
-   "title": [
-    "DeRozan otišao tokom utakmice, Jokić tužan zbog saigrača",
-    "DeRozan walked out during a game, Jokić sad about his teammate"
-   ],
-   "body": [
-    [
-     [
-      "Košarkaš DeMar DeRozan napustio je dvoranu tokom utakmice Denvera protiv Los Angeles Lakersa.",
-      "Basketball player DeMar DeRozan left the arena during Denver's game against the Los Angeles Lakers."
-     ],
-     [
-      "Američki mediji pišu da je u srijedu tražio zamjenu nakon samo šest minuta igre.",
-      "American media write that on Wednesday he asked to be substituted after only six minutes of play."
-     ],
-     [
-      "Nije putovao ni na božićnu utakmicu protiv Golden Statea, koju je Denver dobio 116:108.",
-      "He also did not travel to the Christmas game against Golden State, which Denver won 116:108."
-     ]
-    ],
-    [
-     [
-      "Nikola Jokić je rekao da je tužan zbog odluke svog saigrača, ali da se takve stvari događaju.",
-      "Nikola Jokić said that he is sad about his teammate's decision, but that such things happen."
-     ],
-     [
-      "S njim još nije razgovarao.",
-      "He has not talked to him yet."
-     ],
-     [
-      "Jokić ga i dalje smatra velikim igračem i podsjetio je da je DeRozan 15. strijelac u historiji NBA lige.",
-      "Jokić still considers him a great player and recalled that DeRozan is the 15th top scorer in NBA history."
-     ],
-     [
-      "Trener David Adelman tvrdi da je priča o odlasku samo djelimično tačna.",
-      "Coach David Adelman claims that the story about his leaving is only partly true."
-     ],
-     [
-      "On želi da se problem riješi unutar kluba.",
-      "He wants the problem to be solved inside the club."
-     ]
-    ],
-    [
-     [
-      "DeRozan ima 37 godina i ljetos je potpisao ugovor na jednu godinu.",
-      "DeRozan is 37 years old and signed a one-year contract this summer."
-     ],
-     [
-      "U 26 utakmica je u prosjeku postizao 9,8 poena, ali je uvijek počinjao na klupi.",
-      "In 26 games he scored 9.8 points on average, but he always started on the bench."
-     ],
-     [
-      "ESPN navodi da je više puta bio nezadovoljan svojom ulogom.",
-      "ESPN reports that he was unhappy with his role several times."
-     ],
-     [
-      "Klub sada razmišlja o razmjeni igrača ili o prekidu ugovora.",
-      "The club is now thinking about a player trade or ending the contract."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napustiti",
-     "to leave"
-    ],
-    [
-     "dvorana",
-     "arena, hall"
-    ],
-    [
-     "zamjena",
-     "substitution"
-    ],
-    [
-     "saigrač",
-     "teammate"
-    ],
-    [
-     "klupa",
-     "bench"
-    ],
-    [
-     "nezadovoljan",
-     "unhappy, dissatisfied"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "prekid",
-     "termination, break"
-    ]
-   ]
-  },
-  {
-   "id": "261225252",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/javni-docek-nove-godine-u-sarajevu-ipak-ce-biti-odrzan-na-parkingu-iza-scc-a/261225252",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261225252.jpg",
-   "published": "2026-12-26T12:34:00+01:00",
-   "title": [
-    "Doček Nove godine u Sarajevu ipak na parkingu iza SCC-a",
-    "Sarajevo New Year's celebration will be in the car park behind SCC after all"
-   ],
-   "body": [
-    [
-     [
-      "Javni doček Nove godine u Sarajevu bit će na parkingu iza tržnog centra SCC.",
-      "The public New Year's celebration in Sarajevo will be in the car park behind the SCC shopping centre."
-     ],
-     [
-      "Prije nekoliko dana najavljeno je da će se koncert održati ispred centra, ali SCC nije dao saglasnost.",
-      "A few days ago it was announced that the concert would be held in front of the centre, but SCC did not give its consent."
-     ],
-     [
-      "Novu odluku je za Klix potvrdio organizator Nedim Srnja.",
-      "Organiser Nedim Srnja confirmed the new decision to Klix."
-     ]
-    ],
-    [
-     [
-      "Parking je privatan, pa se njegovo korištenje mora platiti.",
-      "The car park is private, so its use must be paid for."
-     ],
-     [
-      "Prema dogovoru, vlasnik parkinga će platiti pola tih troškova.",
-      "Under the agreement, the owner of the car park will pay half of those costs."
-     ],
-     [
-      "Srnja je rekao da su najvažniji sigurnost građana i slobodan put do bolnice.",
-      "Srnja said that the most important things are the safety of citizens and a clear road to the hospital."
-     ],
-     [
-      "Saobraćaj će raditi cijelu noć, a tramvaji i autobusi će voziti prema Ilidži i Baščaršiji.",
-      "Traffic will run all night, and trams and buses will go towards Ilidža and Baščaršija."
-     ]
-    ],
-    [
-     [
-      "Program počinje 31. decembra u 20:30, a nastupaju Zabranjeno pušenje, Bombaj štampa, Helem Nejse i drugi.",
-      "The programme starts on December 31 at 20:30, with performances by Zabranjeno pušenje, Bombaj štampa, Helem Nejse and others."
-     ],
-     [
-      "Dio večeri bit će posvećen pjevaču Halidu Bešliću.",
-      "Part of the evening will be dedicated to the singer Halid Bešlić."
-     ],
-     [
-      "U ponoć je planiran vatromet, iako je zamjenica gradonačelnika Mirela Džehverović bila protiv toga.",
-      "Fireworks are planned for midnight, although deputy mayor Mirela Džehverović was against them."
-     ],
-     [
-      "Grad je za organizaciju dao ugovor vrijedan 497.000 KM bez PDV-a.",
-      "The city awarded a contract worth 497,000 KM without VAT for the organisation."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "doček",
-     "welcome, New Year's celebration"
-    ],
-    [
-     "saglasnost",
-     "consent"
-    ],
-    [
-     "vlasnik",
-     "owner"
-    ],
-    [
-     "trošak",
-     "cost"
-    ],
-    [
-     "sigurnost",
-     "safety"
-    ],
-    [
-     "nastupati",
-     "to perform"
-    ],
-    [
-     "vatromet",
-     "fireworks"
-    ],
-    [
-     "ugovor",
-     "contract"
-    ]
-   ]
-  },
-  {
-   "id": "261226052",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/nizozemci-stigli-u-banju-luku-po-deketa-erik-ten-hag-licno-kontaktirao-borac/261226052",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226052.jpg",
-   "published": "2026-12-26T11:31:00+01:00",
-   "title": [
-    "Nizozemski Twente želi mladog napadača Borca Mateja Deketa",
-    "Dutch club Twente wants Borac's young striker Matej Deket"
-   ],
-   "body": [
-    [
-     [
-      "Nizozemski klub Twente želi kupiti Mateja Deketa, napadača banjalučkog Borca koji ima 17 godina.",
-      "The Dutch club Twente wants to buy Matej Deket, the 17-year-old striker of Borac from Banja Luka."
-     ],
-     [
-      "Mediji u Nizozemskoj pišu da je klub već poslao ponudu od više miliona eura.",
-      "Media in the Netherlands write that the club has already sent an offer of several million euros."
-     ],
-     [
-      "Prema portalu Twentefans, Borcu se javio i tehnički direktor Twentea Erik ten Hag.",
-      "According to the website Twentefans, Twente's technical director Erik ten Hag also contacted Borac."
-     ]
-    ],
-    [
-     [
-      "Tačna suma nije poznata, ali se govori o najmanje četiri miliona eura.",
-      "The exact sum is not known, but there is talk of at least four million euros."
-     ],
-     [
-      "Borac navodno traži najmanje sedam miliona.",
-      "Borac is reportedly asking for at least seven million."
-     ],
-     [
-      "Potpredsjednik kluba Bogoljub Zeljković potvrdio je u petak da pregovaraju o jednoj zvaničnoj ponudi.",
-      "The club's vice-president Bogoljub Zeljković confirmed on Friday that they are negotiating over one official offer."
-     ],
-     [
-      "Ipak, nije htio reći ko ju je poslao.",
-      "However, he did not want to say who sent it."
-     ]
-    ],
-    [
-     [
-      "Deket je ove sezone postigao 11 golova u 30 utakmica.",
-      "Deket has scored 11 goals in 30 matches this season."
-     ],
-     [
-      "Za njega se zanimaju i Atalanta, Lazio, Udinese i Salzburg.",
-      "Atalanta, Lazio, Udinese and Salzburg are also interested in him."
-     ],
-     [
-      "Sportski direktor Oliver Jandrić rekao je da Deket ne može otići prije 18. rođendana.",
-      "Sporting director Oliver Jandrić said that Deket cannot leave before his 18th birthday."
-     ],
-     [
-      "Zato će u Borcu ostati najmanje do ljeta, a ugovor ima do 2029. godine.",
-      "That is why he will stay at Borac at least until the summer, and he has a contract until 2029."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napadač",
-     "striker, attacker"
-    ],
-    [
-     "ponuda",
-     "offer"
-    ],
-    [
-     "najmanje",
-     "at least"
-    ],
-    [
-     "navodno",
-     "reportedly"
-    ],
-    [
-     "pregovarati",
-     "to negotiate"
-    ],
-    [
-     "zvaničan",
-     "official"
-    ],
-    [
-     "postići",
-     "to score, to achieve"
-    ],
-    [
-     "ugovor",
-     "contract"
-    ]
-   ]
-  },
-  {
-   "id": "261226048",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/branko-duric-duro-se-izvinio-zbog-pjesme-vogosca-i-bare-siguran-sam-da-autor-nije-imao-namjeru-vrijedati-zene/261226048",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226048.jpg",
-   "published": "2026-12-26T11:15:00+01:00",
-   "title": [
-    "Branko Đurić Đuro izvinio se zbog pjesme \"Vogošća i Bare\"",
-    "Branko Đurić Đuro apologised for the song \"Vogošća i Bare\""
-   ],
-   "body": [
-    [
-     [
-      "Glumac i muzičar Branko Đurić Đuro izvinio se svima koje je povrijedila pjesma \"Vogošća i Bare\".",
-      "Actor and musician Branko Đurić Đuro apologised to everyone who was hurt by the song \"Vogošća i Bare\"."
-     ],
-     [
-      "Pjesmu je napisao Elvis J. Kurtović, a Đurić je pjeva zajedno s njim.",
-      "The song was written by Elvis J. Kurtović, and Đurić sings it together with him."
-     ],
-     [
-      "Objavljena je u četvrtak, a dio javnosti smatra da njen tekst vrijeđa žene.",
-      "It was released on Thursday, and part of the public thinks that its lyrics insult women."
-     ]
-    ],
-    [
-     [
-      "Đurić kaže da je pjesma satira o muškarcu koji je previše ljubomoran.",
-      "Đurić says that the song is a satire about a man who is too jealous."
-     ],
-     [
-      "Siguran je da autor nije imao namjeru vrijeđati žene.",
-      "He is sure that the author had no intention of insulting women."
-     ],
-     [
-      "Prema njegovim riječima, Kurtović u pjesmama često igra lošeg lika da bi kritikovao takvo ponašanje.",
-      "According to him, Kurtović often plays a bad character in his songs in order to criticise such behaviour."
-     ],
-     [
-      "Dodao je da je tužno što se satira danas mora objašnjavati.",
-      "He added that it is sad that satire has to be explained today."
-     ],
-     [
-      "On misli da su ljudi osamdesetih godina bili otvoreniji za takav humor.",
-      "He thinks that people in the eighties were more open to that kind of humour."
-     ]
-    ],
-    [
-     [
-      "Federalno ministarstvo okoliša i turizma dalo je 10.318 KM za Kurtovićev projekt, u kojem je i ova pjesma.",
-      "The Federal Ministry of Environment and Tourism gave 10,318 KM for Kurtović's project, which includes this song."
-     ],
-     [
-      "Ministrica Nasiha Pozder tvrdi da Ministarstvo nije platilo snimanje.",
-      "Minister Nasiha Pozder claims that the ministry did not pay for the recording."
-     ],
-     [
-      "Zato je tražila da se logo Ministarstva ukloni iz spota.",
-      "That is why she asked for the ministry's logo to be removed from the video."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "izviniti se",
-     "to apologise"
-    ],
-    [
-     "povrijediti",
-     "to hurt"
-    ],
-    [
-     "vrijeđati",
-     "to insult"
-    ],
-    [
-     "ljubomoran",
-     "jealous"
-    ],
-    [
-     "namjera",
-     "intention"
-    ],
-    [
-     "ponašanje",
-     "behaviour"
-    ],
-    [
-     "ukloniti",
-     "to remove"
-    ],
-    [
-     "spot",
-     "music video"
-    ]
-   ]
-  },
-  {
-   "id": "261226043",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/kucaiured/kako-ukloniti-vosak-od-svijece-s-drvenog-stola-bez-ostecenja-povrsine/261226043",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226043.jpg",
-   "published": "2026-12-26T10:56:00+01:00",
-   "title": [
-    "Kako ukloniti vosak od svijeće s drvenog stola",
-    "How to remove candle wax from a wooden table"
-   ],
-   "body": [
-    [
-     [
-      "Svijeće su česta dekoracija za praznike, ali nekoliko kapi voska može ostaviti trag na drvenom stolu.",
-      "Candles are a common holiday decoration, but a few drops of wax can leave a mark on a wooden table."
-     ],
-     [
-      "Najvažnije je da vosak ne brišete dok je još topao.",
-      "The most important thing is not to wipe the wax while it is still warm."
-     ],
-     [
-      "Tada se može proširiti ili ući dublje u drvo, pa treba sačekati da postane tvrd.",
-      "It can then spread or go deeper into the wood, so you should wait until it becomes hard."
-     ]
-    ],
-    [
-     [
-      "Nakon toga stavite kocke leda u plastičnu kesu i kratko je držite na vosku.",
-      "After that, put ice cubes in a plastic bag and hold it on the wax briefly."
-     ],
-     [
-      "Hladan vosak lakše puca i odvaja se od stola.",
-      "Cold wax breaks more easily and comes off the table."
-     ],
-     [
-      "Zatim ga polako podignite plastičnom karticom, ali nemojte jako pritiskati.",
-      "Then lift it slowly with a plastic card, but do not press hard."
-     ],
-     [
-      "Metalni nož nije dobra ideja, jer može ogrebati površinu.",
-      "A metal knife is not a good idea, because it can scratch the surface."
-     ],
-     [
-      "Male komade na kraju obrišite mekom krpom.",
-      "At the end, wipe off the small pieces with a soft cloth."
-     ]
-    ],
-    [
-     [
-      "Ako ostane tanak sloj, koristite samo sredstvo za čišćenje koje odgovara vašem namještaju.",
-      "If a thin layer remains, use only a cleaning product that suits your furniture."
-     ],
-     [
-      "Prvo ga probajte na mjestu koje se manje vidi.",
-      "First try it on a spot that is less visible."
-     ],
-     [
-      "Posebno pazite na svijeće u boji, jer i boja može ostaviti trag.",
-      "Be especially careful with coloured candles, because the colour can leave a mark too."
-     ],
-     [
-      "Problem možete spriječiti ako svijeću stavite na stabilan stalak ili podlogu.",
-      "You can prevent the problem if you put the candle in a stable holder or on a base."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "svijeća",
-     "candle"
-    ],
-    [
-     "vosak",
-     "wax"
-    ],
-    [
-     "trag",
-     "mark, trace"
-    ],
-    [
-     "kesa",
-     "bag"
-    ],
-    [
-     "površina",
-     "surface"
-    ],
-    [
-     "krpa",
-     "cloth"
-    ],
-    [
-     "sloj",
-     "layer"
-    ],
-    [
-     "namještaj",
-     "furniture"
     ]
    ]
   }
