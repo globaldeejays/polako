@@ -1,17 +1,915 @@
 {
- "updated": "2026-12-28T18:43:34+01:00",
+ "updated": "2026-12-29T07:43:24+01:00",
  "front": [
-  "261228225",
-  "261228241",
-  "261228244",
-  "261228251",
-  "261228242",
-  "261228246",
-  "261228228",
-  "261228222",
-  "261228249"
+  "261229004",
+  "261229005",
+  "261229003",
+  "261228279",
+  "261229016",
+  "261229007",
+  "261228292",
+  "261228248",
+  "261228167"
  ],
  "articles": [
+  {
+   "id": "261229016",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/u-vogosci-moguc-prekid-grijanja-bags-energotehnika-ponovo-nema-dovoljno-mazuta/261229016",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261229016.jpg",
+   "published": "2026-12-29T07:25:00+01:00",
+   "title": [
+    "Vogošća bi mogla ostati bez grijanja jer nema dovoljno mazuta",
+    "Vogošća could be left without heating because there is not enough fuel oil"
+   ],
+   "body": [
+    [
+     [
+      "Stanovnici Vogošće od utorka, 29. decembra, mogli bi imati problema s grijanjem.",
+      "Residents of Vogošća could have problems with heating from Tuesday, December 29."
+     ],
+     [
+      "Kompanija BAGS Energotehnika obavijestila je korisnike da nema dovoljno mazuta, teškog goriva za grijanje.",
+      "The company BAGS Energotehnika informed its users that it does not have enough mazut, a heavy fuel for heating."
+     ],
+     [
+      "Moguće je i da grijanje potpuno prestane raditi.",
+      "It is also possible that the heating will stop working completely."
+     ]
+    ],
+    [
+     [
+      "Kompanija grije skoro 700 domaćinstava, a njen većinski vlasnik je Kanton Sarajevo.",
+      "The company heats almost 700 households, and its majority owner is Sarajevo Canton."
+     ],
+     [
+      "Uprava kaže da s nadležnima traži rješenje i moli građane za strpljenje.",
+      "The management says that it is looking for a solution with the authorities and asks citizens for patience."
+     ],
+     [
+      "Ipak, nije objasnila koliko mazuta još ima ni kada bi mogla stići nova količina.",
+      "Still, it did not explain how much fuel oil it still has or when a new quantity could arrive."
+     ]
+    ],
+    [
+     [
+      "Vogošća je i prošlih sezona ostajala bez grijanja kada je bilo najhladnije.",
+      "In past seasons, too, Vogošća was left without heating when it was coldest."
+     ],
+     [
+      "Tokom zime 2024. stanovnici su se u znak protesta zajedno grijali oko vatre.",
+      "During the winter of 2024, residents warmed themselves together around a fire as a sign of protest."
+     ],
+     [
+      "Direktor Mirsad Jašarević je početkom oktobra najavio da se to neće ponoviti.",
+      "Director Mirsad Jašarević announced in early October that this would not happen again."
+     ],
+     [
+      "Tada je rekao da razumije strah građana, ali da je kompanija spremnija nego ikada.",
+      "He said then that he understands citizens' fear, but that the company is more prepared than ever."
+     ],
+     [
+      "Radijatori u Vogošći su ipak bili hladni i 20. oktobra, jer se čekao mazut.",
+      "The radiators in Vogošća were nevertheless still cold on October 20, because fuel oil was being awaited."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "grijanje",
+     "heating"
+    ],
+    [
+     "mazut",
+     "fuel oil"
+    ],
+    [
+     "gorivo",
+     "fuel"
+    ],
+    [
+     "domaćinstvo",
+     "household"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "strpljenje",
+     "patience"
+    ],
+    [
+     "količina",
+     "quantity"
+    ],
+    [
+     "strah",
+     "fear"
+    ]
+   ]
+  },
+  {
+   "id": "261229007",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/pjanic-izdvojio-igraca-koji-ga-posebno-odusevljava-govorio-i-o-borbi-za-titulu-u-italiji/261229007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261229007.jpg",
+   "published": "2026-12-29T06:55:00+01:00",
+   "title": [
+    "Miralem Pjanić otkrio koji ga igrač u Italiji najviše oduševljava",
+    "Miralem Pjanić revealed which player in Italy impresses him most"
+   ],
+   "body": [
+    [
+     [
+      "Bivši bosanskohercegovački fudbaler Miralem Pjanić govorio je o italijanskoj ligi za La Gazzettu dello Sport.",
+      "Former Bosnian footballer Miralem Pjanić talked about the Italian league to La Gazzetta dello Sport."
+     ],
+     [
+      "Pjanić je u Dubaiju, gdje je došao na dodjelu nagrada Globe Soccer.",
+      "Pjanić is in Dubai, where he came for the Globe Soccer awards ceremony."
+     ],
+     [
+      "Nekada je igrao za Romu i Juventus, a danas radi kao fudbalski agent.",
+      "He once played for Roma and Juventus, and today he works as a football agent."
+     ]
+    ],
+    [
+     [
+      "Rekao je da je prije početka sezone Inter bio njegov favorit za titulu.",
+      "He said that before the start of the season Inter was his favorite for the title."
+     ],
+     [
+      "Posebno ga je iznenadio Lazio, koji ove sezone igra vrlo dobro.",
+      "He was especially surprised by Lazio, which is playing very well this season."
+     ],
+     [
+      "Ipak, treba vidjeti može li Lazio zadržati isti ritam do kraja.",
+      "Still, it remains to be seen whether Lazio can keep the same pace until the end."
+     ],
+     [
+      "Pjanić misli da se i Roma može boriti za prvo mjesto.",
+      "Pjanić thinks that Roma can also fight for first place."
+     ],
+     [
+      "Pohvalio je rad njenog trenera Gian Piera Gasperinija, ali je dodao da je liga još duga.",
+      "He praised the work of its coach Gian Piero Gasperini, but added that the league is still long."
+     ]
+    ],
+    [
+     [
+      "Za trenera Juventusa Luciana Spallettija rekao je da ima veliko iskustvo i da zna voditi tim.",
+      "He said of Juventus coach Luciano Spalletti that he has great experience and knows how to lead a team."
+     ],
+     [
+      "Juventus je imao teškoća, ali se sada vraća na pravi put.",
+      "Juventus had difficulties, but it is now returning to the right path."
+     ],
+     [
+      "Novinar ga je na kraju pitao koji igrač u ligi kod njega još budi emocije.",
+      "At the end, the journalist asked him which player in the league still stirs emotions in him."
+     ],
+     [
+      "Pjanić je kratko odgovorio: \"Nico Paz.\"",
+      "Pjanić answered briefly: \"Nico Paz.\""
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "bivši",
+     "former"
+    ],
+    [
+     "dodjela nagrada",
+     "awards ceremony"
+    ],
+    [
+     "titula",
+     "title"
+    ],
+    [
+     "zadržati",
+     "to keep"
+    ],
+    [
+     "pohvaliti",
+     "to praise"
+    ],
+    [
+     "iskustvo",
+     "experience"
+    ],
+    [
+     "teškoća",
+     "difficulty"
+    ]
+   ]
+  },
+  {
+   "id": "261228279",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/tajna-studija-otkriva-koliko-su-americke-zracne-snage-bile-nespremne-za-rat-s-iranom-potrebno-10-godina-za-obnovu/261228279",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228279.jpg",
+   "published": "2026-12-29T06:50:00+01:00",
+   "title": [
+    "Tajna studija: Američka avijacija nije bila spremna za rat s Iranom",
+    "Secret study: The American air force was not ready for the war with Iran"
+   ],
+   "body": [
+    [
+     [
+      "Američke zračne snage ušle su u rat s Iranom bez dovoljno ljudi za planiranje napada.",
+      "The American air forces entered the war with Iran without enough people for planning attacks."
+     ],
+     [
+      "To piše u tajnoj studiji do koje je došao New York Times.",
+      "That is written in a secret study obtained by the New York Times."
+     ],
+     [
+      "Studija ima oko 80 stranica, a napravili su je analitičari organizacije RAND.",
+      "The study has about 80 pages, and it was made by analysts of the organization RAND."
+     ],
+     [
+      "Oni su razgovarali s desetinama oficira o prvih 40 dana rata, koji je počeo 28. februara.",
+      "They talked with dozens of officers about the first 40 days of the war, which began on February 28."
+     ]
+    ],
+    [
+     [
+      "U tom periodu SAD je izveo više od 12.000 udara na Iran.",
+      "In that period the USA carried out more than 12,000 strikes on Iran."
+     ],
+     [
+      "Vojska je potrošila dvaput više municije nego što je očekivala.",
+      "The military used twice as much ammunition as it had expected."
+     ],
+     [
+      "Za nove zalihe nekih raketa trebat će od 5 do 10 godina.",
+      "New stocks of some missiles will take from 5 to 10 years."
+     ],
+     [
+      "Autori upozoravaju da bi zato mogući rat s Kinom bio veliki problem.",
+      "The authors warn that a possible war with China would therefore be a big problem."
+     ]
+    ],
+    [
+     [
+      "Iran je na početku rata prekinuo sigurne telefonske i e-mail veze američke vojske.",
+      "At the start of the war, Iran cut the secure telephone and e-mail connections of the American military."
+     ],
+     [
+      "Oficiri su zato neke podatke o ciljevima slali preko aplikacije Signal.",
+      "Because of that, officers sent some data about targets through the Signal app."
+     ],
+     [
+      "Prema studiji, loše veze su doprinijele tome da Kuvajt greškom obori tri američka aviona.",
+      "According to the study, bad connections contributed to Kuwait shooting down three American planes by mistake."
+     ],
+     [
+      "Zračne snage nisu htjele komentarisati studiju, a Pentagon tvrdi da je vojska postigla historijski uspjeh.",
+      "The air forces did not want to comment on the study, and the Pentagon claims that the military achieved a historic success."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "studija",
+     "study"
+    ],
+    [
+     "tajni",
+     "secret (adj.)"
+    ],
+    [
+     "zračne snage",
+     "air force"
+    ],
+    [
+     "municija",
+     "ammunition"
+    ],
+    [
+     "zaliha",
+     "stock, supply"
+    ],
+    [
+     "veza",
+     "connection"
+    ],
+    [
+     "oboriti",
+     "to shoot down"
+    ],
+    [
+     "cilj",
+     "target, goal"
+    ]
+   ]
+  },
+  {
+   "id": "261229004",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/dalje-ruke-od-kube-talas-protesta-od-los-angelesa-do-atine-hiljade-ljudi-na-ulicama-protiv-udara-na-havanu/261229004",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261229004.jpg",
+   "published": "2026-12-29T06:44:00+01:00",
+   "title": [
+    "Hiljade ljudi u svijetu protestovale protiv napada na Kubu",
+    "Thousands of people around the world protested against the attack on Cuba"
+   ],
+   "body": [
+    [
+     [
+      "U mnogim gradovima svijeta ljudi su u ponedjeljak protestovali protiv američkog napada na Kubu.",
+      "In many cities around the world, people protested on Monday against the American attack on Cuba."
+     ],
+     [
+      "U SAD-u su protesti održani u Los Angelesu, New Yorku, Washingtonu, Seattleu i Miamiju.",
+      "In the USA, protests were held in Los Angeles, New York, Washington, Seattle and Miami."
+     ],
+     [
+      "U Los Angelesu su ljudi nosili kubanske zastave i natpise \"Pustite Kubu da živi\".",
+      "In Los Angeles, people carried Cuban flags and signs saying \"Let Cuba live\"."
+     ],
+     [
+      "Blizu Bijele kuće okupilo se oko 100 ljudi, ali Trump tada nije bio tamo.",
+      "About 100 people gathered near the White House, but Trump was not there at the time."
+     ]
+    ],
+    [
+     [
+      "U Miamiju su stotine Amerikanaca kubanskog porijekla ranije tog dana slavile napad.",
+      "In Miami, hundreds of Americans of Cuban origin celebrated the attack earlier that day."
+     ],
+     [
+      "U Rimu je više od 1.000 ljudi protestovalo ispred američke ambasade.",
+      "In Rome, more than 1,000 people protested in front of the American embassy."
+     ],
+     [
+      "Policija kaže da je u Atini bilo oko 1.500 ljudi, a skoro isto toliko u Solunu.",
+      "Police say that there were about 1,500 people in Athens, and almost as many in Thessaloniki."
+     ],
+     [
+      "U Madridu je jedna penzionerka od 77 godina rekla da je Kuba draga mnogim Špancima.",
+      "In Madrid, a 77-year-old pensioner said that Cuba is dear to many Spaniards."
+     ]
+    ],
+    [
+     [
+      "Protesta je bilo i u Latinskoj Americi, a u Havani se ljudima pridružio predsjednik Miguel Díaz-Canel.",
+      "There were protests in Latin America too, and in Havana President Miguel Díaz-Canel joined the people."
+     ],
+     [
+      "SAD je u ponedjeljak prije zore napao brodogradilište u Havani, mjesto gdje se prave i popravljaju brodovi.",
+      "The USA attacked a shipyard in Havana before dawn on Monday, a place where ships are built and repaired."
+     ],
+     [
+      "Trump tvrdi da je cilj bio program dronova i raketa koji prijeti Americi, ali nije pokazao dokaze.",
+      "Trump claims that the target was a drone and missile program that threatens America, but he has not shown evidence."
+     ],
+     [
+      "Kuba to negira i prekinula je diplomatske odnose s Washingtonom.",
+      "Cuba denies this and has cut diplomatic relations with Washington."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "protest",
+     "protest"
+    ],
+    [
+     "zastava",
+     "flag"
+    ],
+    [
+     "natpis",
+     "sign, inscription"
+    ],
+    [
+     "okupiti se",
+     "to gather"
+    ],
+    [
+     "porijeklo",
+     "origin"
+    ],
+    [
+     "brodogradilište",
+     "shipyard"
+    ],
+    [
+     "dokaz",
+     "evidence, proof"
+    ],
+    [
+     "negirati",
+     "to deny"
+    ]
+   ]
+  },
+  {
+   "id": "261229005",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/oglasila-se-kcerka-fidela-castra-nakon-americkog-udara-diktaturama-je-potreban-pritisak-izvana-da-bi-pale/261229005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261229005.jpg",
+   "published": "2026-12-29T06:38:00+01:00",
+   "title": [
+    "Kćerka Fidela Castra poslala poruku porodici na Kubi",
+    "Fidel Castro's daughter sent a message to her family in Cuba"
+   ],
+   "body": [
+    [
+     [
+      "Alina Fernandez, kćerka Fidela Castra, javila se nakon američkog napada na Kubu.",
+      "Alina Fernandez, the daughter of Fidel Castro, spoke out after the American attack on Cuba."
+     ],
+     [
+      "Ona ima 70 godina i živi u egzilu na Floridi, daleko od svoje domovine.",
+      "She is 70 years old and lives in exile in Florida, far from her homeland."
+     ],
+     [
+      "Pozvala je članove porodice koji su u kubanskoj vlasti da pogledaju u kakvom je stanju zemlja.",
+      "She called on family members who are in the Cuban government to look at the state the country is in."
+     ]
+    ],
+    [
+     [
+      "Za New York Post je rekla da bi joj bilo draže da je vlada Kube pregovarala.",
+      "She told the New York Post that she would have preferred it if the government of Cuba had negotiated."
+     ],
+     [
+      "Dodala je da to izgleda nije bilo moguće.",
+      "She added that this apparently was not possible."
+     ],
+     [
+      "Poručila je porodici da misli na kubanski narod i da u životu nekada treba prihvatiti poraz.",
+      "She told her family to think of the Cuban people and that sometimes in life one should accept defeat."
+     ],
+     [
+      "Ona već dugo vjeruje da diktature padaju tek kada postoji pritisak izvana.",
+      "She has long believed that dictatorships fall only when there is pressure from outside."
+     ]
+    ],
+    [
+     [
+      "Fernandez je napustila Kubu 1993. godine i otada je poznata kritičarka vladajuće partije.",
+      "Fernandez left Cuba in 1993 and has since been a well-known critic of the ruling party."
+     ],
+     [
+      "Njen amidža Raúl Castro ima 95 godina i više nije predsjednik države ni partije.",
+      "Her uncle Raúl Castro is 95 years old and is no longer president of the state or the party."
+     ],
+     [
+      "Ipak, neki ljudi misle da on i dalje stvarno vodi zemlju.",
+      "Still, some people think that he really continues to lead the country."
+     ],
+     [
+      "Nakon napada, američki predsjednik Donald Trump ponudio je Kubi pomoć da \"bude slobodna\".",
+      "After the attack, American President Donald Trump offered Cuba help to \"be free\"."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "egzil",
+     "exile"
+    ],
+    [
+     "vlast",
+     "government, power"
+    ],
+    [
+     "pregovarati",
+     "to negotiate"
+    ],
+    [
+     "poraz",
+     "defeat"
+    ],
+    [
+     "diktatura",
+     "dictatorship"
+    ],
+    [
+     "pritisak",
+     "pressure"
+    ],
+    [
+     "napustiti",
+     "to leave"
+    ],
+    [
+     "amidža",
+     "uncle (father's brother)"
+    ]
+   ]
+  },
+  {
+   "id": "261229003",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/sta-je-donroeova-doktrina-trump-principom-iz-19-vijeka-pravda-napad-na-kubu-i-druge-zemlje/261229003",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261229003.jpg",
+   "published": "2026-12-29T06:28:00+01:00",
+   "title": [
+    "Šta je \"Donroeova doktrina\" kojom Trump objašnjava napad na Kubu",
+    "What is the \"Donroe Doctrine\" with which Trump explains the attack on Cuba"
+   ],
+   "body": [
+    [
+     [
+      "Američki predsjednik Donald Trump napad na Havanu objašnjava jednim starim principom iz 19. vijeka.",
+      "American President Donald Trump explains the attack on Havana with an old principle from the 19th century."
+     ],
+     [
+      "To je Monroeova doktrina, koja je na početku bila usmjerena protiv evropskog kolonijalizma u Americi.",
+      "It is the Monroe Doctrine, which was at first directed against European colonialism in the Americas."
+     ],
+     [
+      "Trump svoju verziju zove \"Donroeova doktrina\", a to ime spaja riječi Donald i Monroe.",
+      "Trump calls his version the \"Donroe Doctrine\", and that name joins the words Donald and Monroe."
+     ],
+     [
+      "Ime je počeo koristiti nakon hapšenja venecuelanskog predsjednika Nicolása Madura početkom 2026. godine.",
+      "He began using the name after the arrest of Venezuelan President Nicolás Maduro in early 2026."
+     ]
+    ],
+    [
+     [
+      "Trump je rekao da SAD nikada neće dozvoliti prijetnje u svom dijelu svijeta.",
+      "Trump said that the USA will never allow threats in its part of the world."
+     ],
+     [
+      "Njegova vlada tvrdi da Kuba direktno prijeti Americi dronovima, raketama i torpedima.",
+      "His government claims that Cuba directly threatens America with drones, missiles and torpedoes."
+     ],
+     [
+      "Trump kaže i da Kina, Rusija i Iran žele iskoristiti to što je Kuba blizu američke obale.",
+      "Trump also says that China, Russia and Iran want to take advantage of the fact that Cuba is close to the American coast."
+     ],
+     [
+      "Ministar odbrane Pete Hegseth rekao je da je ova doktrina \"živa i zdrava\".",
+      "Defense Secretary Pete Hegseth said that this doctrine is \"alive and well\"."
+     ]
+    ],
+    [
+     [
+      "Kritičari se boje da se u regiju vraća politika sile.",
+      "Critics fear that the politics of force is returning to the region."
+     ],
+     [
+      "Istraživač Arturo Lopez-Levy smatra da Washington probleme regije pokušava riješiti silom.",
+      "Researcher Arturo Lopez-Levy believes that Washington is trying to solve the region's problems by force."
+     ],
+     [
+      "Važnu ulogu ima i državni sekretar Marco Rubio, čija je porodica došla s Kube.",
+      "Secretary of State Marco Rubio, whose family came from Cuba, also has an important role."
+     ],
+     [
+      "On kaže da je napad bio potreban zbog sigurnosti SAD-a.",
+      "He says that the attack was necessary for the security of the USA."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "doktrina",
+     "doctrine"
+    ],
+    [
+     "vijek",
+     "century"
+    ],
+    [
+     "hapšenje",
+     "arrest"
+    ],
+    [
+     "prijetnja",
+     "threat"
+    ],
+    [
+     "obala",
+     "coast"
+    ],
+    [
+     "sila",
+     "force"
+    ],
+    [
+     "uloga",
+     "role"
+    ],
+    [
+     "sigurnost",
+     "security, safety"
+    ]
+   ]
+  },
+  {
+   "id": "261228292",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/tijana-dapcevic-priredila-nezaboravnu-noc-u-sarajevu-publika-uzivala-u-nastupu-preko-puta-vijecnice/261228292",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228292.jpg",
+   "published": "2026-12-28T22:48:00+01:00",
+   "title": [
+    "Tijana Dapčević otvorila praznične koncerte kod sarajevske Vijećnice",
+    "Tijana Dapčević opened the holiday concerts by Sarajevo's City Hall"
+   ],
+   "body": [
+    [
+     [
+      "Pjevačica Tijana Dapčević nastupila je u ponedjeljak navečer na otvorenom u Sarajevu.",
+      "Singer Tijana Dapčević performed outdoors in Sarajevo on Monday evening."
+     ],
+     [
+      "Koncert je održan na Trgu Prve brigade policije, preko puta Vijećnice.",
+      "The concert was held on the First Police Brigade Square, across from the City Hall."
+     ],
+     [
+      "Na trgu se okupilo mnogo ljudi, a publika je pljeskala i snimala nastup telefonima.",
+      "Many people gathered on the square, and the audience clapped and filmed the performance with their phones."
+     ]
+    ],
+    [
+     [
+      "Dapčević pjeva već više od 20 godina.",
+      "Dapčević has been singing for more than 20 years."
+     ],
+     [
+      "Publika je najbolje zna po pjesmama \"Sve je isto, samo njega nema\", \"Negativ\" i \"Julijana\".",
+      "The audience knows her best for the songs \"Everything is the same, only he is gone\", \"Negative\" and \"Julijana\"."
+     ],
+     [
+      "Godine 2014. predstavljala je Makedoniju na Eurosongu s pjesmom \"To the Sky\".",
+      "In 2014 she represented Macedonia at Eurovision with the song \"To the Sky\"."
+     ]
+    ],
+    [
+     [
+      "Ovo je bio prvi od pet besplatnih koncerata na istom mjestu.",
+      "This was the first of five free concerts at the same place."
+     ],
+     [
+      "U utorak pjeva Neno Belan, a u srijedu nastupa grupa Valentino.",
+      "Neno Belan sings on Tuesday, and the band Valentino performs on Wednesday."
+     ],
+     [
+      "Za 31. decembar nije planiran koncert na ovom trgu.",
+      "No concert is planned on this square for December 31."
+     ],
+     [
+      "Program se nastavlja 1. januara, kada sviraju Divlje jagode, a 2. januara dolazi Tony Cetinski.",
+      "The program continues on January 1, when Divlje jagode play, and on January 2 Tony Cetinski is coming."
+     ],
+     [
+      "Svi koncerti počinju u 20 sati, a program dijelom plaća Turistička zajednica Kantona Sarajevo.",
+      "All concerts start at 8 p.m., and the program is partly paid for by the Tourist Board of Sarajevo Canton."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pjevačica",
+     "singer (female)"
+    ],
+    [
+     "nastupiti",
+     "to perform"
+    ],
+    [
+     "trg",
+     "square"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "pljeskati",
+     "to clap"
+    ],
+    [
+     "besplatan",
+     "free of charge"
+    ],
+    [
+     "predstavljati",
+     "to represent"
+    ]
+   ]
+  },
+  {
+   "id": "261228167",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/tehnologija/citate-sve-mailove-u-gmailu-na-racunaru-od-januara-bi-dio-poruka-mogao-prestati-stizati/261228167",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228167.jpg",
+   "published": "2026-12-28T21:26:00+01:00",
+   "title": [
+    "Gmail od januara prestaje preuzimati poruke s drugih adresa",
+    "From January, Gmail will stop collecting messages from other addresses"
+   ],
+   "body": [
+    [
+     [
+      "Neki korisnici Gmaila na računaru od januara 2027. možda više neće dobijati sve svoje poruke.",
+      "From January 2027, some Gmail users on a computer may no longer receive all their messages."
+     ],
+     [
+      "Google gasi dvije opcije koje u Gmail donose poštu s drugih adresa.",
+      "Google is shutting down two options that bring mail from other addresses into Gmail."
+     ],
+     [
+      "To su Gmailify i opcija za provjeru pošte s drugih računa.",
+      "These are Gmailify and the option for checking mail from other accounts."
+     ],
+     [
+      "Google je naveo samo mjesec, ali ne i tačan dan.",
+      "Google gave only the month, but not the exact day."
+     ]
+    ],
+    [
+     [
+      "Promjena je važna za ljude koji u Gmailu čitaju i poštu s Yahooa, Outlooka ili poslovne adrese.",
+      "The change is important for people who also read mail from Yahoo, Outlook or a business address in Gmail."
+     ],
+     [
+      "U postavkama Gmaila na računaru možete provjeriti da li je tamo upisana neka druga adresa.",
+      "In the Gmail settings on a computer you can check whether another address is entered there."
+     ],
+     [
+      "Ako jeste, nove poruke s te adrese više neće stizati u Gmail.",
+      "If it is, new messages from that address will no longer arrive in Gmail."
+     ],
+     [
+      "Ta adresa će i dalje raditi, a stare poruke ostaju u Gmailu.",
+      "That address will still work, and the old messages stay in Gmail."
+     ]
+    ],
+    [
+     [
+      "Najbolja zamjena je automatsko prosljeđivanje, koje se uključuje u postavkama druge adrese.",
+      "The best replacement is automatic forwarding, which is turned on in the settings of the other address."
+     ],
+     [
+      "Aplikacija Gmail na telefonu i dalje može prikazati poštu s više računa.",
+      "The Gmail app on a phone can still show mail from several accounts."
+     ],
+     [
+      "Google kaže da ova promjena donosi modernije povezivanje računa i bolju sigurnost.",
+      "Google says that this change brings a more modern way of connecting accounts and better security."
+     ],
+     [
+      "Kompanija je htjela ukinuti i slanje poruka s druge adrese, ali je odustala nakon kritika korisnika.",
+      "The company also wanted to end sending messages from another address, but it gave up after criticism from users."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "poruka",
+     "message"
+    ],
+    [
+     "račun",
+     "account; bill"
+    ],
+    [
+     "pošta",
+     "mail, post"
+    ],
+    [
+     "postavke",
+     "settings"
+    ],
+    [
+     "zamjena",
+     "replacement"
+    ],
+    [
+     "prosljeđivanje",
+     "forwarding"
+    ],
+    [
+     "ukinuti",
+     "to abolish, to end"
+    ],
+    [
+     "odustati",
+     "to give up"
+    ]
+   ]
+  },
+  {
+   "id": "261228248",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/telefon-u-toaletu-povezan-s-46-posto-vecim-rizikom-od-hemoroida/261228248",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261228248.jpg",
+   "published": "2026-12-28T20:58:00+01:00",
+   "title": [
+    "Zašto telefon u toaletu može biti loša navika",
+    "Why a phone in the toilet can be a bad habit"
+   ],
+   "body": [
+    [
+     [
+      "Ljudi koji koriste telefon u toaletu imaju 46 posto veći rizik od hemoroida.",
+      "People who use a phone in the toilet have a 46 percent higher risk of hemorrhoids."
+     ],
+     [
+      "Hemoroidi su prošireni krvni sudovi koji mogu izazvati bol i krvarenje.",
+      "Hemorrhoids are enlarged blood vessels that can cause pain and bleeding."
+     ],
+     [
+      "To je pokazalo istraživanje u jednoj bolnici u Bostonu, objavljeno u časopisu PLOS One.",
+      "This was shown by research in a hospital in Boston, published in the journal PLOS One."
+     ],
+     [
+      "Učestvovalo je 125 pacijenata, a ljekari su hemoroide potvrdili pregledom.",
+      "125 patients took part, and doctors confirmed the hemorrhoids with an examination."
+     ]
+    ],
+    [
+     [
+      "Čak 66 posto pacijenata nosi telefon u toalet, a većina njih tamo čita vijesti.",
+      "As many as 66 percent of the patients take a phone to the toilet, and most of them read the news there."
+     ],
+     [
+      "Više od 37 posto njih ostaje u toaletu duže od pet minuta.",
+      "More than 37 percent of them stay in the toilet longer than five minutes."
+     ],
+     [
+      "Kod ljudi bez telefona to radi samo oko 7 posto.",
+      "Among people without a phone, only about 7 percent do that."
+     ],
+     [
+      "Autori zato misle da problem nije sam telefon, nego dugo sjedenje, koje može povećati pritisak u krvnim sudovima.",
+      "The authors therefore think that the problem is not the phone itself, but long sitting, which can increase the pressure in the blood vessels."
+     ]
+    ],
+    [
+     [
+      "Istraživanje ipak ne dokazuje da telefon izaziva hemoroide.",
+      "The research, however, does not prove that a phone causes hemorrhoids."
+     ],
+     [
+      "Broj pacijenata bio je mali, a svi su imali najmanje 45 godina.",
+      "The number of patients was small, and all of them were at least 45 years old."
+     ],
+     [
+      "Savjet je da telefon ostavite izvan toaleta i da tamo ne sjedite duže od pet minuta.",
+      "The advice is to leave the phone outside the toilet and not to sit there longer than five minutes."
+     ],
+     [
+      "Ako primijetite krv u stolici, javite se ljekaru, jer uzrok može biti i nešto drugo.",
+      "If you notice blood in the stool, contact a doctor, because the cause can also be something else."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "navika",
+     "habit"
+    ],
+    [
+     "rizik",
+     "risk"
+    ],
+    [
+     "krvni sud",
+     "blood vessel"
+    ],
+    [
+     "pregled",
+     "examination, check-up"
+    ],
+    [
+     "sjedenje",
+     "sitting"
+    ],
+    [
+     "izazvati",
+     "to cause"
+    ],
+    [
+     "savjet",
+     "advice"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ]
+   ]
+  },
   {
    "id": "261228225",
    "source": "Klix.ba",
@@ -4983,924 +5881,6 @@
     [
      "član",
      "member"
-    ]
-   ]
-  },
-  {
-   "id": "261226055",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/putovanja/gdje-klizati-u-sarajevu-ove-zime-na-vilsu-besplatne-i-klizaljke-hadzici-u-nedjelju-otvaraju-klizaliste/261226055",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226055.jpg",
-   "published": "2026-12-26T22:14:00+01:00",
-   "title": [
-    "Gdje se može klizati u Sarajevu ove zime",
-    "Where you can ice-skate in Sarajevo this winter"
-   ],
-   "body": [
-    [
-     [
-      "U Sarajevu i okolini ove zime radi nekoliko klizališta, a neka su besplatna.",
-      "Several ice rinks are open in and around Sarajevo this winter, and some are free."
-     ],
-     [
-      "Na Vilsonovom šetalištu ne plaćaju se ni klizanje ni klizaljke.",
-      "At Wilson's Promenade, you pay neither for skating nor for skates."
-     ],
-     [
-      "To klizalište radi svaki dan od 10 do 21 sat, tokom decembra i januara.",
-      "That rink is open every day from 10 a.m. to 9 p.m. during December and January."
-     ],
-     [
-      "Početnici tamo mogu besplatno učiti klizanje s trenerima hokeja.",
-      "Beginners can learn to skate there for free with hockey coaches."
-     ]
-    ],
-    [
-     [
-      "U Skenderiji je klizalište u dvorani, pa se može klizati i kada pada kiša ili snijeg.",
-      "In Skenderija the rink is in a hall, so you can skate even when it rains or snows."
-     ],
-     [
-      "Jedan sat košta 5 KM, a toliko košta i iznajmljivanje klizaljki.",
-      "One hour costs 5 KM, and renting skates costs the same."
-     ],
-     [
-      "Klizalište na Ilidži nalazi se u Velikom parku i otvoreno je do 22 sata.",
-      "The rink in Ilidža is in Veliki Park and is open until 10 p.m."
-     ],
-     [
-      "Na Trebeviću se može klizati do 31. januara, vikendom od podneva, a radnim danima od poslijepodneva.",
-      "On Trebević you can skate until 31 January, from noon at weekends and from the afternoon on weekdays."
-     ]
-    ],
-    [
-     [
-      "Hadžići otvaraju svoje klizalište u nedjelju, 27. decembra, u 12 sati.",
-      "Hadžići is opening its rink on Sunday, 27 December, at 12 noon."
-     ],
-     [
-      "Prvog dana ulaz i klizanje su besplatni.",
-      "On the first day, entry and skating are free."
-     ],
-     [
-      "Direktor Skenderije Šenaj Avdić rekao je da i ove zime očekuje mnogo posjetilaca.",
-      "Skenderija's director Šenaj Avdić said that he expects many visitors this winter too."
-     ],
-     [
-      "Prošle zime je na zimski program u Skenderiji došlo 70.000 ljudi.",
-      "Last winter, 70,000 people came to the winter programme in Skenderija."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "klizalište",
-     "ice rink"
-    ],
-    [
-     "klizati",
-     "to ice-skate"
-    ],
-    [
-     "klizaljke",
-     "ice skates"
-    ],
-    [
-     "besplatan",
-     "free of charge"
-    ],
-    [
-     "dvorana",
-     "hall"
-    ],
-    [
-     "početnik",
-     "beginner"
-    ],
-    [
-     "iznajmljivanje",
-     "renting"
-    ],
-    [
-     "posjetilac",
-     "visitor"
-    ]
-   ]
-  },
-  {
-   "id": "261226135",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/kako-bi-mogao-izgledati-americki-napad-na-kubu-udarac-u-nos-najizgledniji-ali-na-stolu-su-i-druge-opcije/261226135",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226135.jpg",
-   "published": "2026-12-26T18:10:00+01:00",
-   "title": [
-    "Kako bi mogao izgledati američki napad na Kubu",
-    "What an American attack on Cuba could look like"
-   ],
-   "body": [
-    [
-     [
-      "Američki mediji i stručnjaci pišu o tome kako bi mogao izgledati napad na Kubu.",
-      "American media and experts are writing about what an attack on Cuba could look like."
-     ],
-     [
-      "Predsjednik Donald Trump još nije donio odluku, ali kaže da će se više znati u narednim sedmicama.",
-      "President Donald Trump has not made a decision yet, but he says that more will be known in the coming weeks."
-     ],
-     [
-      "Nedavno je rekao da trenutno ne vidi razlog za vojnu akciju.",
-      "He recently said that he currently sees no reason for military action."
-     ]
-    ],
-    [
-     [
-      "Prva mogućnost su kratki i jaki udari, koje neki zovu \"udarac u nos\".",
-      "The first possibility is short and strong strikes, which some call a \"punch in the nose\"."
-     ],
-     [
-      "Cilj bi bio da se Kuba vrati pregovorima, a da ne počne pravi rat.",
-      "The goal would be for Cuba to return to negotiations without a real war starting."
-     ],
-     [
-      "Druga mogućnost su napadi iz zraka koji bi trajali nekoliko dana.",
-      "The second possibility is attacks from the air that would last several days."
-     ],
-     [
-      "Amerika bi mogla pokušati i da ukloni kubanske vođe, ali zvaničnici misle da je to manje vjerovatno.",
-      "America could also try to remove the Cuban leaders, but officials think that this is less likely."
-     ],
-     [
-      "Najmanje je vjerovatna invazija, jer bi za nju trebalo najmanje 100.000 vojnika.",
-      "An invasion is the least likely, because it would need at least 100,000 soldiers."
-     ]
-    ],
-    [
-     [
-      "Bivši agent CIA-e Bjorn Beam misli da će Amerika najvjerovatnije samo nastaviti pritisak na Kubu.",
-      "Former CIA officer Bjorn Beam thinks that America will most likely just continue its pressure on Cuba."
-     ],
-     [
-      "On kaže da je najvažnije pitanje ko bi poslije napada vodio zemlju.",
-      "He says that the most important question is who would run the country after an attack."
-     ],
-     [
-      "Kubanski predsjednik Miguel Díaz-Canel rekao je 19. decembra da njegova zemlja ne želi rat.",
-      "Cuban President Miguel Díaz-Canel said on 19 December that his country does not want war."
-     ],
-     [
-      "Ipak, upozorio je da bi svaku vojsku koja napadne Kubu dočekao \"pakao na zemlji\".",
-      "Still, he warned that \"hell on earth\" would await any army that attacks Cuba."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "udarac",
-     "punch, blow"
-    ],
-    [
-     "mogućnost",
-     "possibility"
-    ],
-    [
-     "pregovori",
-     "negotiations"
-    ],
-    [
-     "vojnik",
-     "soldier"
-    ],
-    [
-     "pritisak",
-     "pressure"
-    ],
-    [
-     "vjerovatno",
-     "likely, probably"
-    ],
-    [
-     "pakao",
-     "hell"
-    ]
-   ]
-  },
-  {
-   "id": "261226105",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/mrs-iz-javne-uprave-ko-ne-dobije-dijete-do-30-godine-dodikovo-pravilo-ne-bi-ispunio-prosjecan-mladozenja-u-rs-u/261226105",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226105.jpg",
-   "published": "2026-12-26T18:04:00+01:00",
-   "title": [
-    "Dodik: Ko nema dijete do 30. godine, ne treba raditi u javnoj upravi",
-    "Dodik: Anyone without a child by the age of 30 should not work in public administration"
-   ],
-   "body": [
-    [
-     [
-      "Predsjednik SNSD-a Milorad Dodik izjavio je da bi otpustio neke radnike iz javne uprave.",
-      "SNSD president Milorad Dodik said that he would dismiss some workers from public administration."
-     ],
-     [
-      "Govorio je o ljudima koji se do 30. godine ne vjenčaju i ne dobiju dijete.",
-      "He was talking about people who do not marry and have a child by the age of 30."
-     ],
-     [
-      "To je rekao u podcastu \"Nemanjina 11\" i pitao zašto bi ih država plaćala.",
-      "He said this on the podcast \"Nemanjina 11\" and asked why the state should pay them."
-     ]
-    ],
-    [
-     [
-      "Podaci pokazuju da mnogi stanovnici Republike Srpske ne bi ispunili taj uslov.",
-      "Data show that many residents of Republika Srpska would not meet that condition."
-     ],
-     [
-      "Muškarci su prošle godine u prosjeku imali 30,6 godina kada su se prvi put vjenčali, a žene 27,7.",
-      "Last year, men were on average 30.6 years old when they first married, and women 27.7."
-     ],
-     [
-      "Žene su prvo dijete u prosjeku dobile sa 28,3 godine.",
-      "Women had their first child at 28.3 years on average."
-     ],
-     [
-      "Ipak, kod 38 posto prve djece majka je već imala 30 ili više godina.",
-      "Still, for 38 percent of first children, the mother was already 30 or older."
-     ],
-     [
-      "U Republici Srpskoj je prošle godine umrlo 5.079 ljudi više nego što se rodilo.",
-      "In Republika Srpska, 5,079 more people died last year than were born."
-     ]
-    ],
-    [
-     [
-      "Takvo pravilo ne postoji ni u jednom zakonu.",
-      "Such a rule does not exist in any law."
-     ],
-     [
-      "Zakon u BiH kaže da svi imaju jednako pravo na posao, bez obzira na brak i porodicu.",
-      "The law in BiH says that everyone has an equal right to work, regardless of marriage and family."
-     ],
-     [
-      "Poslodavci u Republici Srpskoj ne smiju ni pitati radnike da li su u braku ili planiraju djecu.",
-      "Employers in Republika Srpska are not even allowed to ask workers whether they are married or planning children."
-     ],
-     [
-      "Igor Dodik, koji treba formirati novu vladu, najavio je manju upravu, ali nije spominjao brak ni djecu.",
-      "Igor Dodik, who is due to form the new government, has announced a smaller administration, but he did not mention marriage or children."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "javna uprava",
-     "public administration"
-    ],
-    [
-     "otpustiti",
-     "to dismiss, to fire"
-    ],
-    [
-     "vjenčati se",
-     "to get married"
-    ],
-    [
-     "uslov",
-     "condition"
-    ],
-    [
-     "prosjek",
-     "average"
-    ],
-    [
-     "zakon",
-     "law"
-    ],
-    [
-     "brak",
-     "marriage"
-    ],
-    [
-     "poslodavac",
-     "employer"
-    ]
-   ]
-  },
-  {
-   "id": "261226088",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/dejan-soskic-ne-vidim-da-se-srbija-na-bilo-koji-nacin-nije-distancirala-od-osudenih-za-ratne-zlocine/261226088",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226088.jpg",
-   "published": "2026-12-26T17:40:00+01:00",
-   "title": [
-    "Šoškić: Srbija nema veze s osuđenima za ratne zločine",
-    "Šoškić: Serbia has no ties with those convicted of war crimes"
-   ],
-   "body": [
-    [
-     [
-      "Dejan Šoškić, koji treba formirati novu vladu Srbije, govorio je za Deutsche Welle.",
-      "Dejan Šoškić, who is due to form the new government of Serbia, spoke to Deutsche Welle."
-     ],
-     [
-      "Novinar ga je pitao da li se Srbija treba distancirati od ljudi osuđenih za zločine iz devedesetih godina.",
-      "A journalist asked him whether Serbia should distance itself from people convicted of crimes from the nineties."
-     ],
-     [
-      "Šoškić je odgovorio da je država to zvanično već uradila.",
-      "Šoškić answered that the state had already officially done that."
-     ]
-    ],
-    [
-     [
-      "Rekao je i da država nema zvanične veze ni s jednim osuđenim zločincem.",
-      "He also said that the state has no official ties with any convicted criminal."
-     ],
-     [
-      "Govorio je o regiji općenito, a Bosnu i Hercegovinu i Hrvatsku nije spomenuo po imenu.",
-      "He spoke about the region in general, and did not mention Bosnia and Herzegovina and Croatia by name."
-     ],
-     [
-      "Prema njegovim riječima, Srbija priznaje granice susjednih zemalja iz 1991. godine.",
-      "According to him, Serbia recognizes the 1991 borders of its neighboring countries."
-     ],
-     [
-      "Odnose s Prištinom vidi uglavnom kao unutrašnje političko pitanje.",
-      "He sees relations with Priština mainly as an internal political question."
-     ]
-    ],
-    [
-     [
-      "Ulazak u Evropsku uniju neće biti prvi cilj nove vlade.",
-      "Joining the European Union will not be the first goal of the new government."
-     ],
-     [
-      "Šoškić želi da Brisel jasno kaže da li želi Srbiju kao članicu.",
-      "Šoškić wants Brussels to say clearly whether it wants Serbia as a member."
-     ],
-     [
-      "Moguće je i da građani o tome odluče na referendumu.",
-      "It is also possible that citizens will decide on this in a referendum."
-     ],
-     [
-      "Nova vlada će prvo usvojiti budžet i baviti se posljedicama tragedije u Bariču.",
-      "The new government will first adopt the budget and deal with the consequences of the tragedy in Barič."
-     ],
-     [
-      "Šoškić je najavio i zakon o lustraciji, koji nekim ljudima iz bivše vlasti može zabraniti javne funkcije.",
-      "Šoškić also announced a law on lustration, which can ban some people from a former government from public office."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "osuđen",
-     "convicted"
-    ],
-    [
-     "zločin",
-     "crime"
-    ],
-    [
-     "veza",
-     "tie, connection"
-    ],
-    [
-     "granica",
-     "border"
-    ],
-    [
-     "susjedni",
-     "neighboring"
-    ],
-    [
-     "članica",
-     "member (country)"
-    ],
-    [
-     "posljedica",
-     "consequence"
-    ],
-    [
-     "usvojiti",
-     "to adopt, to pass"
-    ]
-   ]
-  },
-  {
-   "id": "261226129",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/kina-krenula-u-obracun-s-bogatima-ima-plan-za-prikupljanje-rekordnih-300-milijardi-dolara-poreza-na-dohodak/261226129",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226129.jpg",
-   "published": "2026-12-26T17:31:00+01:00",
-   "title": [
-    "Kina od bogatih građana traži više poreza",
-    "China is seeking more tax from its rich citizens"
-   ],
-   "body": [
-    [
-     [
-      "Kina bi ove godine mogla prikupiti rekordnih 300 milijardi dolara od poreza na dohodak građana.",
-      "China could collect a record 300 billion dollars from personal income tax this year."
-     ],
-     [
-      "To procjenjuju analitičari kompanije Gavekal Dragonomics.",
-      "This is the estimate of analysts at the company Gavekal Dragonomics."
-     ],
-     [
-      "Od januara do kraja novembra država je dobila 22,3 posto više nego u istom periodu prošle godine.",
-      "From January to the end of November, the state received 22.3 percent more than in the same period last year."
-     ]
-    ],
-    [
-     [
-      "Vlasti traže novac koji bogati Kinezi drže u inostranstvu, a na koji godinama nisu plaćali porez.",
-      "The authorities are looking for money that rich Chinese people keep abroad and on which they did not pay tax for years."
-     ],
-     [
-      "U oktobru je država prikupila čak 89,6 posto više nego godinu ranije.",
-      "In October, the state collected as much as 89.6 percent more than a year earlier."
-     ],
-     [
-      "Tada je bio rok da neki vlasnici imovine u inostranstvu plate stare dugove.",
-      "That was the deadline for some owners of assets abroad to pay old debts."
-     ],
-     [
-      "Porezna uprava provjerava i nekretnine, kriptovalute i zaradu od investicija.",
-      "The tax authority is also checking real estate, cryptocurrencies and earnings from investments."
-     ],
-     [
-      "Peking nije uveo nove poreze, nego strože primjenjuje pravila koja već postoje.",
-      "Beijing has not introduced new taxes, but is applying the existing rules more strictly."
-     ]
-    ],
-    [
-     [
-      "Državi treba novac jer lokalne vlasti manje zarađuju od prodaje zemljišta.",
-      "The state needs money because local authorities are earning less from selling land."
-     ],
-     [
-      "Tržište nekretnina palo je prije oko 5 godina.",
-      "The real estate market fell about 5 years ago."
-     ],
-     [
-      "Ekonomista banke HSBC Fred Neumann očekuje da će Kina ovako nastaviti i u 2027. i 2028. godini.",
-      "HSBC bank economist Fred Neumann expects that China will continue like this in 2027 and 2028 too."
-     ],
-     [
-      "Postoji i rizik da će ljudi manje trošiti, a bogati brže slati novac iz zemlje.",
-      "There is also a risk that people will spend less and that the rich will send money out of the country faster."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "porez",
-     "tax"
-    ],
-    [
-     "dohodak",
-     "income"
-    ],
-    [
-     "milijarda",
-     "billion"
-    ],
-    [
-     "inostranstvo",
-     "foreign countries, abroad"
-    ],
-    [
-     "dug",
-     "debt"
-    ],
-    [
-     "nekretnina",
-     "real estate, property"
-    ],
-    [
-     "rok",
-     "deadline"
-    ],
-    [
-     "zemljište",
-     "land"
-    ]
-   ]
-  },
-  {
-   "id": "261226130",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/ljubimci/ljubimci-nam-popravljaju-raspolozenje-ali-mozda-ne-ublazavaju-stres-kako-mislimo/261226130",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226130.jpg",
-   "published": "2026-12-26T17:28:00+01:00",
-   "title": [
-    "Ljubimci popravljaju raspoloženje, ali možda ne smanjuju stres",
-    "Pets improve our mood, but may not reduce stress"
-   ],
-   "body": [
-    [
-     [
-      "Ljudi se bolje osjećaju kada je njihov ljubimac blizu, pokazuje novo istraživanje iz Nizozemske.",
-      "People feel better when their pet is nearby, new research from the Netherlands shows."
-     ],
-     [
-      "Ipak, naučnici nisu našli dokaz da psi i mačke općenito smanjuju stres.",
-      "Still, scientists did not find proof that dogs and cats generally reduce stress."
-     ],
-     [
-      "Rezultate je objavio časopis Frontiers in Psychology.",
-      "The results were published by the journal Frontiers in Psychology."
-     ]
-    ],
-    [
-     [
-      "U istraživanju je učestvovalo 188 vlasnika ljubimaca iz Nizozemske i Belgije, od 19 do 79 godina.",
-      "188 pet owners from the Netherlands and Belgium, aged 19 to 79, took part in the research."
-     ],
-     [
-      "Aplikacija na telefonu ih je 5 dana pitala kako se osjećaju i da li je ljubimac pored njih.",
-      "For 5 days, an app on their phone asked them how they felt and whether their pet was next to them."
-     ],
-     [
-      "Pitanja su dobijali do 10 puta na dan.",
-      "They received questions up to 10 times a day."
-     ],
-     [
-      "Uz ljubimca su imali više lijepih, a manje loših osjećanja.",
-      "With their pet they had more good feelings and fewer bad ones."
-     ],
-     [
-      "Između vlasnika pasa i mačaka nije bilo velike razlike.",
-      "There was no big difference between dog owners and cat owners."
-     ]
-    ],
-    [
-     [
-      "Jedan rezultat je iznenadio naučnike.",
-      "One result surprised the scientists."
-     ],
-     [
-      "Vlasnici mačaka su se nakon stresa osjećali malo lošije ako su se više bavili svojom mačkom.",
-      "After stress, cat owners felt slightly worse if they spent more time interacting with their cat."
-     ],
-     [
-      "To ne znači da mačke povećavaju stres, jer je razlika mala i treba je još istražiti.",
-      "That does not mean that cats increase stress, because the difference is small and needs more research."
-     ],
-     [
-      "Autorica Sanne Peeters ne misli da je jedna vrsta ljubimca bolja od druge.",
-      "Author Sanne Peeters does not think that one kind of pet is better than another."
-     ],
-     [
-      "Prema njenim riječima, izbor vjerovatno više zavisi od osobe i onoga što ona voli.",
-      "According to her, the choice probably depends more on the person and what they like."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ljubimac",
-     "pet"
-    ],
-    [
-     "raspoloženje",
-     "mood"
-    ],
-    [
-     "istraživanje",
-     "research"
-    ],
-    [
-     "naučnik",
-     "scientist"
-    ],
-    [
-     "vlasnik",
-     "owner"
-    ],
-    [
-     "dokaz",
-     "proof, evidence"
-    ],
-    [
-     "osjećanje",
-     "feeling"
-    ],
-    [
-     "razlika",
-     "difference"
-    ]
-   ]
-  },
-  {
-   "id": "261226110",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/regija/bh-drzavljanka-velicala-ratne-zlocince-na-drustvenim-mrezama-pa-joj-hrvatska-odbila-ulazak-u-zemlju/261226110",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226110.jpg",
-   "published": "2026-12-26T17:04:00+01:00",
-   "title": [
-    "Hrvatska zabranila ulazak državljanki BiH zbog objava na internetu",
-    "Croatia bans a BiH citizen from entering because of posts on the internet"
-   ],
-   "body": [
-    [
-     [
-      "Hrvatska policija nije dozvolila državljanki BiH da uđe u zemlju.",
-      "Croatian police did not allow a citizen of BiH to enter the country."
-     ],
-     [
-      "Žena od 35 godina došla je 24. decembra navečer na granični prelaz Bajakovo.",
-      "The 35-year-old woman came to the Bajakovo border crossing on the evening of 24 December."
-     ],
-     [
-      "Policija tvrdi da je na društvenim mrežama veličala, odnosno hvalila ratne zločince.",
-      "The police claim that she glorified, that is, praised war criminals on social media."
-     ]
-    ],
-    [
-     [
-      "Istraga je pokazala da je tokom 2026. godine objavljivala takve fotografije i tekstove.",
-      "The investigation showed that she published such photos and texts during 2026."
-     ],
-     [
-      "Prema policiji, njene objave su uznemirile građane Hrvatske i uvrijedile njihova nacionalna osjećanja.",
-      "According to the police, her posts upset Croatian citizens and offended their national feelings."
-     ],
-     [
-      "Zato je dobila i prekršajni nalog, jer je prekršila zakon o javnom redu i miru.",
-      "That is why she also received a misdemeanor order, because she broke the law on public order and peace."
-     ],
-     [
-      "Prekršaj je manje djelo protiv zakona, za koje se često plaća kazna.",
-      "A misdemeanor is a minor act against the law, for which people often pay a fine."
-     ]
-    ],
-    [
-     [
-      "Policija je odluku o ulasku donijela na osnovu zakona o strancima.",
-      "The police made the decision about entry on the basis of the law on foreigners."
-     ],
-     [
-      "Po tom zakonu, Hrvatska može vratiti stranca ako misli da je on opasan za javni red ili sigurnost.",
-      "Under that law, Croatia can turn back a foreigner if it thinks that they are a danger to public order or security."
-     ],
-     [
-      "Isto vrijedi ako osoba može štetiti odnosima neke države Evropske unije s drugim zemljama.",
-      "The same applies if a person can harm the relations of a European Union state with other countries."
-     ],
-     [
-      "O slučaju je javnost obavijestila policija iz Brodsko-posavske županije.",
-      "The police from Brod-Posavina County informed the public about the case."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "granični prelaz",
-     "border crossing"
-    ],
-    [
-     "državljanka",
-     "citizen (woman)"
-    ],
-    [
-     "ratni zločinac",
-     "war criminal"
-    ],
-    [
-     "objava",
-     "post"
-    ],
-    [
-     "društvene mreže",
-     "social media"
-    ],
-    [
-     "prekršaj",
-     "misdemeanor, offence"
-    ],
-    [
-     "stranac",
-     "foreigner"
-    ],
-    [
-     "sigurnost",
-     "security"
-    ]
-   ]
-  },
-  {
-   "id": "261226118",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/j-k-rowling-o-novoj-seriji-harry-potter-ovaj-put-smo-to-uradili-kako-treba/261226118",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226118.jpg",
-   "published": "2026-12-26T16:47:00+01:00",
-   "title": [
-    "J. K. Rowling oduševljena novom serijom o Harryju Potteru",
-    "J. K. Rowling delighted with the new series about Harry Potter"
-   ],
-   "body": [
-    [
-     [
-      "Autorica J. K. Rowling pogledala je za Božić novu seriju \"Harry Potter\" sa svojom porodicom.",
-      "Author J. K. Rowling watched the new series \"Harry Potter\" with her family at Christmas."
-     ],
-     [
-      "Na mreži X je napisala da su to ovaj put uradili kako treba.",
-      "On the network X she wrote that this time they did it right."
-     ],
-     [
-      "Mediji misle da je tako kritikovala starije filmove, ali ona nije rekla šta joj se u njima nije svidjelo.",
-      "The media think that she was criticizing the older films this way, but she did not say what she did not like in them."
-     ]
-    ],
-    [
-     [
-      "Seriju je snimila televizija HBO, a prve dvije epizode mogu se gledati od Božića.",
-      "The series was made by the TV network HBO, and the first two episodes have been available since Christmas."
-     ],
-     [
-      "Treća epizoda izlazi 4. januara u 2 sata ujutro po našem vremenu.",
-      "The third episode comes out on 4 January at 2 in the morning our time."
-     ],
-     [
-      "Četiri člana porodice Rowling dala su seriji ocjenu 10 od 10, a jedan čak 12.",
-      "Four members of the Rowling family gave the series a score of 10 out of 10, and one even gave it 12."
-     ],
-     [
-      "Ipak, autorica nije neutralna, jer je i izvršna producentica serije.",
-      "Still, the author is not neutral, because she is also an executive producer of the series."
-     ]
-    ],
-    [
-     [
-      "Rowling je posebno pohvalila Dominica McLaughlina, koji glumi Harryja.",
-      "Rowling especially praised Dominic McLaughlin, who plays Harry."
-     ],
-     [
-      "Kaže da on ima nevjerovatan talenat.",
-      "She says that he has incredible talent."
-     ],
-     [
-      "Podržala je i glumca Paapu Essiedua, koji igra profesora Severusa Snapea.",
-      "She also supported the actor Paapa Essiedu, who plays Professor Severus Snape."
-     ],
-     [
-      "U filmovima je tu ulogu imao Alan Rickman.",
-      "In the films, Alan Rickman had that role."
-     ],
-     [
-      "Rowling smatra da ga novi glumac ne treba kopirati, jer je ulogu odigrao na svoj način.",
-      "Rowling believes that the new actor does not need to copy him, because he played the role in his own way."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oduševljen",
-     "delighted, thrilled"
-    ],
-    [
-     "serija",
-     "series"
-    ],
-    [
-     "epizoda",
-     "episode"
-    ],
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "uloga",
-     "role"
-    ],
-    [
-     "ocjena",
-     "score, grade"
-    ],
-    [
-     "pohvaliti",
-     "to praise"
-    ],
-    [
-     "porodica",
-     "family"
-    ]
-   ]
-  },
-  {
-   "id": "261226099",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/kakvo-nas-vrijeme-ceka-za-docek-u-mostaru-i-trebinju-kisa-tuzla-i-bijeljina-bi-mogle-ostati-suhe/261226099",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261226099.jpg",
-   "published": "2026-12-26T16:13:00+01:00",
-   "title": [
-    "Kiša i topliji vjetar stižu u BiH za Novu godinu",
-    "Rain and a warmer wind are coming to BiH for New Year"
-   ],
-   "body": [
-    [
-     [
-      "Stanovnike mnogih gradova u BiH za doček Nove godine očekuje kiša.",
-      "Residents of many towns in BiH can expect rain on New Year's Eve."
-     ],
-     [
-      "Dan 31. decembar bit će topliji od prethodnih, a ponegdje će biti i do 15 stepeni.",
-      "The day of 31 December will be warmer than the previous ones, and in some places it will be up to 15 degrees."
-     ],
-     [
-      "Puhat će i jugo, topli vjetar s juga, a najviše kiše očekuje se navečer i tokom noći.",
-      "The jugo, a warm wind from the south, will also blow, and the most rain is expected in the evening and during the night."
-     ]
-    ],
-    [
-     [
-      "U Sarajevu će oko ponoći biti oko 7 stepeni, uz slabu kišu.",
-      "In Sarajevo it will be about 7 degrees around midnight, with light rain."
-     ],
-     [
-      "U Mostaru i Trebinju će ljudima vjerovatno trebati kišobrani.",
-      "In Mostar and Trebinje, people will probably need umbrellas."
-     ],
-     [
-      "Tuzla, Bijeljina, Banja Luka, Doboj i Brčko možda će ostati suhi, a temperatura će biti oko 10 stepeni.",
-      "Tuzla, Bijeljina, Banja Luka, Doboj and Brčko may stay dry, and the temperature will be about 10 degrees."
-     ],
-     [
-      "Najtoplije će biti u Neumu, oko 12 stepeni.",
-      "It will be warmest in Neum, about 12 degrees."
-     ],
-     [
-      "U Bihaću se očekuju jača kiša i vjetar do 80 kilometara na sat.",
-      "In Bihać, stronger rain and wind of up to 80 kilometers per hour are expected."
-     ]
-    ],
-    [
-     [
-      "Prije toga će vrijeme biti uglavnom sunčano, ali će nedjelja ujutro biti hladna, do -4 stepena.",
-      "Before that, the weather will be mostly sunny, but Sunday morning will be cold, down to -4 degrees."
-     ],
-     [
-      "U noći na ponedjeljak moguće je malo kiše, a na planinama i poneka pahulja snijega.",
-      "On the night into Monday a little rain is possible, and in the mountains a few snowflakes too."
-     ],
-     [
-      "Do Nove godine ima još 5 dana, pa se prognoza može promijeniti.",
-      "There are still 5 days until New Year, so the forecast may change."
-     ],
-     [
-      "Početkom januara snijeg se očekuje samo na višim planinama.",
-      "At the beginning of January, snow is expected only on the higher mountains."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "doček",
-     "New Year's Eve celebration, welcome"
-    ],
-    [
-     "vjetar",
-     "wind"
-    ],
-    [
-     "stepen",
-     "degree"
-    ],
-    [
-     "kišobran",
-     "umbrella"
-    ],
-    [
-     "suh",
-     "dry"
-    ],
-    [
-     "prognoza",
-     "forecast"
-    ],
-    [
-     "pahulja",
-     "snowflake"
-    ],
-    [
-     "ponoć",
-     "midnight"
     ]
    ]
   }
