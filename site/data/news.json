@@ -1,18 +1,970 @@
 {
- "updated": "2026-12-30T13:43:54+01:00",
+ "updated": "2026-12-30T18:43:34+01:00",
  "front": [
-  "261230056",
-  "261230126",
-  "261230115",
-  "261230136",
-  "261230131",
-  "261230145",
-  "261230004",
-  "261230092",
-  "261230020",
-  "261230146"
+  "261230252",
+  "261230257",
+  "261230268",
+  "261230251",
+  "261230255",
+  "261230029",
+  "261230219",
+  "261230233",
+  "261230258",
+  "261230266"
  ],
  "articles": [
+  {
+   "id": "261230266",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/savjeti/austrija-uvodi-kontrolu-brzine-na-autoputu-vozacima-nece-pomoci-ako-uspore-pred-kamerom/261230266",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230266.jpg",
+   "published": "2026-12-30T18:30:00+01:00",
+   "title": [
+    "Austrija uvodi novu kontrolu brzine na važnom autoputu",
+    "Austria is introducing a new speed control on an important motorway"
+   ],
+   "body": [
+    [
+     [
+      "Austrija će od ljeta 2027. mjeriti prosječnu brzinu vozila na autoputu A10.",
+      "From summer 2027, Austria will measure the average speed of vehicles on the A10 motorway."
+     ],
+     [
+      "Kontrola će važiti na dionici od oko 25 kilometara između Salzburga i Gollinga.",
+      "The control will apply on a section of about 25 kilometres between Salzburg and Golling."
+     ],
+     [
+      "Tim putem mnogi vozači putuju prema Italiji, Hrvatskoj i BiH.",
+      "Many drivers travel this way towards Italy, Croatia and BiH."
+     ]
+    ],
+    [
+     [
+      "Kamere će snimiti tablice vozila na početku i na kraju dionice.",
+      "Cameras will record the licence plates of vehicles at the start and at the end of the section."
+     ],
+     [
+      "Sistem će zatim iz vremena i udaljenosti izračunati prosječnu brzinu.",
+      "The system will then calculate the average speed from the time and distance."
+     ],
+     [
+      "Zato vozačima neće pomoći ako uspore samo ispred kamere, kao kod običnog radara.",
+      "That is why it will not help drivers if they slow down only in front of the camera, as with an ordinary radar."
+     ]
+    ],
+    [
+     [
+      "Kamere neće raditi stalno, nego samo kada je saobraćaj najjači.",
+      "The cameras will not work all the time, but only when traffic is heaviest."
+     ],
+     [
+      "Andreas Steindl iz kompanije ASFINAG, koja upravlja autoputevima, rekao je da to nije stalna kontrola saobraćaja.",
+      "Andreas Steindl from the company ASFINAG, which manages the motorways, said that this is not constant traffic control."
+     ],
+     [
+      "Cilj je da vozila voze ravnomjernije, bez čestog kočenja i ubrzavanja.",
+      "The goal is for vehicles to drive more evenly, without frequent braking and accelerating."
+     ],
+     [
+      "Tako bi trebalo biti manje nesreća i manje gužvi, koje su na ovom putu ljeti veoma duge.",
+      "That way there should be fewer accidents and fewer traffic jams, which are very long on this road in summer."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "brzina",
+     "speed"
+    ],
+    [
+     "autoput",
+     "motorway"
+    ],
+    [
+     "prosječan",
+     "average"
+    ],
+    [
+     "dionica",
+     "section (of a road)"
+    ],
+    [
+     "tablica",
+     "licence plate"
+    ],
+    [
+     "usporiti",
+     "to slow down"
+    ],
+    [
+     "udaljenost",
+     "distance"
+    ],
+    [
+     "nesreća",
+     "accident"
+    ]
+   ]
+  },
+  {
+   "id": "261230268",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/finansije/guvernerka-selimovic-o-rezervama-ovo-je-udar-na-nezavisnost-centralne-banke-ta-sredstva-ne-razvijaju-strane-ekonomije/261230268",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230268.jpg",
+   "published": "2026-12-30T18:27:00+01:00",
+   "title": [
+    "Guvernerka Selimović: Centralna banka nema slobodnog novca za ulaganje",
+    "Governor Selimović: The Central Bank has no free money to invest"
+   ],
+   "body": [
+    [
+     [
+      "Guvernerka Centralne banke BiH Jasmina Selimović rekla je da banka nema slobodan novac za domaće projekte.",
+      "The governor of the Central Bank of BiH, Jasmina Selimović, said that the bank has no free money for domestic projects."
+     ],
+     [
+      "Ona smatra da su prijedlozi o novom ulaganju rezervi udar na nezavisnost banke.",
+      "She believes that the proposals for a new way of investing the reserves are a blow to the independence of the bank."
+     ],
+     [
+      "O tome je govorila na televiziji BHT1, ali nije spominjala imena političara.",
+      "She spoke about this on the television channel BHT1, but she did not mention the names of politicians."
+     ]
+    ],
+    [
+     [
+      "Raspravu je 23. decembra pokrenuo Milorad Dodik, predsjednik SNSD-a, nakon sastanka sa SDA u Tešnju.",
+      "The debate was started on December 23 by Milorad Dodik, president of the SNSD, after a meeting with the SDA in Tešanj."
+     ],
+     [
+      "On je predložio da se novac sa stranih računa uloži u infrastrukturu i razvoj.",
+      "He proposed that the money from foreign accounts be invested in infrastructure and development."
+     ],
+     [
+      "Devizne rezerve, odnosno novac u stranoj valuti, iznosile su krajem novembra 19,43 milijarde KM.",
+      "The foreign exchange reserves, that is, money in foreign currency, amounted to 19.43 billion KM at the end of November."
+     ],
+     [
+      "One čuvaju vrijednost svake konvertibilne marke, a zakon ne dozvoljava njihovo ulaganje u domaće vrijednosne papire.",
+      "They protect the value of every convertible mark, and the law does not allow them to be invested in domestic securities."
+     ]
+    ],
+    [
+     [
+      "Selimović je upozorila da bi gubitak povjerenja u valutu donio veliku inflaciju.",
+      "Selimović warned that a loss of confidence in the currency would bring high inflation."
+     ],
+     [
+      "Centralna banka je u posljednje tri godine zaradila 1,4 milijarde KM.",
+      "The Central Bank has earned 1.4 billion KM in the last three years."
+     ],
+     [
+      "Više od 500 miliona KM do sada je otišlo u budžet BiH, a nova uplata očekuje se do aprila.",
+      "More than 500 million KM has so far gone into the BiH budget, and a new payment is expected by April."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "guvernerka",
+     "governor (woman)"
+    ],
+    [
+     "rezerva",
+     "reserve"
+    ],
+    [
+     "ulaganje",
+     "investment"
+    ],
+    [
+     "nezavisnost",
+     "independence"
+    ],
+    [
+     "valuta",
+     "currency"
+    ],
+    [
+     "povjerenje",
+     "trust, confidence"
+    ],
+    [
+     "račun",
+     "account"
+    ],
+    [
+     "zaraditi",
+     "to earn"
+    ]
+   ]
+  },
+  {
+   "id": "261230258",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/riza-od-jucer-manje-podize-secer-u-krvi-nego-tek-skuhana-pokazalo-istrazivanje/261230258",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230258.jpg",
+   "published": "2026-12-30T17:59:00+01:00",
+   "title": [
+    "Riža iz frižidera manje podiže šećer u krvi",
+    "Rice from the fridge raises blood sugar less"
+   ],
+   "body": [
+    [
+     [
+      "Riža koja je stajala u frižideru manje podiže šećer u krvi nego tek skuhana riža.",
+      "Rice that has been in the fridge raises blood sugar less than freshly cooked rice."
+     ],
+     [
+      "To je pokazalo istraživanje naučnika iz Jakarte, u kojem je učestvovalo 15 zdravih odraslih osoba.",
+      "This was shown by research by scientists from Jakarta, in which 15 healthy adults took part."
+     ],
+     [
+      "Oni su jeli svježu rižu, a drugi put rižu koja je bila 24 sata u frižideru i zatim podgrijana.",
+      "They ate fresh rice, and another time rice that had been in the fridge for 24 hours and then reheated."
+     ]
+    ],
+    [
+     [
+      "Nakon podgrijane riže ukupni rast šećera bio je manji za oko 18 posto.",
+      "After the reheated rice, the total rise in sugar was about 18 percent smaller."
+     ],
+     [
+      "Razlog je škrob, sastojak riže koji se tokom hlađenja mijenja.",
+      "The reason is starch, an ingredient of rice that changes during cooling."
+     ],
+     [
+      "Tijelo ga tada sporije vari, pa se dio škroba ne pretvara u šećer.",
+      "The body then digests it more slowly, so part of the starch does not turn into sugar."
+     ]
+    ],
+    [
+     [
+      "Stručnjaci ipak upozoravaju da hladna riža nije dijetalna hrana i da je količina i dalje važna.",
+      "Experts still warn that cold rice is not diet food and that the amount is still important."
+     ],
+     [
+      "Riža može imati i bakteriju koja preživi kuhanje i može izazvati trovanje.",
+      "Rice can also contain a bacterium that survives cooking and can cause poisoning."
+     ],
+     [
+      "Zato je treba brzo ohladiti, staviti u frižider i pojesti u roku od 24 sata.",
+      "That is why it should be cooled quickly, put in the fridge and eaten within 24 hours."
+     ],
+     [
+      "Podgrijava se samo jednom, dok ne bude vruća i u sredini.",
+      "It should be reheated only once, until it is hot in the middle too."
+     ],
+     [
+      "Ljudi s dijabetesom trebaju razgovarati s ljekarom prije nego što promijene ishranu.",
+      "People with diabetes should talk to a doctor before they change their diet."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "riža",
+     "rice"
+    ],
+    [
+     "šećer",
+     "sugar"
+    ],
+    [
+     "krv",
+     "blood"
+    ],
+    [
+     "frižider",
+     "fridge"
+    ],
+    [
+     "škrob",
+     "starch"
+    ],
+    [
+     "podgrijati",
+     "to reheat"
+    ],
+    [
+     "trovanje",
+     "poisoning"
+    ],
+    [
+     "ishrana",
+     "diet, nutrition"
+    ]
+   ]
+  },
+  {
+   "id": "261230255",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/pogledajte-kako-iz-zraka-izgledaju-velike-guzve-na-vogoscanskoj-petlji-formirane-duge-kolone-vozila/261230255",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230255.jpg",
+   "published": "2026-12-30T17:36:00+01:00",
+   "title": [
+    "Velike gužve na ulazu u Sarajevo prije Nove godine",
+    "Heavy traffic at the entrance to Sarajevo before New Year"
+   ],
+   "body": [
+    [
+     [
+      "Na Vogošćanskoj petlji kod Sarajeva u srijedu navečer nastale su velike gužve.",
+      "Heavy traffic jams formed at the Vogošća interchange near Sarajevo on Wednesday evening."
+     ],
+     [
+      "Snimci iz zraka pokazuju duge kolone vozila pred novogodišnje praznike.",
+      "Footage from the air shows long lines of vehicles just before the New Year holidays."
+     ],
+     [
+      "Na ovom mjestu u grad ulaze vozači koji dolaze iz Zenice i Tuzle.",
+      "This is where drivers coming from Zenica and Tuzla enter the city."
+     ]
+    ],
+    [
+     [
+      "Kolone su se stvorile na autoputu, na prilaznim cestama i u kružnom toku.",
+      "Lines formed on the motorway, on the access roads and in the roundabout."
+     ],
+     [
+      "Na desnoj strani autoputa vozila su stajala jedno iza drugog, dok je u drugim trakama bilo manje saobraćaja.",
+      "On the right side of the motorway vehicles stood one behind another, while there was less traffic in the other lanes."
+     ],
+     [
+      "Najgušće je bilo u kružnom toku i na nadvožnjaku iznad autoputa.",
+      "It was busiest in the roundabout and on the overpass above the motorway."
+     ],
+     [
+      "U koloni su bili i kamioni, a mnogi automobili čekali su kod naplatnih kućica.",
+      "There were also trucks in the line, and many cars were waiting at the toll booths."
+     ]
+    ],
+    [
+     [
+      "Petlja je jedan od glavnih ulaza u Kanton Sarajevo i izlaza iz njega.",
+      "The interchange is one of the main entrances to Sarajevo Canton and exits from it."
+     ],
+     [
+      "Zato se tu lokalni saobraćaj miješa s vozilima koja putuju u druge gradove.",
+      "That is why local traffic mixes there with vehicles travelling to other cities."
+     ],
+     [
+      "BIHAMK je još u utorak navečer upozorio na jači saobraćaj, posebno na ulazima u veće gradove.",
+      "BIHAMK had already warned of heavier traffic on Tuesday evening, especially at the entrances to larger cities."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "gužva",
+     "traffic jam, crowd"
+    ],
+    [
+     "vozilo",
+     "vehicle"
+    ],
+    [
+     "autoput",
+     "motorway"
+    ],
+    [
+     "kružni tok",
+     "roundabout"
+    ],
+    [
+     "saobraćaj",
+     "traffic"
+    ],
+    [
+     "kamion",
+     "truck"
+    ],
+    [
+     "ulaz",
+     "entrance"
+    ],
+    [
+     "snimak",
+     "footage, recording"
+    ]
+   ]
+  },
+  {
+   "id": "261230257",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/obracanje-predsjednika-sindikata-rudarima-nakon-pregovora-mozemo-svi-na-glavu-ali-prije-ponedjeljka-plata-ne-moze/261230257",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230257.jpg",
+   "published": "2026-12-30T17:30:00+01:00",
+   "title": [
+    "Predsjednik sindikata rudarima: Plata ne može stići prije ponedjeljka",
+    "Union president to miners: The salary cannot arrive before Monday"
+   ],
+   "body": [
+    [
+     [
+      "Predsjednik sindikata rudnika Breza Jasmin Telalović obratio se rudarima nakon pregovora s Elektroprivredom BiH.",
+      "Jasmin Telalović, president of the Breza mine union, addressed the miners after negotiations with Elektroprivreda BiH."
+     ],
+     [
+      "Rekao im je da je isplata plate u ponedjeljak najviše što su mogli dobiti.",
+      "He told them that payment of the salary on Monday was the most they could get."
+     ],
+     [
+      "Prema njegovim riječima, loše je što plata ne može stići danas, ali je dobro što postoji dogovor.",
+      "According to him, it is bad that the salary cannot arrive today, but it is good that there is an agreement."
+     ]
+    ],
+    [
+     [
+      "Telalović je više puta tražio da rudari dobiju novac već u četvrtak.",
+      "Telalović asked several times for the miners to get the money as early as Thursday."
+     ],
+     [
+      "To nije bilo moguće zbog procedure i zato što banka neće raditi.",
+      "That was not possible because of procedures and because the bank will not be open."
+     ],
+     [
+      "Na sastanku se govorilo i o radu rudnika u naredna tri do četiri mjeseca.",
+      "The meeting also discussed the operation of the mine over the next three to four months."
+     ],
+     [
+      "Rudarima su obećane tri plate za taj period.",
+      "The miners were promised three salaries for that period."
+     ]
+    ],
+    [
+     [
+      "Rudari ne rade od 24. decembra, a u srijedu je oko 500 njih krenulo pješke prema Sarajevu.",
+      "The miners have not been working since December 24, and on Wednesday about 500 of them set off on foot towards Sarajevo."
+     ],
+     [
+      "Sindikat će u četvrtak održati novi sastanak i radnicima objasniti dogovor.",
+      "On Thursday, the union will hold a new meeting and explain the agreement to the workers."
+     ],
+     [
+      "Do isplate plate niko se neće vratiti na posao.",
+      "Until the salary is paid, no one will return to work."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "isplata",
+     "payment"
+    ],
+    [
+     "sastanak",
+     "meeting"
+    ],
+    [
+     "obećati",
+     "to promise"
+    ],
+    [
+     "pješke",
+     "on foot"
+    ],
+    [
+     "objasniti",
+     "to explain"
+    ],
+    [
+     "moguć",
+     "possible"
+    ],
+    [
+     "naredni",
+     "next, following"
+    ],
+    [
+     "radnik",
+     "worker"
+    ]
+   ]
+  },
+  {
+   "id": "261230252",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/rudari-i-elektroprivreda-bih-postigli-dogovor-novembarska-plata-bit-ce-im-isplacena-4-januara/261230252",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230252.jpg",
+   "published": "2026-12-30T17:12:00+01:00",
+   "title": [
+    "Rudari iz Breze dobit će novembarsku platu 4. januara",
+    "Miners from Breza will get their November salary on January 4"
+   ],
+   "body": [
+    [
+     [
+      "Rudari iz Breze i Elektroprivreda BiH postigli su u srijedu dogovor o plati za novembar.",
+      "On Wednesday, the miners from Breza and Elektroprivreda BiH reached an agreement on the November salary."
+     ],
+     [
+      "Novac će dobiti u ponedjeljak, 4. januara, do kraja dana.",
+      "They will get the money on Monday, January 4, by the end of the day."
+     ],
+     [
+      "To je objavio Jasmin Telalović, predsjednik sindikata u rudniku Breza, nakon pregovora u Sarajevu.",
+      "This was announced by Jasmin Telalović, president of the union at the Breza mine, after negotiations in Sarajevo."
+     ]
+    ],
+    [
+     [
+      "Rudari ne rade od 24. decembra jer nisu dobili platu za novembar.",
+      "The miners have not been working since December 24 because they did not get their salary for November."
+     ],
+     [
+      "Protesti ispred zgrade Elektroprivrede BiH su završeni, ali rudari još neće početi raditi.",
+      "The protests in front of the Elektroprivreda BiH building are over, but the miners will not start working yet."
+     ],
+     [
+      "Telalović je rekao da će se vratiti na posao tek kada plata bude isplaćena.",
+      "Telalović said that they will return to work only when the salary has been paid."
+     ],
+     [
+      "Ako novac stigne u ponedjeljak, rudnik će ponovo početi s radom.",
+      "If the money arrives on Monday, the mine will start working again."
+     ]
+    ],
+    [
+     [
+      "Za rudnik Breza donijet će se i posebna odluka o platama.",
+      "A special decision on salaries will also be made for the Breza mine."
+     ],
+     [
+      "Prema toj odluci, radnici će primati platu tri mjeseca dok rudnik nema proizvodnju.",
+      "Under that decision, the workers will receive a salary for three months while the mine has no production."
+     ],
+     [
+      "Odluka će se zasnivati na modelu koji računa količine uglja.",
+      "The decision will be based on a model that calculates the quantities of coal."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "rudar",
+     "miner"
+    ],
+    [
+     "plata",
+     "salary"
+    ],
+    [
+     "dogovor",
+     "agreement"
+    ],
+    [
+     "sindikat",
+     "trade union"
+    ],
+    [
+     "pregovori",
+     "negotiations"
+    ],
+    [
+     "rudnik",
+     "mine"
+    ],
+    [
+     "ugalj",
+     "coal"
+    ],
+    [
+     "isplatiti",
+     "to pay out"
+    ]
+   ]
+  },
+  {
+   "id": "261230251",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/na-zgradi-elektrodistribucije-u-visegradu-osvanuo-mural-ratnom-zlocincu-ratku-mladicu/261230251",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230251.jpg",
+   "published": "2026-12-30T17:02:00+01:00",
+   "title": [
+    "U Višegradu se pojavio mural ratnog zločinca Ratka Mladića",
+    "A mural of war criminal Ratko Mladić has appeared in Višegrad"
+   ],
+   "body": [
+    [
+     [
+      "Na zgradi Elektrodistribucije u Višegradu pojavio se mural ratnog zločinca Ratka Mladića.",
+      "A mural of war criminal Ratko Mladić has appeared on the Elektrodistribucija building in Višegrad."
+     ],
+     [
+      "Zgrada se nalazi na desnoj obali rijeke Rzav i pripada javnoj ustanovi.",
+      "The building is on the right bank of the river Rzav and belongs to a public institution."
+     ],
+     [
+      "Mladić je bio komandant Glavnog štaba Vojske Republike Srpske.",
+      "Mladić was the commander of the Main Staff of the Army of Republika Srpska."
+     ],
+     [
+      "Još se ne zna ko je naslikao mural i ko je to odobrio.",
+      "It is not yet known who painted the mural and who approved it."
+     ]
+    ],
+    [
+     [
+      "Ermin Kuka radi u institutu koji istražuje zločine protiv čovječnosti.",
+      "Ermin Kuka works at an institute that researches crimes against humanity."
+     ],
+     [
+      "On kaže da se ovakve stvari u Višegradu događaju godinama, a vlasti ne reaguju.",
+      "He says that things like this have been happening in Višegrad for years, and the authorities do not react."
+     ],
+     [
+      "Prema njegovim riječima, murali ponovo nanose bol ljudima koji su preživjeli zločine od 1992. do 1995. godine.",
+      "According to him, the murals once again cause pain to people who survived the crimes from 1992 to 1995."
+     ]
+    ],
+    [
+     [
+      "Kuka smatra da lokalne vlasti trebaju ukloniti i starije murale i poruke u gradu.",
+      "Kuka believes that the local authorities should also remove the older murals and messages in the town."
+     ],
+     [
+      "On kaže da oni štete odnosima među ljudima i sigurnosti Bošnjaka.",
+      "He says that they harm relations between people and the security of Bosniaks."
+     ],
+     [
+      "Od 2021. godine Krivični zakon BiH zabranjuje javno slavljenje osuđenih ratnih zločinaca.",
+      "Since 2021, the Criminal Code of BiH has banned the public glorification of convicted war criminals."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ratni zločinac",
+     "war criminal"
+    ],
+    [
+     "zgrada",
+     "building"
+    ],
+    [
+     "obala",
+     "bank, shore"
+    ],
+    [
+     "vlasti",
+     "authorities"
+    ],
+    [
+     "preživjeti",
+     "to survive"
+    ],
+    [
+     "ukloniti",
+     "to remove"
+    ],
+    [
+     "zabranjivati",
+     "to ban"
+    ],
+    [
+     "sigurnost",
+     "security"
+    ]
+   ]
+  },
+  {
+   "id": "261230029",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/i-smrt-ima-cijenu-sta-sve-ulazi-u-racun-pokopa-kada-se-sabere-svaka-stavka/261230029",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230029.jpg",
+   "published": "2026-12-30T16:51:00+01:00",
+   "title": [
+    "Koliko danas košta sahrana u Sarajevu",
+    "How much a funeral in Sarajevo costs today"
+   ],
+   "body": [
+    [
+     [
+      "Sahrana u Sarajevu danas košta najmanje nekoliko stotina maraka, a mnoge usluge plaćaju se posebno.",
+      "A funeral in Sarajevo today costs at least several hundred marks, and many services are paid for separately."
+     ],
+     [
+      "Za mjesto na groblju, kopanje i osnovne usluge porodica plaća 582 KM.",
+      "For a place at the cemetery, digging and basic services, a family pays 582 KM."
+     ],
+     [
+      "S prijevozom, pripremom tijela, opremom i kovčegom račun raste na 954 KM, bez nadgrobnog spomenika.",
+      "With transport, preparation of the body, equipment and a coffin, the bill rises to 954 KM, without a gravestone."
+     ]
+    ],
+    [
+     [
+      "Cijene su u cjenovniku preduzeća \"Pokop\" iz maja 2026. godine, koji ima 11 stranica.",
+      "The prices are in the May 2026 price list of the company \"Pokop\", which has 11 pages."
+     ],
+     [
+      "Kremacija košta 620 KM, a običan kovčeg 120 KM.",
+      "Cremation costs 620 KM, and an ordinary coffin 120 KM."
+     ],
+     [
+      "Najskuplji spomenik u ponudi ima cijenu od 6.970 KM.",
+      "The most expensive monument on offer is priced at 6,970 KM."
+     ],
+     [
+      "Ko želi unaprijed rezervisati mjesto na groblju Bare, plaća do 2.520 KM.",
+      "Anyone who wants to reserve a place at the Bare cemetery in advance pays up to 2,520 KM."
+     ]
+    ],
+    [
+     [
+      "Nove cijene važe od 1. septembra 2025. godine, nakon što ih je odobrila Vlada Kantona Sarajevo.",
+      "The new prices have been in force since September 1, 2025, after the Government of Sarajevo Canton approved them."
+     ],
+     [
+      "Kopanje je tada poskupjelo sa 175 na 312 KM.",
+      "Digging then went up from 175 to 312 KM."
+     ],
+     [
+      "Prema jednom izvještaju, osnovne usluge su tada poskupjele prvi put od 1996. godine.",
+      "According to one report, basic services then went up in price for the first time since 1996."
+     ],
+     [
+      "Preduzeće tvrdi da su njegove cijene i dalje niže od stvarnih troškova.",
+      "The company claims that its prices are still lower than the real costs."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sahrana",
+     "funeral"
+    ],
+    [
+     "groblje",
+     "cemetery"
+    ],
+    [
+     "usluga",
+     "service"
+    ],
+    [
+     "kovčeg",
+     "coffin"
+    ],
+    [
+     "spomenik",
+     "monument"
+    ],
+    [
+     "cjenovnik",
+     "price list"
+    ],
+    [
+     "poskupjeti",
+     "to go up in price"
+    ],
+    [
+     "trošak",
+     "cost"
+    ]
+   ]
+  },
+  {
+   "id": "261230233",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/bec-se-priprema-za-spektakularni-novogodisnji-koncert-30000-cvjetova-pretvorit-ce-zlatnu-dvoranu-u-bajku/261230233",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230233.jpg",
+   "published": "2026-12-30T16:49:00+01:00",
+   "title": [
+    "Beč ukrašava dvoranu za novogodišnji koncert sa 30.000 cvjetova",
+    "Vienna is decorating the hall for the New Year's concert with 30,000 flowers"
+   ],
+   "body": [
+    [
+     [
+      "Bečka filharmonija održat će 1. januara svoj 87. novogodišnji koncert.",
+      "The Vienna Philharmonic will hold its 87th New Year's concert on January 1."
+     ],
+     [
+      "Orkestrom će u Zlatnoj dvorani Musikvereina dirigovati Tugan Sokhiev.",
+      "Tugan Sokhiev will conduct the orchestra in the Golden Hall of the Musikverein."
+     ],
+     [
+      "Koncert će prenositi televizije i internet u više od 150 zemalja, a očekuje se oko 50 miliona gledalaca.",
+      "The concert will be broadcast on television and the internet in more than 150 countries, and about 50 million viewers are expected."
+     ]
+    ],
+    [
+     [
+      "Dvoranu će ukrasiti 30.000 cvjetova, među kojima su ruže, karanfili i orhideje.",
+      "The hall will be decorated with 30,000 flowers, among them roses, carnations and orchids."
+     ],
+     [
+      "Ove godine cvijeće će biti u toplim crvenim, ružičastim i krem bojama.",
+      "This year the flowers will be in warm red, pink and cream colours."
+     ],
+     [
+      "Radnici Bečkih gradskih vrtova počeli su raditi 27. decembra, a pomažu im i učenici.",
+      "Workers of the Vienna City Gardens started work on December 27, and students are helping them too."
+     ]
+    ],
+    [
+     [
+      "Gradski vrtovi i filharmonija sarađuju od 2015. godine.",
+      "The City Gardens and the Philharmonic have been working together since 2015."
+     ],
+     [
+      "Direktor vrtova Karl Hawliczek rekao je da ta saradnja spaja muzičku tradiciju i kreativan rad s cvijećem.",
+      "The director of the gardens, Karl Hawliczek, said that this cooperation connects musical tradition and creative work with flowers."
+     ],
+     [
+      "Dodao je da gradski vrtovi imaju tradiciju dugu 165 godina.",
+      "He added that the city gardens have a tradition that is 165 years long."
+     ],
+     [
+      "Oni svake godine u Beču posade više od milion proljetnih i ljetnih cvjetova.",
+      "Every year they plant more than a million spring and summer flowers in Vienna."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "cvijet",
+     "flower"
+    ],
+    [
+     "dvorana",
+     "hall"
+    ],
+    [
+     "ukrasiti",
+     "to decorate"
+    ],
+    [
+     "gledalac",
+     "viewer"
+    ],
+    [
+     "vrt",
+     "garden"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ],
+    [
+     "ruža",
+     "rose"
+    ],
+    [
+     "posaditi",
+     "to plant"
+    ]
+   ]
+  },
+  {
+   "id": "261230219",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/jak-vjetar-u-cijeloj-bih-posljednjeg-dana-godine-prvi-udari-vec-iza-ponoci-a-smirivanje-tek-1-januara-ujutro/261230219",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230219.jpg",
+   "published": "2026-12-30T15:35:00+01:00",
+   "title": [
+    "Jak vjetar očekuje se u cijeloj BiH posljednjeg dana godine",
+    "Strong wind is expected across BiH on the last day of the year"
+   ],
+   "body": [
+    [
+     [
+      "U cijeloj Bosni i Hercegovini u četvrtak, 31. decembra, očekuje se jak vjetar.",
+      "Strong wind is expected across Bosnia and Herzegovina on Thursday, December 31."
+     ],
+     [
+      "Upozorenja su objavili meteorološki zavodi u oba entiteta.",
+      "The weather institutes in both entities have issued warnings."
+     ],
+     [
+      "Narandžasto upozorenje važi za Banju Luku, Foču, Trebinje i Višegrad, a žuto za ostatak zemlje.",
+      "An orange warning is in force for Banja Luka, Foča, Trebinje and Višegrad, and a yellow one for the rest of the country."
+     ]
+    ],
+    [
+     [
+      "U Republici Srpskoj udari vjetra mogu imati brzinu od 40 do 80 km/h.",
+      "In Republika Srpska, gusts of wind may reach speeds of 40 to 80 km/h."
+     ],
+     [
+      "Na nekim višim mjestima vjetar može biti brži od 100 km/h.",
+      "In some higher places the wind may be faster than 100 km/h."
+     ],
+     [
+      "U Sarajevu, Bihaću i Livnu očekuje se vjetar od 40 do 60 km/h, a u Mostaru do 70 km/h.",
+      "In Sarajevo, Bihać and Livno, wind of 40 to 60 km/h is expected, and in Mostar up to 70 km/h."
+     ],
+     [
+      "Upozorenje za Banju Luku počinje u ponoć, a za Sarajevo u 11 sati.",
+      "The warning for Banja Luka starts at midnight, and for Sarajevo at 11 a.m."
+     ]
+    ],
+    [
+     [
+      "Vjetar će puhati i u novogodišnjoj noći, a oslabit će tek do jutra 1. januara.",
+      "The wind will also blow on New Year's night, and it will weaken only by the morning of January 1."
+     ],
+     [
+      "Tokom noći kiša će se širiti sa zapada prema istoku.",
+      "During the night, rain will spread from west to east."
+     ],
+     [
+      "Civilna zaštita savjetuje građanima da prate prognozu prije puta preko planina i aktivnosti na otvorenom.",
+      "Civil protection advises people to follow the forecast before travelling over mountains and before outdoor activities."
+     ],
+     [
+      "Ljudi trebaju i osigurati predmete koje vjetar može odnijeti.",
+      "People should also secure objects that the wind could carry away."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vjetar",
+     "wind"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "udar vjetra",
+     "gust of wind"
+    ],
+    [
+     "brzina",
+     "speed"
+    ],
+    [
+     "ponoć",
+     "midnight"
+    ],
+    [
+     "puhati",
+     "to blow"
+    ],
+    [
+     "širiti se",
+     "to spread"
+    ],
+    [
+     "predmet",
+     "object"
+    ]
+   ]
+  },
   {
    "id": "261230146",
    "source": "Klix.ba",
@@ -4954,974 +5906,6 @@
     [
      "oduzeti",
      "to take away, to confiscate"
-    ]
-   ]
-  },
-  {
-   "id": "261228242",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/od-trumpove-naredbe-do-bombi-na-havanu-prosle-32-minute-general-caine-otkrio-kako-je-izveden-udar/261228242",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228242.jpg",
-   "published": "2026-12-28T16:58:00+01:00",
-   "title": [
-    "Američki general objasnio kako je izveden napad na Havanu",
-    "US general explains how the attack on Havana was carried out"
-   ],
-   "body": [
-    [
-     [
-      "Američki general Dan Caine objasnio je kako je izveden napad na vojni objekat u Havani.",
-      "US general Dan Caine has explained how the attack on a military facility in Havana was carried out."
-     ],
-     [
-      "Predsjednik Donald Trump dao je naredbu u 7:25 po bosanskom vremenu.",
-      "President Donald Trump gave the order at 7:25 Bosnian time."
-     ],
-     [
-      "Samo 32 minute kasnije četiri aviona F-35A bacila su bombe na cilj.",
-      "Only 32 minutes later, four F-35A planes dropped bombs on the target."
-     ]
-    ],
-    [
-     [
-      "U Havani je tada bilo skoro 3 sata ujutro.",
-      "In Havana it was almost 3 in the morning at that time."
-     ],
-     [
-      "Caine je rekao da su izabrali noć i loše vrijeme kako bi rizik za civile bio manji.",
-      "Caine said that they chose the night and bad weather so that the risk to civilians would be smaller."
-     ],
-     [
-      "Prije napada poletjeli su avioni koji su prikupljali nove podatke o cilju.",
-      "Before the attack, planes that collected new data about the target took off."
-     ],
-     [
-      "Prema njegovim riječima, niko nije pucao na američke avione i svi su se vratili u baze.",
-      "According to him, nobody fired at the American planes and all of them returned to their bases."
-     ],
-     [
-      "SAD su prije toga poslale dodatne snage u svoju bazu Guantanamo na Kubi.",
-      "Before that, the USA sent additional forces to its Guantanamo base in Cuba."
-     ]
-    ],
-    [
-     [
-      "Washington tvrdi da su se u tom objektu pravili i testirali dronovi za napad.",
-      "Washington claims that attack drones were made and tested in that facility."
-     ],
-     [
-      "Kubanski predsjednik Miguel Diaz-Canel to odbacuje i kaže da je napad bio potpuno neopravdan.",
-      "Cuban President Miguel Diaz-Canel rejects this and says that the attack was completely unjustified."
-     ],
-     [
-      "Američke tvrdnje o oružju i šteti još nisu nezavisno potvrđene.",
-      "The American claims about weapons and damage have not yet been independently confirmed."
-     ],
-     [
-      "Kuba je nakon napada prekinula diplomatske odnose sa SAD-om.",
-      "After the attack, Cuba broke off diplomatic relations with the USA."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "naredba",
-     "order, command"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "cilj",
-     "target, goal"
-    ],
-    [
-     "poletjeti",
-     "to take off"
-    ],
-    [
-     "snage",
-     "forces"
-    ],
-    [
-     "podatak",
-     "piece of data"
-    ],
-    [
-     "odnosi",
-     "relations"
-    ]
-   ]
-  },
-  {
-   "id": "261228241",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/bajraktarevic-priznao-da-je-zapalio-bazene-njegov-advokat-trazi-pustanje-na-slobodu-jer-je-nepoznata-osoba/261228241",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228241.jpg",
-   "published": "2026-12-28T16:46:00+01:00",
-   "title": [
-    "Osumnjičeni priznao požar u \"Bazenima\", tužilaštvo traži pritvor",
-    "Suspect admits to the \"Bazeni\" fire, prosecutors ask for detention"
-   ],
-   "body": [
-    [
-     [
-      "Armin Bajraktarević priznao je da je zapalio objekat \"Bazeni\" u Sarajevu, potvrdio je njegov advokat.",
-      "Armin Bajraktarević has admitted that he set fire to the \"Bazeni\" venue in Sarajevo, his lawyer confirmed."
-     ],
-     [
-      "U tom požaru poginule su tri osobe.",
-      "Three people died in that fire."
-     ],
-     [
-      "Kantonalni sud je u ponedjeljak održao ročište o pritvoru za osumnjičenog.",
-      "On Monday the Cantonal Court held a hearing on detention for the suspect."
-     ]
-    ],
-    [
-     [
-      "Tužiteljica Nedžida Kunić traži pritvor jer smatra da bi Bajraktarević mogao pobjeći ili uticati na svjedoke.",
-      "Prosecutor Nedžida Kunić is asking for detention because she believes that Bajraktarević could escape or influence witnesses."
-     ],
-     [
-      "Rekla je da tužilaštvo ima njegovo priznanje, izjave svjedoka i snimke kamera.",
-      "She said that the prosecutor's office has his confession, witness statements and camera footage."
-     ],
-     [
-      "Tužilaštvo još nema službenu potvrdu o identitetu žrtava.",
-      "The prosecutor's office does not yet have official confirmation of the identity of the victims."
-     ],
-     [
-      "Prema prvim informacijama, to su vlasnik objekta Fuad Čolpa i dvoje državljana Turske.",
-      "According to the first information, they are the owner of the venue, Fuad Čolpa, and two citizens of Turkey."
-     ]
-    ],
-    [
-     [
-      "Advokat Amir Hadžić protivi se pritvoru i traži da njegov klijent bude na slobodi.",
-      "Lawyer Amir Hadžić opposes detention and wants his client to be free."
-     ],
-     [
-      "Kaže da Bajraktarević ranije nije osuđivan i da nema porodicu ni posao u inostranstvu.",
-      "He says that Bajraktarević has no earlier convictions and has no family or work abroad."
-     ],
-     [
-      "Dodao je da je njegov klijent prije ovog slučaja bio potpuno nepoznat javnosti.",
-      "He added that his client was completely unknown to the public before this case."
-     ],
-     [
-      "Zato, prema njegovom mišljenju, puštanje na slobodu ne bi uznemirilo građane.",
-      "That is why, in his opinion, his release would not upset citizens."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "priznati",
-     "to admit, to confess"
-    ],
-    [
-     "požar",
-     "fire"
-    ],
-    [
-     "pritvor",
-     "detention"
-    ],
-    [
-     "advokat",
-     "lawyer"
-    ],
-    [
-     "svjedok",
-     "witness"
-    ],
-    [
-     "osumnjičeni",
-     "suspect"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ]
-   ]
-  },
-  {
-   "id": "261228228",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/elvis-j-kurtovic-i-muharem-serbezovski-objavili-novu-pjesmu-dusmani-moji-oprastam-vam-sve/261228228",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228228.jpg",
-   "published": "2026-12-28T15:51:00+01:00",
-   "title": [
-    "Elvis J. Kurtović i Muharem Serbezovski objavili zajedničku pjesmu",
-    "Elvis J. Kurtović and Muharem Serbezovski release a song together"
-   ],
-   "body": [
-    [
-     [
-      "Elvis J. Kurtović i Muharem Serbezovski objavili su novu pjesmu \"Dušmani moji, opraštam vam sve\".",
-      "Elvis J. Kurtović and Muharem Serbezovski have released a new song, \"My enemies, I forgive you everything\"."
-     ],
-     [
-      "S njima nastupa i novi bend Modern Primitivs.",
-      "The new band Modern Primitivs performs with them."
-     ],
-     [
-      "Pjesma i video mogu se pogledati na YouTube kanalu kuće Tempo Digital.",
-      "The song and video can be seen on the YouTube channel of the label Tempo Digital."
-     ]
-    ],
-    [
-     [
-      "Pjevač novog benda koristi ime Mustafa Skandal, jer želi ostati anoniman.",
-      "The singer of the new band uses the name Mustafa Skandal because he wants to remain anonymous."
-     ],
-     [
-      "Autori kažu da će gledaoci u videu saznati ko je on.",
-      "The authors say that viewers will find out in the video who he is."
-     ],
-     [
-      "Kurtović je napisao tekst, a muziku je radio zajedno s Almirom Ajanovićem.",
-      "Kurtović wrote the lyrics, and he made the music together with Almir Ajanović."
-     ],
-     [
-      "U pjesmi se, pored gitare i basa, čuju harmonika i klavir.",
-      "Besides guitar and bass, an accordion and a piano can be heard in the song."
-     ],
-     [
-      "Video je režirao Dino Kadragić, koji je bio i kamerman.",
-      "The video was directed by Dino Kadragić, who was also the cameraman."
-     ]
-    ],
-    [
-     [
-      "Ovo je druga pjesma s albuma \"Elvis J. Kurtović i prijatelji\".",
-      "This is the second song from the album \"Elvis J. Kurtović and Friends\"."
-     ],
-     [
-      "Prva je bila \"Vogošća i Bare\", u kojoj je pjevao i Branko Đurić Đuro.",
-      "The first was \"Vogošća i Bare\", in which Branko Đurić Đuro also sang."
-     ],
-     [
-      "Ona je izazvala jake reakcije, jer su neki smatrali da njen tekst vrijeđa žene.",
-      "It caused strong reactions, because some people felt that its lyrics insult women."
-     ],
-     [
-      "Izdavač je tada rekao da je to parodija, a novu pjesmu predstavlja kao odgovor na te kritike.",
-      "The publisher said then that it was a parody, and presents the new song as an answer to that criticism."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjesma",
-     "song"
-    ],
-    [
-     "dušman",
-     "enemy (old word)"
-    ],
-    [
-     "opraštati",
-     "to forgive"
-    ],
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "tekst",
-     "lyrics, text"
-    ],
-    [
-     "harmonika",
-     "accordion"
-    ],
-    [
-     "izdavač",
-     "publisher, label"
-    ]
-   ]
-  },
-  {
-   "id": "261228222",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/vjezbanje-skratilo-trajanje-aritmije-za-45-posto-kod-pacijenata/261228222",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228222.jpg",
-   "published": "2026-12-28T15:43:00+01:00",
-   "title": [
-    "Vježbanje može pomoći ljudima koji imaju aritmiju srca",
-    "Exercise can help people who have heart arrhythmia"
-   ],
-   "body": [
-    [
-     [
-      "Redovno vježbanje može smanjiti vrijeme koje pacijenti provode u aritmiji, pokazuje istraživanje iz Norveške.",
-      "Regular exercise can reduce the time that patients spend in arrhythmia, research from Norway shows."
-     ],
-     [
-      "Radi se o atrijalnoj fibrilaciji, čestom poremećaju srčanog ritma.",
-      "It is about atrial fibrillation, a common heart rhythm disorder."
-     ],
-     [
-      "Rezultate je objavio medicinski časopis The BMJ.",
-      "The results were published by the medical journal The BMJ."
-     ]
-    ],
-    [
-     [
-      "U istraživanju je učestvovalo 295 pacijenata, koji su u prosjeku imali 64 godine.",
-      "295 patients took part in the research, and they were 64 years old on average."
-     ],
-     [
-      "Svi su prije toga premalo vježbali.",
-      "All of them had exercised too little before that."
-     ],
-     [
-      "Jedna grupa je uz terapiju vježbala 12 mjeseci, a druga je imala samo uobičajenu terapiju.",
-      "One group exercised for 12 months along with therapy, and the other had only the usual therapy."
-     ],
-     [
-      "Oni koji su vježbali bili su u aritmiji 3,9 posto vremena, a ostali 7,1 posto.",
-      "Those who exercised were in arrhythmia 3.9 percent of the time, and the others 7.1 percent."
-     ],
-     [
-      "To je oko 14 dana godišnje umjesto 26 dana.",
-      "That is about 14 days a year instead of 26 days."
-     ]
-    ],
-    [
-     [
-      "Grupa koja je vježbala imala je bolju kondiciju i rjeđe je išla u bolnicu zbog ovog problema.",
-      "The group that exercised had better fitness and went to hospital less often because of this problem."
-     ],
-     [
-      "Kvalitet života se, prema ocjeni pacijenata, jednako popravio u obje grupe.",
-      "The quality of life, according to the patients' assessment, improved equally in both groups."
-     ],
-     [
-      "Autori upozoravaju da rezultati možda ne vrijede za sve pacijente.",
-      "The authors warn that the results may not apply to all patients."
-     ],
-     [
-      "Ova bolest bez liječenja može izazvati moždani udar, pa prije vježbanja treba razgovarati s ljekarom.",
-      "Without treatment this illness can cause a stroke, so one should talk to a doctor before exercising."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vježbanje",
-     "exercise"
-    ],
-    [
-     "srce",
-     "heart"
-    ],
-    [
-     "poremećaj",
-     "disorder"
-    ],
-    [
-     "istraživanje",
-     "research"
-    ],
-    [
-     "liječenje",
-     "treatment"
-    ],
-    [
-     "kondicija",
-     "fitness"
-    ],
-    [
-     "moždani udar",
-     "stroke"
-    ]
-   ]
-  },
-  {
-   "id": "261228160",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/ostra-reakcija-macrona-na-napad-na-kubu-amerika-je-prekrsila-medunarodno-pravo/261228160",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228160.jpg",
-   "published": "2026-12-28T13:35:00+01:00",
-   "title": [
-    "Macron kaže da je napad na Kubu prekršio međunarodno pravo",
-    "Macron says the attack on Cuba broke international law"
-   ],
-   "body": [
-    [
-     [
-      "Francuski predsjednik Emmanuel Macron kritikovao je američki napad na Kubu.",
-      "French President Emmanuel Macron has criticised the American attack on Cuba."
-     ],
-     [
-      "U ponedjeljak je na mreži X napisao da je ta vojna akcija prekršila međunarodno pravo.",
-      "On Monday he wrote on the network X that this military action broke international law."
-     ],
-     [
-      "Francuska, kako je rekao, žali zbog takvog poteza.",
-      "France, he said, regrets such a move."
-     ]
-    ],
-    [
-     [
-      "SAD su u noći na ponedjeljak napale vojno brodogradilište u Havani.",
-      "The USA attacked a military shipyard in Havana in the night before Monday."
-     ],
-     [
-      "Predsjednik Donald Trump tvrdi da je cilj bio uništiti kubanski program dronova i raketa.",
-      "President Donald Trump claims that the goal was to destroy Cuba's drone and missile programme."
-     ],
-     [
-      "Macron smatra da vojna intervencija nikada ne donosi pravu promjenu.",
-      "Macron believes that a military intervention never brings real change."
-     ],
-     [
-      "Prema njegovim riječima, promjenu mogu ostvariti samo sami narodi.",
-      "According to him, only the peoples themselves can achieve change."
-     ]
-    ],
-    [
-     [
-      "Francuski predsjednik poslao je poruku i vlastima u Havani.",
-      "The French president also sent a message to the authorities in Havana."
-     ],
-     [
-      "Pozvao ih je da odgovore na želju Kubanaca za slobodom i boljim životom.",
-      "He called on them to respond to the Cubans' wish for freedom and a better life."
-     ],
-     [
-      "Na kraju je rekao da se nada da će SAD biti suzdržane.",
-      "At the end he said he hopes the USA will show restraint."
-     ],
-     [
-      "Napad je osudila i Moskva, koja kaže da za takvu agresiju nije bilo nikakvog razloga.",
-      "Moscow also condemned the attack, saying there was no reason at all for such aggression."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "međunarodno pravo",
-     "international law"
-    ],
-    [
-     "prekršiti",
-     "to break, to violate"
-    ],
-    [
-     "promjena",
-     "change"
-    ],
-    [
-     "narod",
-     "people, nation"
-    ],
-    [
-     "sloboda",
-     "freedom"
-    ],
-    [
-     "poruka",
-     "message"
-    ],
-    [
-     "osuditi",
-     "to condemn"
-    ]
-   ]
-  },
-  {
-   "id": "261228147",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/el-sayed-trump-nas-uvlaci-u-rat-iz-kojeg-nas-ne-moze-izvuci-i-otvara-vrata-promjeni-rezima-na-kubi/261228147",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228147.jpg",
-   "published": "2026-12-28T13:29:00+01:00",
-   "title": [
-    "Novi američki senator traži da Kongres zaustavi Trumpove napade",
-    "New US senator wants Congress to stop Trump's attacks"
-   ],
-   "body": [
-    [
-     [
-      "Novoizabrani američki senator Abdul El-Sayed osudio je napad SAD-a na Kubu.",
-      "Newly elected US senator Abdul El-Sayed has condemned the US attack on Cuba."
-     ],
-     [
-      "Smatra da predsjednik Donald Trump uvlači zemlju u rat iz kojeg je neće moći izvući.",
-      "He believes that President Donald Trump is pulling the country into a war he will not be able to get it out of."
-     ],
-     [
-      "Zato traži da novi Kongres zaustavi ovakvu politiku.",
-      "That is why he wants the new Congress to stop this kind of policy."
-     ]
-    ],
-    [
-     [
-      "El-Sayed je na mreži X napisao da je napad nezakonit i nemoralan.",
-      "El-Sayed wrote on the network X that the attack is illegal and immoral."
-     ],
-     [
-      "Podsjetio je da samo Kongres može objaviti rat, a Trump ga nije pitao.",
-      "He pointed out that only Congress can declare war, and Trump did not ask it."
-     ],
-     [
-      "Prema njegovim riječima, Amerikanci ovakve akcije plaćaju životima vojnika, novcem i ugledom svoje zemlje.",
-      "According to him, Americans pay for such actions with soldiers' lives, money and their country's reputation."
-     ],
-     [
-      "Posebno ga brine Trumpova poruka da kubanska vlada ne bi smjela opstati.",
-      "He is especially worried by Trump's message that the Cuban government should not be allowed to survive."
-     ],
-     [
-      "Misli da to otvara vrata promjeni vlasti na Kubi.",
-      "He thinks this opens the door to a change of government in Cuba."
-     ]
-    ],
-    [
-     [
-      "Napad bez odobrenja Kongresa kritikovao je i republikanac Thomas Massie.",
-      "Republican Thomas Massie also criticised the attack without the approval of Congress."
-     ],
-     [
-      "El-Sayed je demokrata iz Michigana, koji je na izborima u novembru pobijedio republikanca Mikea Rogersa.",
-      "El-Sayed is a Democrat from Michigan who beat Republican Mike Rogers in the November election."
-     ],
-     [
-      "On je prvi musliman koji je izabran u američki Senat, a zakletvu treba dati 3. januara.",
-      "He is the first Muslim elected to the US Senate, and he is due to take the oath on January 3."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "senator",
-     "senator"
-    ],
-    [
-     "rat",
-     "war"
-    ],
-    [
-     "zaustaviti",
-     "to stop"
-    ],
-    [
-     "nezakonit",
-     "illegal"
-    ],
-    [
-     "ugled",
-     "reputation"
-    ],
-    [
-     "odobrenje",
-     "approval"
-    ],
-    [
-     "izbori",
-     "election"
-    ],
-    [
-     "zakletva",
-     "oath"
-    ]
-   ]
-  },
-  {
-   "id": "261228154",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/crna-hronika/igrali-bez-ulaganja-a-podigli-94800-km-dvojac-iz-banje-luke-osumnjicen-za-prevaru-na-aparatu-za-igre-na-srecu/261228154",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228154.jpg",
-   "published": "2026-12-28T13:12:00+01:00",
-   "title": [
-    "Dvije osobe osumnjičene za prevaru na aparatu za igre na sreću",
-    "Two people suspected of fraud on a gambling machine"
-   ],
-   "body": [
-    [
-     [
-      "Policija u Banjoj Luci sumnja da su dvije osobe prevarile firmu koja ima aparate za igre na sreću.",
-      "Police in Banja Luka suspect that two people cheated a company that has gambling machines."
-     ],
-     [
-      "Firma je izgubila oko 94.800 KM.",
-      "The company lost about 94,800 KM."
-     ],
-     [
-      "Osumnjičeni su iz Banje Luke, a policija je objavila samo njihove inicijale, D. P. i V. K.",
-      "The suspects are from Banja Luka, and the police published only their initials, D. P. and V. K."
-     ]
-    ],
-    [
-     [
-      "Aparat se nalazio u jednom ugostiteljskom objektu, a imao je grešku u softveru.",
-      "The machine was in a bar or restaurant, and it had a software error."
-     ],
-     [
-      "Policija vjeruje da su osumnjičeni iskoristili tu grešku i napravili lažni kredit.",
-      "The police believe that the suspects used that error and created false credit."
-     ],
-     [
-      "Tako su na računu imali novac za igru, iako nisu uplatili ništa.",
-      "That way they had money for playing in the account, although they had not paid in anything."
-     ],
-     [
-      "Kredit su zatim pretvorili u vaučer i podigli novac kao da su ga dobili u igri.",
-      "They then turned the credit into a voucher and withdrew the money as if they had won it in the game."
-     ]
-    ],
-    [
-     [
-      "Policija je pronašla i oduzela predmete koji bi mogli biti dokaz u postupku.",
-      "The police found and seized items that could be evidence in the proceedings."
-     ],
-     [
-      "Istragu vodi tužilaštvo u Banjoj Luci.",
-      "The prosecutor's office in Banja Luka is in charge of the investigation."
-     ],
-     [
-      "U akciji je učestvovala i policijska jedinica za visokotehnološki kriminal, to jest za kriminal preko računara i interneta.",
-      "The police unit for high-tech crime, that is, crime by computer and internet, also took part in the operation."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "prevara",
-     "fraud"
-    ],
-    [
-     "osumnjičen",
-     "suspected"
-    ],
-    [
-     "aparat",
-     "machine"
-    ],
-    [
-     "igre na sreću",
-     "gambling, games of chance"
-    ],
-    [
-     "greška",
-     "error, mistake"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "podići novac",
-     "to withdraw money"
-    ]
-   ]
-  },
-  {
-   "id": "261227090",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/sbih-odabrao-ministre-za-novu-vladu-ks-admir-lisica-preuzima-obrazovanje-muamer-bandic-pravdu/261227090",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261227090.jpg",
-   "published": "2026-12-28T12:52:00+01:00",
-   "title": [
-    "Stranka za BiH izabrala pet ministara za Vladu Kantona Sarajevo",
-    "Stranka za BiH has chosen five ministers for the Sarajevo Canton government"
-   ],
-   "body": [
-    [
-     [
-      "Stranka za BiH izabrala je ljude za pet ministarstava u novoj Vladi Kantona Sarajevo.",
-      "The party Stranka za BiH has chosen people for five ministries in the new government of Sarajevo Canton."
-     ],
-     [
-      "Ova stranka pravi vlast zajedno sa SDA i DF-om.",
-      "This party is forming the government together with the SDA and DF."
-     ],
-     [
-      "Imena su potvrđena za portal Klix.ba.",
-      "The names were confirmed to the portal Klix.ba."
-     ]
-    ],
-    [
-     [
-      "Admir Lisica, historičar i autor četiri knjige, trebao bi voditi obrazovanje.",
-      "Admir Lisica, a historian and the author of four books, should be in charge of education."
-     ],
-     [
-      "Za ministra pravde predložen je advokat Muamer Bandić, iako je 18. decembra rekao da neće ući u novu vladu.",
-      "Lawyer Muamer Bandić has been proposed as justice minister, although he said on December 18 that he would not join the new government."
-     ],
-     [
-      "Emir Dedović bi ponovo vodio finansije, jer je bio ministar i tokom 2023. godine.",
-      "Emir Dedović would be in charge of finance again, because he was also minister during 2023."
-     ],
-     [
-      "Sandin Balić bi preuzeo komunalnu privredu i infrastrukturu, a Enes Husejnović boračka pitanja.",
-      "Sandin Balić would take over utilities and infrastructure, and Enes Husejnović veterans' affairs."
-     ]
-    ],
-    [
-     [
-      "Novu vladu predlaže Faruk Kapidžić iz SDA, koji za to ima 30 dana.",
-      "The new government is being proposed by Faruk Kapidžić of the SDA, who has 30 days to do it."
-     ],
-     [
-      "Očekuje se da će imena ministara stići u Skupštinu između 28. i 30. decembra.",
-      "The ministers' names are expected to reach the Assembly between December 28 and 30."
-     ],
-     [
-      "Za potvrdu vlade treba najmanje 18 od 35 glasova, a toliko tri stranke imaju zajedno.",
-      "Confirming the government takes at least 18 of 35 votes, and that is how many the three parties have together."
-     ],
-     [
-      "Rok za formiranje vlade je 15. januar.",
-      "The deadline for forming the government is January 15."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "stranka",
-     "party (political)"
-    ],
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "ministarstvo",
-     "ministry"
-    ],
-    [
-     "obrazovanje",
-     "education"
-    ],
-    [
-     "pravda",
-     "justice"
-    ],
-    [
-     "glas",
-     "vote"
-    ],
-    [
-     "rok",
-     "deadline"
-    ],
-    [
-     "skupština",
-     "assembly"
-    ]
-   ]
-  },
-  {
-   "id": "261228097",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/denis-coric-je-novi-trener-zeljeznicara/261228097",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228097.jpg",
-   "published": "2026-12-28T12:43:00+01:00",
-   "title": [
-    "Denis Ćorić ponovo je trener Željezničara",
-    "Denis Ćorić is Željezničar's coach again"
-   ],
-   "body": [
-    [
-     [
-      "Fudbalski klub Željezničar potvrdio je da je Denis Ćorić novi trener prvog tima.",
-      "Football club Željezničar has confirmed that Denis Ćorić is the new coach of the first team."
-     ],
-     [
-      "Ćorić, koji ima 49 godina, danas je potpisao ugovor s klubom.",
-      "Ćorić, who is 49, signed a contract with the club today."
-     ],
-     [
-      "Na Grbavicu se vraća godinu i sedam mjeseci nakon što je dobio otkaz.",
-      "He is returning to Grbavica a year and seven months after he was dismissed."
-     ]
-    ],
-    [
-     [
-      "Prvi put je vodio Željezničar od juna 2024. do maja 2025. godine.",
-      "He first coached Željezničar from June 2024 to May 2025."
-     ],
-     [
-      "U 37 utakmica imao je 23 pobjede, 5 neriješenih rezultata i 9 poraza.",
-      "In 37 matches he had 23 wins, 5 draws and 9 defeats."
-     ],
-     [
-      "Klub je s njim osigurao mjesto u evropskom takmičenju.",
-      "With him, the club secured a place in European competition."
-     ],
-     [
-      "Ipak, morao je otići nakon što je njegov tim izgubio 2:3 od Širokog Brijega.",
-      "Still, he had to leave after his team lost 2:3 to Široki Brijeg."
-     ]
-    ],
-    [
-     [
-      "Novog trenera sada čeka mnogo posla.",
-      "A lot of work now awaits the new coach."
-     ],
-     [
-      "Željezničar je nakon prvog dijela sezone deveti, odnosno pretposljednji na tabeli, sa 16 bodova.",
-      "After the first part of the season Željezničar is ninth, that is, second from bottom in the table, with 16 points."
-     ],
-     [
-      "Osmi Velež ima samo jedan bod više.",
-      "Eighth-placed Velež has just one point more."
-     ],
-     [
-      "Liga se nastavlja 6. februara, a sedmicu ranije igra se osmina finala Kupa BiH.",
-      "The league resumes on February 6, and the round of 16 of the BiH Cup is played a week earlier."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "trener",
-     "coach"
-    ],
-    [
-     "ugovor",
-     "contract"
-    ],
-    [
-     "otkaz",
-     "dismissal"
-    ],
-    [
-     "pobjeda",
-     "win"
-    ],
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "neriješen",
-     "drawn (match)"
-    ],
-    [
-     "tabela",
-     "table, standings"
-    ],
-    [
-     "bod",
-     "point"
-    ]
-   ]
-  },
-  {
-   "id": "261228140",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/kubanski-predsjednik-nasa-vojska-je-spremna-za-borbu-izgovor-sad-a-za-napad-je-lazan/261228140",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261228140.jpg",
-   "published": "2026-12-28T12:33:00+01:00",
-   "title": [
-    "Predsjednik Kube kaže da je vojska spremna za odbranu",
-    "Cuba's president says the army is ready to defend the country"
-   ],
-   "body": [
-    [
-     [
-      "Kubanski predsjednik Miguel Diaz-Canel izjavio je da je vojska njegove zemlje potpuno spremna za borbu.",
-      "Cuban President Miguel Díaz-Canel said that his country's army is fully ready for combat."
-     ],
-     [
-      "Tako je na mreži X odgovorio na američki napad na Havanu.",
-      "That was his response on the network X to the American attack on Havana."
-     ],
-     [
-      "Potvrdio je da je jedna osoba povrijeđena i da je napad bio ograničen, ali neopravdan.",
-      "He confirmed that one person was injured and that the attack was limited but unjustified."
-     ]
-    ],
-    [
-     [
-      "Meta je bio objekat koji pripada poslovnom sistemu kubanske vojske.",
-      "The target was a facility that belongs to the Cuban army's business system."
-     ],
-     [
-      "Napad je napravio materijalnu štetu, a vatrogasci su ugasili požar.",
-      "The attack caused material damage, and firefighters put out a fire."
-     ],
-     [
-      "Američki predsjednik Donald Trump tvrdi da su uništeni vojni objekat i brodogradilište u kojima su se pravili dronovi za napad.",
-      "US President Donald Trump claims that a military facility and a shipyard where attack drones were made have been destroyed."
-     ],
-     [
-      "Zaprijetio je i mnogo jačim udarom ako Kuba odgovori.",
-      "He also threatened a much stronger strike if Cuba responds."
-     ]
-    ],
-    [
-     [
-      "Diaz-Canel kaže da je američko objašnjenje lažno i da Kuba nema oružje za napad na SAD.",
-      "Díaz-Canel says the American explanation is false and that Cuba has no weapons for attacking the USA."
-     ],
-     [
-      "Dodao je da njegova vlada želi izbjeći širenje sukoba, ali da će odgovoriti na svaki novi napad.",
-      "He added that his government wants to avoid a wider conflict, but that it will respond to any new attack."
-     ],
-     [
-      "Agencija AP piše da nije jasno ima li Kuba program dronova i raketa o kojem govori Trump.",
-      "The AP agency writes that it is not clear whether Cuba has the drone and missile programme Trump is talking about."
-     ],
-     [
-      "Njeni novinari kod brodogradilišta nisu vidjeli dim ni štetu, ali su vidjeli vozila hitne pomoći i vatrogasaca.",
-      "Its journalists at the shipyard saw no smoke or damage, but they did see ambulances and fire engines."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vojska",
-     "army"
-    ],
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "borba",
-     "combat, fight"
-    ],
-    [
-     "brodogradilište",
-     "shipyard"
-    ],
-    [
-     "šteta",
-     "damage"
-    ],
-    [
-     "sukob",
-     "conflict"
-    ],
-    [
-     "oružje",
-     "weapons"
-    ],
-    [
-     "odgovoriti",
-     "to respond"
     ]
    ]
   }
