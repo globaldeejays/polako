@@ -1,18 +1,834 @@
 {
- "updated": "2026-12-31T18:42:51+01:00",
+ "updated": "2027-01-01T07:43:21+01:00",
  "front": [
-  "261231040",
-  "261231227",
-  "261231219",
-  "261231237",
-  "261231232",
-  "261231233",
+  "270101002",
+  "261231248",
+  "270101018",
+  "261231199",
+  "270101007",
+  "270101010",
   "261231136",
-  "261231230",
+  "270101005",
   "261231223",
-  "261231141"
+  "261231249"
  ],
  "articles": [
+  {
+   "id": "270101018",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/zanimljivosti/metropole-zasjale-u-novogodisnjoj-noci-ovako-je-svijet-usao-u-2027-godinu/270101018",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101018.jpg",
+   "published": "2027-01-01T07:22:00+01:00",
+   "title": [
+    "Kako su veliki gradovi svijeta dočekali 2027. godinu",
+    "How the world's big cities welcomed 2027"
+   ],
+   "body": [
+    [
+     [
+      "Ljudi širom svijeta dočekali su 2027. godinu uz vatromete, koncerte i svjetlosne programe.",
+      "People around the world welcomed 2027 with fireworks, concerts and light shows."
+     ],
+     [
+      "U Sydneyju je vatromet iznad luke trajao 12 minuta, a potrošeno je više od devet tona pirotehnike.",
+      "In Sydney the fireworks above the harbour lasted 12 minutes, and more than nine tonnes of pyrotechnics were used."
+     ],
+     [
+      "Ulice su čuvale stotine naoružanih policajaca.",
+      "Hundreds of armed police officers guarded the streets."
+     ],
+     [
+      "U Dubaiju je vatromet krenuo s Burj Khalife, najviše zgrade na svijetu.",
+      "In Dubai the fireworks started from the Burj Khalifa, the tallest building in the world."
+     ]
+    ],
+    [
+     [
+      "U Parizu je slavlje bilo na Elizejskim poljima, a na Slavoluku pobjede pojavio se broj 2027.",
+      "In Paris the celebration was on the Champs-Élysées, and the number 2027 appeared on the Arc de Triomphe."
+     ],
+     [
+      "Za sigurnost se brinulo više od 10.000 policajaca i drugih službenika.",
+      "More than 10,000 police and other personnel took care of security."
+     ],
+     [
+      "London je vatromet gledao iznad velikog točka London Eye i tornja Big Ben.",
+      "London watched the fireworks above the big wheel, the London Eye, and the Big Ben tower."
+     ],
+     [
+      "U Moskvi vatrometa nije bilo, a Crveni trg je bio zatvoren do jutra.",
+      "In Moscow there were no fireworks, and Red Square was closed until the morning."
+     ]
+    ],
+    [
+     [
+      "U New Yorku su ljudi satima čekali na Times Squareu da se spusti poznata kugla.",
+      "In New York people waited for hours in Times Square for the famous ball to come down."
+     ],
+     [
+      "Vlasti su pojačale sigurnost zbog rata s Iranom, ali policija je rekla da nema konkretnih prijetnji.",
+      "The authorities increased security because of the war with Iran, but the police said there were no concrete threats."
+     ],
+     [
+      "U Rio de Janeiru su dronovi na nebu napravili sliku poznate statue Krista.",
+      "In Rio de Janeiro drones made a picture of the famous statue of Christ in the sky."
+     ],
+     [
+      "Tokio je otkazao program s dronovima zbog kiše i jakog vjetra.",
+      "Tokyo cancelled its drone programme because of rain and strong wind."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "širom svijeta",
+     "around the world"
+    ],
+    [
+     "luka",
+     "harbour, port"
+    ],
+    [
+     "sigurnost",
+     "security, safety"
+    ],
+    [
+     "toranj",
+     "tower"
+    ],
+    [
+     "trg",
+     "square"
+    ],
+    [
+     "kugla",
+     "ball, sphere"
+    ],
+    [
+     "prijetnja",
+     "threat"
+    ],
+    [
+     "otkazati",
+     "to cancel"
+    ]
+   ]
+  },
+  {
+   "id": "261231248",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/sta-nam-donosi-januarsko-nebo-susret-venere-i-mjeseca-kisa-meteora-i-najblizi-puni-mjesec-u-2027-godini/261231248",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261231248.jpg",
+   "published": "2027-01-01T07:21:00+01:00",
+   "title": [
+    "Januarsko nebo donosi Veneru, meteore i najbliži puni Mjesec",
+    "The January sky brings Venus, meteors and the closest full Moon"
+   ],
+   "body": [
+    [
+     [
+      "Ljubitelji astronomije u januaru mogu vidjeti nekoliko zanimljivih događaja na nebu, piše NASA.",
+      "Astronomy lovers can see several interesting events in the sky in January, NASA writes."
+     ],
+     [
+      "U nedjelju, 3. januara, Venera će biti blizu tankog Mjeseca.",
+      "On Sunday, 3 January, Venus will be close to a thin Moon."
+     ],
+     [
+      "Treba ustati prije zore i gledati nisko prema jugoistoku.",
+      "You need to get up before dawn and look low towards the southeast."
+     ],
+     [
+      "Ako jutro bude oblačno, Venera će se vidjeti i narednih dana.",
+      "If the morning is cloudy, Venus will be visible in the following days too."
+     ]
+    ],
+    [
+     [
+      "U noći između 3. i 4. januara stiže kiša meteora koja se zove Kvadrantidi.",
+      "On the night between 3 and 4 January comes a meteor shower called the Quadrantids."
+     ],
+     [
+      "Najviše meteora očekuje se oko 4:30, pa će posmatrači u Evropi imati dobre uslove.",
+      "The most meteors are expected around 4:30, so observers in Europe will have good conditions."
+     ],
+     [
+      "Teleskop nije potreban, ali treba pronaći tamno mjesto daleko od svjetla.",
+      "A telescope is not needed, but you should find a dark place far from light."
+     ],
+     [
+      "Oči se na mrak naviknu za oko 30 minuta.",
+      "Eyes get used to the dark in about 30 minutes."
+     ]
+    ],
+    [
+     [
+      "Najbliži puni Mjesec u 2027. godini izlazi u petak, 22. januara.",
+      "The closest full Moon of 2027 rises on Friday, 22 January."
+     ],
+     [
+      "Od 23. do 25. januara na zapadu će se poslije zalaska Sunca moći vidjeti i kometa Encke.",
+      "From 23 to 25 January it will also be possible to see comet Encke in the west after sunset."
+     ],
+     [
+      "Za nju je potreban teleskop, jer izgleda kao blijeda i mutna mrlja.",
+      "A telescope is needed for it, because it looks like a pale and blurry spot."
+     ],
+     [
+      "Ova kometa obiđe Sunce za nešto više od tri godine.",
+      "This comet goes around the Sun in a little more than three years."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "nebo",
+     "sky"
+    ],
+    [
+     "zora",
+     "dawn"
+    ],
+    [
+     "kiša meteora",
+     "meteor shower"
+    ],
+    [
+     "posmatrač",
+     "observer"
+    ],
+    [
+     "mrak",
+     "darkness"
+    ],
+    [
+     "puni Mjesec",
+     "full Moon"
+    ],
+    [
+     "zalazak Sunca",
+     "sunset"
+    ],
+    [
+     "mrlja",
+     "spot, smudge"
+    ]
+   ]
+  },
+  {
+   "id": "270101007",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/snazne-eksplozije-uznemirile-jug-irana-sad-negira-udare-trump-kaze-da-nista-nije-cuo/270101007",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101007.jpg",
+   "published": "2027-01-01T07:19:00+01:00",
+   "title": [
+    "Eksplozija na jugu Irana, SAD tvrdi da nije napao",
+    "Explosion in southern Iran, the US says it did not attack"
+   ],
+   "body": [
+    [
+     [
+      "U iranskom lučkom gradu Bandar Abbasu tokom noći se čula eksplozija.",
+      "An explosion was heard during the night in the Iranian port city of Bandar Abbas."
+     ],
+     [
+      "To su potvrdili novinari državne agencije IRNA, ali uzrok još nije poznat.",
+      "Journalists of the state agency IRNA confirmed this, but the cause is not yet known."
+     ],
+     [
+      "Na društvenim mrežama pojavile su se tvrdnje da je napadnuta vojna baza na aerodromu.",
+      "Claims appeared on social media that a military base at the airport had been attacked."
+     ],
+     [
+      "Ured guvernera pokrajine Hormozgan to je negirao i pozvao građane da ne šire neprovjerene informacije.",
+      "The office of the governor of Hormozgan province denied this and called on citizens not to spread unverified information."
+     ]
+    ],
+    [
+     [
+      "Neimenovani američki zvaničnici rekli su medijima da SAD te noći nije napao Iran.",
+      "Unnamed American officials told the media that the US did not attack Iran that night."
+     ],
+     [
+      "Novinari su o eksplozijama pitali i Donalda Trumpa, koji je stigao na novogodišnju zabavu na Floridi.",
+      "Journalists also asked Donald Trump about the explosions when he arrived at a New Year's party in Florida."
+     ],
+     [
+      "On je odgovorio da ništa ne zna i da ništa nije čuo.",
+      "He answered that he knows nothing and that he heard nothing."
+     ],
+     [
+      "Dodao je da novi napad nije blizu, ali da se Iran loše ponaša.",
+      "He added that a new attack is not near, but that Iran is behaving badly."
+     ]
+    ],
+    [
+     [
+      "Eksplozije kod ovog grada nisu rijetke, jer se tamo uništava municija koja je ostala iz rata.",
+      "Explosions near this city are not rare, because ammunition left over from the war is being destroyed there."
+     ],
+     [
+      "Takav posao bio je najavljen za četvrtak od 11 do 14 sati, ali eksplozija se čula mnogo kasnije.",
+      "Such work was announced for Thursday from 11:00 to 14:00, but the explosion was heard much later."
+     ],
+     [
+      "Bandar Abbas leži na Hormuškom moreuzu, važnom putu za izvoz nafte.",
+      "Bandar Abbas lies on the Strait of Hormuz, an important route for oil exports."
+     ],
+     [
+      "Trump je u četvrtak rekao da još nije odlučio hoće li nastaviti velike napade na Iran.",
+      "Trump said on Thursday that he has not yet decided whether he will resume large attacks on Iran."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "eksplozija",
+     "explosion"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ],
+    [
+     "tvrdnja",
+     "claim"
+    ],
+    [
+     "negirati",
+     "to deny"
+    ],
+    [
+     "zvaničnik",
+     "official"
+    ],
+    [
+     "municija",
+     "ammunition"
+    ],
+    [
+     "moreuz",
+     "strait"
+    ],
+    [
+     "nafta",
+     "oil"
+    ]
+   ]
+  },
+  {
+   "id": "270101010",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/edin-dzeko-docekao-novu-godinu-u-ljubljani-skupa-s-ibricicem-i-bivsim-golmanom-zeljeznicara-mulalicem/270101010",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101010.jpg",
+   "published": "2027-01-01T06:59:00+01:00",
+   "title": [
+    "Edin Džeko dočekao Novu godinu s prijateljima u Ljubljani",
+    "Edin Džeko welcomed the New Year with friends in Ljubljana"
+   ],
+   "body": [
+    [
+     [
+      "Edin Džeko i njegova supruga Amra dočekali su 2027. godinu u Ljubljani.",
+      "Edin Džeko and his wife Amra welcomed 2027 in Ljubljana."
+     ],
+     [
+      "S njima su slavili Senijad Ibričić, bivši reprezentativac BiH, i Ajdin Mulalić, bivši golman Željezničara.",
+      "Celebrating with them were Senijad Ibričić, a former BiH national team player, and Ajdin Mulalić, a former Željezničar goalkeeper."
+     ],
+     [
+      "Ibričićeva supruga je na Instagramu objavila zajedničku fotografiju s proslave.",
+      "Ibričić's wife posted a group photo from the celebration on Instagram."
+     ],
+     [
+      "Džeko je objavio i porodičnu fotografiju s djecom te svima poželio zdravlje i ljubav.",
+      "Džeko also posted a family photo with the children and wished everyone health and love."
+     ]
+    ],
+    [
+     [
+      "Džeko i Ibričić su godinama igrali zajedno za reprezentaciju i ostali su prijatelji.",
+      "Džeko and Ibričić played together for the national team for years and remained friends."
+     ],
+     [
+      "Ibričić je završio karijeru 2022. godine u slovenskom klubu Domžale, a sada igra futsal za Maribor.",
+      "Ibričić ended his career in 2022 at the Slovenian club Domžale, and now he plays futsal for Maribor."
+     ],
+     [
+      "Mulalić je također igrao za Domžale prije nego što je 2023. došao u Željezničar.",
+      "Mulalić also played for Domžale before he came to Željezničar in 2023."
+     ],
+     [
+      "Dio zimske pauze Džeko je proveo s prijateljima na Bjelašnici.",
+      "Džeko spent part of the winter break with friends on Bjelašnica."
+     ]
+    ],
+    [
+     [
+      "Iza njega je veoma uspješna godina.",
+      "A very successful year is behind him."
+     ],
+     [
+      "Pomogao je reprezentaciji BiH da ode na Svjetsko prvenstvo, a Schalkeu da se vrati u Bundesligu.",
+      "He helped the BiH national team go to the World Cup, and Schalke return to the Bundesliga."
+     ],
+     [
+      "U oktobru se oprostio od reprezentacije nakon 152 utakmice i 73 gola.",
+      "In October he said goodbye to the national team after 152 matches and 73 goals."
+     ],
+     [
+      "Schalke prvu utakmicu u novoj godini igra 9. januara u gostima protiv Eintrachta iz Frankfurta.",
+      "Schalke plays its first match of the new year on 9 January away against Eintracht Frankfurt."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "supruga",
+     "wife"
+    ],
+    [
+     "golman",
+     "goalkeeper"
+    ],
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "proslava",
+     "celebration"
+    ],
+    [
+     "porodičan",
+     "family (adj.)"
+    ],
+    [
+     "pauza",
+     "break"
+    ],
+    [
+     "uspješan",
+     "successful"
+    ],
+    [
+     "u gostima",
+     "away (sport)"
+    ]
+   ]
+  },
+  {
+   "id": "261231199",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/sarajevo-uz-pjesmu-uslo-u-2027-godinu-nastupili-bombaj-stampa-helem-nejse-samir-kadiric-i-zabranjeno-pusenje/261231199",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261231199.jpg",
+   "published": "2027-01-01T01:24:00+01:00",
+   "title": [
+    "Četiri domaća izvođača pjevala na novogodišnjem dočeku u Sarajevu",
+    "Four local acts sang at the New Year's celebration in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Na novogodišnjem dočeku u Sarajevu nastupila su četiri domaća izvođača.",
+      "Four local acts performed at the New Year's celebration in Sarajevo."
+     ],
+     [
+      "Program na parkingu kod SCC-a počeo je poslije 20:30 i trajao je skoro pet sati.",
+      "The programme in the car park by SCC began after 20:30 and lasted almost five hours."
+     ],
+     [
+      "Prva je svirala grupa Bombaj štampa, a na sceni joj se pridružio Elvis J. Kurtović.",
+      "The band Bombaj štampa played first, and Elvis J. Kurtović joined them on stage."
+     ],
+     [
+      "Pjevač grupe je pozvao publiku da zajedno čučne i pokuša oboriti Guinnessov rekord.",
+      "The band's singer invited the audience to squat down together and try to break a Guinness record."
+     ]
+    ],
+    [
+     [
+      "Kiša je počela dok je nastupao Helem Nejse, ali su ljudi nastavili plesati.",
+      "The rain started while Helem Nejse was performing, but people kept dancing."
+     ],
+     [
+      "Samir Kadirić je zatim pjevao pjesme Halida Bešlića.",
+      "Samir Kadirić then sang songs by Halid Bešlić."
+     ],
+     [
+      "Novu godinu je s publikom dočekalo Zabranjeno pušenje, koje je sviralo do 1:20.",
+      "Zabranjeno pušenje welcomed the new year with the audience and played until 1:20."
+     ],
+     [
+      "Organizacija dočeka koštala je 581.490 KM, a publiku je čuvalo 140 zaštitara.",
+      "Organising the celebration cost 581,490 KM, and 140 security guards protected the audience."
+     ]
+    ],
+    [
+     [
+      "Među posjetiocima je bilo mnogo turista iz Turske, Italije, Njemačke i drugih zemalja.",
+      "Among the visitors there were many tourists from Turkey, Italy, Germany and other countries."
+     ],
+     [
+      "Engin iz Turske rekao je da je izabrao Sarajevo zbog zajedničke historije i kulture.",
+      "Engin from Turkey said that he chose Sarajevo because of the shared history and culture."
+     ],
+     [
+      "Gost iz Engleske došao je zbog mirne atmosfere i bosanske muzike.",
+      "A guest from England came because of the calm atmosphere and Bosnian music."
+     ],
+     [
+      "Jedan posjetilac iz Rusije rekao je da obrok u Sarajevu košta oko 8 KM, mnogo manje nego u Njemačkoj.",
+      "One visitor from Russia said that a meal in Sarajevo costs about 8 KM, much less than in Germany."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "izvođač",
+     "performer"
+    ],
+    [
+     "nastupiti",
+     "to perform"
+    ],
+    [
+     "publika",
+     "audience"
+    ],
+    [
+     "pridružiti se",
+     "to join"
+    ],
+    [
+     "čučnuti",
+     "to squat down"
+    ],
+    [
+     "zaštitar",
+     "security guard"
+    ],
+    [
+     "posjetilac",
+     "visitor"
+    ],
+    [
+     "obrok",
+     "meal"
+    ]
+   ]
+  },
+  {
+   "id": "270101005",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/zeljko-samardzic-uveo-mostarce-u-2027-godinu-slavilo-se-na-dvije-pozornice/270101005",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101005.jpg",
+   "published": "2027-01-01T00:51:00+01:00",
+   "title": [
+    "Željko Samardžić pjevao Mostarcima u novogodišnjoj noći",
+    "Željko Samardžić sang for the people of Mostar on New Year's Eve"
+   ],
+   "body": [
+    [
+     [
+      "Mnogi stanovnici Mostara i gosti iz regiona dočekali su 2027. godinu na otvorenom.",
+      "Many residents of Mostar and guests from the region welcomed 2027 outdoors."
+     ],
+     [
+      "Padala je kiša, ali ljudi su ipak došli na dvije gradske pozornice.",
+      "It was raining, but people still came to the two city stages."
+     ],
+     [
+      "Glavna zabava bila je na platou iza zgrade Gimnazije Mostar.",
+      "The main party was on the plateau behind the building of the Mostar Gymnasium."
+     ],
+     [
+      "Tamo je nastupio pjevač Željko Samardžić, koji je novu godinu dočekao u svom rodnom gradu.",
+      "Singer Željko Samardžić performed there, and he welcomed the new year in his home town."
+     ]
+    ],
+    [
+     [
+      "Druga pozornica bila je u parku Zrinjevac, među adventskim kućicama.",
+      "The second stage was in Zrinjevac park, among the Advent houses."
+     ],
+     [
+      "Veče je otvorio DJ Krešo, a do ponoći je publiku zabavljao Dino Memić.",
+      "DJ Krešo opened the evening, and Dino Memić entertained the audience until midnight."
+     ],
+     [
+      "U istom parku je tokom dana održan koncert Josipa Drinovca.",
+      "In the same park, a concert by Josip Drinovac was held during the day."
+     ],
+     [
+      "Djeca su imala svoj doček u Lutkarskom kazalištu, gdje ih je posjetio Djed Mraz.",
+      "The children had their own celebration at the Puppet Theatre, where Santa Claus visited them."
+     ]
+    ],
+    [
+     [
+      "Slavlje u Mostaru se nastavlja i 1. januara.",
+      "The celebration in Mostar continues on 1 January too."
+     ],
+     [
+      "Kod Gimnazije od 20 sati nastupaju Lana Hamza i grupa Institucija.",
+      "By the Gymnasium, Lana Hamza and the band Institucija perform from 20:00."
+     ],
+     [
+      "Koncert Petra Graše počinje u 21:30.",
+      "Petar Grašo's concert begins at 21:30."
+     ],
+     [
+      "U parku Zrinjevac program počinje u 20 sati, a sat kasnije svira grupa Zosko & Folk Fingersi.",
+      "In Zrinjevac park the programme begins at 20:00, and an hour later the band Zosko & Folk Fingersi plays."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "na otvorenom",
+     "outdoors"
+    ],
+    [
+     "pozornica",
+     "stage"
+    ],
+    [
+     "zabava",
+     "party, fun"
+    ],
+    [
+     "rodni grad",
+     "home town"
+    ],
+    [
+     "pjevač",
+     "singer"
+    ],
+    [
+     "kućica",
+     "little house"
+    ],
+    [
+     "lutka",
+     "puppet, doll"
+    ],
+    [
+     "slavlje",
+     "celebration"
+    ]
+   ]
+  },
+  {
+   "id": "270101002",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/zanimljivosti/sarajevo-uz-vatromet-docekalo-2027-godinu-ovako-je-u-ponoc-izgledalo-nebo-iznad-glavnog-grada/270101002",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101002.jpg",
+   "published": "2027-01-01T00:30:00+01:00",
+   "title": [
+    "Sarajevo vatrometom i koncertom dočekalo 2027. godinu",
+    "Sarajevo welcomed 2027 with fireworks and a concert"
+   ],
+   "body": [
+    [
+     [
+      "Veliki vatromet je tačno u ponoć osvijetlio nebo iznad Sarajeva.",
+      "Big fireworks lit up the sky above Sarajevo exactly at midnight."
+     ],
+     [
+      "Građani i turisti su zajedno odbrojavali posljednje sekunde 2026. godine.",
+      "Residents and tourists counted down the last seconds of 2026 together."
+     ],
+     [
+      "Javni doček bio je na parkingu iza tržnog centra SCC.",
+      "The public celebration was in the car park behind the SCC shopping centre."
+     ],
+     [
+      "Tokom večeri je padala kiša, ali nije pokvarila slavlje.",
+      "It rained during the evening, but it did not spoil the celebration."
+     ]
+    ],
+    [
+     [
+      "Nekoliko minuta prije ponoći publici se obratio gradonačelnik Samir Avdić.",
+      "A few minutes before midnight, Mayor Samir Avdić addressed the audience."
+     ],
+     [
+      "Poželio je puno mira, a Bosni i Hercegovini i cijelom regionu zdravlje.",
+      "He wished everyone much peace, and health to Bosnia and Herzegovina and the whole region."
+     ],
+     [
+      "Nakon odbrojavanja koncert je nastavila grupa Zabranjeno pušenje.",
+      "After the countdown, the band Zabranjeno pušenje continued the concert."
+     ],
+     [
+      "Prva pjesma u novoj godini bila je \"Pos'o, kuća, birtija\".",
+      "The first song in the new year was \"Pos'o, kuća, birtija\" (Work, Home, Pub)."
+     ]
+    ],
+    [
+     [
+      "Policija je kasnije objavila da je na dočeku bilo više od 25.000 ljudi.",
+      "The police later announced that there were more than 25,000 people at the celebration."
+     ],
+     [
+      "Program je završen u 1:25 i prošao je bez incidenata.",
+      "The programme ended at 1:25 and passed without incidents."
+     ],
+     [
+      "Slavlje se nastavlja kod Vijećnice, gdje 1. januara svira grupa Divlje jagode.",
+      "The celebration continues by the City Hall, where the band Divlje jagode plays on 1 January."
+     ],
+     [
+      "Dan kasnije nastupa Tony Cetinski, a ulaz na oba koncerta je besplatan.",
+      "A day later Tony Cetinski performs, and entry to both concerts is free."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vatromet",
+     "fireworks"
+    ],
+    [
+     "ponoć",
+     "midnight"
+    ],
+    [
+     "nebo",
+     "sky"
+    ],
+    [
+     "doček",
+     "welcome, New Year's celebration"
+    ],
+    [
+     "odbrojavati",
+     "to count down"
+    ],
+    [
+     "gradonačelnik",
+     "mayor"
+    ],
+    [
+     "poželjeti",
+     "to wish"
+    ],
+    [
+     "besplatan",
+     "free of charge"
+    ]
+   ]
+  },
+  {
+   "id": "261231249",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/ljubimci/strah-od-petardi-i-vatrometa-kod-pasa-nekima-oporavak-traje-i-sedmicama/261231249",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261231249.jpg",
+   "published": "2026-12-31T18:59:00+01:00",
+   "title": [
+    "Neki se psi sedmicama oporavljaju od straha od vatrometa",
+    "Some dogs take weeks to recover from fear of fireworks"
+   ],
+   "body": [
+    [
+     [
+      "Novogodišnji vatromet traje nekoliko minuta, ali strah kod pasa može trajati mnogo duže.",
+      "New Year's fireworks last a few minutes, but fear in dogs can last much longer."
+     ],
+     [
+      "To pokazuje istraživanje naučnice Stefanie Riemer, koje je objavio časopis PLOS ONE.",
+      "This is shown by a study by the scientist Stefanie Riemer, published by the journal PLOS ONE."
+     ],
+     [
+      "Ona je analizirala 1.225 odgovora vlasnika, a 52 posto pasa se bojalo vatrometa.",
+      "She analysed 1,225 answers from owners, and 52 percent of the dogs were afraid of fireworks."
+     ]
+    ],
+    [
+     [
+      "Skoro tri četvrtine uplašenih pasa bilo je dobro već sljedećeg jutra.",
+      "Almost three quarters of the frightened dogs were fine by the next morning."
+     ],
+     [
+      "Za 12 posto pasa oporavak je trajao do sedmicu dana.",
+      "For 12 percent of the dogs, recovery took up to a week."
+     ],
+     [
+      "Nešto više od 3 posto trebalo je sedmice ili čak mjesece.",
+      "A little more than 3 percent needed weeks or even months."
+     ],
+     [
+      "Strah se često javlja u prvoj godini života, a kod starijih pasa uzrok može biti i bol.",
+      "Fear often appears in the first year of life, and in older dogs the cause can also be pain."
+     ]
+    ],
+    [
+     [
+      "Britanska organizacija RSPCA savjetuje da vlasnici nikada ne kažnjavaju uplašenog psa.",
+      "The British organisation RSPCA advises owners never to punish a frightened dog."
+     ],
+     [
+      "Pas treba jesti i šetati u isto vrijeme kao i obično, i to na povodcu.",
+      "The dog should eat and go for walks at the same time as usual, and on a leash."
+     ],
+     [
+      "Ako se sakrije, ne treba ga izvlačiti, nego ga pustiti da se odmori.",
+      "If it hides, you should not pull it out, but let it rest."
+     ],
+     [
+      "Kada strah ne prolazi ili je veoma jak, treba otići veterinaru.",
+      "When the fear does not pass or is very strong, you should go to a vet."
+     ],
+     [
+      "Psi se mogu i postepeno navikavati na buku, uz tihe snimke vatrometa i poslastice.",
+      "Dogs can also gradually get used to noise, with quiet recordings of fireworks and treats."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "strah",
+     "fear"
+    ],
+    [
+     "oporavak",
+     "recovery"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "uplašen",
+     "frightened"
+    ],
+    [
+     "bol",
+     "pain"
+    ],
+    [
+     "kažnjavati",
+     "to punish"
+    ],
+    [
+     "povodac",
+     "leash"
+    ],
+    [
+     "buka",
+     "noise"
+    ]
+   ]
+  },
   {
    "id": "261231237",
    "source": "Klix.ba",
@@ -5154,806 +5970,6 @@
     [
      "ugrožen",
      "endangered, at risk"
-    ]
-   ]
-  },
-  {
-   "id": "261230003",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/tehnologija/sef-za-ai-u-meti-ljudi-su-tako-glupi-umjetna-inteligencija-ce-bolje-graditi-firme/261230003",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230003.jpg",
-   "published": "2026-12-30T06:21:00+01:00",
-   "title": [
-    "Direktor u Meti izvinio se zbog uvredljivih riječi o ljudima",
-    "Meta executive apologised for insulting words about people"
-   ],
-   "body": [
-    [
-     [
-      "Alexandr Wang, koji u Meti vodi razvoj umjetne inteligencije, izvinio se zbog snimka koji je procurio u javnost.",
-      "Alexandr Wang, who leads the development of artificial intelligence at Meta, apologised over a recording that leaked to the public."
-     ],
-     [
-      "Na snimku kaže da su ljudi glupi i da će umjetna inteligencija bolje od njih graditi firme.",
-      "On the recording he says that people are stupid and that artificial intelligence will build companies better than they do."
-     ],
-     [
-      "Snimak je objavio New York Times, koji tvrdi da je potvrdio njegovu autentičnost.",
-      "The recording was published by the New York Times, which says it has confirmed its authenticity."
-     ]
-    ],
-    [
-     [
-      "Wang je to rekao ljetos na zatvorenom sastanku s osnivačima mladih firmi iz Silicijske doline.",
-      "Wang said this last summer at a closed meeting with founders of young companies from Silicon Valley."
-     ],
-     [
-      "Snimak traje 45 minuta, a na njemu se čuje i uvredljiv izraz za osobe s intelektualnim teškoćama.",
-      "The recording lasts 45 minutes, and an offensive term for people with intellectual disabilities is also heard on it."
-     ],
-     [
-      "Wang je govorio i o opasnostima za društvo, kao što su biološke prijetnje i mogući rat s Kinom.",
-      "Wang also spoke about dangers to society, such as biological threats and a possible war with China."
-     ]
-    ],
-    [
-     [
-      "Na mreži X napisao je da su njegove riječi bile potpuno glupe i pogrešne.",
-      "On the network X he wrote that his words were completely stupid and wrong."
-     ],
-     [
-      "Ipak, tvrdi da su izjave izvučene iz konteksta jer je odgovarao na provokativna pitanja.",
-      "Still, he claims that the statements were taken out of context because he was answering provocative questions."
-     ],
-     [
-      "Investicijska firma Greenoaks, koja je organizovala sastanak, kaže da je razgovor snimljen nezakonito.",
-      "The investment firm Greenoaks, which organised the meeting, says that the conversation was recorded illegally."
-     ],
-     [
-      "Wang ima 29 godina, a 2016. je osnovao kompaniju Scale AI.",
-      "Wang is 29 years old, and in 2016 he founded the company Scale AI."
-     ],
-     [
-      "U Meti radi od juna 2025. godine.",
-      "He has worked at Meta since June 2025."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "umjetna inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "snimak",
-     "recording"
-    ],
-    [
-     "izviniti se",
-     "to apologise"
-    ],
-    [
-     "uvredljiv",
-     "insulting, offensive"
-    ],
-    [
-     "osnivač",
-     "founder"
-    ],
-    [
-     "javnost",
-     "the public"
-    ],
-    [
-     "prijetnja",
-     "threat"
-    ],
-    [
-     "pogrešan",
-     "wrong"
-    ]
-   ]
-  },
-  {
-   "id": "261229244",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/naucnici-i-pravnici-traze-da-antarktik-dobije-vlastita-prava-i-zastupnike-pred-sudovima/261229244",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261229244.jpg",
-   "published": "2026-12-29T23:59:00+01:00",
-   "title": [
-    "Naučnici i pravnici žele da Antarktik dobije svoja prava",
-    "Scientists and lawyers want Antarctica to get its own rights"
-   ],
-   "body": [
-    [
-     [
-      "Međunarodna grupa naučnika, pravnika i aktivista traži da Antarktik dobije vlastita prava.",
-      "An international group of scientists, lawyers and activists is asking for Antarctica to get its own rights."
-     ],
-     [
-      "Inicijativu vodi Alijansa za prava Antarktika, koja želi bolje zaštititi prirodu na tom kontinentu.",
-      "The initiative is led by the Antarctic Rights Alliance, which wants to better protect nature on that continent."
-     ],
-     [
-      "Oko 120 organizacija potpisalo je 1. decembra deklaraciju o tome u Cape Townu, u Južnoj Africi.",
-      "About 120 organisations signed a declaration about this on December 1 in Cape Town, South Africa."
-     ]
-    ],
-    [
-     [
-      "Kada bi Antarktik imao takva prava, njegovi zastupnici mogli bi tužiti one koji štete prirodi.",
-      "If Antarctica had such rights, its representatives could sue those who harm nature."
-     ],
-     [
-      "To bi mogle biti i kompanije i pojedinci.",
-      "These could be both companies and individuals."
-     ],
-     [
-      "Alijansa u 2027. godini planira utvrditi koji bi sudovi mogli voditi takve postupke.",
-      "In 2027 the Alliance plans to determine which courts could conduct such proceedings."
-     ],
-     [
-      "Jedna od ideja je i parlament Antarktika, u kojem bi predstavnici štitili pingvine, foke, led i okeane.",
-      "One of the ideas is also an Antarctic parliament, in which representatives would protect penguins, seals, ice and oceans."
-     ]
-    ],
-    [
-     [
-      "Aktivisti kažu da su klimatske promjene, turizam i lov na kril među najvećim prijetnjama.",
-      "Activists say that climate change, tourism and krill fishing are among the biggest threats."
-     ],
-     [
-      "Kril su mali morski rakovi kojima se hrane mnoge životinje.",
-      "Krill are small sea crustaceans that many animals feed on."
-     ],
-     [
-      "Antarktik svake godine posjeti oko 120.000 turista, uglavnom na brodovima iz Južne Amerike.",
-      "About 120,000 tourists visit Antarctica every year, mostly on ships from South America."
-     ],
-     [
-      "Brodovi zagađuju prirodu otpadom i česticama koje nastaju kada gori gorivo.",
-      "The ships pollute nature with waste and with particles that form when fuel burns."
-     ],
-     [
-      "Roberta Bosu iz Alijanse rekla je da bi ova inicijativa mogla biti primjer i za druge zemlje.",
-      "Roberta Bosu from the Alliance said that this initiative could be an example for other countries too."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pravo",
-     "right; law"
-    ],
-    [
-     "pravnik",
-     "lawyer"
-    ],
-    [
-     "zaštititi",
-     "to protect"
-    ],
-    [
-     "zastupnik",
-     "representative"
-    ],
-    [
-     "tužiti",
-     "to sue"
-    ],
-    [
-     "sud",
-     "court"
-    ],
-    [
-     "priroda",
-     "nature"
-    ],
-    [
-     "otpad",
-     "waste"
-    ]
-   ]
-  },
-  {
-   "id": "261229309",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/dalmatinski-duh-u-hladnoj-decembarskoj-noci-neno-belan-hitovima-zagrijao-publiku-u-sarajevu/261229309",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261229309.jpg",
-   "published": "2026-12-29T22:58:00+01:00",
-   "title": [
-    "Neno Belan održao besplatan koncert kod sarajevske Vijećnice",
-    "Neno Belan held a free concert by Sarajevo's City Hall"
-   ],
-   "body": [
-    [
-     [
-      "Pjevač Neno Belan nastupio je u utorak navečer sa svojim bendom na trgu preko puta sarajevske Vijećnice.",
-      "Singer Neno Belan performed with his band on Tuesday evening on the square opposite Sarajevo's City Hall."
-     ],
-     [
-      "Iako je noć bila hladna, publika se okupila ispred bine, pjevala i plesala.",
-      "Although the night was cold, the audience gathered in front of the stage, sang and danced."
-     ],
-     [
-      "To je bio drugi od pet besplatnih koncerata koje za praznike organizuje Turistička zajednica Kantona Sarajevo.",
-      "It was the second of five free concerts that the Tourist Association of Sarajevo Canton is organising for the holidays."
-     ]
-    ],
-    [
-     [
-      "Belan je pjevao svoje najpoznatije pjesme o ljubavi, moru i ljetu.",
-      "Belan sang his best-known songs about love, the sea and summer."
-     ],
-     [
-      "Publika je čula hitove \"Vino noći\", \"Sunčan dan\", \"Bambina\" i \"Jagode i čokolada\".",
-      "The audience heard the hits \"Vino noći\", \"Sunčan dan\", \"Bambina\" and \"Jagode i čokolada\"."
-     ],
-     [
-      "Popularan je postao s grupom Đavoli, koju je osnovao 1984. godine.",
-      "He became popular with the group Đavoli, which he founded in 1984."
-     ],
-     [
-      "Kasnije je objavljivao solo albume, a zatim je 1998. ponovo okupio Đavole.",
-      "Later he released solo albums, and then in 1998 he brought Đavoli together again."
-     ],
-     [
-      "Iz te grupe nastao je bend Neno Belan & Fiumens.",
-      "The band Neno Belan & Fiumens came out of that group."
-     ]
-    ],
-    [
-     [
-      "Na istom mjestu 30. decembra u 20:00 nastupa grupa Valentino.",
-      "The group Valentino performs at the same place on December 30 at 20:00."
-     ],
-     [
-      "Gradski doček Nove godine bit će na platou iza Sarajevo City Centra.",
-      "The city's New Year's Eve celebration will be on the plateau behind Sarajevo City Centre."
-     ],
-     [
-      "Divlje jagode sviraju kod Vijećnice 1. januara, a dan kasnije dolazi Tony Cetinski.",
-      "Divlje jagode play by the City Hall on January 1, and Tony Cetinski comes a day later."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pjevač",
-     "singer"
-    ],
-    [
-     "nastupiti",
-     "to perform"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "bina",
-     "stage"
-    ],
-    [
-     "trg",
-     "square"
-    ],
-    [
-     "besplatan",
-     "free of charge"
-    ],
-    [
-     "osnovati",
-     "to found"
-    ],
-    [
-     "ljubav",
-     "love"
-    ]
-   ]
-  },
-  {
-   "id": "261229248",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/izetbegovic-bi-zlato-iz-londona-vratio-u-bih-gradani-u-nasim-bankama-drze-23-milijarde-a-mi-im-ne-vjerujemo/261229248",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261229248.jpg",
-   "published": "2026-12-29T18:27:00+01:00",
-   "title": [
-    "Izetbegović želi da se zlato iz Londona vrati u BiH",
-    "Izetbegović wants the gold from London to return to BiH"
-   ],
-   "body": [
-    [
-     [
-      "Predsjednik SDA Bakir Izetbegović predložio je da Bosna i Hercegovina svoje zlato čuva u zemlji.",
-      "SDA president Bakir Izetbegović proposed that Bosnia and Herzegovina keep its gold in the country."
-     ],
-     [
-      "Za televiziju BHRT rekao je da bi se u BiH mogao vratiti i dio deviznih rezervi.",
-      "He told the television station BHRT that part of the foreign currency reserves could also be returned to BiH."
-     ],
-     [
-      "Smatra da država pokazuje nepovjerenje prema domaćim bankama kada zlato drži u Londonu.",
-      "He believes that the state shows distrust in domestic banks when it keeps gold in London."
-     ]
-    ],
-    [
-     [
-      "Građani u bankama u BiH drže 23 milijarde KM, a država novac čuva u Švicarskoj i Njemačkoj.",
-      "Citizens keep 23 billion KM in banks in BiH, while the state keeps money in Switzerland and Germany."
-     ],
-     [
-      "Izetbegović kaže da granice treba odrediti zakon, a da o tome trebaju odlučivati stručnjaci, ne političari.",
-      "Izetbegović says that the law should set the limits, and that experts should decide about it, not politicians."
-     ],
-     [
-      "Centralna banka je 23. decembra objavila da sada ima pet tona zlata, najviše od svog osnivanja.",
-      "On December 23 the Central Bank announced that it now has five tonnes of gold, the most since its founding."
-     ],
-     [
-      "Prije toga imala je 3,5 tone.",
-      "Before that it had 3.5 tonnes."
-     ],
-     [
-      "Guvernerka Jasmina Selimović rekla je da zlato štiti od inflacije, ali da se njegova cijena često mijenja.",
-      "Governor Jasmina Selimović said that gold protects against inflation, but that its price often changes."
-     ]
-    ],
-    [
-     [
-      "Zakon ne kaže gdje zlato mora biti, ali Centralna banka ne smije davati kredite.",
-      "The law does not say where the gold must be, but the Central Bank is not allowed to give loans."
-     ],
-     [
-      "Zato je sporna Izetbegovićeva ideja da zlato bude garancija za domaće banke.",
-      "That is why Izetbegović's idea that the gold should be a guarantee for domestic banks is disputed."
-     ],
-     [
-      "Sličan prijedlog imao je i Milorad Dodik, koji traži da se novac iz inostranstva uloži u razvoj.",
-      "Milorad Dodik also had a similar proposal; he is asking for the money from abroad to be invested in development."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zlato",
-     "gold"
-    ],
-    [
-     "devizne rezerve",
-     "foreign currency reserves"
-    ],
-    [
-     "čuvati",
-     "to keep, to store"
-    ],
-    [
-     "domaći",
-     "domestic"
-    ],
-    [
-     "milijarda",
-     "billion"
-    ],
-    [
-     "nepovjerenje",
-     "distrust"
-    ],
-    [
-     "kredit",
-     "loan"
-    ],
-    [
-     "inostranstvo",
-     "foreign countries, abroad"
-    ]
-   ]
-  },
-  {
-   "id": "261229238",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/ovo-su-biografije-svih-novih-ministara-koje-je-za-vladu-kantona-sarajevo-predlozio-faruk-kapidzic/261229238",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261229238.jpg",
-   "published": "2026-12-29T18:23:00+01:00",
-   "title": [
-    "Ko su kandidati za novu Vladu Kantona Sarajevo",
-    "Who are the candidates for the new Government of Sarajevo Canton"
-   ],
-   "body": [
-    [
-     [
-      "Faruk Kapidžić iz SDA predao je danas Skupštini Kantona Sarajevo imena i biografije kandidata za ministre.",
-      "Faruk Kapidžić from the SDA today submitted the names and biographies of the candidates for ministers to the Assembly of Sarajevo Canton."
-     ],
-     [
-      "Na listi je 12 kandidata koje su predložile stranke SDA, SBiH i DF.",
-      "On the list are 12 candidates proposed by the parties SDA, SBiH and DF."
-     ],
-     [
-      "Nova vlada trebala bi biti izabrana 14. januara, a za to je potrebno najmanje 18 glasova.",
-      "The new government should be elected on January 14, and at least 18 votes are needed for that."
-     ]
-    ],
-    [
-     [
-      "Kapidžić, kandidat za premijera, rođen je 1971. godine i po zanimanju je arhitekta.",
-      "Kapidžić, the candidate for prime minister, was born in 1971 and is an architect by profession."
-     ],
-     [
-      "Već je bio kantonalni ministar, a od 2024. vodi SDA u Kantonu Sarajevo.",
-      "He has already been a cantonal minister, and since 2024 he has led the SDA in Sarajevo Canton."
-     ],
-     [
-      "Za ministra unutrašnjih poslova predložen je Kenan Alikadić, bivši viceprvak svijeta u karateu.",
-      "Kenan Alikadić, a former world vice-champion in karate, has been proposed for minister of internal affairs."
-     ],
-     [
-      "Ministarstvo zdravstva trebala bi voditi Enra Mehmedika-Suljić, profesorica neurologije u Sarajevu.",
-      "Enra Mehmedika-Suljić, a professor of neurology in Sarajevo, should lead the Ministry of Health."
-     ],
-     [
-      "Za obrazovanje je predložen historičar Admir Lisica, a za finansije ekonomista Emir Dedović.",
-      "Historian Admir Lisica has been proposed for education, and economist Emir Dedović for finance."
-     ],
-     [
-      "Najmlađi na listi je Kerim Balić, koji ima 31 godinu i trebao bi voditi privredu.",
-      "The youngest on the list is Kerim Balić, who is 31 and should lead the economy ministry."
-     ]
-    ],
-    [
-     [
-      "Prijedlog će prvo pregledati komisija za izbor i imenovanja, a zatim će se zakazati sjednica.",
-      "The commission for elections and appointments will first review the proposal, and then a session will be scheduled."
-     ],
-     [
-      "Ministarstvo kulture i sporta kasnije bi se trebalo podijeliti na dva dijela.",
-      "The Ministry of Culture and Sport should later be divided into two parts."
-     ],
-     [
-      "DF za budućeg ministra sporta predlaže Davuda Bećirovića.",
-      "The DF is proposing Davud Bećirović as the future minister of sport."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vlada",
-     "government"
-    ],
-    [
-     "ministar",
-     "minister"
-    ],
-    [
-     "kandidat",
-     "candidate"
-    ],
-    [
-     "skupština",
-     "assembly"
-    ],
-    [
-     "glas",
-     "vote; voice"
-    ],
-    [
-     "predložiti",
-     "to propose"
-    ],
-    [
-     "stranka",
-     "political party"
-    ],
-    [
-     "privreda",
-     "economy"
-    ]
-   ]
-  },
-  {
-   "id": "261229253",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/finansije/kladionice-i-kockarnice-u-novom-sarajevu-placat-ce-taksu-od-50000-km-godisnje-deset-puta-vise-nego-do-sada/261229253",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261229253.jpg",
-   "published": "2026-12-29T18:11:00+01:00",
-   "title": [
-    "Kladionice u Novom Sarajevu plaćat će deset puta veću taksu",
-    "Betting shops in Novo Sarajevo will pay a ten times higher fee"
-   ],
-   "body": [
-    [
-     [
-      "Kladionice i kockarnice u Novom Sarajevu ubuduće će plaćati mnogo veću komunalnu taksu.",
-      "Betting shops and casinos in Novo Sarajevo will pay a much higher municipal fee in the future."
-     ],
-     [
-      "Općinsko vijeće odlučilo je da taksa bude 50.000 KM godišnje za svaku poslovnicu.",
-      "The municipal council decided that the fee will be 50,000 KM a year for each branch."
-     ],
-     [
-      "Do sada je ona iznosila 5.000 KM, što znači da će biti deset puta veća.",
-      "Until now it was 5,000 KM, which means that it will be ten times higher."
-     ]
-    ],
-    [
-     [
-      "Nova odluka odnosi se na sve prostore u kojima se organizuju igre na sreću.",
-      "The new decision applies to all premises in which games of chance are organized."
-     ],
-     [
-      "Vlasnici će plaćati samo jednu godišnju taksu, jer općina ukida dvije druge.",
-      "The owners will pay only one annual fee, because the municipality is abolishing two others."
-     ],
-     [
-      "Više neće plaćati posebnu taksu za istaknutu firmu, odnosno natpis s imenom kompanije.",
-      "They will no longer pay a separate fee for a displayed business sign, that is, a sign with the company's name."
-     ],
-     [
-      "Ukida se i taksa za aparate na kojima se igraju posebne igre na sreću.",
-      "The fee for machines on which special games of chance are played is also being abolished."
-     ]
-    ],
-    [
-     [
-      "Iz općine kažu da svoja pravila žele uskladiti s drugim sarajevskim općinama.",
-      "The municipality says that it wants to bring its rules into line with other Sarajevo municipalities."
-     ],
-     [
-      "Promjene su povezane i s praksom Ustavnog suda Federacije BiH.",
-      "The changes are also connected with the practice of the Constitutional Court of the Federation of BiH."
-     ],
-     [
-      "Općina planira novac od takse uložiti u infrastrukturu, komunalne usluge i lokalne programe.",
-      "The municipality plans to invest the money from the fee in infrastructure, municipal services and local programs."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "kladionica",
-     "betting shop"
-    ],
-    [
-     "kockarnica",
-     "casino"
-    ],
-    [
-     "taksa",
-     "fee"
-    ],
-    [
-     "općina",
-     "municipality"
-    ],
-    [
-     "igra na sreću",
-     "game of chance"
-    ],
-    [
-     "poslovnica",
-     "branch, business premises"
-    ],
-    [
-     "ukidati",
-     "to abolish"
-    ],
-    [
-     "godišnje",
-     "per year"
-    ]
-   ]
-  },
-  {
-   "id": "261229249",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/mike-waltz-pred-vijecem-sigurnosti-pravdao-trumpov-napad-na-kubu-pokazivao-fotografije-kao-dokaze-kubanskih-dronova/261229249",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261229249.jpg",
-   "published": "2026-12-29T18:03:00+01:00",
-   "title": [
-    "Američki ambasador u UN-u branio napad na Kubu",
-    "US ambassador to the UN defended the attack on Cuba"
-   ],
-   "body": [
-    [
-     [
-      "Američki ambasador u UN-u Mike Waltz branio je napad na Kubu pred Vijećem sigurnosti.",
-      "US ambassador to the UN Mike Waltz defended the attack on Cuba before the Security Council."
-     ],
-     [
-      "Na hitnoj sjednici pokazao je mape i fotografije koje bi trebale dokazati da Kuba ima opasne dronove.",
-      "At an emergency session he showed maps and photos that are supposed to prove that Cuba has dangerous drones."
-     ],
-     [
-      "Rekao je da je predsjednik Trump napadom zaštitio američku teritoriju.",
-      "He said that President Trump protected American territory with the attack."
-     ]
-    ],
-    [
-     [
-      "Na jednoj mapi Kuba je bila crvena, a pored nje je pisalo da je udaljena samo 90 milja.",
-      "On one map Cuba was red, and next to it was written that it is only 90 miles away."
-     ],
-     [
-      "To je oko 145 kilometara od grada Key West na Floridi.",
-      "That is about 145 kilometers from the city of Key West in Florida."
-     ],
-     [
-      "Waltz tvrdi da fotografije prikazuju dronove u objektu koji je američka vojska uništila.",
-      "Waltz claims that the photos show drones in a facility that the American military destroyed."
-     ],
-     [
-      "Prema njegovim riječima, Iran je pomogao Kubi da razvije ovu tehnologiju.",
-      "According to him, Iran helped Cuba develop this technology."
-     ],
-     [
-      "Kuba tvrdi da nema takav program, a agencija AP piše da je Washington objavio malo dokaza.",
-      "Cuba claims that it has no such program, and the AP agency writes that Washington has published little evidence."
-     ]
-    ],
-    [
-     [
-      "Britanska ambasadorica Sarah MacIntosh rekla je da njena zemlja ne može podržati napad.",
-      "British ambassador Sarah MacIntosh said that her country cannot support the attack."
-     ],
-     [
-      "Objasnila je da nije vidjela dokaze koji bi ga opravdali prema međunarodnom pravu.",
-      "She explained that she had not seen evidence that would justify it under international law."
-     ],
-     [
-      "Napad je kritikovao i američki ekonomista Jeffrey Sachs.",
-      "American economist Jeffrey Sachs also criticized the attack."
-     ],
-     [
-      "Waltz mu je odgovorio da bi na Kubi zbog kritike vlade završio u zatvoru.",
-      "Waltz answered him that in Cuba he would end up in prison for criticizing the government."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napad",
-     "attack"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "sjednica",
-     "session, meeting"
-    ],
-    [
-     "mapa",
-     "map"
-    ],
-    [
-     "objekat",
-     "facility, building"
-    ],
-    [
-     "međunarodno pravo",
-     "international law"
-    ],
-    [
-     "podržati",
-     "to support"
-    ],
-    [
-     "braniti",
-     "to defend"
-    ]
-   ]
-  },
-  {
-   "id": "261229247",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/modrice-bez-udarca-pet-mogucih-razloga-i-kada-se-javiti-ljekaru/261229247",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261229247.jpg",
-   "published": "2026-12-29T17:54:00+01:00",
-   "title": [
-    "Zašto modrice nastaju bez udarca i kada otići ljekaru",
-    "Why bruises appear without a blow and when to go to a doctor"
-   ],
-   "body": [
-    [
-     [
-      "Modrica nastaje kada puknu mali krvni sudovi, pa krv izađe pod kožu.",
-      "A bruise forms when small blood vessels break, so blood leaks under the skin."
-     ],
-     [
-      "Uzrok je najčešće udarac koji je osoba zaboravila, ali neki ljudi dobiju modrice i nakon laganog dodira.",
-      "The cause is most often a blow that the person has forgotten, but some people get bruises even after a light touch."
-     ],
-     [
-      "Hematologinja Dana Angelini kaže da su male modrice na rukama i nogama normalne.",
-      "Hematologist Dana Angelini says that small bruises on the arms and legs are normal."
-     ],
-     [
-      "Česte modrice na leđima, trupu ili licu bez jasnog razloga nisu uobičajene.",
-      "Frequent bruises on the back, torso or face without a clear reason are not usual."
-     ]
-    ],
-    [
-     [
-      "Jedan od mogućih razloga su lijekovi, na primjer aspirin i ibuprofen, jer usporavaju zgrušavanje krvi.",
-      "One of the possible reasons is medicines, for example aspirin and ibuprofen, because they slow down blood clotting."
-     ],
-     [
-      "Sličan učinak mogu imati i dodaci ishrani s bijelim lukom, ginkom ili ribljim uljem.",
-      "Dietary supplements with garlic, ginkgo or fish oil can also have a similar effect."
-     ],
-     [
-      "Modrice su češće i kada tijelu nedostaju vitamini C, K ili B12.",
-      "Bruises are also more common when the body lacks vitamins C, K or B12."
-     ],
-     [
-      "S godinama koža postaje tanja, pa slabije štiti krvne sudove.",
-      "With age the skin becomes thinner, so it protects the blood vessels less well."
-     ],
-     [
-      "Problem može biti i previše alkohola, koji opterećuje jetru.",
-      "Too much alcohol, which puts a strain on the liver, can also be a problem."
-     ]
-    ],
-    [
-     [
-      "Ljekaru se treba javiti ako modrica jako boli ili ne izgleda bolje nakon sedam dana.",
-      "You should contact a doctor if a bruise hurts a lot or does not look better after seven days."
-     ],
-     [
-      "Pregled je važan i ako se modrice odjednom pojavljuju češće, posebno nakon novog lijeka.",
-      "An examination is also important if bruises suddenly appear more often, especially after a new medicine."
-     ],
-     [
-      "Pacijenti ipak ne smiju sami prestati uzimati lijekove koje im je propisao ljekar.",
-      "Still, patients must not stop taking medicines prescribed by a doctor on their own."
-     ],
-     [
-      "Kod svježe modrice može pomoći hladan oblog.",
-      "A cold compress can help with a fresh bruise."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "modrica",
-     "bruise"
-    ],
-    [
-     "udarac",
-     "blow, hit"
-    ],
-    [
-     "koža",
-     "skin"
-    ],
-    [
-     "krv",
-     "blood"
-    ],
-    [
-     "krvni sud",
-     "blood vessel"
-    ],
-    [
-     "lijek",
-     "medicine"
-    ],
-    [
-     "ljekar",
-     "doctor"
-    ],
-    [
-     "jetra",
-     "liver"
     ]
    ]
   }
