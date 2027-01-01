@@ -1,18 +1,1006 @@
 {
- "updated": "2027-01-01T07:43:21+01:00",
+ "updated": "2027-01-01T13:43:04+01:00",
  "front": [
-  "270101002",
-  "261231248",
-  "270101018",
-  "261231199",
-  "270101007",
-  "270101010",
-  "261231136",
-  "270101005",
-  "261231223",
-  "261231249"
+  "261223145",
+  "270101080",
+  "270101045",
+  "270101085",
+  "270101051",
+  "270101084",
+  "270101049",
+  "270101065",
+  "270101031",
+  "270101067"
  ],
  "articles": [
+  {
+   "id": "270101045",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/trump-ocekuje-da-porodica-castro-napusti-kubu-ne-iskljucuje-ni-kopnene-trupe-sve-opcije-su-otvorene/270101045",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101045.jpg",
+   "published": "2027-01-01T13:33:00+01:00",
+   "title": [
+    "Trump očekuje da porodica Castro napusti Kubu",
+    "Trump expects the Castro family to leave Cuba"
+   ],
+   "body": [
+    [
+     [
+      "Američki predsjednik Donald Trump rekao je da očekuje odlazak porodice Castro s Kube.",
+      "US President Donald Trump said that he expects the Castro family to leave Cuba."
+     ],
+     [
+      "O tome je govorio pred novinarima na novogodišnjoj zabavi u svojoj vili Mar-a-Lago na Floridi.",
+      "He spoke about this to reporters at a New Year's party at his Mar-a-Lago villa in Florida."
+     ],
+     [
+      "Novinari su ga pitali da li može \"osloboditi Kubu\" bez vojnika na kopnu.",
+      "Reporters asked him whether he could \"free Cuba\" without soldiers on the ground."
+     ],
+     [
+      "Trump je odgovorio da su sve opcije otvorene.",
+      "Trump answered that all options are open."
+     ]
+    ],
+    [
+     [
+      "Nekoliko dana ranije američka vojska je iz zraka napala jednu luku na Kubi.",
+      "A few days earlier the American military attacked a port in Cuba from the air."
+     ],
+     [
+      "Trump prijeti novim napadima ako dvije strane ne postignu dogovor.",
+      "Trump is threatening new attacks if the two sides do not reach an agreement."
+     ],
+     [
+      "Ipak, nije htio reći šta tačno traži od Havane i predsjednika Miguela Diaz-Canela.",
+      "Still, he did not want to say what exactly he wants from Havana and President Miguel Díaz-Canel."
+     ],
+     [
+      "Kada su novinari ponovili pitanje, rekao je samo: \"Vidjet ćemo.\"",
+      "When the reporters repeated the question, he said only: \"We'll see.\""
+     ]
+    ],
+    [
+     [
+      "List USA Today pisao je u decembru da Washington veći dio godine vrši pritisak na Kubu.",
+      "The newspaper USA Today wrote in December that Washington had been putting pressure on Cuba for most of the year."
+     ],
+     [
+      "Američka vlada traži da Kuba prepusti kontrolu nad državnim firmama, koje su veliki dio njene ekonomije.",
+      "The American government wants Cuba to give up control of state companies, which are a large part of its economy."
+     ],
+     [
+      "Nije poznato ko bi vodio zemlju ako dođe do političkih promjena.",
+      "It is not known who would lead the country if political changes happen."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "napustiti",
+     "to leave"
+    ],
+    [
+     "odlazak",
+     "departure"
+    ],
+    [
+     "kopno",
+     "land, mainland"
+    ],
+    [
+     "luka",
+     "port, harbour"
+    ],
+    [
+     "prijetiti",
+     "to threaten"
+    ],
+    [
+     "dogovor",
+     "agreement, deal"
+    ],
+    [
+     "pritisak",
+     "pressure"
+    ],
+    [
+     "državna firma",
+     "state-owned company"
+    ]
+   ]
+  },
+  {
+   "id": "270101051",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/kina-sprema-crveno-dugme-za-ai-drzava-bi-mogla-narediti-unistenje-opasnih-sistema/270101051",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101051.jpg",
+   "published": "2027-01-01T13:33:00+01:00",
+   "title": [
+    "Kina želi zakon po kojem može ugasiti opasnu umjetnu inteligenciju",
+    "China wants a law under which it can shut down dangerous artificial intelligence"
+   ],
+   "body": [
+    [
+     [
+      "Kina priprema svoj prvi veliki zakon o umjetnoj inteligenciji.",
+      "China is preparing its first major law on artificial intelligence."
+     ],
+     [
+      "Po tom prijedlogu, država bi mogla narediti kompaniji da ugasi ili uništi opasan sistem.",
+      "Under the proposal, the state could order a company to shut down or destroy a dangerous system."
+     ],
+     [
+      "Prijedlog je objavljen 31. decembra, a građani mogu slati komentare do 29. januara.",
+      "The proposal was published on 31 December, and citizens can send comments until 29 January."
+     ]
+    ],
+    [
+     [
+      "Gašenje sistema ne bi bilo prva kazna.",
+      "Shutting down a system would not be the first penalty."
+     ],
+     [
+      "Kompanija bi prvo dobila upozorenje i morala bi riješiti problem.",
+      "The company would first get a warning and would have to solve the problem."
+     ],
+     [
+      "Za najteže slučajeve kazna bi bila od 2 do 10 miliona juana, odnosno do 2,7 miliona KM.",
+      "For the most serious cases the fine would be from 2 to 10 million yuan, that is, up to 2.7 million KM."
+     ],
+     [
+      "Kompanije moraju spriječiti velike rizike, na primjer da sistem pobjegne kontroli ili manipuliše ljudima.",
+      "Companies must prevent major risks, for example that a system escapes control or manipulates people."
+     ],
+     [
+      "Glavno pravilo je da umjetna inteligencija uvijek mora ostati pod kontrolom čovjeka.",
+      "The main rule is that artificial intelligence must always remain under human control."
+     ]
+    ],
+    [
+     [
+      "Za najvažnije sisteme pravila bi bila stroža, pa bi ih kompanije morale testirati prije upotrebe.",
+      "For the most important systems the rules would be stricter, so companies would have to test them before use."
+     ],
+     [
+      "Zakon bi također zabranio da se ova tehnologija koristi protiv prava radnika.",
+      "The law would also ban using this technology against workers' rights."
+     ],
+     [
+      "Tekst se još može promijeniti, a stručnjaci očekuju da će zakon biti usvojen do kraja 2027. godine.",
+      "The text can still change, and experts expect the law to be adopted by the end of 2027."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "umjetna inteligencija",
+     "artificial intelligence"
+    ],
+    [
+     "zakon",
+     "law"
+    ],
+    [
+     "prijedlog",
+     "proposal"
+    ],
+    [
+     "ugasiti",
+     "to shut down, to turn off"
+    ],
+    [
+     "kazna",
+     "penalty, fine"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "spriječiti",
+     "to prevent"
+    ],
+    [
+     "usvojiti",
+     "to adopt, to pass"
+    ]
+   ]
+  },
+  {
+   "id": "270101085",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/regija/bizaran-razgovor-brnabic-i-vucica-pitao-je-li-pila-pa-promijenio-plocu-kad-je-cuo-da-je-uzivo-na-informeru/270101085",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101085.jpg",
+   "published": "2027-01-01T12:54:00+01:00",
+   "title": [
+    "Brnabić nazvala Vučića uživo iz novogodišnjeg programa na televiziji",
+    "Brnabić phoned Vučić live from a New Year's television programme"
+   ],
+   "body": [
+    [
+     [
+      "Ana Brnabić je u novogodišnjem programu televizije Informer nazvala Aleksandra Vučića.",
+      "Ana Brnabić phoned Aleksandar Vučić during the New Year's programme of Informer television."
+     ],
+     [
+      "On je predsjednik Srpske napredne stranke, a ona je generalna sekretarka te stranke i bivša premijerka Srbije.",
+      "He is the president of the Serbian Progressive Party, and she is the party's general secretary and a former prime minister of Serbia."
+     ],
+     [
+      "Gledaoci su čuli cijeli razgovor jer je telefon bio na zvučniku.",
+      "The viewers heard the whole conversation because the phone was on speaker."
+     ],
+     [
+      "Brnabić mu je odmah rekla da je uživo u programu.",
+      "Brnabić told him right away that he was live on the programme."
+     ]
+    ],
+    [
+     [
+      "Vučić to izgleda nije razumio, pa ju je pitao da li je nešto pila i da li je dobro.",
+      "Vučić apparently did not understand that, so he asked her whether she had been drinking and whether she was all right."
+     ],
+     [
+      "Ona je odgovorila da jeste pila i da je dobro.",
+      "She answered that she had been drinking and that she was fine."
+     ],
+     [
+      "On je zatim spomenuo da je predsjednik općine Inđija Marko Gašić izašao iz pritvora.",
+      "He then mentioned that the president of Inđija municipality, Marko Gašić, had been released from custody."
+     ],
+     [
+      "Kada je Brnabić zatražila poruku za ljude iz Informera, Vučić je bio zbunjen.",
+      "When Brnabić asked for a message for the people at Informer, Vučić was confused."
+     ]
+    ],
+    [
+     [
+      "Tada se javio voditelj i objasnio mu da ga slušaju gledaoci.",
+      "Then the host spoke up and explained to him that the viewers were listening to him."
+     ],
+     [
+      "Vučić je nakon toga promijenio ton, zahvalio se televiziji na radu i poslao poruku podrške.",
+      "After that Vučić changed his tone, thanked the television station for its work and sent a message of support."
+     ],
+     [
+      "Brnabić se našalila da će stranka sutra imati novog generalnog sekretara, a publika u studiju se smijala.",
+      "Brnabić joked that the party would have a new general secretary tomorrow, and the studio audience laughed."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "uživo",
+     "live"
+    ],
+    [
+     "stranka",
+     "(political) party"
+    ],
+    [
+     "gledalac",
+     "viewer"
+    ],
+    [
+     "zvučnik",
+     "speaker, loudspeaker"
+    ],
+    [
+     "pritvor",
+     "custody, detention"
+    ],
+    [
+     "zbunjen",
+     "confused"
+    ],
+    [
+     "voditelj",
+     "host, presenter"
+    ],
+    [
+     "našaliti se",
+     "to make a joke"
+    ]
+   ]
+  },
+  {
+   "id": "261223145",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/ovo-su-trenuci-koji-su-obiljezili-2026-godinu-hapsenje-madura-i-fotografija-koja-je-obisla-i-sokirala-svijet/261223145",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261223145.jpg",
+   "published": "2027-01-01T12:49:00+01:00",
+   "title": [
+    "Događaji koji su obilježili 2026. godinu u svijetu",
+    "The events that marked 2026 around the world"
+   ],
+   "body": [
+    [
+     [
+      "Klix.ba je prvog dana nove godine podsjetio na velike događaje iz 2026.",
+      "On the first day of the new year, Klix.ba looked back at the big events of 2026."
+     ],
+     [
+      "Godina je počela američkim napadom na Caracas 3. januara.",
+      "The year began with an American attack on Caracas on 3 January."
+     ],
+     [
+      "Američki vojnici su tada uhvatili predsjednika Venezuele Nicolasa Madura i odveli ga u New York.",
+      "American soldiers then captured Venezuelan president Nicolás Maduro and took him to New York."
+     ],
+     [
+      "Krajem februara SAD i Izrael napali su Iran, a prvog dana je poginuo iranski vođa Ali Khamenei.",
+      "At the end of February the USA and Israel attacked Iran, and Iranian leader Ali Khamenei was killed on the first day."
+     ]
+    ],
+    [
+     [
+      "Iran je u martu zatvorio Hormuški moreuz, pa je cijena nafte porasla na skoro 120 dolara.",
+      "In March Iran closed the Strait of Hormuz, so the price of oil rose to almost 120 dollars."
+     ],
+     [
+      "U Mađarskoj je Viktor Orban u aprilu izgubio izbore nakon 16 godina na vlasti.",
+      "In Hungary, Viktor Orbán lost the election in April after 16 years in power."
+     ],
+     [
+      "Ljeto je obilježilo Svjetsko prvenstvo u fudbalu, koje je osvojila Španija.",
+      "The summer was marked by the football World Cup, which Spain won."
+     ],
+     [
+      "Bosna i Hercegovina je prošla u drugi krug, što je za nju historijski uspjeh.",
+      "Bosnia and Herzegovina reached the second round, which is a historic success for it."
+     ]
+    ],
+    [
+     [
+      "U augustu su odron i poplava u Nepalu uništili cijela sela, a poginulo je više od 5.400 ljudi.",
+      "In August a landslide and a flood in Nepal destroyed whole villages, and more than 5,400 people died."
+     ],
+     [
+      "U novembru su demokrate pobijedile na izborima za oba doma američkog Kongresa.",
+      "In November the Democrats won the elections for both houses of the US Congress."
+     ],
+     [
+      "Godina je završila tragedijom u Srbiji, gdje su 12. decembra eksplozije uništile fabriku blizu Beograda.",
+      "The year ended with a tragedy in Serbia, where explosions destroyed a factory near Belgrade on 12 December."
+     ],
+     [
+      "Poginulo je najmanje 20 ljudi, a vlasti još nisu objavile uzrok.",
+      "At least 20 people were killed, and the authorities have not yet announced the cause."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "događaj",
+     "event"
+    ],
+    [
+     "obilježiti",
+     "to mark"
+    ],
+    [
+     "vođa",
+     "leader"
+    ],
+    [
+     "moreuz",
+     "strait"
+    ],
+    [
+     "izbori",
+     "elections"
+    ],
+    [
+     "prvenstvo",
+     "championship"
+    ],
+    [
+     "poplava",
+     "flood"
+    ],
+    [
+     "uzrok",
+     "cause"
+    ]
+   ]
+  },
+  {
+   "id": "270101084",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/romano-objasnio-kako-je-nastalo-cuveno-here-we-go-sve-je-pocelo-s-unitedom/270101084",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101084.jpg",
+   "published": "2027-01-01T11:46:00+01:00",
+   "title": [
+    "Novinar Romano objasnio kako je nastala rečenica \"Here we go\"",
+    "Journalist Romano explained how the phrase \"Here we go\" came about"
+   ],
+   "body": [
+    [
+     [
+      "Italijanski novinar Fabrizio Romano objasnio je kako je nastala njegova poznata rečenica \"Here we go\".",
+      "Italian journalist Fabrizio Romano explained how his famous phrase \"Here we go\" came about."
+     ],
+     [
+      "On je koristi kada potvrdi da je neki fudbaler prešao u novi klub.",
+      "He uses it when he confirms that a footballer has moved to a new club."
+     ],
+     [
+      "Romano kaže da je sve počelo slučajno, zbog jednog transfera Manchester Uniteda.",
+      "Romano says that it all started by chance, because of one Manchester United transfer."
+     ]
+    ],
+    [
+     [
+      "Prije 11 ili 12 godina pregovori o tom transferu trajali su veoma dugo.",
+      "11 or 12 years ago the negotiations about that transfer lasted very long."
+     ],
+     [
+      "Kada su na kraju dana završili, on je rekao: \"Uf, konačno, here we go, gotovo je.\"",
+      "When they finished at the end of the day, he said: \"Phew, finally, here we go, it's done.\""
+     ],
+     [
+      "Navijači drugih klubova zatim su tražili da istu rečenicu kaže i za njihova pojačanja.",
+      "Fans of other clubs then asked him to say the same phrase for their new signings too."
+     ],
+     [
+      "Romano misli da je ljudima nedostajao trenutak kada glasine postanu stvarnost i kada mogu slaviti.",
+      "Romano thinks that people were missing the moment when rumours become reality and when they can celebrate."
+     ]
+    ],
+    [
+     [
+      "Ipak, u julu 2026. ispričao je malo drugačiju priču.",
+      "Still, in July 2026 he told a slightly different story."
+     ],
+     [
+      "Tada je rekao da je rečenica nastala prije 8 ili 9 godina.",
+      "He said then that the phrase came about 8 or 9 years ago."
+     ],
+     [
+      "Dodao je da se ne sjeća o kojem je transferu govorio.",
+      "He added that he did not remember which transfer he was talking about."
+     ],
+     [
+      "U jednom intervjuu je objasnio da to nije bio marketinški plan.",
+      "In one interview he explained that it was not a marketing plan."
+     ],
+     [
+      "Kaže i da mu ljudi na ulici češće viču \"Here we go\" nego njegovo ime.",
+      "He also says that people in the street shout \"Here we go\" at him more often than his name."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "nastati",
+     "to come about, to arise"
+    ],
+    [
+     "rečenica",
+     "sentence, phrase"
+    ],
+    [
+     "slučajno",
+     "by chance"
+    ],
+    [
+     "pregovori",
+     "negotiations"
+    ],
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "pojačanje",
+     "new signing, reinforcement"
+    ],
+    [
+     "glasina",
+     "rumour"
+    ],
+    [
+     "stvarnost",
+     "reality"
+    ]
+   ]
+  },
+  {
+   "id": "270101080",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/detalji-tragedije-na-jahorini-preminuo-djecak-iz-hrvatske-uzrok-smrti-se-utvrduje/270101080",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101080.jpg",
+   "published": "2027-01-01T11:43:00+01:00",
+   "title": [
+    "Dječak iz Hrvatske preminuo na Jahorini, uzrok još nije poznat",
+    "A boy from Croatia died on Jahorina, the cause is not yet known"
+   ],
+   "body": [
+    [
+     [
+      "Na skijalištu na Jahorini preminuo je dječak od 15 godina.",
+      "A 15-year-old boy has died at the ski resort on Jahorina."
+     ],
+     [
+      "Policija u Istočnom Sarajevu potvrdila je da je on državljanin Hrvatske.",
+      "The police in East Sarajevo confirmed that he was a citizen of Croatia."
+     ],
+     [
+      "To je za hrvatsku televiziju HRT rekla Vesna Josipović, koja govori u ime policije.",
+      "This was said to the Croatian television HRT by Vesna Josipović, who speaks on behalf of the police."
+     ],
+     [
+      "Policija nije objavila ime dječaka jer tužilaštvo još istražuje slučaj.",
+      "The police did not publish the boy's name because the prosecutor's office is still investigating the case."
+     ]
+    ],
+    [
+     [
+      "Olimpijski centar Jahorina ranije je rekao da je dječak bio na noćnom skijanju s roditeljima.",
+      "The Jahorina Olympic Centre said earlier that the boy was night skiing with his parents."
+     ],
+     [
+      "Bilo je to redovno noćno skijanje u ovom centru.",
+      "It was regular night skiing at this centre."
+     ],
+     [
+      "Iz centra su za agenciju Srna rekli i da je dječak imao srčani udar.",
+      "The centre also told the Srna agency that the boy had had a heart attack."
+     ],
+     [
+      "Službene potvrde za to još nema.",
+      "There is still no official confirmation of that."
+     ]
+    ],
+    [
+     [
+      "Tačno vrijeme smrti i druge okolnosti također nisu poznati.",
+      "The exact time of death and the other circumstances are also not known."
+     ],
+     [
+      "Više informacija očekuje se kada tužilaštvo i policija završe istragu.",
+      "More information is expected when the prosecutor's office and the police finish the investigation."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "skijalište",
+     "ski resort"
+    ],
+    [
+     "preminuti",
+     "to die, to pass away"
+    ],
+    [
+     "državljanin",
+     "citizen"
+    ],
+    [
+     "tužilaštvo",
+     "prosecutor's office"
+    ],
+    [
+     "srčani udar",
+     "heart attack"
+    ],
+    [
+     "potvrda",
+     "confirmation"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ]
+   ]
+  },
+  {
+   "id": "270101067",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/gastro/sta-se-u-svijetu-jede-1-januara-za-srecu-grozde-leca-grah-i-druge-namirnice/270101067",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101067.jpg",
+   "published": "2027-01-01T11:14:00+01:00",
+   "title": [
+    "Šta ljudi u svijetu jedu za sreću u novoj godini",
+    "What people around the world eat for luck in the new year"
+   ],
+   "body": [
+    [
+     [
+      "U mnogim zemljama ljudi vjeruju da određena hrana donosi sreću u novoj godini.",
+      "In many countries people believe that certain food brings luck in the new year."
+     ],
+     [
+      "Španci u ponoć jedu 12 zrna grožđa, po jedno za svaki udarac sata.",
+      "At midnight the Spanish eat 12 grapes, one for each stroke of the clock."
+     ],
+     [
+      "Običaj je najpoznatiji na madridskom trgu Puerta del Sol, a novine su o njemu pisale još 1882. godine.",
+      "The custom is best known on Madrid's Puerta del Sol square, and newspapers wrote about it as early as 1882."
+     ]
+    ],
+    [
+     [
+      "Italijani jedu kobasicu s lećom, koja je za njih simbol novca.",
+      "Italians eat sausage with lentils, which for them are a symbol of money."
+     ],
+     [
+      "Leća raste dok se kuha, pa najavljuje bogatu godinu.",
+      "Lentils swell while they cook, so they announce a prosperous year."
+     ],
+     [
+      "U Japanu se posljednje večeri u godini jede topla supa s dugim rezancima.",
+      "In Japan, a warm soup with long noodles is eaten on the last evening of the year."
+     ],
+     [
+      "Oni se lako kidaju, pa pokazuju da se čovjek oprašta od stare godine.",
+      "They break easily, so they show that a person is saying goodbye to the old year."
+     ],
+     [
+      "Drugi u njima vide simbol dugog života i zato ih ne režu.",
+      "Others see in them a symbol of long life, and so they do not cut them."
+     ]
+    ],
+    [
+     [
+      "Na jugu SAD-a služi se jelo od graha, riže i svinjetine, koje je nastalo u 19. vijeku.",
+      "In the south of the USA they serve a dish of beans, rice and pork, which originated in the 19th century."
+     ],
+     [
+      "Uz njega ide zeleno povrće, jer njegova boja podsjeća na novac.",
+      "Green vegetables go with it, because their colour is reminiscent of money."
+     ],
+     [
+      "Grci peku kolač vasilopitu i u njega sakriju novčić.",
+      "The Greeks bake a cake called vasilopita and hide a coin in it."
+     ],
+     [
+      "Ko dobije komad s novčićem, imat će sretnu godinu.",
+      "Whoever gets the piece with the coin will have a lucky year."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "sreća",
+     "luck, happiness"
+    ],
+    [
+     "grožđe",
+     "grapes"
+    ],
+    [
+     "običaj",
+     "custom"
+    ],
+    [
+     "leća",
+     "lentils"
+    ],
+    [
+     "rezanci",
+     "noodles"
+    ],
+    [
+     "grah",
+     "beans"
+    ],
+    [
+     "kolač",
+     "cake"
+    ],
+    [
+     "novčić",
+     "coin"
+    ]
+   ]
+  },
+  {
+   "id": "270101065",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/muzika/dubioza-kolektiv-rasplesala-biscane-na-doceku-nove-godine-kisa-nije-uspjela-pokvariti-raspolozenje/270101065",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101065.jpg",
+   "published": "2027-01-01T10:50:00+01:00",
+   "title": [
+    "Dubioza kolektiv i kiša na dočeku Nove godine u Bihaću",
+    "Dubioza kolektiv and rain at the New Year's celebration in Bihać"
+   ],
+   "body": [
+    [
+     [
+      "Mnogo građana i gostiju dočekalo je 2027. godinu na otvorenom u Bihaću, gradu na rijeci Uni.",
+      "Many residents and guests welcomed 2027 outdoors in Bihać, a town on the river Una."
+     ],
+     [
+      "Glavne zvijezde večeri bili su članovi grupe Dubioza kolektiv.",
+      "The main stars of the evening were the members of the band Dubioza kolektiv."
+     ],
+     [
+      "Na istom programu nastupio je i Belo Kopče.",
+      "Belo Kopče also performed on the same programme."
+     ],
+     [
+      "Padala je kiša, ali ona nije pokvarila dobro raspoloženje.",
+      "It was raining, but that did not spoil the good mood."
+     ]
+    ],
+    [
+     [
+      "Turistička organizacija grada rekla je da su noć obilježili muzika, druženje i pozitivna energija.",
+      "The town's tourist organisation said that the night was marked by music, socialising and positive energy."
+     ],
+     [
+      "Ona smatra da su ovakvi koncerti važni za promociju Bihaća.",
+      "It believes that concerts like this are important for promoting Bihać."
+     ],
+     [
+      "Za vrijeme praznika oni u grad privlače goste iz različitih krajeva.",
+      "During the holidays they attract guests to the town from different areas."
+     ]
+    ],
+    [
+     [
+      "Dok su drugi slavili, policija je radila.",
+      "While others were celebrating, the police were working."
+     ],
+     [
+      "Dežurne policajce su te noći posjetili premijer Unsko-sanskog kantona Nijaz Hušić i gradonačelnik Elvedin Sedić.",
+      "The officers on duty were visited that night by the prime minister of Una-Sana Canton, Nijaz Hušić, and the mayor, Elvedin Sedić."
+     ],
+     [
+      "S njima je bio i ministar unutrašnjih poslova Ibrahim Dizdarić.",
+      "The minister of the interior, Ibrahim Dizdarić, was with them too."
+     ],
+     [
+      "Razgovarali su o sigurnosti i o radu policije u kantonu tokom praznika.",
+      "They talked about security and about the work of the police in the canton during the holidays."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "doček",
+     "(New Year's) celebration, welcome"
+    ],
+    [
+     "na otvorenom",
+     "outdoors"
+    ],
+    [
+     "grupa",
+     "band, group"
+    ],
+    [
+     "nastupiti",
+     "to perform"
+    ],
+    [
+     "raspoloženje",
+     "mood"
+    ],
+    [
+     "druženje",
+     "socialising"
+    ],
+    [
+     "praznik",
+     "holiday"
+    ],
+    [
+     "gradonačelnik",
+     "mayor"
+    ]
+   ]
+  },
+  {
+   "id": "270101049",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/snijeg-stize-u-nedjelju-temperature-do-utorka-padaju-i-na-6-c/270101049",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101049.jpg",
+   "published": "2027-01-01T09:49:00+01:00",
+   "title": [
+    "Snijeg stiže u nedjelju, a u utorak do -6 stepeni",
+    "Snow arrives on Sunday, with down to -6 degrees on Tuesday"
+   ],
+   "body": [
+    [
+     [
+      "Nova godina u BiH počela je toplo, ali uskoro stižu snijeg i niže temperature.",
+      "The new year in BiH began warm, but snow and lower temperatures are coming soon."
+     ],
+     [
+      "To najavljuje Federalni hidrometeorološki zavod.",
+      "This is announced by the Federal Hydrometeorological Institute."
+     ],
+     [
+      "U petak je oblačno, a poslijepodne se oblaci polako povlače.",
+      "On Friday it is cloudy, and in the afternoon the clouds slowly clear."
+     ],
+     [
+      "Najviša temperatura je od 7 do 13 stepeni, a na jugu do 16.",
+      "The highest temperature is from 7 to 13 degrees, and up to 16 in the south."
+     ]
+    ],
+    [
+     [
+      "U subotu će kiša padati u Hercegovini i na zapadu Bosne, a do noći i u ostatku zemlje.",
+      "On Saturday rain will fall in Herzegovina and in the west of Bosnia, and by night in the rest of the country too."
+     ],
+     [
+      "Više kiše očekuje se u Hercegovini, dok će na planinama padati snijeg.",
+      "More rain is expected in Herzegovina, while snow will fall in the mountains."
+     ],
+     [
+      "U nedjelju, 3. januara, snijeg stiže u Krajinu.",
+      "On Sunday, 3 January, snow arrives in Krajina."
+     ],
+     [
+      "U većem dijelu Bosne kiša će tokom dana preći u snijeg, a ujutro će ponegdje puhati jak vjetar.",
+      "In most of Bosnia the rain will turn to snow during the day, and in the morning a strong wind will blow in places."
+     ]
+    ],
+    [
+     [
+      "U ponedjeljak se snijeg očekuje širom Bosne, a najviša temperatura bit će od -2 do 4 stepena.",
+      "On Monday snow is expected across Bosnia, and the highest temperature will be from -2 to 4 degrees."
+     ],
+     [
+      "Najhladnije jutro bit će u utorak, kada temperatura može pasti na -6 stepeni.",
+      "The coldest morning will be on Tuesday, when the temperature may fall to -6 degrees."
+     ],
+     [
+      "U Hercegovini će tog dana biti sunčano, i to od 5 do 10 stepeni.",
+      "In Herzegovina it will be sunny that day, with 5 to 10 degrees."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "oblak",
+     "cloud"
+    ],
+    [
+     "oblačno",
+     "cloudy"
+    ],
+    [
+     "stepen",
+     "degree"
+    ],
+    [
+     "planina",
+     "mountain"
+    ],
+    [
+     "puhati",
+     "to blow"
+    ],
+    [
+     "vjetar",
+     "wind"
+    ],
+    [
+     "sunčano",
+     "sunny"
+    ]
+   ]
+  },
+  {
+   "id": "270101031",
+   "source": "Klix.ba",
+   "section": "Zdravlje",
+   "url": "https://www.klix.ba/lifestyle/zdravlje/manje-soli-vise-sna-i-kontrola-pritiska-savjeti-za-zdraviju-2027/270101031",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101031.jpg",
+   "published": "2027-01-01T08:00:00+01:00",
+   "title": [
+    "Više sna i manje soli za zdraviju 2027. godinu",
+    "More sleep and less salt for a healthier 2027"
+   ],
+   "body": [
+    [
+     [
+      "Za bolje zdravlje ne morate odmah promijeniti cijeli život.",
+      "For better health you do not have to change your whole life at once."
+     ],
+     [
+      "Dovoljno je da ove sedmice izaberete jedan ili dva koraka, a ostale dodate kasnije.",
+      "It is enough to choose one or two steps this week and add the others later."
+     ],
+     [
+      "Savjeti dolaze od Svjetske zdravstvene organizacije i američkog centra za kontrolu bolesti CDC.",
+      "The advice comes from the World Health Organization and the American disease control centre, the CDC."
+     ]
+    ],
+    [
+     [
+      "Odrasli mlađi od 60 godina trebaju spavati najmanje 7 sati.",
+      "Adults under 60 should sleep at least 7 hours."
+     ],
+     [
+      "Pomaže ako svaki dan idete na spavanje u isto vrijeme i ako ugasite ekrane pola sata ranije.",
+      "It helps if you go to bed at the same time every day and if you turn off screens half an hour earlier."
+     ],
+     [
+      "Dnevno ne treba jesti više od 5 grama soli, a poželjno je pojesti najmanje 400 grama voća i povrća.",
+      "You should not eat more than 5 grams of salt a day, and it is good to eat at least 400 grams of fruit and vegetables."
+     ],
+     [
+      "Preporučuje se i 150 minuta kretanja sedmično, što je malo više od 20 minuta dnevno.",
+      "150 minutes of movement a week is also recommended, which is a little more than 20 minutes a day."
+     ],
+     [
+      "Ko je daleko od tog cilja, može početi kratkom šetnjom.",
+      "Anyone who is far from that goal can start with a short walk."
+     ]
+    ],
+    [
+     [
+      "Oko 600 miliona ljudi ne zna da ima visok krvni pritisak, jer većina nema simptome.",
+      "About 600 million people do not know that they have high blood pressure, because most have no symptoms."
+     ],
+     [
+      "Ako je pritisak u dva različita dana najmanje 140 ili 90, treba se javiti porodičnom ljekaru.",
+      "If the pressure on two different days is at least 140 or 90, you should see your family doctor."
+     ],
+     [
+      "Svjetska zdravstvena organizacija kaže i da nijedna količina alkohola nije potpuno bezopasna.",
+      "The World Health Organization also says that no amount of alcohol is completely harmless."
+     ],
+     [
+      "Pušačima se puls i pritisak smanjuju već 20 minuta nakon posljednje cigarete.",
+      "Smokers' pulse and blood pressure fall just 20 minutes after the last cigarette."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "san",
+     "sleep, dream"
+    ],
+    [
+     "so",
+     "salt"
+    ],
+    [
+     "savjet",
+     "piece of advice"
+    ],
+    [
+     "korak",
+     "step"
+    ],
+    [
+     "kretanje",
+     "movement"
+    ],
+    [
+     "šetnja",
+     "walk"
+    ],
+    [
+     "krvni pritisak",
+     "blood pressure"
+    ],
+    [
+     "bezopasan",
+     "harmless"
+    ]
+   ]
+  },
   {
    "id": "270101018",
    "source": "Klix.ba",
@@ -4978,998 +5966,6 @@
     [
      "ustav",
      "constitution"
-    ]
-   ]
-  },
-  {
-   "id": "261230126",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/corriere-dello-sport-lazio-kaparisao-mateja-deketa-za-sedam-miliona-eura/261230126",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230126.jpg",
-   "published": "2026-12-30T12:08:00+01:00",
-   "title": [
-    "Lazio želi Borčevog napadača Mateja Deketa za sedam miliona eura",
-    "Lazio want Borac striker Matej Deket for seven million euros"
-   ],
-   "body": [
-    [
-     [
-      "Italijanski klub Lazio dogovorio je dolazak napadača Mateja Deketa iz Borca, piše Corriere dello Sport.",
-      "The Italian club Lazio has agreed the arrival of striker Matej Deket from Borac, Corriere dello Sport writes."
-     ],
-     [
-      "Cijena je skoro 7 miliona eura, zajedno s bonusima.",
-      "The price is almost 7 million euros, including bonuses."
-     ],
-     [
-      "To bi bio najskuplji odlazak nekog igrača u historiji bosanskohercegovačke lige.",
-      "That would be the most expensive departure of a player in the history of the Bosnian-Herzegovinian league."
-     ]
-    ],
-    [
-     [
-      "Reprezentativac BiH ipak ne može odmah igrati u Italiji zbog pravila FIFA-e o maloljetnim igračima.",
-      "However, the BiH international cannot play in Italy right away because of FIFA's rules on underage players."
-     ],
-     [
-      "Deket će napuniti 18 godina 1. oktobra 2027, kada će ljetni prelazni rok već biti završen.",
-      "Deket will turn 18 on 1 October 2027, when the summer transfer window will already be over."
-     ],
-     [
-      "Zato bi ga Lazio mogao registrovati tek u januaru 2028, osim ako dobije izuzetak.",
-      "That is why Lazio could register him only in January 2028, unless it gets an exception."
-     ],
-     [
-      "Italijanski list upozorava da bi se do tada mogli javiti drugi klubovi i da bi dogovor mogao propasti.",
-      "The Italian newspaper warns that other clubs could come forward by then and that the deal could fall through."
-     ]
-    ],
-    [
-     [
-      "Potpredsjednik Borca Bogoljub Zeljković potvrdio je da je klub dobio zvaničnu ponudu, ali nije rekao od koga.",
-      "Borac vice-president Bogoljub Zeljković confirmed that the club had received an official offer, but did not say from whom."
-     ],
-     [
-      "Prema holandskim izvorima, igrača prate i Twente, Atalanta, Udinese i Salzburg.",
-      "According to Dutch sources, Twente, Atalanta, Udinese and Salzburg are also following the player."
-     ],
-     [
-      "Deket je ove sezone postigao 11 golova na 30 utakmica, a ugovor s Borcem ima do 2029. godine.",
-      "Deket has scored 11 goals in 30 matches this season, and he has a contract with Borac until 2029."
-     ],
-     [
-      "Do sada je najskuplji bio Giorgi Guliashvili, koji je iz Sarajeva otišao u Racing Santander za 3 miliona eura.",
-      "Until now the most expensive was Giorgi Guliashvili, who left Sarajevo for Racing Santander for 3 million euros."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "napadač",
-     "striker, forward"
-    ],
-    [
-     "ponuda",
-     "offer"
-    ],
-    [
-     "ugovor",
-     "contract"
-    ],
-    [
-     "pravilo",
-     "rule"
-    ],
-    [
-     "dogovor",
-     "deal, agreement"
-    ],
-    [
-     "prelazni rok",
-     "transfer window"
-    ],
-    [
-     "izuzetak",
-     "exception"
-    ],
-    [
-     "maloljetan",
-     "underage"
-    ]
-   ]
-  },
-  {
-   "id": "261230056",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/poznato-sta-je-trumpa-motivisalo-za-napad-na-kubu-izrael-tvrdio-da-dronovi-prijete-njegovom-mar-a-lagu/261230056",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230056.jpg",
-   "published": "2026-12-30T12:00:00+01:00",
-   "title": [
-    "Izrael upozorio Trumpa na iranske dronove na Kubi",
-    "Israel warned Trump about Iranian drones in Cuba"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump dobio je u ljeto 2025. izraelske podatke o dronovima na Kubi, piše Reuters.",
-      "US President Donald Trump received Israeli information about drones in Cuba in the summer of 2025, Reuters writes."
-     ],
-     [
-      "Izrael je tvrdio da je Iran poslao dronove na Kubu za moguće napade na SAD.",
-      "Israel claimed that Iran had sent drones to Cuba for possible attacks on the US."
-     ],
-     [
-      "Prema dva izvora, moguća meta bila je i Trumpova kuća Mar-a-Lago na Floridi.",
-      "According to two sources, a possible target was also Trump's house Mar-a-Lago in Florida."
-     ]
-    ],
-    [
-     [
-      "Druga dva izvora kažu da američke agencije tokom prošle godine nisu potvrdile te podatke.",
-      "Two other sources say that American agencies did not confirm this information during the past year."
-     ],
-     [
-      "Nakon izraelskog upozorenja u Washingtonu se počelo razgovarati o mogućoj vojnoj operaciji na Kubi.",
-      "After the Israeli warning, people in Washington began to talk about a possible military operation in Cuba."
-     ],
-     [
-      "Ipak, nije poznato da li su ti podaci uticali na Trumpovu odluku o napadu.",
-      "Still, it is not known whether this information influenced Trump's decision about the attack."
-     ],
-     [
-      "Trump je kasnije rekao da je dio oružja možda došao iz Irana, ali nije pokazao dokaze.",
-      "Trump later said that some of the weapons may have come from Iran, but he did not show evidence."
-     ]
-    ],
-    [
-     [
-      "Neki stručnjaci sumnjaju u prijetnju i kažu da je kubanska tehnologija stara i jednostavna.",
-      "Some experts doubt the threat and say that Cuban technology is old and simple."
-     ],
-     [
-      "Jedan od njih procjenjuje da dronovi s Trumpovih fotografija mogu letjeti oko 100 kilometara.",
-      "One of them estimates that the drones in Trump's photos can fly about 100 kilometres."
-     ],
-     [
-      "Najbliži dio Floride udaljen je od Kube oko 145 kilometara, a Mar-a-Lago je još dalje.",
-      "The nearest part of Florida is about 145 kilometres from Cuba, and Mar-a-Lago is even farther."
-     ],
-     [
-      "CIA nije željela komentarisati ovu priču, a vlade Izraela i Kube nisu odgovorile na pitanja.",
-      "The CIA did not want to comment on this story, and the governments of Israel and Cuba did not answer questions."
-     ],
-     [
-      "Havana tvrdi da nema oružje za napad na SAD.",
-      "Havana claims that it has no weapons for an attack on the US."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "podatak",
-     "piece of information"
-    ],
-    [
-     "meta",
-     "target"
-    ],
-    [
-     "izvor",
-     "source"
-    ],
-    [
-     "potvrditi",
-     "to confirm"
-    ],
-    [
-     "odluka",
-     "decision"
-    ],
-    [
-     "prijetnja",
-     "threat"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "oružje",
-     "weapon(s)"
-    ]
-   ]
-  },
-  {
-   "id": "261230092",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/netflix-za-2028-godinu-najavio-seriju-other-worlds-koja-je-proizasla-iz-stranger-things-stizu-novi-likovi/261230092",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230092.jpg",
-   "published": "2026-12-30T10:34:00+01:00",
-   "title": [
-    "Netflix najavio novu seriju iz svijeta \"Stranger Things\"",
-    "Netflix announces a new series from the world of \"Stranger Things\""
-   ],
-   "body": [
-    [
-     [
-      "Netflix je najavio seriju \"Other Worlds\", koja će izaći 2028. godine.",
-      "Netflix has announced the series \"Other Worlds\", which will come out in 2028."
-     ],
-     [
-      "Ona dolazi iz istog svijeta kao popularna serija \"Stranger Things\", ali donosi potpuno nove likove.",
-      "It comes from the same world as the popular series \"Stranger Things\", but brings completely new characters."
-     ],
-     [
-      "Ovo je prva takva serija sa živim glumcima, jer je prethodna bila animirana.",
-      "This is the first such series with live actors, because the previous one was animated."
-     ]
-    ],
-    [
-     [
-      "Radnja se više ne odvija u gradu Hawkinsu u Indiani.",
-      "The story no longer takes place in the town of Hawkins in Indiana."
-     ],
-     [
-      "Gledaoci će upoznati Marion, izmišljeni grad u američkoj državi Nevadi.",
-      "Viewers will get to know Marion, a fictional town in the American state of Nevada."
-     ],
-     [
-      "U kratkom videu vidi se datum 19. april 1955, što znači da priča počinje decenijama prije originalne serije.",
-      "The short video shows the date 19 April 1955, which means that the story begins decades before the original series."
-     ],
-     [
-      "Portal Collider piše da se niko od glavnih glumaca iz originala neće pojaviti.",
-      "The portal Collider writes that none of the main actors from the original will appear."
-     ],
-     [
-      "Drugi detalji o radnji još nisu poznati.",
-      "Other details about the plot are not yet known."
-     ]
-    ],
-    [
-     [
-      "Na projektu ponovo rade braća Matt i Ross Duffer, koji su napravili originalnu seriju.",
-      "The brothers Matt and Ross Duffer, who made the original series, are working on the project again."
-     ],
-     [
-      "Njena peta i posljednja sezona izašla je krajem prošle godine, a dio publike nije bio zadovoljan završetkom.",
-      "Its fifth and final season came out at the end of last year, and part of the audience was not happy with the ending."
-     ],
-     [
-      "Netflix je ove godine objavio i animiranu seriju \"Tales From '85\", koja će dobiti drugu sezonu.",
-      "This year Netflix also released the animated series \"Tales From '85\", which will get a second season."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "serija",
-     "(TV) series"
-    ],
-    [
-     "lik",
-     "character"
-    ],
-    [
-     "glumac",
-     "actor"
-    ],
-    [
-     "radnja",
-     "plot, story"
-    ],
-    [
-     "gledalac",
-     "viewer"
-    ],
-    [
-     "izmišljen",
-     "fictional, made-up"
-    ],
-    [
-     "završetak",
-     "ending"
-    ],
-    [
-     "publika",
-     "audience"
-    ]
-   ]
-  },
-  {
-   "id": "261230020",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/sauna-nakon-treninga-snizila-losi-holesterol-vise-od-samog-vjezbanja/261230020",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230020.jpg",
-   "published": "2026-12-30T07:26:00+01:00",
-   "title": [
-    "Sauna nakon treninga može pomoći protiv lošeg holesterola",
-    "A sauna after training can help against bad cholesterol"
-   ],
-   "body": [
-    [
-     [
-      "Sauna nakon vježbanja može sniziti loši holesterol više nego samo vježbanje, pokazalo je istraživanje iz Finske.",
-      "A sauna after exercise can lower bad cholesterol more than exercise alone, research from Finland has shown."
-     ],
-     [
-      "Vodio ga je profesor Jari Laukkanen s Univerziteta istočne Finske.",
-      "It was led by Professor Jari Laukkanen from the University of Eastern Finland."
-     ],
-     [
-      "Učestvovalo je 47 odraslih osoba, koje ranije uglavnom nisu redovno vježbale.",
-      "Forty-seven adults took part, who mostly had not exercised regularly before."
-     ]
-    ],
-    [
-     [
-      "Jedna grupa je samo vježbala, a druga je nakon svakog treninga išla u saunu.",
-      "One group only exercised, and the other went to the sauna after every training session."
-     ],
-     [
-      "Treća grupa dobila je samo opće savjete o zdravom životu.",
-      "The third group received only general advice about healthy living."
-     ],
-     [
-      "Trening je bio tri puta sedmično tokom osam sedmica, a sauna je trajala 15 minuta.",
-      "The training was three times a week for eight weeks, and the sauna lasted 15 minutes."
-     ],
-     [
-      "Temperatura je postepeno rasla sa 65 na 80 stepeni.",
-      "The temperature gradually rose from 65 to 80 degrees."
-     ],
-     [
-      "Loši holesterol, koji se zove i LDL, više je pao kod ljudi koji su koristili saunu.",
-      "Bad cholesterol, which is also called LDL, fell more in the people who used the sauna."
-     ],
-     [
-      "Kod dobrog holesterola nije bilo velike razlike.",
-      "There was no big difference in good cholesterol."
-     ]
-    ],
-    [
-     [
-      "Laukkanen kaže da rezultati pomažu da bolje razumijemo kako sauna može koristiti srcu.",
-      "Laukkanen says that the results help us better understand how a sauna can benefit the heart."
-     ],
-     [
-      "Ipak, grupa je bila mala, a istraživači nisu kontrolisali ishranu.",
-      "Still, the group was small, and the researchers did not control diet."
-     ],
-     [
-      "Nema dokaza da sauna može zamijeniti vježbanje, pa su potrebna veća istraživanja.",
-      "There is no evidence that a sauna can replace exercise, so bigger studies are needed."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vježbanje",
-     "exercise"
-    ],
-    [
-     "holesterol",
-     "cholesterol"
-    ],
-    [
-     "istraživanje",
-     "research, study"
-    ],
-    [
-     "sniziti",
-     "to lower"
-    ],
-    [
-     "odrastao",
-     "adult, grown-up"
-    ],
-    [
-     "savjet",
-     "advice"
-    ],
-    [
-     "ishrana",
-     "diet, nutrition"
-    ],
-    [
-     "zamijeniti",
-     "to replace"
-    ]
-   ]
-  },
-  {
-   "id": "261230019",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/golman-santosa-nestao-nakon-prevrtanja-broda-u-brazilu-poginuli-mu-majka-sin-i-dadilja/261230019",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230019.jpg",
-   "published": "2026-12-30T07:23:00+01:00",
-   "title": [
-    "Golman Santosa nestao nakon nesreće broda u Brazilu",
-    "Santos goalkeeper missing after a boat accident in Brazil"
-   ],
-   "body": [
-    [
-     [
-      "Golman brazilskog kluba Santos Diogenes Vinicius nestao je u utorak nakon što se prevrnuo brod kod Buziosa.",
-      "Diogenes Vinicius, goalkeeper of the Brazilian club Santos, went missing on Tuesday after a boat capsized near Buzios."
-     ],
-     [
-      "Policija je saopćila da su u nesreći poginule tri osobe.",
-      "Police announced that three people died in the accident."
-     ],
-     [
-      "To su njegov sin, koji je imao 11 mjeseci, njegova majka i dadilja.",
-      "They are his son, who was 11 months old, his mother and the nanny."
-     ]
-    ],
-    [
-     [
-      "Golman ima 25 godina i bio je na odmoru s porodicom i prijateljima.",
-      "The goalkeeper is 25 years old and was on holiday with family and friends."
-     ],
-     [
-      "Grupa je putovala na dva broda, a more je bilo nemirno.",
-      "The group was travelling on two boats, and the sea was rough."
-     ],
-     [
-      "Policija kaže da se brodovi nisu sudarili.",
-      "Police say that the boats did not collide."
-     ],
-     [
-      "Istražuje se da li je na brodu bilo previše ljudi i da li je bilo dovoljno prsluka za spašavanje.",
-      "It is being investigated whether there were too many people on the boat and whether there were enough life jackets."
-     ],
-     [
-      "Vozač broda je uhapšen jer se sumnja da nije pomogao ljudima u vodi.",
-      "The boat's driver was arrested because he is suspected of not helping the people in the water."
-     ]
-    ],
-    [
-     [
-      "Prema podacima vatrogasaca, u nesreći je stradalo 25 osoba, a većina ima lakše povrede.",
-      "According to the firefighters' data, 25 people were affected by the accident, and most have minor injuries."
-     ],
-     [
-      "Potraga za golmanom prekinuta je tokom noći, a trebala bi se nastaviti u srijedu.",
-      "The search for the goalkeeper was stopped during the night, and it should continue on Wednesday."
-     ],
-     [
-      "Klub je saopćio da prati situaciju i da je u kontaktu s nadležnima.",
-      "The club announced that it is following the situation and is in contact with the authorities."
-     ],
-     [
-      "Poruku podrške objavio je i njegov saigrač Neymar.",
-      "His teammate Neymar also posted a message of support."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "golman",
-     "goalkeeper"
-    ],
-    [
-     "nestati",
-     "to disappear, to go missing"
-    ],
-    [
-     "brod",
-     "boat, ship"
-    ],
-    [
-     "nesreća",
-     "accident"
-    ],
-    [
-     "dadilja",
-     "nanny"
-    ],
-    [
-     "prsluk za spašavanje",
-     "life jacket"
-    ],
-    [
-     "potraga",
-     "search"
-    ],
-    [
-     "povreda",
-     "injury"
-    ]
-   ]
-  },
-  {
-   "id": "261230016",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/jakirovic-nakon-debakla-od-leedsa-bili-smo-vrlo-daleko-od-nivoa-premier-lige/261230016",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230016.jpg",
-   "published": "2026-12-30T07:12:00+01:00",
-   "title": [
-    "Jakirović nakon teškog poraza: Leeds je bio mnogo bolji",
-    "Jakirović after a heavy defeat: Leeds were much better"
-   ],
-   "body": [
-    [
-     [
-      "Nogometaši Hull Cityja izgubili su od Leedsa 0:5 u utakmici engleske Premier lige.",
-      "Hull City's footballers lost 0:5 to Leeds in an English Premier League match."
-     ],
-     [
-      "Prije tog poraza Hull nije izgubio devet utakmica zaredom.",
-      "Before that defeat Hull had not lost for nine matches in a row."
-     ],
-     [
-      "Trener Sergej Jakirović priznao je da je njegov tim bio vrlo daleko od nivoa te lige.",
-      "Coach Sergej Jakirović admitted that his team was very far from the level of that league."
-     ]
-    ],
-    [
-     [
-      "Hullu je nedostajalo 11 igrača, ali trener to nije želio koristiti kao izgovor.",
-      "Hull were missing 11 players, but the coach did not want to use that as an excuse."
-     ],
-     [
-      "Rekao je da je zbog toga bilo teško pripremiti ekipu, posebno na nekim pozicijama.",
-      "He said that because of this it was hard to prepare the team, especially in some positions."
-     ],
-     [
-      "Prema njegovim riječima, igračima je falilo energije, dok je Leeds bio bolji i s loptom i bez nje.",
-      "According to him, the players lacked energy, while Leeds were better both with the ball and without it."
-     ],
-     [
-      "Hull je imao samo jednu pravu šansu, koju je stvorio Mohamed Belloumi.",
-      "Hull had only one real chance, which Mohamed Belloumi created."
-     ]
-    ],
-    [
-     [
-      "Za Leeds je svih 90 minuta igrao reprezentativac BiH Tarik Muharemović.",
-      "BiH international Tarik Muharemović played all 90 minutes for Leeds."
-     ],
-     [
-      "Jakirović ipak vjeruje da je Hull na dobrom putu i traži od igrača da ostanu optimisti.",
-      "Jakirović still believes that Hull are on the right track and is asking the players to stay optimistic."
-     ],
-     [
-      "Njegov tim 2. januara igra protiv Sunderlanda, a tada bi se mogao vratiti kapiten Lewie Coyle.",
-      "His team plays against Sunderland on January 2, and captain Lewie Coyle could return then."
-     ],
-     [
-      "Leeds će na posljednji dan godine dočekati Everton.",
-      "Leeds will host Everton on the last day of the year."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "izgubiti",
-     "to lose"
-    ],
-    [
-     "zaredom",
-     "in a row"
-    ],
-    [
-     "trener",
-     "coach"
-    ],
-    [
-     "izgovor",
-     "excuse"
-    ],
-    [
-     "nedostajati",
-     "to be missing"
-    ],
-    [
-     "lopta",
-     "ball"
-    ],
-    [
-     "reprezentativac",
-     "national team player"
-    ]
-   ]
-  },
-  {
-   "id": "261230005",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/trump-nakon-kritika-u-un-u-tvrdi-da-je-dio-oruzja-na-kubi-mogao-doci-iz-irana/261230005",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230005.jpg",
-   "published": "2026-12-30T06:58:00+01:00",
-   "title": [
-    "Trump tvrdi da je oružje na Kubi moglo doći iz Irana",
-    "Trump claims weapons in Cuba could have come from Iran"
-   ],
-   "body": [
-    [
-     [
-      "Američki predsjednik Donald Trump izjavio je da je dio oružja pogođenog u Havani mogao doći iz Irana.",
-      "US President Donald Trump said that some of the weapons hit in Havana could have come from Iran."
-     ],
-     [
-      "Za tu tvrdnju nije pokazao dokaze, a rekao je da SAD još ispituje porijeklo oružja.",
-      "He showed no evidence for that claim, and said that the US is still examining the origin of the weapons."
-     ],
-     [
-      "O tome je govorio na Floridi, na sastanku sa saveznicima iz Latinske Amerike.",
-      "He spoke about it in Florida, at a meeting with allies from Latin America."
-     ]
-    ],
-    [
-     [
-      "Trump smatra da bi Kuba mogla prodavati dronove i rakete kartelima ili ugroziti brodove na moru.",
-      "Trump believes that Cuba could sell drones and missiles to cartels or endanger ships at sea."
-     ],
-     [
-      "Nekoliko vojnih analitičara ranije je reklo da ti dronovi nisu velika prijetnja za SAD.",
-      "Several military analysts said earlier that those drones are not a big threat to the US."
-     ],
-     [
-      "Trump je dodao da državni sekretar Marco Rubio svaki dan razgovara s ljudima na Kubi.",
-      "Trump added that Secretary of State Marco Rubio talks with people in Cuba every day."
-     ],
-     [
-      "Rubio nije želio reći s kim razgovara ni šta Washington predlaže.",
-      "Rubio did not want to say who he is talking to or what Washington is proposing."
-     ]
-    ],
-    [
-     [
-      "Nekoliko sati ranije, Rusija i Kina osudile su napad na hitnoj sjednici Vijeća sigurnosti UN-a.",
-      "A few hours earlier, Russia and China condemned the attack at an emergency session of the UN Security Council."
-     ],
-     [
-      "Generalni sekretar UN-a Antonio Guterres govorio je o kršenju međunarodnog prava.",
-      "UN Secretary-General Antonio Guterres spoke of a violation of international law."
-     ],
-     [
-      "Njemačka vlada kaže da nema dovoljno informacija da ocijeni da li je napad bio zakonit.",
-      "The German government says it does not have enough information to judge whether the attack was lawful."
-     ],
-     [
-      "Kubanski predsjednik Miguel Díaz-Canel tvrdi da njegova zemlja nema oružje za napad na SAD.",
-      "Cuban President Miguel Díaz-Canel claims that his country has no weapons for an attack on the US."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oružje",
-     "weapons"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "porijeklo",
-     "origin"
-    ],
-    [
-     "saveznik",
-     "ally"
-    ],
-    [
-     "prijetnja",
-     "threat"
-    ],
-    [
-     "osuditi",
-     "to condemn"
-    ],
-    [
-     "sjednica",
-     "session"
-    ],
-    [
-     "međunarodno pravo",
-     "international law"
-    ]
-   ]
-  },
-  {
-   "id": "261230009",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/na-bookingu-za-novu-godinu-nedostupno-99-posto-hotelskog-smjestaja-u-sarajevu/261230009",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230009.jpg",
-   "published": "2026-12-30T06:53:00+01:00",
-   "title": [
-    "Na Bookingu skoro nema slobodnih hotela u Sarajevu za Novu godinu",
-    "Almost no hotels free in Sarajevo on Booking for New Year"
-   ],
-   "body": [
-    [
-     [
-      "Ko sada traži hotel u Sarajevu za novogodišnju noć, na Bookingu će naći vrlo malo slobodnih mjesta.",
-      "Anyone now looking for a hotel in Sarajevo for New Year's Eve will find very few free places on Booking."
-     ],
-     [
-      "U srijedu ujutro ta stranica je pokazivala da 99 posto hotelskog smještaja nije dostupno.",
-      "On Wednesday morning the site showed that 99 percent of hotel accommodation was not available."
-     ],
-     [
-      "Pretraga se odnosi na noć između 31. decembra i 1. januara.",
-      "The search covers the night between December 31 and January 1."
-     ]
-    ],
-    [
-     [
-      "To ipak ne znači da su skoro svi hoteli u gradu puni.",
-      "Still, that does not mean that almost all hotels in the city are full."
-     ],
-     [
-      "Neki hoteli nisu na Bookingu, a dio soba prodaje se na druge načine.",
-      "Some hotels are not on Booking, and some of the rooms are sold in other ways."
-     ],
-     [
-      "Sobe se mogu pojaviti i kada neko otkaže rezervaciju.",
-      "Rooms can also appear when someone cancels a reservation."
-     ],
-     [
-      "Prošle godine je za praznike u Kanton Sarajevo došlo 15.110 turista, koji su ostvarili 35.534 noćenja.",
-      "Last year 15,110 tourists came to Sarajevo Canton for the holidays, and they made 35,534 overnight stays."
-     ]
-    ],
-    [
-     [
-      "Glavni doček Nove godine bit će na platou iza Sarajevo City Centra.",
-      "The main New Year's Eve celebration will be on the plateau behind Sarajevo City Centre."
-     ],
-     [
-      "Ulaz se otvara u 19:00, a program počinje u 20:30.",
-      "The entrance opens at 19:00, and the programme starts at 20:30."
-     ],
-     [
-      "Nastupaju Zabranjeno pušenje, Bombaj štampa, Helem nejse i Samir Kadirić, a ulaz je besplatan.",
-      "Zabranjeno pušenje, Bombaj štampa, Helem nejse and Samir Kadirić are performing, and entry is free."
-     ],
-     [
-      "Gradska uprava savjetuje gostima da auto ostave dalje od centra i dođu pješke ili javnim prevozom.",
-      "The city administration advises guests to leave their car further from the centre and come on foot or by public transport."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "smještaj",
-     "accommodation"
-    ],
-    [
-     "dostupan",
-     "available"
-    ],
-    [
-     "pretraga",
-     "search"
-    ],
-    [
-     "otkazati",
-     "to cancel"
-    ],
-    [
-     "noćenje",
-     "overnight stay"
-    ],
-    [
-     "doček",
-     "New Year's Eve celebration; welcome"
-    ],
-    [
-     "ulaz",
-     "entrance; admission"
-    ],
-    [
-     "javni prevoz",
-     "public transport"
-    ]
-   ]
-  },
-  {
-   "id": "261230006",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/hasanovic-ramic-nije-upucen-narusavanje-monetarnog-sistema-bilo-bi-ravno-drzavnom-udaru/261230006",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230006.jpg",
-   "published": "2026-12-30T06:41:00+01:00",
-   "title": [
-    "Hasanović: Rezerve Centralne banke ne mogu se ulagati u entitete",
-    "Hasanović: Central Bank reserves cannot be invested in the entities"
-   ],
-   "body": [
-    [
-     [
-      "Zamjenik državnog ministra finansija Muhamed Hasanović protivi se ideji da se novac Centralne banke ulaže u entitete.",
-      "Deputy state finance minister Muhamed Hasanović opposes the idea of investing the Central Bank's money in the entities."
-     ],
-     [
-      "Takve prijedloge imali su Milorad Dodik i Edin Ramić, kandidat za predsjedavajućeg Vijeća ministara BiH.",
-      "Such proposals came from Milorad Dodik and Edin Ramić, a candidate for chair of the Council of Ministers of BiH."
-     ],
-     [
-      "Hasanović je na Federalnoj televiziji rekao da ga je Ramićeva izjava razočarala i da Ramić nije dovoljno upućen.",
-      "Hasanović said on Federal Television that Ramić's statement had disappointed him and that Ramić is not well enough informed."
-     ]
-    ],
-    [
-     [
-      "Devizne rezerve iznose oko 19,5 milijardi KM, a zakon ne dozvoljava da se ulažu u entitete.",
-      "The foreign currency reserves amount to about 19.5 billion KM, and the law does not allow them to be invested in the entities."
-     ],
-     [
-      "Hasanović smatra da je vezivanje marke za euro najbolja odluka u BiH nakon rata.",
-      "Hasanović believes that tying the mark to the euro is the best decision made in BiH since the war."
-     ],
-     [
-      "Upozorio je da bi slabljenje Centralne banke oslabilo i samu državu.",
-      "He warned that weakening the Central Bank would weaken the state itself too."
-     ],
-     [
-      "Pohvalio je upravu banke jer su zalihe zlata porasle sa 3,5 na pet tona.",
-      "He praised the bank's management because gold reserves have grown from 3.5 to five tonnes."
-     ]
-    ],
-    [
-     [
-      "Kritikovao je i prijedlog državnog budžeta za 2027. godinu, koji iznosi 1,58 milijardi KM.",
-      "He also criticised the draft state budget for 2027, which amounts to 1.58 billion KM."
-     ],
-     [
-      "Čak 83 posto tog novca ide na plate i naknade zaposlenih.",
-      "As much as 83 percent of that money goes to employees' salaries and benefits."
-     ],
-     [
-      "Hasanović je najavio i da će 31. decembra osigurati 112 miliona KM za nove izborne tehnologije.",
-      "Hasanović also announced that on December 31 he will secure 112 million KM for new election technologies."
-     ],
-     [
-      "To će uraditi ako odluku prije njega ne potpiše ministar Srđan Amidžić.",
-      "He will do that if minister Srđan Amidžić does not sign the decision before him."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zamjenik",
-     "deputy"
-    ],
-    [
-     "ulagati",
-     "to invest"
-    ],
-    [
-     "devizne rezerve",
-     "foreign currency reserves"
-    ],
-    [
-     "zakon",
-     "law"
-    ],
-    [
-     "upozoriti",
-     "to warn"
-    ],
-    [
-     "budžet",
-     "budget"
-    ],
-    [
-     "plata",
-     "salary"
-    ],
-    [
-     "potpisati",
-     "to sign"
-    ]
-   ]
-  },
-  {
-   "id": "261230004",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/svijet/velika-zimska-oluja-pogodila-kaliforniju-ocekuju-se-mecave-i-poplave/261230004",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230004.jpg",
-   "published": "2026-12-30T06:29:00+01:00",
-   "title": [
-    "Velika zimska oluja donijela snijeg i poplave u Kaliforniju",
-    "Big winter storm brings snow and floods to California"
-   ],
-   "body": [
-    [
-     [
-      "Velika zimska oluja stigla je u srijedu rano ujutro u Kaliforniju.",
-      "A big winter storm arrived in California early on Wednesday morning."
-     ],
-     [
-      "Donijela je jaku kišu, snažan vjetar i visoke valove, a u planinama se očekuje mećava.",
-      "It brought heavy rain, strong wind and high waves, and a blizzard is expected in the mountains."
-     ],
-     [
-      "Meteorolozi upozoravaju da bi mnogi ljudi zbog nevremena mogli promijeniti planove za Novu godinu.",
-      "Meteorologists warn that many people could change their New Year plans because of the bad weather."
-     ]
-    ],
-    [
-     [
-      "U planinama Sierra Nevada do kraja sedmice moglo bi pasti od 1,8 do 3,7 metara snijega.",
-      "Between 1.8 and 3.7 metres of snow could fall in the Sierra Nevada mountains by the end of the week."
-     ],
-     [
-      "Zato bi neka mjesta mogla sedmicu dana ostati bez veze s drugim gradovima.",
-      "Because of that, some places could be cut off from other towns for a week."
-     ],
-     [
-      "Kod jezera Tahoe ljudi su u utorak ispraznili police u trgovinama.",
-      "Near Lake Tahoe, people emptied the shelves in shops on Tuesday."
-     ],
-     [
-      "U okolini San Francisca vjetar bi mogao dostići brzinu od 144 kilometra na sat.",
-      "Around San Francisco the wind could reach a speed of 144 kilometres per hour."
-     ]
-    ],
-    [
-     [
-      "Zbog vjetra i kamenja koje pada zatvoreno je oko 80 kilometara poznatog puta uz obalu.",
-      "Because of wind and falling rocks, about 80 kilometres of the famous coastal road have been closed."
-     ],
-     [
-      "U Los Angelesu ljudi iz 200 posebno ugroženih objekata moraju napustiti domove.",
-      "In Los Angeles, people from 200 especially endangered buildings must leave their homes."
-     ],
-     [
-      "Tamo je otkazan i doček Nove godine u centru grada.",
-      "The New Year's Eve celebration in the city centre has also been cancelled there."
-     ],
-     [
-      "Ranija oluja na istoku SAD-a odnijela je najmanje pet života, a mnogi su ostali bez struje.",
-      "An earlier storm in the east of the US took at least five lives, and many were left without electricity."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "oluja",
-     "storm"
-    ],
-    [
-     "mećava",
-     "blizzard"
-    ],
-    [
-     "poplava",
-     "flood"
-    ],
-    [
-     "vjetar",
-     "wind"
-    ],
-    [
-     "val",
-     "wave"
-    ],
-    [
-     "obala",
-     "coast"
-    ],
-    [
-     "struja",
-     "electricity"
-    ],
-    [
-     "ugrožen",
-     "endangered, at risk"
     ]
    ]
   }
