@@ -1,18 +1,830 @@
 {
- "updated": "2027-01-01T13:43:04+01:00",
+ "updated": "2027-01-01T18:43:11+01:00",
  "front": [
-  "261223145",
-  "270101080",
-  "270101045",
-  "270101085",
-  "270101051",
-  "270101084",
+  "261230192",
+  "270101141",
+  "270101153",
+  "270101147",
+  "270101145",
+  "270101156",
   "270101049",
-  "270101065",
+  "270101128",
   "270101031",
-  "270101067"
+  "270101099"
  ],
  "articles": [
+  {
+   "id": "270101153",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/u-2026-godini-dobili-smo-fotografije-zemlje-kakve-nismo-ni-sanjali-jednom-je-nasa-cestitala-novu-godinu/270101153",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101153.jpg",
+   "published": "2027-01-01T18:28:00+01:00",
+   "title": [
+    "NASA čestitala Novu godinu fotografijom Zemlje iznad Mjeseca",
+    "NASA wished a happy New Year with a photo of Earth above the Moon"
+   ],
+   "body": [
+    [
+     [
+      "Američka svemirska agencija NASA čestitala je Novu godinu posebnom fotografijom.",
+      "The American space agency NASA wished everyone a happy New Year with a special photo."
+     ],
+     [
+      "Na njoj se vidi samo gornji dio Zemlje iznad površine Mjeseca, koja je puna kratera.",
+      "It shows only the upper part of the Earth above the surface of the Moon, which is full of craters."
+     ],
+     [
+      "Uz fotografiju je NASA napisala kratku poruku: \"S Mjeseca, Zemlji. Od nas, vama.\"",
+      "With the photo NASA wrote a short message: \"From the Moon, to Earth. From us, to you.\""
+     ]
+    ],
+    [
+     [
+      "Fotografija je nastala u aprilu 2026, kada je posada misije Artemis II letjela oko Mjeseca.",
+      "The photo was taken in April 2026, when the crew of the Artemis II mission flew around the Moon."
+     ],
+     [
+      "U posadi su bili Amerikanci Reid Wiseman, Victor Glover i Christina Koch, te Kanađanin Jeremy Hansen.",
+      "The crew were the Americans Reid Wiseman, Victor Glover and Christina Koch, and the Canadian Jeremy Hansen."
+     ],
+     [
+      "Najpoznatiju sliku snimili su 7. aprila u 00:41 po našem vremenu.",
+      "They took the best-known picture on 7 April at 00:41 our time."
+     ],
+     [
+      "Samo tri minute kasnije njihov brod je prošao iza Mjeseca i 40 minuta nije imao vezu sa Zemljom.",
+      "Only three minutes later their ship passed behind the Moon and had no contact with Earth for 40 minutes."
+     ]
+    ],
+    [
+     [
+      "Istog dana posada je postavila rekord jer je bila 406.771 kilometar daleko od Zemlje.",
+      "On the same day the crew set a record because it was 406,771 kilometres away from Earth."
+     ],
+     [
+      "Nijedan čovjek prije njih nije otišao tako daleko.",
+      "No human before them had gone so far."
+     ],
+     [
+      "NASA je novu sliku uporedila s poznatom fotografijom iz misije Apollo 8.",
+      "NASA compared the new picture with a famous photo from the Apollo 8 mission."
+     ],
+     [
+      "Nju je 24. decembra 1968. snimio astronaut Bill Anders, dok je Zemlja izlazila iznad Mjeseca.",
+      "Astronaut Bill Anders took it on 24 December 1968, while the Earth was rising above the Moon."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "svemirski",
+     "space (adj.)"
+    ],
+    [
+     "površina",
+     "surface"
+    ],
+    [
+     "posada",
+     "crew"
+    ],
+    [
+     "misija",
+     "mission"
+    ],
+    [
+     "veza",
+     "contact, connection"
+    ],
+    [
+     "rekord",
+     "record"
+    ],
+    [
+     "uporediti",
+     "to compare"
+    ],
+    [
+     "snimiti",
+     "to photograph, to record"
+    ]
+   ]
+  },
+  {
+   "id": "261230192",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/bila-je-ovo-godina-zmaja-besane-noci-suze-za-dzekom-i-drzava-koja-je-disala-kao-jedno/261230192",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261230192.jpg",
+   "published": "2027-01-01T18:01:00+01:00",
+   "title": [
+    "Zmajevi su u 2026. godini imali najbolju sezonu u historiji",
+    "The Dragons had the best season in their history in 2026"
+   ],
+   "body": [
+    [
+     [
+      "Fudbalska reprezentacija Bosne i Hercegovine završila je najuspješniju godinu u svojoj historiji.",
+      "The national football team of Bosnia and Herzegovina has finished the most successful year in its history."
+     ],
+     [
+      "U martu su Zmajevi na penale pobijedili prvo Wales u Cardiffu, a zatim i Italiju u Zenici.",
+      "In March the Dragons beat first Wales in Cardiff on penalties, and then Italy in Zenica."
+     ],
+     [
+      "Tako su se drugi put plasirali na Svjetsko prvenstvo.",
+      "That is how they qualified for the World Cup for the second time."
+     ],
+     [
+      "Desetine hiljada navijača čekale su igrače u centru Sarajeva, a autobus je stigao tek pred 3 sata ujutro.",
+      "Tens of thousands of fans waited for the players in the centre of Sarajevo, and the bus arrived only just before 3 in the morning."
+     ]
+    ],
+    [
+     [
+      "Na Svjetskom prvenstvu Bosna i Hercegovina je igrala 1:1 s Kanadom i izgubila od Švicarske 4:1.",
+      "At the World Cup, Bosnia and Herzegovina drew 1-1 with Canada and lost to Switzerland 4-1."
+     ],
+     [
+      "Nakon pobjede protiv Katara od 3:1 prvi put je prošla grupu, ali je zatim izgubila od SAD-a 2:0.",
+      "After a 3-1 win against Qatar it got through the group for the first time, but then lost to the USA 2-0."
+     ],
+     [
+      "U oktobru se u Zenici od reprezentacije oprostio kapiten Edin Džeko, koji je dao 73 gola u 152 utakmice.",
+      "In October in Zenica, captain Edin Džeko, who scored 73 goals in 152 matches, said goodbye to the national team."
+     ],
+     [
+      "Rekao je da ekipu ostavlja u dobrom stanju i da će mladi igrači biti sve bolji.",
+      "He said that he is leaving the team in good shape and that the young players will get better and better."
+     ]
+    ],
+    [
+     [
+      "Selektor Sergej Barbarez ostaje na klupi i u novoj godini, iako je imao druge ponude.",
+      "Coach Sergej Barbarez is staying on the bench in the new year too, although he had other offers."
+     ],
+     [
+      "Njegov tim u martu igra dvije utakmice protiv Danske za mjesto u Ligi A.",
+      "In March his team plays two matches against Denmark for a place in League A."
+     ],
+     [
+      "Prva utakmica je 25. marta u Bosni i Hercegovini, a druga tri dana kasnije u Kopenhagenu.",
+      "The first match is on 25 March in Bosnia and Herzegovina, and the second three days later in Copenhagen."
+     ],
+     [
+      "U junu počinju kvalifikacije za Evropsko prvenstvo 2028, a prvi protivnik je ponovo Italija.",
+      "In June the qualifiers for the 2028 European Championship begin, and the first opponent is Italy again."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "reprezentacija",
+     "national team"
+    ],
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "plasirati se",
+     "to qualify"
+    ],
+    [
+     "prvenstvo",
+     "championship"
+    ],
+    [
+     "oprostiti se",
+     "to say goodbye"
+    ],
+    [
+     "selektor",
+     "national team coach"
+    ],
+    [
+     "ponuda",
+     "offer"
+    ],
+    [
+     "protivnik",
+     "opponent"
+    ]
+   ]
+  },
+  {
+   "id": "270101156",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/astronaut-iz-svemira-snimio-novogodisnji-vatromet-sirom-evrope-magicni-prizori-i-drzave-iz-potpuno-drugacijeg-ugla/270101156",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101156.jpg",
+   "published": "2027-01-01T17:44:00+01:00",
+   "title": [
+    "Astronaut iz svemira snimio novogodišnji vatromet iznad Evrope",
+    "Astronaut filmed New Year's fireworks over Europe from space"
+   ],
+   "body": [
+    [
+     [
+      "Astronaut Anil Menon snimio je novogodišnju noć u Evropi s Međunarodne svemirske stanice.",
+      "Astronaut Anil Menon filmed New Year's night in Europe from the International Space Station."
+     ],
+     [
+      "Video je objavio na Instagramu, a na njemu se vide osvijetljeni gradovi i vatromet.",
+      "He posted the video on Instagram, and it shows lit-up cities and fireworks."
+     ],
+     [
+      "Stanica je tačno u ponoć prolazila blizu Madrida.",
+      "The station was passing near Madrid exactly at midnight."
+     ]
+    ],
+    [
+     [
+      "Prvi dio videa Menon je snimio širokim objektivom, pa se vidi veliki dio kontinenta.",
+      "Menon filmed the first part of the video with a wide lens, so a large part of the continent can be seen."
+     ],
+     [
+      "Na tom dijelu su Španija, obala Sredozemnog mora i Italija.",
+      "That part shows Spain, the Mediterranean coast and Italy."
+     ],
+     [
+      "Zatim je uzeo objektiv koji približava sliku i snimio jug Njemačke.",
+      "Then he took a lens that brings the picture closer and filmed the south of Germany."
+     ],
+     [
+      "Tu se između gradskih svjetala stalno pojavljuju i nestaju mali bljeskovi.",
+      "There, small flashes keep appearing and disappearing between the city lights."
+     ],
+     [
+      "Menon je napisao da je vatromet izgledao kao prskalica iznad Zemlje.",
+      "Menon wrote that the fireworks looked like a sprinkler over the Earth."
+     ]
+    ],
+    [
+     [
+      "Iste noći objavio je i snimke Kine, Tajvana, Indije i Kaira.",
+      "The same night he also posted footage of China, Taiwan, India and Cairo."
+     ],
+     [
+      "Stanica za 24 sata obiđe Zemlju 16 puta.",
+      "The station goes around the Earth 16 times in 24 hours."
+     ],
+     [
+      "Zato je posada mogla gledati kako 2027. godina stiže u različite dijelove svijeta.",
+      "That is why the crew could watch 2027 arrive in different parts of the world."
+     ],
+     [
+      "Dok su njihove kolege u Evropi slavile, astronauti su praznik vidjeli iz potpuno drugog ugla.",
+      "While their colleagues in Europe were celebrating, the astronauts saw the holiday from a completely different angle."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "svemir",
+     "space, universe"
+    ],
+    [
+     "vatromet",
+     "fireworks"
+    ],
+    [
+     "stanica",
+     "station"
+    ],
+    [
+     "ponoć",
+     "midnight"
+    ],
+    [
+     "objektiv",
+     "(camera) lens"
+    ],
+    [
+     "obala",
+     "coast"
+    ],
+    [
+     "svjetlo",
+     "light"
+    ],
+    [
+     "ugao",
+     "angle"
+    ]
+   ]
+  },
+  {
+   "id": "270101147",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/ovako-izgleda-vojna-hala-u-havani-nakon-americkih-udara-u-jednom-dijelu-se-vide-i-sporeti/270101147",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101147.jpg",
+   "published": "2027-01-01T17:13:00+01:00",
+   "title": [
+    "Snimak iz Havane pokazuje štetu nakon američkog napada",
+    "Footage from Havana shows the damage after the American attack"
+   ],
+   "body": [
+    [
+     [
+      "Agencija Reuters objavila je snimak vojnog objekta u Havani koji je oštećen u američkom napadu.",
+      "The Reuters agency has published footage of a military building in Havana that was damaged in the American attack."
+     ],
+     [
+      "Zgradi nedostaje dio vanjskog zida, a krov je djelimično pao.",
+      "The building is missing part of its outer wall, and the roof has partly fallen in."
+     ],
+     [
+      "Na otvorenom gornjem spratu vide se kutije i šporeti tirkizne boje.",
+      "On the open upper floor, boxes and turquoise stoves can be seen."
+     ],
+     [
+      "Reuters nije naveo ime objekta, niti šta se u njemu proizvodilo.",
+      "Reuters did not give the name of the building, nor what was produced in it."
+     ]
+    ],
+    [
+     [
+      "Dvije strane različito govore o tome čemu su ovi objekti služili.",
+      "The two sides say different things about what these buildings were used for."
+     ],
+     [
+      "Američki predsjednik Donald Trump tvrdi da je cilj bio program raketa i dronova koji prijeti SAD-u.",
+      "US President Donald Trump claims that the target was a missile and drone programme that threatens the USA."
+     ],
+     [
+      "Za to nije pokazao dokaze.",
+      "He has not shown evidence for that."
+     ],
+     [
+      "Kubanska strana kaže da su u četiri pogođena pogona pravili šporete i metalna vrata.",
+      "The Cuban side says that stoves and metal doors were made in the four plants that were hit."
+     ]
+    ],
+    [
+     [
+      "Napad se dogodio u ponedjeljak prije zore, a jedna osoba je povrijeđena.",
+      "The attack happened on Monday before dawn, and one person was injured."
+     ],
+     [
+      "Kuba je nakon toga prekinula diplomatske odnose s Washingtonom i naredila američkim diplomatama da odu.",
+      "After that Cuba broke off diplomatic relations with Washington and ordered the American diplomats to leave."
+     ],
+     [
+      "Zamjenik ministra vanjskih poslova Carlos Fernandez de Cossio rekao je da je ozbiljan razgovor ipak moguć.",
+      "Deputy Foreign Minister Carlos Fernández de Cossío said that a serious conversation is still possible."
+     ],
+     [
+      "Dodao je da SAD mora poštovati Kubu i međunarodno pravo.",
+      "He added that the USA must respect Cuba and international law."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "objekat",
+     "building, facility"
+    ],
+    [
+     "šteta",
+     "damage"
+    ],
+    [
+     "krov",
+     "roof"
+    ],
+    [
+     "šporet",
+     "stove, cooker"
+    ],
+    [
+     "dokaz",
+     "evidence, proof"
+    ],
+    [
+     "pogon",
+     "plant, factory unit"
+    ],
+    [
+     "zora",
+     "dawn"
+    ],
+    [
+     "odnosi",
+     "relations"
+    ]
+   ]
+  },
+  {
+   "id": "270101141",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/crna-hronika/sarajevo-teska-nesreca-u-novogodisnjoj-noci-automobil-se-zabio-u-mesnicu-i-gotovo-je-potpuno-unistio/270101141",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101141.jpg",
+   "published": "2027-01-01T17:02:00+01:00",
+   "title": [
+    "Automobil u novogodišnjoj noći udario u mesnicu u Sarajevu",
+    "Car hit a butcher's shop in Sarajevo on New Year's night"
+   ],
+   "body": [
+    [
+     [
+      "Teška saobraćajna nesreća dogodila se u novogodišnjoj noći u sarajevskom naselju Kvadrant.",
+      "A serious traffic accident happened on New Year's night in the Sarajevo neighbourhood of Kvadrant."
+     ],
+     [
+      "Automobil je velikom brzinom udario u zgradu i ušao u prostor jedne mesnice.",
+      "A car hit a building at high speed and went into the premises of a butcher's shop."
+     ],
+     [
+      "Mesnica je prodavnica u kojoj se prodaje meso, a ova je nakon udara skoro potpuno uništena.",
+      "A butcher's is a shop where meat is sold, and this one was almost completely destroyed after the crash."
+     ]
+    ],
+    [
+     [
+      "Sve su snimile nadzorne kamere.",
+      "Surveillance cameras recorded everything."
+     ],
+     [
+      "Prema vremenu na snimku, nesreća se dogodila oko 5 sati ujutro.",
+      "According to the time on the footage, the accident happened at around 5 in the morning."
+     ],
+     [
+      "Na snimku se vidi kako vozač gubi kontrolu nad automobilom, a zatim udara u objekat.",
+      "The footage shows the driver losing control of the car and then hitting the building."
+     ],
+     [
+      "Najviše je oštećen ulaz u mesnicu.",
+      "The entrance to the butcher's shop was damaged the most."
+     ],
+     [
+      "Dijelovi ulaza ostali su razbacani po prodavnici i po trotoaru ispred nje.",
+      "Parts of the entrance were left scattered around the shop and on the pavement in front of it."
+     ]
+    ],
+    [
+     [
+      "Vlasnik je rekao da će mesnica do daljnjeg biti zatvorena jer mora popraviti štetu.",
+      "The owner said that the shop will be closed until further notice because they have to repair the damage."
+     ],
+     [
+      "Nije poznato kada bi mogla ponovo početi s radom.",
+      "It is not known when it could start working again."
+     ],
+     [
+      "U prvim informacijama se ne navodi da li je neko povrijeđen, niti ko je vozio automobil.",
+      "The first reports do not say whether anyone was hurt, or who was driving the car."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "saobraćajna nesreća",
+     "traffic accident"
+    ],
+    [
+     "mesnica",
+     "butcher's shop"
+    ],
+    [
+     "brzina",
+     "speed"
+    ],
+    [
+     "snimak",
+     "footage, recording"
+    ],
+    [
+     "vozač",
+     "driver"
+    ],
+    [
+     "trotoar",
+     "pavement, sidewalk"
+    ],
+    [
+     "šteta",
+     "damage"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ]
+   ]
+  },
+  {
+   "id": "270101145",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/preminuo-arthur-sales-24-prije-samo-16-dana-igrao-je-u-finalu-protiv-psg-a/270101145",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101145.jpg",
+   "published": "2027-01-01T16:56:00+01:00",
+   "title": [
+    "Brazilski fudbaler Arthur Sales preminuo nakon povrede na treningu",
+    "Brazilian footballer Arthur Sales has died after an injury in training"
+   ],
+   "body": [
+    [
+     [
+      "Brazilski napadač Arthur Sales preminuo je u 25. godini života, objavio je njegov klub Mamelodi Sundowns.",
+      "Brazilian striker Arthur Sales has died at the age of 24, his club Mamelodi Sundowns announced."
+     ],
+     [
+      "Fudbaler južnoafričkog kluba teško je povrijedio glavu 19. decembra na treningu u Cape Townu.",
+      "The player of the South African club seriously injured his head on 19 December at training in Cape Town."
+     ],
+     [
+      "Tada se sudario s drugim igračem, a umro je 13 dana kasnije.",
+      "He collided with another player then, and he died 13 days later."
+     ]
+    ],
+    [
+     [
+      "Sales je odmah prevezen u bolnicu, gdje su ga ljekari operisali.",
+      "Sales was taken to hospital immediately, where doctors operated on him."
+     ],
+     [
+      "Već sljedećeg dana bila je potrebna druga operacija.",
+      "A second operation was needed the very next day."
+     ],
+     [
+      "Klub je doveo njegovu porodicu iz Brazila, a utakmica protiv Stellenboscha je odgođena.",
+      "The club brought his family over from Brazil, and the match against Stellenbosch was postponed."
+     ],
+     [
+      "Samo tri dana prije povrede Sales je igrao protiv PSG-a u finalu Interkontinentalnog kupa u Kataru.",
+      "Only three days before the injury, Sales played against PSG in the final of the Intercontinental Cup in Qatar."
+     ],
+     [
+      "Ušao je u igru u 19. minuti, a francuski klub je pobijedio 2:0.",
+      "He came on in the 19th minute, and the French club won 2-0."
+     ]
+    ],
+    [
+     [
+      "Klub je izrazio saučešće porodici i zamolio javnost da poštuje njenu privatnost.",
+      "The club expressed its condolences to the family and asked the public to respect their privacy."
+     ],
+     [
+      "Sales je karijeru počeo u klubu Vasco da Gama, a igrao je i u Belgiji i Portugalu.",
+      "Sales began his career at the club Vasco da Gama, and he also played in Belgium and Portugal."
+     ],
+     [
+      "U Južnu Afriku je došao u ljeto 2024. godine.",
+      "He came to South Africa in the summer of 2024."
+     ],
+     [
+      "Ovo je druga tragedija za klub jer je u julu preminuo i njihov igrač Jayden Adams.",
+      "This is the second tragedy for the club, because their player Jayden Adams also died in July."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "napadač",
+     "striker, forward"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "sudariti se",
+     "to collide"
+    ],
+    [
+     "bolnica",
+     "hospital"
+    ],
+    [
+     "odgoditi",
+     "to postpone"
+    ],
+    [
+     "saučešće",
+     "condolences"
+    ],
+    [
+     "javnost",
+     "the public"
+    ],
+    [
+     "privatnost",
+     "privacy"
+    ]
+   ]
+  },
+  {
+   "id": "270101128",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/zanimljivosti/kakve-su-zelje-prolaznika-bile-za-1994-godinu-i-gdje-su-je-planirali-provesti-ja-cu-novu-docekati-u-rovu-na-liniji/270101128",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101128.jpg",
+   "published": "2027-01-01T16:39:00+01:00",
+   "title": [
+    "Stari snimak pokazuje šta su ljudi željeli za 1994. godinu",
+    "Old footage shows what people wished for in 1994"
+   ],
+   "body": [
+    [
+     [
+      "Na društvenim mrežama pojavio se snimak ankete iz Bosne i Hercegovine s kraja 1993. godine.",
+      "Footage of a street survey in Bosnia and Herzegovina from the end of 1993 has appeared on social media."
+     ],
+     [
+      "Novinar je tada pitao prolaznike šta očekuju od nove godine i gdje će je dočekati.",
+      "A journalist asked passers-by then what they expected from the new year and where they would welcome it."
+     ],
+     [
+      "U zemlji je trajao rat, pa nije bilo običnih proslava.",
+      "There was a war in the country, so there were no ordinary celebrations."
+     ],
+     [
+      "Mjesto nije navedeno, ali mnogi u komentarima pišu da je to Zenica.",
+      "The place is not stated, but many people write in the comments that it is Zenica."
+     ]
+    ],
+    [
+     [
+      "Jedan muškarac je rekao da će Novu godinu dočekati u rovu, na prvoj liniji.",
+      "One man said that he would welcome the New Year in a trench, on the front line."
+     ],
+     [
+      "Žena pored njega odgovorila je da će vjerovatno biti sama u stanu.",
+      "The woman next to him answered that she would probably be alone in her flat."
+     ],
+     [
+      "Druga prolaznica je željela samo bolji život, a jedan muškarac se nadao da će se oženiti.",
+      "Another passer-by wanted only a better life, and one man hoped that he would get married."
+     ],
+     [
+      "Trojica kolega ispričala su da su postali invalidi nakon borbe na liniji.",
+      "Three colleagues said that they had become disabled after fighting on the front line."
+     ],
+     [
+      "Sada su radili poslove koje su mogli obavljati.",
+      "Now they were doing jobs that they were able to do."
+     ]
+    ],
+    [
+     [
+      "Većina ljudi je ipak govorila o nadi.",
+      "Still, most people spoke about hope."
+     ],
+     [
+      "Prolaznik Amil je rekao da su se i prošle godine nadali boljim danima.",
+      "A passer-by called Amil said that they had hoped for better days the year before as well."
+     ],
+     [
+      "Jedan čovjek je čestitao praznik borcima i svim građanima, a drugi je poželio da se rat konačno završi.",
+      "One man wished the soldiers and all citizens a happy holiday, and another wished for the war to end at last."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "anketa",
+     "survey, poll"
+    ],
+    [
+     "prolaznik",
+     "passer-by"
+    ],
+    [
+     "rat",
+     "war"
+    ],
+    [
+     "proslava",
+     "celebration"
+    ],
+    [
+     "rov",
+     "trench"
+    ],
+    [
+     "borac",
+     "fighter, soldier"
+    ],
+    [
+     "nada",
+     "hope"
+    ],
+    [
+     "oženiti se",
+     "to get married (of a man)"
+    ]
+   ]
+  },
+  {
+   "id": "270101099",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/auto/kako-je-audi-quattro-dobio-ime-umalo-se-zvao-carat-kao-parfem/270101099",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270101099.jpg",
+   "published": "2027-01-01T14:35:00+01:00",
+   "title": [
+    "Kako je poznati Audi quattro dobio svoje ime",
+    "How the famous Audi quattro got its name"
+   ],
+   "body": [
+    [
+     [
+      "Audi quattro je jedan od najpoznatijih automobila s pogonom na sva četiri točka.",
+      "The Audi quattro is one of the best-known cars with four-wheel drive."
+     ],
+     [
+      "Ipak, prvi model se skoro zvao Carat.",
+      "Still, the first model was almost called Carat."
+     ],
+     [
+      "To ime je bilo skraćenica od njemačkih riječi za kupe, pogon na sve točkove i turbo motor.",
+      "That name was an abbreviation of the German words for coupé, all-wheel drive and turbo engine."
+     ],
+     [
+      "Problem je bio u tome što je već postojao parfem s istim imenom.",
+      "The problem was that a perfume with the same name already existed."
+     ]
+    ],
+    [
+     [
+      "Inženjer Walter Treser zato je predložio riječ \"quattro\", koja na italijanskom znači \"četiri\".",
+      "So engineer Walter Treser suggested the word \"quattro\", which means \"four\" in Italian."
+     ],
+     [
+      "Ideja za automobil došla je tokom zimskih testova na snijegu.",
+      "The idea for the car came during winter tests on snow."
+     ],
+     [
+      "Inženjer Jörg Bensinger je primijetio da je vojni Volkswagen Iltis sa samo 75 konjskih snaga brži od jačih Audija.",
+      "Engineer Jörg Bensinger noticed that the military Volkswagen Iltis, with only 75 horsepower, was faster than more powerful Audis."
+     ],
+     [
+      "Iltis je imao pogon na sva četiri točka, pa se bolje kretao po klizavom putu.",
+      "The Iltis had four-wheel drive, so it moved better on a slippery road."
+     ],
+     [
+      "Audi je novi sportski automobil predstavio u martu 1980. godine.",
+      "Audi presented the new sports car in March 1980."
+     ]
+    ],
+    [
+     [
+      "Već u januaru 1981. quattro je pobijedio na svom prvom reliju u Austriji.",
+      "Already in January 1981 the quattro won its first rally, in Austria."
+     ],
+     [
+      "U oktobru iste godine Michele Mouton i Fabrizia Pons pobijedile su na reliju Sanremo.",
+      "In October of the same year Michèle Mouton and Fabrizia Pons won the Sanremo Rally."
+     ],
+     [
+      "To je bila prva pobjeda ženske posade na Svjetskom prvenstvu.",
+      "That was the first win by a female crew in the World Championship."
+     ],
+     [
+      "Hannu Mikkola i Arne Hertz su 1983. u ovom automobilu postali svjetski prvaci.",
+      "In 1983 Hannu Mikkola and Arne Hertz became world champions in this car."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pogon na sva četiri točka",
+     "four-wheel drive"
+    ],
+    [
+     "točak",
+     "wheel"
+    ],
+    [
+     "skraćenica",
+     "abbreviation"
+    ],
+    [
+     "parfem",
+     "perfume"
+    ],
+    [
+     "inženjer",
+     "engineer"
+    ],
+    [
+     "primijetiti",
+     "to notice"
+    ],
+    [
+     "klizav",
+     "slippery"
+    ],
+    [
+     "prvak",
+     "champion"
+    ]
+   ]
+  },
   {
    "id": "270101045",
    "source": "Klix.ba",
@@ -5174,798 +5986,6 @@
     [
      "sigurnost",
      "security"
-    ]
-   ]
-  },
-  {
-   "id": "261230029",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/i-smrt-ima-cijenu-sta-sve-ulazi-u-racun-pokopa-kada-se-sabere-svaka-stavka/261230029",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230029.jpg",
-   "published": "2026-12-30T16:51:00+01:00",
-   "title": [
-    "Koliko danas košta sahrana u Sarajevu",
-    "How much a funeral in Sarajevo costs today"
-   ],
-   "body": [
-    [
-     [
-      "Sahrana u Sarajevu danas košta najmanje nekoliko stotina maraka, a mnoge usluge plaćaju se posebno.",
-      "A funeral in Sarajevo today costs at least several hundred marks, and many services are paid for separately."
-     ],
-     [
-      "Za mjesto na groblju, kopanje i osnovne usluge porodica plaća 582 KM.",
-      "For a place at the cemetery, digging and basic services, a family pays 582 KM."
-     ],
-     [
-      "S prijevozom, pripremom tijela, opremom i kovčegom račun raste na 954 KM, bez nadgrobnog spomenika.",
-      "With transport, preparation of the body, equipment and a coffin, the bill rises to 954 KM, without a gravestone."
-     ]
-    ],
-    [
-     [
-      "Cijene su u cjenovniku preduzeća \"Pokop\" iz maja 2026. godine, koji ima 11 stranica.",
-      "The prices are in the May 2026 price list of the company \"Pokop\", which has 11 pages."
-     ],
-     [
-      "Kremacija košta 620 KM, a običan kovčeg 120 KM.",
-      "Cremation costs 620 KM, and an ordinary coffin 120 KM."
-     ],
-     [
-      "Najskuplji spomenik u ponudi ima cijenu od 6.970 KM.",
-      "The most expensive monument on offer is priced at 6,970 KM."
-     ],
-     [
-      "Ko želi unaprijed rezervisati mjesto na groblju Bare, plaća do 2.520 KM.",
-      "Anyone who wants to reserve a place at the Bare cemetery in advance pays up to 2,520 KM."
-     ]
-    ],
-    [
-     [
-      "Nove cijene važe od 1. septembra 2025. godine, nakon što ih je odobrila Vlada Kantona Sarajevo.",
-      "The new prices have been in force since September 1, 2025, after the Government of Sarajevo Canton approved them."
-     ],
-     [
-      "Kopanje je tada poskupjelo sa 175 na 312 KM.",
-      "Digging then went up from 175 to 312 KM."
-     ],
-     [
-      "Prema jednom izvještaju, osnovne usluge su tada poskupjele prvi put od 1996. godine.",
-      "According to one report, basic services then went up in price for the first time since 1996."
-     ],
-     [
-      "Preduzeće tvrdi da su njegove cijene i dalje niže od stvarnih troškova.",
-      "The company claims that its prices are still lower than the real costs."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "sahrana",
-     "funeral"
-    ],
-    [
-     "groblje",
-     "cemetery"
-    ],
-    [
-     "usluga",
-     "service"
-    ],
-    [
-     "kovčeg",
-     "coffin"
-    ],
-    [
-     "spomenik",
-     "monument"
-    ],
-    [
-     "cjenovnik",
-     "price list"
-    ],
-    [
-     "poskupjeti",
-     "to go up in price"
-    ],
-    [
-     "trošak",
-     "cost"
-    ]
-   ]
-  },
-  {
-   "id": "261230233",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/kultura/bec-se-priprema-za-spektakularni-novogodisnji-koncert-30000-cvjetova-pretvorit-ce-zlatnu-dvoranu-u-bajku/261230233",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230233.jpg",
-   "published": "2026-12-30T16:49:00+01:00",
-   "title": [
-    "Beč ukrašava dvoranu za novogodišnji koncert sa 30.000 cvjetova",
-    "Vienna is decorating the hall for the New Year's concert with 30,000 flowers"
-   ],
-   "body": [
-    [
-     [
-      "Bečka filharmonija održat će 1. januara svoj 87. novogodišnji koncert.",
-      "The Vienna Philharmonic will hold its 87th New Year's concert on January 1."
-     ],
-     [
-      "Orkestrom će u Zlatnoj dvorani Musikvereina dirigovati Tugan Sokhiev.",
-      "Tugan Sokhiev will conduct the orchestra in the Golden Hall of the Musikverein."
-     ],
-     [
-      "Koncert će prenositi televizije i internet u više od 150 zemalja, a očekuje se oko 50 miliona gledalaca.",
-      "The concert will be broadcast on television and the internet in more than 150 countries, and about 50 million viewers are expected."
-     ]
-    ],
-    [
-     [
-      "Dvoranu će ukrasiti 30.000 cvjetova, među kojima su ruže, karanfili i orhideje.",
-      "The hall will be decorated with 30,000 flowers, among them roses, carnations and orchids."
-     ],
-     [
-      "Ove godine cvijeće će biti u toplim crvenim, ružičastim i krem bojama.",
-      "This year the flowers will be in warm red, pink and cream colours."
-     ],
-     [
-      "Radnici Bečkih gradskih vrtova počeli su raditi 27. decembra, a pomažu im i učenici.",
-      "Workers of the Vienna City Gardens started work on December 27, and students are helping them too."
-     ]
-    ],
-    [
-     [
-      "Gradski vrtovi i filharmonija sarađuju od 2015. godine.",
-      "The City Gardens and the Philharmonic have been working together since 2015."
-     ],
-     [
-      "Direktor vrtova Karl Hawliczek rekao je da ta saradnja spaja muzičku tradiciju i kreativan rad s cvijećem.",
-      "The director of the gardens, Karl Hawliczek, said that this cooperation connects musical tradition and creative work with flowers."
-     ],
-     [
-      "Dodao je da gradski vrtovi imaju tradiciju dugu 165 godina.",
-      "He added that the city gardens have a tradition that is 165 years long."
-     ],
-     [
-      "Oni svake godine u Beču posade više od milion proljetnih i ljetnih cvjetova.",
-      "Every year they plant more than a million spring and summer flowers in Vienna."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "cvijet",
-     "flower"
-    ],
-    [
-     "dvorana",
-     "hall"
-    ],
-    [
-     "ukrasiti",
-     "to decorate"
-    ],
-    [
-     "gledalac",
-     "viewer"
-    ],
-    [
-     "vrt",
-     "garden"
-    ],
-    [
-     "saradnja",
-     "cooperation"
-    ],
-    [
-     "ruža",
-     "rose"
-    ],
-    [
-     "posaditi",
-     "to plant"
-    ]
-   ]
-  },
-  {
-   "id": "261230219",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/jak-vjetar-u-cijeloj-bih-posljednjeg-dana-godine-prvi-udari-vec-iza-ponoci-a-smirivanje-tek-1-januara-ujutro/261230219",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230219.jpg",
-   "published": "2026-12-30T15:35:00+01:00",
-   "title": [
-    "Jak vjetar očekuje se u cijeloj BiH posljednjeg dana godine",
-    "Strong wind is expected across BiH on the last day of the year"
-   ],
-   "body": [
-    [
-     [
-      "U cijeloj Bosni i Hercegovini u četvrtak, 31. decembra, očekuje se jak vjetar.",
-      "Strong wind is expected across Bosnia and Herzegovina on Thursday, December 31."
-     ],
-     [
-      "Upozorenja su objavili meteorološki zavodi u oba entiteta.",
-      "The weather institutes in both entities have issued warnings."
-     ],
-     [
-      "Narandžasto upozorenje važi za Banju Luku, Foču, Trebinje i Višegrad, a žuto za ostatak zemlje.",
-      "An orange warning is in force for Banja Luka, Foča, Trebinje and Višegrad, and a yellow one for the rest of the country."
-     ]
-    ],
-    [
-     [
-      "U Republici Srpskoj udari vjetra mogu imati brzinu od 40 do 80 km/h.",
-      "In Republika Srpska, gusts of wind may reach speeds of 40 to 80 km/h."
-     ],
-     [
-      "Na nekim višim mjestima vjetar može biti brži od 100 km/h.",
-      "In some higher places the wind may be faster than 100 km/h."
-     ],
-     [
-      "U Sarajevu, Bihaću i Livnu očekuje se vjetar od 40 do 60 km/h, a u Mostaru do 70 km/h.",
-      "In Sarajevo, Bihać and Livno, wind of 40 to 60 km/h is expected, and in Mostar up to 70 km/h."
-     ],
-     [
-      "Upozorenje za Banju Luku počinje u ponoć, a za Sarajevo u 11 sati.",
-      "The warning for Banja Luka starts at midnight, and for Sarajevo at 11 a.m."
-     ]
-    ],
-    [
-     [
-      "Vjetar će puhati i u novogodišnjoj noći, a oslabit će tek do jutra 1. januara.",
-      "The wind will also blow on New Year's night, and it will weaken only by the morning of January 1."
-     ],
-     [
-      "Tokom noći kiša će se širiti sa zapada prema istoku.",
-      "During the night, rain will spread from west to east."
-     ],
-     [
-      "Civilna zaštita savjetuje građanima da prate prognozu prije puta preko planina i aktivnosti na otvorenom.",
-      "Civil protection advises people to follow the forecast before travelling over mountains and before outdoor activities."
-     ],
-     [
-      "Ljudi trebaju i osigurati predmete koje vjetar može odnijeti.",
-      "People should also secure objects that the wind could carry away."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vjetar",
-     "wind"
-    ],
-    [
-     "upozorenje",
-     "warning"
-    ],
-    [
-     "udar vjetra",
-     "gust of wind"
-    ],
-    [
-     "brzina",
-     "speed"
-    ],
-    [
-     "ponoć",
-     "midnight"
-    ],
-    [
-     "puhati",
-     "to blow"
-    ],
-    [
-     "širiti se",
-     "to spread"
-    ],
-    [
-     "predmet",
-     "object"
-    ]
-   ]
-  },
-  {
-   "id": "261230146",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/fitness/zdrave-navike-ne-nastaju-za-21-dan-obicno-treba-oko-dva-mjeseca/261230146",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230146.jpg",
-   "published": "2026-12-30T13:37:00+01:00",
-   "title": [
-    "Za zdravu naviku obično treba oko dva mjeseca",
-    "A healthy habit usually takes about two months"
-   ],
-   "body": [
-    [
-     [
-      "Mnogi ljudi vjeruju da nova navika nastaje za 21 dan, ali istraživanje pokazuje da obično treba više vremena.",
-      "Many people believe that a new habit forms in 21 days, but research shows that it usually takes more time."
-     ],
-     [
-      "Naučnici s Univerziteta Južne Australije pregledali su više studija o zdravim navikama.",
-      "Scientists from the University of South Australia reviewed several studies on healthy habits."
-     ],
-     [
-      "U njima je učestvovalo više od 2.600 ljudi.",
-      "More than 2,600 people took part in them."
-     ]
-    ],
-    [
-     [
-      "Ljudima je najčešće trebalo oko dva mjeseca, tačnije od 59 do 66 dana.",
-      "People most often needed about two months, more precisely from 59 to 66 days."
-     ],
-     [
-      "Razlike su ipak velike, jer je najbrža osoba stekla naviku za 4 dana, a najsporija za 335 dana.",
-      "Still, the differences are big, because the fastest person formed a habit in 4 days and the slowest in 335 days."
-     ],
-     [
-      "Jednostavne stvari, kao što je pijenje vode, brže postaju rutina nego redovno vježbanje.",
-      "Simple things, such as drinking water, become a routine faster than regular exercise."
-     ],
-     [
-      "Autori priznaju da je studija bilo malo i da se većina odnosila na ishranu i čišćenje zuba koncem.",
-      "The authors admit that there were few studies and that most were about diet and cleaning teeth with floss."
-     ]
-    ],
-    [
-     [
-      "Ako u januaru počnete vježbati, birajte aktivnost koju volite, na primjer ples, plivanje ili šetnju.",
-      "If you start exercising in January, choose an activity that you like, for example dancing, swimming or walking."
-     ],
-     [
-      "Dobro je vježbati ujutro ili odmah nakon jutarnje kafe.",
-      "It is good to exercise in the morning or right after your morning coffee."
-     ],
-     [
-      "Za početak je dovoljno 10 minuta tri puta sedmično.",
-      "To begin with, 10 minutes three times a week is enough."
-     ],
-     [
-      "Ako propustite jedan trening, ne morate početi ispočetka, nego nastavite sljedeći dan.",
-      "If you miss one workout, you do not have to start from the beginning, just continue the next day."
-     ],
-     [
-      "Ljudi koji imaju hroničnu bolest ili povredu trebaju prvo razgovarati s ljekarom.",
-      "People who have a chronic illness or an injury should first talk to a doctor."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "navika",
-     "habit"
-    ],
-    [
-     "vježbanje",
-     "exercise"
-    ],
-    [
-     "naučnik",
-     "scientist"
-    ],
-    [
-     "razlika",
-     "difference"
-    ],
-    [
-     "redovan",
-     "regular"
-    ],
-    [
-     "propustiti",
-     "to miss"
-    ],
-    [
-     "ishrana",
-     "diet, nutrition"
-    ],
-    [
-     "povreda",
-     "injury"
-    ]
-   ]
-  },
-  {
-   "id": "261230115",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/rudari-iz-breze-stigli-u-vogoscu-protestovat-ce-ispred-elektroprivrede-bih/261230115",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230115.jpg",
-   "published": "2026-12-30T13:03:00+01:00",
-   "title": [
-    "Rudari iz Breze idu pješke u Sarajevo zbog plaće",
-    "Miners from Breza are walking to Sarajevo over their pay"
-   ],
-   "body": [
-    [
-     [
-      "Rudari iz Breze krenuli su u srijedu u 8 sati pješke prema Sarajevu i stigli u Vogošću.",
-      "Miners from Breza set off on foot towards Sarajevo at 8 o'clock on Wednesday and reached Vogošća."
-     ],
-     [
-      "Žele protestovati ispred zgrade Elektroprivrede BiH i tražiti plaću za novembar.",
-      "They want to protest in front of the Elektroprivreda BiH building and ask for their November pay."
-     ],
-     [
-      "Na put je krenulo oko 500 ljudi, a s rudarima idu i građani i tridesetak radnika rudnika Kakanj.",
-      "About 500 people set off, and citizens and around thirty workers of the Kakanj mine are going with the miners."
-     ]
-    ],
-    [
-     [
-      "Na novembarsku plaću čeka oko 700 zaposlenih.",
-      "About 700 employees are waiting for the November pay."
-     ],
-     [
-      "Rudari od 24. decembra ne žele sići u jamu.",
-      "Since 24 December the miners have refused to go down into the pit."
-     ],
-     [
-      "Predsjednik sindikata Jasmin Telalović rekao je da će se vratiti kući ako dobiju potvrdu da je novac osiguran.",
-      "Union president Jasmin Telalović said that they will return home if they get confirmation that the money is secured."
-     ],
-     [
-      "Dodao je da rudari nisu spremni raditi dva mjeseca za jednu plaću.",
-      "He added that the miners are not ready to work two months for one salary."
-     ],
-     [
-      "Rudnik Kakanj podržava kolege i mogao bi također zaustaviti proizvodnju ako to bude potrebno.",
-      "The Kakanj mine supports its colleagues and could also stop production if that becomes necessary."
-     ]
-    ],
-    [
-     [
-      "Sindikat kaže da je rudnik ove godine iskopao više od 200.000 tona uglja.",
-      "The union says that the mine has dug more than 200,000 tonnes of coal this year."
-     ],
-     [
-      "Većinu uglja mora prodati Termoelektrani Kakanj, koja od njega proizvodi struju.",
-      "It must sell most of the coal to the Kakanj thermal power plant, which produces electricity from it."
-     ],
-     [
-      "Telalović tvrdi da su poslali desetine pisama Elektroprivredi i ministarstvu, ali nisu dobili odgovor.",
-      "Telalović claims that they sent dozens of letters to Elektroprivreda and the ministry, but got no answer."
-     ],
-     [
-      "Ako se problem ne riješi, štrajk će početi 20. januara.",
-      "If the problem is not solved, a strike will begin on 20 January."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "rudar",
-     "miner"
-    ],
-    [
-     "rudnik",
-     "mine"
-    ],
-    [
-     "plaća",
-     "pay, salary"
-    ],
-    [
-     "ugalj",
-     "coal"
-    ],
-    [
-     "sindikat",
-     "trade union"
-    ],
-    [
-     "štrajk",
-     "strike"
-    ],
-    [
-     "pješke",
-     "on foot"
-    ],
-    [
-     "zaposleni",
-     "employee(s)"
-    ]
-   ]
-  },
-  {
-   "id": "261230145",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/od-kucne-proslave-do-restorana-i-putovanja-kako-ce-banjalucani-docekati-novu-godinu-i-koliko-ce-ih-to-kostati/261230145",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230145.jpg",
-   "published": "2026-12-30T13:01:00+01:00",
-   "title": [
-    "Koliko će Banjalučane koštati doček Nove godine",
-    "How much New Year's Eve will cost the people of Banja Luka"
-   ],
-   "body": [
-    [
-     [
-      "Stanovnici Banje Luke Novu godinu će dočekati kod kuće, u restoranima, na ulici ili na putovanju.",
-      "The residents of Banja Luka will welcome the New Year at home, in restaurants, on the street or while travelling."
-     ],
-     [
-      "To pokazuje anketa koju je portal Klix.ba napravio na ulicama ovog grada.",
-      "This is shown by a survey that the portal Klix.ba did on the streets of this city."
-     ],
-     [
-      "Planovi su različiti, ali svi moraju paziti na kućni budžet.",
-      "The plans are different, but everyone has to watch the household budget."
-     ]
-    ],
-    [
-     [
-      "Proslava kod kuće za četiri do šest osoba može koštati od 150 do 300 KM.",
-      "A celebration at home for four to six people can cost from 150 to 300 KM."
-     ],
-     [
-      "U restoranima je doček obično od 90 do 200 KM po osobi, a cijena zavisi od hrane, pića i muzike.",
-      "In restaurants the celebration is usually 90 to 200 KM per person, and the price depends on food, drinks and music."
-     ],
-     [
-      "Dvije osobe koje šetaju gradom mogu za piće i hranu na štandovima potrošiti od 30 do 60 KM.",
-      "Two people who walk around the city can spend 30 to 60 KM on drinks and food at the stalls."
-     ],
-     [
-      "Najam vikendice blizu grada košta od nekoliko stotina do oko 1.000 KM.",
-      "Renting a holiday cottage near the city costs from several hundred to about 1,000 KM."
-     ],
-     [
-      "Hrana i prijevoz se plaćaju posebno, ali veća grupa može podijeliti troškove.",
-      "Food and transport are paid separately, but a larger group can share the costs."
-     ]
-    ],
-    [
-     [
-      "Na Trgu Krajine ove godine neće biti organizovanog dočeka.",
-      "There will be no organised celebration on Trg Krajine this year."
-     ],
-     [
-      "Grad je otkazao program, a novac će dobiti Barič i Obrenovac kao pomoć.",
-      "The city cancelled the programme, and Barič and Obrenovac will get the money as aid."
-     ],
-     [
-      "Zbog viših cijena mnogi ne biraju ono što žele, nego ono što mogu platiti.",
-      "Because of higher prices, many do not choose what they want, but what they can pay for."
-     ],
-     [
-      "Zato će mnogi u novu godinu ući kod kuće, s najbližim ljudima.",
-      "That is why many will enter the new year at home, with the people closest to them."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "doček",
-     "(New Year's) celebration, welcome"
-    ],
-    [
-     "proslava",
-     "celebration, party"
-    ],
-    [
-     "trošak",
-     "cost, expense"
-    ],
-    [
-     "anketa",
-     "survey"
-    ],
-    [
-     "vikendica",
-     "holiday cottage"
-    ],
-    [
-     "najam",
-     "rent, rental"
-    ],
-    [
-     "otkazati",
-     "to cancel"
-    ],
-    [
-     "zavisiti",
-     "to depend"
-    ]
-   ]
-  },
-  {
-   "id": "261230136",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/konakovic-o-centralnoj-banci-izetbegovic-zeli-dodicima-baciti-pojas-za-spasavanje/261230136",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230136.jpg",
-   "published": "2026-12-30T12:35:00+01:00",
-   "title": [
-    "Konaković: Izetbegović želi pomoći Dodicima novcem Centralne banke",
-    "Konaković: Izetbegović wants to help the Dodiks with Central Bank money"
-   ],
-   "body": [
-    [
-     [
-      "Predsjednik stranke Narod i pravda Elmedin Konaković kritikovao je lidera SDA Bakira Izetbegovića zbog Centralne banke BiH.",
-      "The president of the party Narod i pravda, Elmedin Konaković, criticised SDA leader Bakir Izetbegović over the Central Bank of BiH."
-     ],
-     [
-      "Na Facebooku je napisao da je Milorad Dodik u Izetbegoviću našao partnera za ovo pitanje.",
-      "He wrote on Facebook that Milorad Dodik has found a partner for this issue in Izetbegović."
-     ],
-     [
-      "Tvrdi da je Dodik ranije o tome razgovarao i s njegovom strankom, ali da su oni to odmah odbili.",
-      "He claims that Dodik earlier talked about it with his party too, but that they refused it immediately."
-     ]
-    ],
-    [
-     [
-      "Konaković kaže da Republika Srpska ima velike dugove i previše zaposlenih.",
-      "Konaković says that Republika Srpska has big debts and too many employees."
-     ],
-     [
-      "Prema njegovim riječima, ona Federaciji BiH duguje više od 200 miliona KM od PDV-a, odnosno poreza na robu i usluge.",
-      "According to him, it owes the Federation of BiH more than 200 million KM from VAT, that is, the tax on goods and services."
-     ],
-     [
-      "Smatra da premijer RS-a Igor Dodik sada osjeća posljedice politike svog oca.",
-      "He believes that RS Prime Minister Igor Dodik is now feeling the consequences of his father's policy."
-     ],
-     [
-      "Podsjetio je i da je najavljeno ukidanje putničkih vozova u ovom entitetu.",
-      "He also recalled that the end of passenger trains in this entity has been announced."
-     ]
-    ],
-    [
-     [
-      "Rasprava o rezervama banke počela je nakon sastanka SDA i SNSD-a u Tešnju 23. decembra.",
-      "The debate about the bank's reserves began after a meeting of SDA and SNSD in Tešanj on 23 December."
-     ],
-     [
-      "Dodik je tada govorio o vraćanju novca iz inostranstva, a Izetbegović je podržao taj stav.",
-      "Dodik then spoke about bringing money back from abroad, and Izetbegović supported that position."
-     ],
-     [
-      "Edin Ramić iz SDA kasnije je predložio da se dio rezervi uloži u obveznice domaćih institucija.",
-      "Edin Ramić of SDA later proposed that part of the reserves be invested in bonds of domestic institutions."
-     ],
-     [
-      "Obveznice su način na koji država posuđuje novac.",
-      "Bonds are a way in which a state borrows money."
-     ],
-     [
-      "Ramić tvrdi da niko ne želi ugroziti stabilnost novca, dok Konaković kaže da tu ideju podržava samo SDA.",
-      "Ramić claims that nobody wants to endanger the stability of the currency, while Konaković says that only SDA supports the idea."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "stranka",
-     "(political) party"
-    ],
-    [
-     "dug",
-     "debt"
-    ],
-    [
-     "porez",
-     "tax"
-    ],
-    [
-     "posljedica",
-     "consequence"
-    ],
-    [
-     "rasprava",
-     "debate"
-    ],
-    [
-     "inostranstvo",
-     "foreign countries, abroad"
-    ],
-    [
-     "obveznica",
-     "bond (finance)"
-    ],
-    [
-     "podržati",
-     "to support"
-    ]
-   ]
-  },
-  {
-   "id": "261230131",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/opcina-istocno-novo-sarajevo-naredila-isticanje-zastava-rs-a-za-novu-godinu-u-suprotnom-kazne/261230131",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261230131.jpg",
-   "published": "2026-12-30T12:19:00+01:00",
-   "title": [
-    "Istočno Novo Sarajevo traži zastave RS-a za Novu godinu",
-    "Istočno Novo Sarajevo demands RS flags for New Year"
-   ],
-   "body": [
-    [
-     [
-      "Općina Istočno Novo Sarajevo naredila je da se za Novu godinu istaknu zastave Republike Srpske.",
-      "The municipality of Istočno Novo Sarajevo has ordered that flags of Republika Srpska be displayed for New Year."
-     ],
-     [
-      "Zastave moraju biti na zgradama i poslovnim prostorima 1, 2. i 9. januara 2027. godine.",
-      "The flags must be on buildings and business premises on 1, 2 and 9 January 2027."
-     ],
-     [
-      "Ko ne poštuje ovu odluku, mogao bi dobiti prekršajni nalog, odnosno kaznu.",
-      "Anyone who does not respect this decision could get a misdemeanour order, that is, a fine."
-     ]
-    ],
-    [
-     [
-      "Obaveza važi za stambene zgrade, kompanije, trgovine, kafiće i samostalne poduzetnike.",
-      "The obligation applies to residential buildings, companies, shops, cafés and self-employed entrepreneurs."
-     ],
-     [
-      "Zastava mora biti na mjestu koje se dobro vidi i okrenuta prema cesti.",
-      "The flag must be in a place that is easy to see and turned towards the road."
-     ],
-     [
-      "Komunalna policija će tih dana provjeravati da li svi poštuju pravilo.",
-      "The municipal police will check on those days whether everyone respects the rule."
-     ],
-     [
-      "Općina je obavještenje objavila na svojoj internet stranici, a poziva se na odluku o komunalnom redu.",
-      "The municipality published the notice on its website, and it refers to its decision on communal order."
-     ]
-    ],
-    [
-     [
-      "Vlasti u Republici Srpskoj 9. januar obilježavaju kao Dan RS-a.",
-      "The authorities in Republika Srpska mark 9 January as RS Day."
-     ],
-     [
-      "Ustavni sud BiH odlučio je 2015. godine da je obilježavanje tog praznika suprotno Ustavu BiH.",
-      "The Constitutional Court of BiH decided in 2015 that marking this holiday is contrary to the Constitution of BiH."
-     ],
-     [
-      "Uprkos toj odluci, vlasti RS-a i dalje slave ovaj datum svake godine.",
-      "Despite that decision, the RS authorities still celebrate this date every year."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zastava",
-     "flag"
-    ],
-    [
-     "općina",
-     "municipality"
-    ],
-    [
-     "odluka",
-     "decision"
-    ],
-    [
-     "kazna",
-     "fine, punishment"
-    ],
-    [
-     "obaveza",
-     "obligation"
-    ],
-    [
-     "cesta",
-     "road"
-    ],
-    [
-     "praznik",
-     "holiday"
-    ],
-    [
-     "ustav",
-     "constitution"
     ]
    ]
   }
