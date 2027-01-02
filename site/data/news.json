@@ -1,18 +1,786 @@
 {
- "updated": "2027-01-02T13:43:38+01:00",
+ "updated": "2027-01-02T18:43:02+01:00",
  "front": [
-  "270102081",
-  "270102093",
-  "270102127",
-  "270102133",
-  "270102131",
-  "270102126",
-  "270102092",
-  "261229078",
+  "270102205",
+  "270102203",
+  "270102199",
+  "270102188",
+  "270102195",
+  "270102202",
+  "270102099",
+  "270102182",
   "270102031",
-  "270102097"
+  "270102160"
  ],
  "articles": [
+  {
+   "id": "270102199",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/macron-salje-francusku-fregatu-prema-kipru-tvrdi-da-je-direktno-izlozen-napadima-irana/270102199",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102199.jpg",
+   "published": "2027-01-02T18:25:00+01:00",
+   "title": [
+    "Francuska šalje ratni brod da pomogne u odbrani Kipra",
+    "France is sending a warship to help defend Cyprus"
+   ],
+   "body": [
+    [
+     [
+      "Francuska šalje ratni brod u istočni dio Sredozemnog mora kako bi pomogla u odbrani Kipra.",
+      "France is sending a warship to the eastern part of the Mediterranean Sea to help defend Cyprus."
+     ],
+     [
+      "Predsjednik Emmanuel Macron donio je tu odluku nakon telefonskog razgovora s kiparskim predsjednikom Nikosom Christodoulidesom.",
+      "President Emmanuel Macron made that decision after a phone call with the Cypriot president Nikos Christodoulides."
+     ],
+     [
+      "Na mreži X je napisao da je Kipar direktno izložen napadima Irana i da je to neprihvatljivo.",
+      "On the network X he wrote that Cyprus is directly exposed to Iranian attacks and that this is unacceptable."
+     ]
+    ],
+    [
+     [
+      "Brod se zove \"Forbin\", dug je 153 metra i služi najviše za odbranu od napada iz zraka.",
+      "The ship is called \"Forbin\", is 153 metres long and is used mainly for defence against attacks from the air."
+     ],
+     [
+      "Njegov radar može pratiti prostor do 400 kilometara daleko.",
+      "Its radar can monitor an area up to 400 kilometres away."
+     ],
+     [
+      "Na brodu su i rakete koje mogu srušiti avione i druge rakete na udaljenosti od oko 100 kilometara.",
+      "On board there are also missiles that can bring down aircraft and other missiles at a distance of about 100 kilometres."
+     ]
+    ],
+    [
+     [
+      "Strani mediji javljaju da su iz Irana prema Kipru ispaljena tri projektila.",
+      "Foreign media report that three projectiles were fired from Iran towards Cyprus."
+     ],
+     [
+      "Dva su pala u more, a treći je zaustavila protivzračna odbrana.",
+      "Two fell into the sea, and the third was stopped by air defence."
+     ],
+     [
+      "Prethodne noći SAD i Izrael napali su ciljeve u Iranu, nakon pauze koja je trajala mjesecima.",
+      "The previous night the USA and Israel attacked targets in Iran, after a pause that had lasted for months."
+     ],
+     [
+      "Iran je odgovorio raketama na Izrael i napadima na američke baze na Bliskom istoku.",
+      "Iran responded with missiles at Israel and attacks on American bases in the Middle East."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "brod",
+     "ship"
+    ],
+    [
+     "odbrana",
+     "defence"
+    ],
+    [
+     "more",
+     "sea"
+    ],
+    [
+     "odluka",
+     "decision"
+    ],
+    [
+     "raketa",
+     "missile, rocket"
+    ],
+    [
+     "udaljenost",
+     "distance"
+    ],
+    [
+     "cilj",
+     "target, goal"
+    ],
+    [
+     "neprihvatljiv",
+     "unacceptable"
+    ]
+   ]
+  },
+  {
+   "id": "270102203",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/snimljen-trenutak-americkog-udara-u-karbali-dok-su-novinari-izvjestavali-poginuo-snimatelj-sestero-ranjenih/270102203",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102203.jpg",
+   "published": "2027-01-02T18:11:00+01:00",
+   "title": [
+    "Snimatelj poginuo u napadu na Karbalu, šest medijskih radnika ranjeno",
+    "Cameraman killed in attack on Karbala, six media workers wounded"
+   ],
+   "body": [
+    [
+     [
+      "Irački snimatelj Mohammed Majid poginuo je u subotu u zračnom napadu na grad Karbalu.",
+      "Iraqi cameraman Mohammed Majid was killed on Saturday in an air strike on the city of Karbala."
+     ],
+     [
+      "Radio je za televiziju Al-Forat, a u istom napadu ranjeno je još šest novinara i medijskih radnika.",
+      "He worked for the Al-Forat television channel, and six more journalists and media workers were wounded in the same attack."
+     ],
+     [
+      "Ekipe su izvještavale o ranijem napadu kada je ista lokacija ponovo pogođena u 10:30.",
+      "The crews were reporting on an earlier attack when the same location was hit again at 10:30."
+     ]
+    ],
+    [
+     [
+      "Prvi udar se dogodio prije zore i pogodio je vjerski objekat šiitskih muslimana.",
+      "The first strike happened before dawn and hit a religious building of Shia Muslims."
+     ],
+     [
+      "Trenutak drugog udara snimila je kamera televizije Al-Ahad.",
+      "The moment of the second strike was recorded by a camera of the Al-Ahad television channel."
+     ],
+     [
+      "Njena reporterka Wisal al-Asadi je ranjena, pa je operisana u bolnici u Karbali.",
+      "Its reporter Wisal al-Asadi was wounded and had surgery in a hospital in Karbala."
+     ],
+     [
+      "Reporter Mohammed Taqi ima lakše povrede i kaže da su se on i Majid pripremali za uključenje uživo.",
+      "Reporter Mohammed Taqi has minor injuries and says that he and Majid were preparing for a live broadcast."
+     ]
+    ],
+    [
+     [
+      "Organizacija koja štiti novinare, CPJ, nije mogla sama potvrditi ko je izveo napad.",
+      "CPJ, an organization that protects journalists, could not confirm by itself who carried out the attack."
+     ],
+     [
+      "Nijedna država nije javno preuzela odgovornost, ali su napadi u Iraku počeli uz nove američke i izraelske udare na Iran.",
+      "No state has publicly claimed responsibility, but the attacks in Iraq came alongside new American and Israeli strikes on Iran."
+     ],
+     [
+      "Iračke vlasti kažu da su u subotu pogođene 25 lokacije i da su poginule 42 osobe.",
+      "Iraqi authorities say that 25 locations were hit on Saturday and that 42 people were killed."
+     ],
+     [
+      "Premijer Ali al-Zaidi osudio je napade i naredio istragu.",
+      "Prime Minister Ali al-Zaidi condemned the attacks and ordered an investigation."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "snimatelj",
+     "cameraman"
+    ],
+    [
+     "napad",
+     "attack"
+    ],
+    [
+     "ranjen",
+     "wounded"
+    ],
+    [
+     "novinar",
+     "journalist"
+    ],
+    [
+     "udar",
+     "strike"
+    ],
+    [
+     "povreda",
+     "injury"
+    ],
+    [
+     "istraga",
+     "investigation"
+    ],
+    [
+     "odgovornost",
+     "responsibility"
+    ]
+   ]
+  },
+  {
+   "id": "270102205",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/novi-napad-na-iran-gura-svijet-blize-recesiji-renomirani-svjetski-ekonomist-upozorava-sta-bi-moglo-poskupjeti/270102205",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102205.jpg",
+   "published": "2027-01-02T18:10:00+01:00",
+   "title": [
+    "Ekonomista upozorava da novi napadi na Iran donose veće cijene",
+    "Economist warns that new attacks on Iran will bring higher prices"
+   ],
+   "body": [
+    [
+     [
+      "Poznati ekonomista Mohamed El-Erian kaže da su veće cijene gotovo sigurne ako se napadi na Iran nastave.",
+      "Well-known economist Mohamed El-Erian says higher prices are almost certain if the attacks on Iran continue."
+     ],
+     [
+      "Za BBC je rekao da bi mogli poskupjeti energija i stambeni krediti, a s njima i život građana.",
+      "He told the BBC that energy and home loans could become more expensive, and with them people's cost of living."
+     ],
+     [
+      "Smatra i da bi rat mogao gurnuti svijet bliže recesiji, odnosno padu ekonomije.",
+      "He also believes that the war could push the world closer to a recession, that is, a fall in the economy."
+     ]
+    ],
+    [
+     [
+      "Agencija Reuters piše da je barel nafte na kraju 2026. godine koštao oko 90 dolara.",
+      "The Reuters agency writes that a barrel of oil cost about 90 dollars at the end of 2026."
+     ],
+     [
+      "Kada trgovina ponovo počne u ponedjeljak, cijena bi mogla krenuti prema 100 dolara.",
+      "When trading starts again on Monday, the price could move towards 100 dollars."
+     ],
+     [
+      "Prije rata je kroz Hormuški moreuz prolazila otprilike petina svjetske nafte.",
+      "Before the war, roughly a fifth of the world's oil passed through the Strait of Hormuz."
+     ],
+     [
+      "Problem imaju i aviokompanije, jer na gorivo troše od 20 do 40 posto svojih troškova.",
+      "Airlines have a problem too, because fuel makes up 20 to 40 percent of their costs."
+     ]
+    ],
+    [
+     [
+      "Nakon prvih napada u februaru prošle godine, svjetska ekonomija je izdržala bolje nego što se očekivalo.",
+      "After the first attacks in February last year, the world economy held up better than expected."
+     ],
+     [
+      "Ipak, vozači u Federaciji BiH dobro su osjetili posljedice.",
+      "Still, drivers in the Federation of BiH felt the consequences clearly."
+     ],
+     [
+      "Litar dizela je od kraja februara do početka aprila poskupio sa 2,35 na 3,50 KM.",
+      "A litre of diesel went up from 2.35 to 3.50 KM between the end of February and the beginning of April."
+     ],
+     [
+      "El-Erian je upozorio da u ovakvim krizama najviše gube najsiromašnije porodice.",
+      "El-Erian warned that the poorest families lose the most in crises like this."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ekonomista",
+     "economist"
+    ],
+    [
+     "poskupjeti",
+     "to become more expensive"
+    ],
+    [
+     "nafta",
+     "oil"
+    ],
+    [
+     "gorivo",
+     "fuel"
+    ],
+    [
+     "trošak",
+     "cost, expense"
+    ],
+    [
+     "kredit",
+     "loan"
+    ],
+    [
+     "posljedica",
+     "consequence"
+    ],
+    [
+     "upozoriti",
+     "to warn"
+    ]
+   ]
+  },
+  {
+   "id": "270102202",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/arsenal-savladao-ipswich-liverpool-u-sudijskoj-nadoknadi-pobijedio-coventry-hull-slavio-u-sunderlandu/270102202",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102202.jpg",
+   "published": "2027-01-02T17:57:00+01:00",
+   "title": [
+    "Liverpool pobijedio u posljednjim minutama, Arsenal siguran protiv Ipswicha",
+    "Liverpool won in the final minutes, Arsenal safe against Ipswich"
+   ],
+   "body": [
+    [
+     [
+      "Arsenal i Liverpool pobijedili su u subotu u 19. kolu engleske Premier lige.",
+      "Arsenal and Liverpool won on Saturday in round 19 of the English Premier League."
+     ],
+     [
+      "Arsenal je na svom stadionu savladao Ipswich rezultatom 2:0.",
+      "Arsenal beat Ipswich 2-0 at their own stadium."
+     ],
+     [
+      "Oba gola postigao je Martin Odegaard, a drugi je dao direktno iz kornera u 83. minuti.",
+      "Martin Odegaard scored both goals, and he scored the second directly from a corner in the 83rd minute."
+     ]
+    ],
+    [
+     [
+      "Liverpool je imao mnogo teži posao protiv Coventryja.",
+      "Liverpool had a much harder job against Coventry."
+     ],
+     [
+      "Gosti su poveli u 42. minuti, kada je gol postigao Victor Torp.",
+      "The visitors took the lead in the 42nd minute, when Victor Torp scored."
+     ],
+     [
+      "Trey Nyoni je izjednačio u 69. minuti nakon dodavanja Floriana Wirtza.",
+      "Trey Nyoni equalized in the 69th minute after a pass from Florian Wirtz."
+     ],
+     [
+      "Pobjedu od 2:1 donio je Alexis Mac Allister, koji je glavom pogodio u sudijskoj nadoknadi.",
+      "The 2-1 win was brought by Alexis Mac Allister, who scored with his head in stoppage time."
+     ]
+    ],
+    [
+     [
+      "Najviše golova vidjeli su navijači na utakmici Brentforda i Crystal Palacea, koja je završila 4:4.",
+      "The fans at the match between Brentford and Crystal Palace, which ended 4-4, saw the most goals."
+     ],
+     [
+      "Brentford je vodio 4:2, ali je Palace izjednačio u osmoj minuti nadoknade.",
+      "Brentford led 4-2, but Palace equalized in the eighth minute of stoppage time."
+     ],
+     [
+      "Hull, koji vodi trener Jakirović, pobijedio je Sunderland u gostima 1:0.",
+      "Hull, led by coach Jakirović, beat Sunderland 1-0 away."
+     ],
+     [
+      "Istim rezultatom Nottingham Forest je savladao Fulham, iako je utakmicu završio s deset igrača.",
+      "Nottingham Forest beat Fulham by the same score, although they finished the match with ten players."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "kolo",
+     "round (of a league)"
+    ],
+    [
+     "savladati",
+     "to beat, to defeat"
+    ],
+    [
+     "gol",
+     "goal"
+    ],
+    [
+     "izjednačiti",
+     "to equalize"
+    ],
+    [
+     "nadoknada",
+     "stoppage time"
+    ],
+    [
+     "navijač",
+     "fan, supporter"
+    ],
+    [
+     "gost",
+     "visitor, guest"
+    ],
+    [
+     "trener",
+     "coach"
+    ]
+   ]
+  },
+  {
+   "id": "270102195",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/hegseth-kaze-da-nove-napade-na-iran-izvode-dvostrukom-snagom-sada-pregovaramo-bombama/270102195",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102195.jpg",
+   "published": "2027-01-02T17:20:00+01:00",
+   "title": [
+    "Hegseth: Pregovori s Iranom su završeni, napadamo dvostruko jače",
+    "Hegseth: Talks with Iran are over, we are attacking twice as hard"
+   ],
+   "body": [
+    [
+     [
+      "Američki ministar odbrane Pete Hegseth izjavio je da su pregovori s Iranom završeni i da Amerika \"sada pregovara bombama\".",
+      "US Defense Secretary Pete Hegseth said that the talks with Iran are over and that America is \"now negotiating with bombs\"."
+     ],
+     [
+      "Govorio je na Floridi, gdje je zajedno s predsjednikom Donaldom Trumpom održao konferenciju za novinare.",
+      "He spoke in Florida, where he held a press conference together with President Donald Trump."
+     ],
+     [
+      "Dan ranije SAD i Izrael počeli su novi val napada na Iran.",
+      "A day earlier, the USA and Israel began a new wave of attacks on Iran."
+     ]
+    ],
+    [
+     [
+      "Hegseth kaže da vojska sada koristi dvostruko više aviona i brodova nego na početku rata.",
+      "Hegseth says the military is now using twice as many aircraft and ships as at the start of the war."
+     ],
+     [
+      "General Dan Caine je rekao da je u prva dva vala pogođeno više od 1.000 ciljeva.",
+      "General Dan Caine said that more than 1,000 targets were hit in the first two waves."
+     ],
+     [
+      "Jedna od najjačih američkih nenuklearnih bombi bačena je na ostrvo Farsi.",
+      "One of the most powerful American non-nuclear bombs was dropped on the island of Farsi."
+     ],
+     [
+      "Tamo se nalazilo sjedište mornarice iranske Revolucionarne garde.",
+      "The headquarters of the navy of Iran's Revolutionary Guard was located there."
+     ]
+    ],
+    [
+     [
+      "Iranski državni mediji javljaju da je poginula najmanje 161 osoba, a 765 ih je ranjeno.",
+      "Iranian state media report that at least 161 people were killed and 765 were wounded."
+     ],
+     [
+      "U arapskim državama Zaljeva dijelovi iranskih dronova ubili su najmanje 16 ljudi.",
+      "In the Arab Gulf states, parts of Iranian drones killed at least 16 people."
+     ],
+     [
+      "Hegseth tvrdi da će Amerika završiti rat pod svojim uslovima.",
+      "Hegseth claims that America will end the war on its own terms."
+     ],
+     [
+      "Revolucionarna garda je odgovorila da će Iran odlučiti kada i kako će se rat završiti.",
+      "The Revolutionary Guard replied that Iran will decide when and how the war will end."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "pregovori",
+     "talks, negotiations"
+    ],
+    [
+     "val",
+     "wave"
+    ],
+    [
+     "dvostruko",
+     "twice, doubly"
+    ],
+    [
+     "ostrvo",
+     "island"
+    ],
+    [
+     "sjedište",
+     "headquarters"
+    ],
+    [
+     "mornarica",
+     "navy"
+    ],
+    [
+     "uslov",
+     "condition, term"
+    ]
+   ]
+  },
+  {
+   "id": "270102188",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/ubijen-general-iranske-revolucionarne-garde-majid-ibn-reza-vodio-ministarstvo-odbrane-u-ratu/270102188",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102188.jpg",
+   "published": "2027-01-02T16:42:00+01:00",
+   "title": [
+    "Iran potvrdio smrt generala koji je vodio Ministarstvo odbrane",
+    "Iran confirms death of general who led the Ministry of Defence"
+   ],
+   "body": [
+    [
+     [
+      "Iranski general Majid Ibn Reza i njegova supruga ubijeni su u američko-izraelskim napadima, javila je državna televizija.",
+      "Iranian general Majid Ibn Reza and his wife were killed in US-Israeli attacks, state television reported."
+     ],
+     [
+      "Vijest je potvrdio i načelnik Generalštaba iranske vojske Ali Abdollahi.",
+      "The news was also confirmed by the chief of the General Staff of the Iranian army, Ali Abdollahi."
+     ],
+     [
+      "Nije objavljeno gdje su i kada ubijeni.",
+      "It was not announced where and when they were killed."
+     ]
+    ],
+    [
+     [
+      "Ibn Reza je bio general Revolucionarne garde i vodio je Ministarstvo odbrane od marta do oktobra 2026. godine.",
+      "Ibn Reza was a general of the Revolutionary Guard and led the Ministry of Defence from March to October 2026."
+     ],
+     [
+      "Na to mjesto je došao dva dana nakon što je u napadima ubijen tadašnji ministar Aziz Nasirzadeh.",
+      "He came to that position two days after the minister at the time, Aziz Nasirzadeh, was killed in attacks."
+     ],
+     [
+      "Kada je parlament u oktobru potvrdio novog ministra, on je postao savjetnik predsjednika za odbranu.",
+      "When parliament confirmed a new minister in October, he became the president's adviser for defence."
+     ],
+     [
+      "Izraelski mediji su još u martu pisali da je možda ubijen, ali to nije bilo tačno.",
+      "Israeli media wrote back in March that he might have been killed, but that was not true."
+     ]
+    ],
+    [
+     [
+      "Abdollahi je rekao da smrt važnih ljudi neće oslabiti vojnu snagu zemlje.",
+      "Abdollahi said that the death of important people will not weaken the country's military strength."
+     ],
+     [
+      "Saučešće je izrazio i predsjednik Masoud Pezeshkian.",
+      "President Masoud Pezeshkian also expressed his condolences."
+     ],
+     [
+      "Prema iranskim podacima, u novim napadima poginulo je više od 160 ljudi, a stotine su ranjene.",
+      "According to Iranian figures, more than 160 people were killed in the new attacks, and hundreds were wounded."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "supruga",
+     "wife"
+    ],
+    [
+     "potvrditi",
+     "to confirm"
+    ],
+    [
+     "ministarstvo",
+     "ministry"
+    ],
+    [
+     "savjetnik",
+     "adviser"
+    ],
+    [
+     "vojska",
+     "army"
+    ],
+    [
+     "oslabiti",
+     "to weaken"
+    ],
+    [
+     "saučešće",
+     "condolences"
+    ]
+   ]
+  },
+  {
+   "id": "270102182",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/rijad-gvozden-ogorcen-docekom-nove-godine-u-sarajevu-nemojte-nas-vise-praviti-budalama-pa-nismo-ovce/270102182",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102182.jpg",
+   "published": "2027-01-02T16:35:00+01:00",
+   "title": [
+    "Glumac Rijad Gvozden kritikovao skupi doček Nove godine u Sarajevu",
+    "Actor Rijad Gvozden criticized the expensive New Year's celebration in Sarajevo"
+   ],
+   "body": [
+    [
+     [
+      "Glumac Rijad Gvozden oštro je kritikovao javni doček Nove godine u Sarajevu.",
+      "Actor Rijad Gvozden sharply criticized the public New Year's celebration in Sarajevo."
+     ],
+     [
+      "U videu na društvenim mrežama rekao je da je program bio velika sramota.",
+      "In a video on social media he said that the programme was a great embarrassment."
+     ],
+     [
+      "Pitao je zašto je toliko novca potrošeno na jednu noć dok rudari štrajkuju.",
+      "He asked why so much money was spent on one night while miners are on strike."
+     ]
+    ],
+    [
+     [
+      "U njegovom videu piše da je doček koštao 600.000 KM.",
+      "His video says that the celebration cost 600,000 KM."
+     ],
+     [
+      "Prema odluci Grada Sarajeva, ugovor za organizaciju vrijedio je 581.490 KM s PDV-om.",
+      "According to a decision of the City of Sarajevo, the contract for the organization was worth 581,490 KM with VAT."
+     ],
+     [
+      "Na koncertu su nastupili Zabranjeno pušenje, Bombaj štampa, Helem nejse, Samir Kadirić i H Bend.",
+      "Zabranjeno pušenje, Bombaj štampa, Helem nejse, Samir Kadirić and H Bend performed at the concert."
+     ],
+     [
+      "Policija je saopćila da je došlo više od 25.000 ljudi i da nije bilo incidenata.",
+      "The police said that more than 25,000 people came and that there were no incidents."
+     ]
+    ],
+    [
+     [
+      "Gvozden kaže da su mu se nakon prve objave javile stotine ljudi koji misle isto.",
+      "Gvozden says that after his first post hundreds of people who think the same contacted him."
+     ],
+     [
+      "Rudari iz Breze protestovali su 30. decembra u Sarajevu jer nisu dobili platu za novembar.",
+      "Miners from Breza protested in Sarajevo on December 30 because they had not received their pay for November."
+     ],
+     [
+      "Nakon pregovora im je obećano da će novac stići u ponedjeljak, 4. januara.",
+      "After negotiations they were promised that the money would arrive on Monday, January 4."
+     ],
+     [
+      "Gradonačelnik Samir Avdić je na kritike programa odgovorio da su želje jedno, a mogućnosti drugo.",
+      "Mayor Samir Avdić answered the criticism of the programme by saying that wishes are one thing and possibilities another."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "doček",
+     "(New Year's) celebration, welcome"
+    ],
+    [
+     "kritikovati",
+     "to criticize"
+    ],
+    [
+     "sramota",
+     "shame, embarrassment"
+    ],
+    [
+     "rudar",
+     "miner"
+    ],
+    [
+     "plata",
+     "pay, salary"
+    ],
+    [
+     "ugovor",
+     "contract"
+    ],
+    [
+     "gradonačelnik",
+     "mayor"
+    ]
+   ]
+  },
+  {
+   "id": "270102160",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/lifestyle/ljubimci/zasto-se-macke-u-istom-domu-svadaju-i-kako-sprijeciti-neslaganja/270102160",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102160.jpg",
+   "published": "2027-01-02T14:47:00+01:00",
+   "title": [
+    "Zašto se mačke u istoj kući svađaju i šta pomaže",
+    "Why cats in the same house fight and what helps"
+   ],
+   "body": [
+    [
+     [
+      "Mačke koje žive zajedno mogu se svađati zbog straha, bolesti ili borbe za hranu i prostor.",
+      "Cats that live together can fight because of fear, illness or competition for food and space."
+     ],
+     [
+      "Stručnjaci kažu da se to često može spriječiti ako vlasnik reaguje na prve znakove.",
+      "Experts say that this can often be prevented if the owner reacts to the first signs."
+     ],
+     [
+      "Portal The Spruce Pets piše da je agresija dio normalnog ponašanja mačaka.",
+      "The portal The Spruce Pets writes that aggression is part of cats' normal behaviour."
+     ],
+     [
+      "Ipak, one radije bježe ili se kriju, a napadaju kada nemaju drugi izlaz.",
+      "Still, they prefer to run away or hide, and they attack when they have no other way out."
+     ]
+    ],
+    [
+     [
+      "Problem često počinje kada nova mačka odjednom dobije cijelu kuću.",
+      "The problem often starts when a new cat suddenly gets the whole house."
+     ],
+     [
+      "Stara mačka tada misli da joj neko uzima teritoriju, pa ih treba upoznavati polako.",
+      "The old cat then thinks that someone is taking its territory, so they should be introduced slowly."
+     ],
+     [
+      "Važno je i da svaka mačka ima svoju posudu za hranu i vodu, kao i mjesto za odmor.",
+      "It is also important that each cat has its own bowl for food and water, as well as a place to rest."
+     ],
+     [
+      "Sa svakom se treba igrati posebno, jednom ili dva puta dnevno.",
+      "You should play with each one separately, once or twice a day."
+     ]
+    ],
+    [
+     [
+      "Ako mačka iznenada počne režati na drugu, treba je odvesti veterinaru, jer je možda nešto boli.",
+      "If a cat suddenly starts growling at another, it should be taken to the vet, because something may be hurting it."
+     ],
+     [
+      "Kada vidite da se sprema napad, pažnju joj možete skrenuti igračkom ili hranom.",
+      "When you see that an attack is coming, you can distract it with a toy or food."
+     ],
+     [
+      "Vikanje i udaranje ne pomažu, jer se mačka tada još više boji.",
+      "Shouting and hitting do not help, because the cat is then even more afraid."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "mačka",
+     "cat"
+    ],
+    [
+     "svađati se",
+     "to fight, to argue"
+    ],
+    [
+     "strah",
+     "fear"
+    ],
+    [
+     "vlasnik",
+     "owner"
+    ],
+    [
+     "ponašanje",
+     "behaviour"
+    ],
+    [
+     "posuda",
+     "bowl, dish"
+    ],
+    [
+     "igračka",
+     "toy"
+    ],
+    [
+     "spriječiti",
+     "to prevent"
+    ]
+   ]
+  },
   {
    "id": "270102093",
    "source": "Klix.ba",
@@ -916,6 +1684,100 @@
     [
      "skijaš",
      "skier"
+    ]
+   ]
+  },
+  {
+   "id": "270102099",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/najavljene-obilne-padavine-postoji-opasnost-od-poplava-u-slivu-neretve/270102099",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102099.jpg",
+   "published": "2027-01-02T10:29:00+01:00",
+   "title": [
+    "Jaka kiša donosi opasnost od poplava oko Neretve",
+    "Heavy rain brings danger of floods around the Neretva"
+   ],
+   "body": [
+    [
+     [
+      "Zbog jake kiše narednih dana postoji opasnost od poplava u području rijeke Neretve.",
+      "Because of heavy rain in the coming days, there is a danger of floods in the area of the Neretva river."
+     ],
+     [
+      "Na to je upozorila Federalna uprava civilne zaštite, služba koja pomaže ljudima u nesrećama.",
+      "This warning came from the Federal Civil Protection Administration, a service that helps people in disasters."
+     ],
+     [
+      "Očekuje se da će rasti nivo Neretve i manjih rijeka koje se u nju ulijevaju.",
+      "The level of the Neretva and of the smaller rivers that flow into it is expected to rise."
+     ]
+    ],
+    [
+     [
+      "Voda počinje rasti 2. i 3. januara, a najviši nivo se očekuje 3. i 4. januara.",
+      "The water starts rising on January 2 and 3, and the highest level is expected on January 3 and 4."
+     ],
+     [
+      "Upozorenje Agencije za vodno područje Jadranskog mora važi do 5. januara.",
+      "The warning of the Adriatic Sea Water Area Agency is valid until January 5."
+     ],
+     [
+      "Najviše problema moglo bi biti na manjim rijekama u srednjem i donjem dijelu toka Neretve.",
+      "The most problems could be on the smaller rivers in the middle and lower part of the Neretva's course."
+     ],
+     [
+      "Ako za kratko vrijeme padne mnogo kiše, voda može poplaviti i ulice u gradovima.",
+      "If a lot of rain falls in a short time, water can also flood streets in towns."
+     ]
+    ],
+    [
+     [
+      "Ljudi koji žive blizu rijeka ne bi trebali prilaziti obalama, jer voda može brzo postati dublja i jača.",
+      "People who live near rivers should not go near the banks, because the water can quickly become deeper and stronger."
+     ],
+     [
+      "Agencija je savjetovala službama da stalno prate situaciju i na vrijeme obavijeste stanovnike.",
+      "The agency advised the services to monitor the situation constantly and inform residents in time."
+     ],
+     [
+      "Prognoza se još može promijeniti, pa će stručnjaci objavljivati nove informacije.",
+      "The forecast can still change, so experts will publish new information."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "poplava",
+     "flood"
+    ],
+    [
+     "opasnost",
+     "danger"
+    ],
+    [
+     "rijeka",
+     "river"
+    ],
+    [
+     "obala",
+     "bank, shore"
+    ],
+    [
+     "upozorenje",
+     "warning"
+    ],
+    [
+     "nivo",
+     "level"
+    ],
+    [
+     "stanovnik",
+     "resident"
+    ],
+    [
+     "prognoza",
+     "forecast"
     ]
    ]
   },
@@ -5108,896 +5970,6 @@
     [
      "ishrana",
      "diet"
-    ]
-   ]
-  },
-  {
-   "id": "261231219",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/pogledajte-kako-izgledaju-ulice-havane-nakon-americkog-napada-vojnici-i-vozila-rasporedeni-sirom-grada/261231219",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231219.jpg",
-   "published": "2026-12-31T17:19:00+01:00",
-   "title": [
-    "Vojnici i vojna vozila na ulicama Havane nakon američkog napada",
-    "Soldiers and military vehicles on the streets of Havana after the US attack"
-   ],
-   "body": [
-    [
-     [
-      "Kubanska vojska poslala je u četvrtak vojnike i vozila na više važnih mjesta u Havani.",
-      "The Cuban army sent soldiers and vehicles to several important places in Havana on Thursday."
-     ],
-     [
-      "To je agenciji Reuters rekao jedan svjedok.",
-      "A witness told this to the agency Reuters."
-     ],
-     [
-      "Vojska je pojačala prisustvo u gradu nakon američkog napada u ponedjeljak.",
-      "The army increased its presence in the city after the US attack on Monday."
-     ]
-    ],
-    [
-     [
-      "Američki avioni tada su bombardovali skladište i brodogradilište u luci u Havani.",
-      "American planes then bombed a warehouse and a shipyard in the port of Havana."
-     ],
-     [
-      "Predsjednik Donald Trump tvrdi da je kubanski program oružja bio smrtonosna prijetnja.",
-      "President Donald Trump claims that the Cuban weapons programme was a deadly threat."
-     ],
-     [
-      "Kuba smatra da je napad bio nezakonit.",
-      "Cuba considers that the attack was illegal."
-     ],
-     [
-      "Stanovnici Havane i dalje žive svakodnevno, ali na ulicama vide policiju s automatskim puškama.",
-      "The residents of Havana are going on with daily life, but on the streets they see police with automatic rifles."
-     ],
-     [
-      "Aerodrom radi, a neki letovi su ponovo počeli.",
-      "The airport is open, and some flights have started again."
-     ]
-    ],
-    [
-     [
-      "Američka ambasada upozorila je u srijedu da se situacija može brzo promijeniti.",
-      "The American embassy warned on Wednesday that the situation can change quickly."
-     ],
-     [
-      "Američkim građanima savjetuje da manje izlaze na javna mjesta ili da razmisle o odlasku iz zemlje.",
-      "It advises American citizens to go out to public places less or to consider leaving the country."
-     ],
-     [
-      "Washington ne isključuje nove napade, ali kaže da razmatra i razgovore.",
-      "Washington does not rule out new attacks, but says it is also considering talks."
-     ],
-     [
-      "Vlasti u Havani poručuju da neće pregovarati pod pritiskom.",
-      "The authorities in Havana say that they will not negotiate under pressure."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "vojska",
-     "army"
-    ],
-    [
-     "vojnik",
-     "soldier"
-    ],
-    [
-     "svjedok",
-     "witness"
-    ],
-    [
-     "skladište",
-     "warehouse"
-    ],
-    [
-     "prijetnja",
-     "threat"
-    ],
-    [
-     "ambasada",
-     "embassy"
-    ],
-    [
-     "pregovarati",
-     "to negotiate"
-    ],
-    [
-     "pritisak",
-     "pressure"
-    ]
-   ]
-  },
-  {
-   "id": "261231040",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/finansije/milosevic-prihvatio-dodik-bi-mijenjao-kako-se-pravilom-o-deviznim-rezervama-stiti-i-rs/261231040",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231040.jpg",
-   "published": "2026-12-31T17:12:00+01:00",
-   "title": [
-    "Pravilo o novcu Centralne banke štiti i Republiku Srpsku",
-    "The rule on the Central Bank's money protects Republika Srpska too"
-   ],
-   "body": [
-    [
-     [
-      "SNSD želi da se novac iz rezervi Centralne banke BiH koristi u zemlji.",
-      "The SNSD wants money from the reserves of the Central Bank of BiH to be used in the country."
-     ],
-     [
-      "Milorad Dodik je predložio da se 18,5 milijardi KM iz inostranstva uloži u puteve i razvoj.",
-      "Milorad Dodik proposed that 18.5 billion KM from abroad be invested in roads and development."
-     ],
-     [
-      "To sada nije moguće zbog pravila koje je dogovoreno u Daytonu 1995. godine.",
-      "This is not possible now because of a rule that was agreed in Dayton in 1995."
-     ]
-    ],
-    [
-     [
-      "Američki diplomata Richard Holbrooke pisao je o tim pregovorima u svojoj knjizi.",
-      "The American diplomat Richard Holbrooke wrote about those negotiations in his book."
-     ],
-     [
-      "Slobodan Milošević se bojao da će se političari svađati oko zajedničke banke i kredita.",
-      "Slobodan Milošević was afraid that politicians would argue over a joint bank and loans."
-     ],
-     [
-      "Ekonomista David Lipton zato je predložio banku koja ne daje kredite i koju vodi stranac.",
-      "The economist David Lipton therefore proposed a bank that does not give loans and is run by a foreigner."
-     ],
-     [
-      "Milošević je to prihvatio jer Federacija tako ne može trošiti novac na štetu Srba.",
-      "Milošević accepted this because that way the Federation cannot spend money at the expense of the Serbs."
-     ],
-     [
-      "Isto pravilo danas važi i za Republiku Srpsku.",
-      "The same rule applies to Republika Srpska today as well."
-     ]
-    ],
-    [
-     [
-      "Profesor Jasmin Halebić upozorava da bi bez stalnog kursa marka oslabila, a cijene bi rasle.",
-      "Professor Jasmin Halebić warns that without the fixed exchange rate the mark would weaken and prices would rise."
-     ],
-     [
-      "Ministar Srđan Amidžić iz SNSD-a kaže da želi razgovor samo o novcu iznad obaveznog iznosa.",
-      "Minister Srđan Amidžić of the SNSD says he wants a discussion only about the money above the required amount."
-     ],
-     [
-      "Na kraju novembra to je bilo 1,63 milijarde KM.",
-      "At the end of November that was 1.63 billion KM."
-     ],
-     [
-      "Guvernerka Jasmina Selimović odgovorila je da slobodnog novca nema.",
-      "Governor Jasmina Selimović replied that there is no free money."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pravilo",
-     "rule"
-    ],
-    [
-     "rezerve",
-     "reserves"
-    ],
-    [
-     "pregovori",
-     "negotiations"
-    ],
-    [
-     "kredit",
-     "loan"
-    ],
-    [
-     "kurs",
-     "exchange rate"
-    ],
-    [
-     "uložiti",
-     "to invest"
-    ],
-    [
-     "iznos",
-     "amount"
-    ],
-    [
-     "guvernerka",
-     "governor (female)"
-    ]
-   ]
-  },
-  {
-   "id": "261231149",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/lifestyle/putovanja/ko-kaze-da-putovanje-u-proslost-nije-moguce-najmanje-37-aviona-poletjet-ce-2027-godine-a-sletjeti-u-2026/261231149",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231149.jpg",
-   "published": "2026-12-31T13:37:00+01:00",
-   "title": [
-    "Najmanje 37 aviona poletjet će 2027, a sletjeti 2026. godine",
-    "At least 37 planes will take off in 2027 and land in 2026"
-   ],
-   "body": [
-    [
-     [
-      "Najmanje 37 aviona poletjet će 1. januara 2027, a sletjeti 31. decembra 2026. godine.",
-      "At least 37 planes will take off on 1 January 2027 and land on 31 December 2026."
-     ],
-     [
-      "Među njima je 18 putničkih letova, pa će neki putnici Novu godinu dočekati dva puta.",
-      "Among them are 18 passenger flights, so some passengers will welcome the New Year twice."
-     ],
-     [
-      "Podatke je objavila platforma AirNav Radar, koja prati letove.",
-      "The data was published by the platform AirNav Radar, which tracks flights."
-     ]
-    ],
-    [
-     [
-      "To je moguće zbog vremenskih zona i datumske granice u Pacifiku.",
-      "This is possible because of time zones and the date line in the Pacific."
-     ],
-     [
-      "Kada avion pređe tu liniju prema istoku, datum se vraća jedan dan unazad.",
-      "When a plane crosses that line towards the east, the date goes back one day."
-     ],
-     [
-      "Avion iz Tokija kreće u 00:50, a u Los Angeles stiže u 17:50 prethodnog dana.",
-      "A plane from Tokyo leaves at 00:50 and arrives in Los Angeles at 17:50 the previous day."
-     ],
-     [
-      "Taj let traje oko deset sati.",
-      "That flight takes about ten hours."
-     ]
-    ],
-    [
-     [
-      "Najzanimljiviji je kratki let između Samoe i Američke Samoe.",
-      "The most interesting is the short flight between Samoa and American Samoa."
-     ],
-     [
-      "Gradovi Apia i Pago Pago udaljeni su samo 125 kilometara, ali je razlika u vremenu 24 sata.",
-      "The towns of Apia and Pago Pago are only 125 kilometres apart, but the time difference is 24 hours."
-     ],
-     [
-      "Putnici zato slijeću poslije 35 minuta, ali u prethodnoj godini.",
-      "That is why passengers land after 35 minutes, but in the previous year."
-     ],
-     [
-      "U Rusiji će avion iz Perma sletjeti u Moskvu samo pet minuta prije ponoći.",
-      "In Russia, a plane from Perm will land in Moscow just five minutes before midnight."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poletjeti",
-     "to take off"
-    ],
-    [
-     "sletjeti",
-     "to land"
-    ],
-    [
-     "let",
-     "flight"
-    ],
-    [
-     "putnik",
-     "passenger"
-    ],
-    [
-     "vremenska zona",
-     "time zone"
-    ],
-    [
-     "unazad",
-     "back, backwards"
-    ],
-    [
-     "prethodni",
-     "previous"
-    ],
-    [
-     "ponoć",
-     "midnight"
-    ]
-   ]
-  },
-  {
-   "id": "261231136",
-   "source": "Klix.ba",
-   "section": "Vrijeme",
-   "url": "https://www.klix.ba/vijesti/bih/bujice-i-poplave-moguce-u-hercegovini-od-2-do-5-januara-opasno-prilaziti-obalama-rijeka/261231136",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231136.jpg",
-   "published": "2026-12-31T13:25:00+01:00",
-   "title": [
-    "Hercegovini od 2. do 5. januara prijete poplave",
-    "Floods threaten Herzegovina from 2 to 5 January"
-   ],
-   "body": [
-    [
-     [
-      "U Hercegovini su od 2. do 5. januara moguće poplave zbog kiše.",
-      "Floods caused by rain are possible in Herzegovina from 2 to 5 January."
-     ],
-     [
-      "Na to je upozorila Agencija za vodno područje Jadranskog mora iz Mostara.",
-      "The Adriatic Sea Water Area Agency from Mostar has warned about this."
-     ],
-     [
-      "Ona očekuje da će nivo vode porasti uglavnom na manjim rijekama i potocima.",
-      "It expects the water level to rise mainly on smaller rivers and streams."
-     ]
-    ],
-    [
-     [
-      "Upozorenje se odnosi na pritoke Neretve, odnosno manje rijeke koje se u nju ulijevaju.",
-      "The warning concerns the tributaries of the Neretva, that is, the smaller rivers that flow into it."
-     ],
-     [
-      "Prognoza obuhvata i rijeku Vriošticu te područje Tihaljina–Mlade–Trebižat.",
-      "The forecast also covers the river Vrioštica and the Tihaljina–Mlade–Trebižat area."
-     ],
-     [
-      "Ako za kratko vrijeme padne mnogo kiše, manje rijeke mogu se izliti.",
-      "If a lot of rain falls in a short time, smaller rivers may overflow."
-     ],
-     [
-      "Moguće su i bujice, to jest nagli i jaki tokovi vode, kao i poplave u gradovima.",
-      "Torrents, that is, sudden and strong flows of water, are also possible, as well as floods in towns."
-     ]
-    ],
-    [
-     [
-      "Agencija savjetuje civilnoj zaštiti da na vrijeme upozori ljude koji žive pored rijeka.",
-      "The Agency advises civil protection to warn people who live by the rivers in time."
-     ],
-     [
-      "Prilaziti obalama je opasno, jer voda može postati dublja i brža.",
-      "It is dangerous to approach the banks, because the water can become deeper and faster."
-     ],
-     [
-      "Službe za spašavanje trebaju biti posebno oprezne.",
-      "Rescue services should be especially careful."
-     ],
-     [
-      "Agencija je dodala da se njena procjena može promijeniti ako se promijeni vremenska prognoza.",
-      "The Agency added that its assessment may change if the weather forecast changes."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "poplava",
-     "flood"
-    ],
-    [
-     "upozorenje",
-     "warning"
-    ],
-    [
-     "obala",
-     "bank, shore"
-    ],
-    [
-     "nivo vode",
-     "water level"
-    ],
-    [
-     "pritoka",
-     "tributary"
-    ],
-    [
-     "bujica",
-     "torrent"
-    ],
-    [
-     "oprezan",
-     "careful"
-    ],
-    [
-     "prognoza",
-     "forecast"
-    ]
-   ]
-  },
-  {
-   "id": "261231141",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/kvadrantidi-stizu-4-januara-a-pomracenje-sunca-2-augusta/261231141",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231141.jpg",
-   "published": "2026-12-31T13:15:00+01:00",
-   "title": [
-    "Zvijezde padalice stižu 4. januara, a pomračenje Sunca u augustu",
-    "Shooting stars arrive on 4 January, and a solar eclipse in August"
-   ],
-   "body": [
-    [
-     [
-      "Prve veće zvijezde padalice u 2027. godini moći ćemo gledati u noći na ponedjeljak, 4. januara.",
-      "We will be able to watch the first major shooting stars of 2027 in the night before Monday, 4 January."
-     ],
-     [
-      "Zovu se Kvadrantidi, a najviše ih se očekuje oko 04:25.",
-      "They are called the Quadrantids, and most of them are expected around 04:25."
-     ],
-     [
-      "Procjena može pogriješiti za oko dva i po sata, pa je najbolje gledati nebo prije zore.",
-      "The estimate may be wrong by about two and a half hours, so it is best to watch the sky before dawn."
-     ]
-    ],
-    [
-     [
-      "U idealnim uslovima vidi se do 80 meteora na sat, ali ih je obično manje.",
-      "In ideal conditions up to 80 meteors an hour can be seen, but there are usually fewer."
-     ],
-     [
-      "Teleskop nije potreban, već samo vedro nebo i mjesto daleko od gradskih svjetala.",
-      "A telescope is not needed, only a clear sky and a place far from city lights."
-     ],
-     [
-      "Najveći puni Mjesec u godini bit će 22. januara.",
-      "The largest full Moon of the year will be on 22 January."
-     ]
-    ],
-    [
-     [
-      "Najvažniji događaj je pomračenje Sunca 2. augusta.",
-      "The most important event is the solar eclipse on 2 August."
-     ],
-     [
-      "Potpuno će se vidjeti u južnoj Španiji, sjevernoj Africi i na Arapskom poluostrvu.",
-      "It will be seen as total in southern Spain, northern Africa and on the Arabian Peninsula."
-     ],
-     [
-      "U BiH će biti djelimično, a u Sarajevu će Mjesec pokriti oko 60 posto Sunca.",
-      "In BiH it will be partial, and in Sarajevo the Moon will cover about 60 percent of the Sun."
-     ],
-     [
-      "Tamo počinje u 10:11, a završava u 12:32.",
-      "It starts there at 10:11 and ends at 12:32."
-     ],
-     [
-      "Najviše će se vidjeti u Trebinju, gdje će biti pokriveno oko 66 posto.",
-      "The most will be seen in Trebinje, where about 66 percent will be covered."
-     ],
-     [
-      "Pomračenje se ne smije gledati bez posebne zaštite, a obične sunčane naočale nisu dovoljne.",
-      "The eclipse must not be watched without special protection, and ordinary sunglasses are not enough."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zvijezda padalica",
-     "shooting star"
-    ],
-    [
-     "pomračenje",
-     "eclipse"
-    ],
-    [
-     "nebo",
-     "sky"
-    ],
-    [
-     "zora",
-     "dawn"
-    ],
-    [
-     "vedar",
-     "clear (sky)"
-    ],
-    [
-     "djelimičan",
-     "partial"
-    ],
-    [
-     "pokriti",
-     "to cover"
-    ],
-    [
-     "zaštita",
-     "protection"
-    ]
-   ]
-  },
-  {
-   "id": "261231140",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/identifikovani-turski-drzavljani-koji-su-stradali-u-pozaru-na-bentbasi-u-austriji-im-klanjana-dzenaza-u-odsustvu/261231140",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231140.jpg",
-   "published": "2026-12-31T13:14:00+01:00",
-   "title": [
-    "Turski bračni par poginuo u požaru na Bentbaši",
-    "A Turkish married couple died in the fire at Bentbaša"
-   ],
-   "body": [
-    [
-     [
-      "Dvoje turskih državljana koji su poginuli u požaru u Sarajevu bili su bračni par İbrahim i Neslihan Ünal.",
-      "The two Turkish citizens who died in the fire in Sarajevo were the married couple İbrahim and Neslihan Ünal."
-     ],
-     [
-      "To su nakon DNK analize objavili turski mediji.",
-      "Turkish media reported this after a DNA analysis."
-     ],
-     [
-      "Oni su živjeli u austrijskom gradu Hohenemsu, a u BiH su došli na odmor.",
-      "They lived in the Austrian town of Hohenems and had come to BiH on holiday."
-     ]
-    ],
-    [
-     [
-      "Požar je izbio 25. decembra oko 2:05 u restoranu \"Bazeni\" pored rijeke Miljacke.",
-      "The fire broke out on 25 December at about 2:05 a.m. in the restaurant \"Bazeni\" by the river Miljacka."
-     ],
-     [
-      "Vatru je satima gasilo 40 vatrogasaca sa 13 vozila.",
-      "Forty firefighters with 13 vehicles fought the fire for hours."
-     ],
-     [
-      "Poginule su tri osobe, a treća žrtva je vlasnik restorana, advokat Fuad Čolpa.",
-      "Three people died, and the third victim is the owner of the restaurant, lawyer Fuad Čolpa."
-     ],
-     [
-      "Policija je uhapsila Armina Bajraktarevića (32) zbog sumnje da je namjerno izazvao požar.",
-      "Police arrested Armin Bajraktarević (32) on suspicion that he caused the fire on purpose."
-     ],
-     [
-      "On je tokom ispitivanja priznao djelo, a sud mu je odredio jednomjesečni pritvor.",
-      "He confessed to the act during questioning, and the court ordered one month of detention for him."
-     ]
-    ],
-    [
-     [
-      "U džamiji u Hohenemsu već je klanjana dženaza, muslimanska molitva za umrle, u odsustvu.",
-      "At the mosque in Hohenems a dženaza, the Muslim prayer for the dead, has already been held in absentia."
-     ],
-     [
-      "Kada se završe službene procedure u BiH, tijela će biti prevezena u Tursku.",
-      "When the official procedures in BiH are finished, the bodies will be taken to Turkey."
-     ],
-     [
-      "Bračni par bit će sahranjen u svom rodnom selu Ayaz, a istraga o požaru još traje.",
-      "The couple will be buried in their home village of Ayaz, and the investigation into the fire is still going on."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "požar",
-     "fire"
-    ],
-    [
-     "bračni par",
-     "married couple"
-    ],
-    [
-     "državljanin",
-     "citizen"
-    ],
-    [
-     "vatrogasac",
-     "firefighter"
-    ],
-    [
-     "žrtva",
-     "victim"
-    ],
-    [
-     "pritvor",
-     "detention"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "dženaza",
-     "Muslim funeral prayer"
-    ]
-   ]
-  },
-  {
-   "id": "261231129",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/finansije/prekid-bankarskih-usluga-zbog-kibernetickih-prijetnji-moguc-i-u-bih-date-preporuke-gradanima/261231129",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231129.jpg",
-   "published": "2026-12-31T13:05:00+01:00",
-   "title": [
-    "Banke u BiH mogu privremeno isključiti usluge zbog hakera",
-    "Banks in BiH may temporarily switch off services because of hackers"
-   ],
-   "body": [
-    [
-     [
-      "Banke u BiH uvode dodatne mjere zaštite jer su hakerski napadi u Evropi i regiji sve jači.",
-      "Banks in BiH are introducing additional protection measures because hacker attacks in Europe and the region are getting stronger."
-     ],
-     [
-      "Udruženje banaka BiH kaže da novac i podaci klijenata za sada nisu ugroženi.",
-      "The Association of Banks of BiH says that clients' money and data are not in danger for now."
-     ],
-     [
-      "Ipak, neke digitalne usluge mogle bi povremeno biti isključene.",
-      "Still, some digital services could be switched off from time to time."
-     ]
-    ],
-    [
-     [
-      "Banka može sama isključiti mobilno ili elektronsko bankarstvo ako procijeni da je rizik od napada veći.",
-      "A bank can itself switch off mobile or electronic banking if it judges that the risk of an attack is higher."
-     ],
-     [
-      "To ne znači da je napad uspio ili da banka ima finansijske probleme.",
-      "This does not mean that an attack has succeeded or that the bank has financial problems."
-     ],
-     [
-      "Udruženje priznaje da takvi prekidi mogu otežati svakodnevni život, pa banke žele da oni traju što kraće.",
-      "The Association admits that such interruptions can make everyday life harder, so banks want them to last as short a time as possible."
-     ]
-    ],
-    [
-     [
-      "Građani trebaju paziti i na prevare, jer kriminalci mogu iskoristiti strah od napada.",
-      "Citizens should also watch out for scams, because criminals can take advantage of the fear of attacks."
-     ],
-     [
-      "Oni šalju lažne poruke, a uz pomoć umjetne inteligencije mogu imitirati i glas poznate osobe.",
-      "They send fake messages, and with the help of artificial intelligence they can even imitate the voice of a familiar person."
-     ],
-     [
-      "PIN, lozinku i sigurnosni kod ne treba dati nikome, čak ni osobi koja kaže da radi u banci.",
-      "A PIN, password and security code should not be given to anyone, not even to a person who says they work at the bank."
-     ],
-     [
-      "Linkove iz sumnjivih poruka ne treba otvarati.",
-      "Links from suspicious messages should not be opened."
-     ],
-     [
-      "Ko primijeti nešto sumnjivo, treba odmah nazvati svoju banku na njen zvanični broj.",
-      "Anyone who notices something suspicious should immediately call their bank on its official number."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "usluga",
-     "service"
-    ],
-    [
-     "zaštita",
-     "protection"
-    ],
-    [
-     "prekid",
-     "interruption"
-    ],
-    [
-     "prevara",
-     "scam, fraud"
-    ],
-    [
-     "lozinka",
-     "password"
-    ],
-    [
-     "sumnjiv",
-     "suspicious"
-    ],
-    [
-     "umjetna inteligencija",
-     "artificial intelligence"
-    ],
-    [
-     "podaci",
-     "data"
-    ]
-   ]
-  },
-  {
-   "id": "261231135",
-   "source": "Klix.ba",
-   "section": "Biznis",
-   "url": "https://www.klix.ba/biznis/ekonomija/nedostaje-vozaca-i-zidara-fbih-od-sutra-olaksava-dolazak-stranih-radnika/261231135",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231135.jpg",
-   "published": "2026-12-31T13:04:00+01:00",
-   "title": [
-    "Federacija BiH od sutra lakše zapošljava strane radnike",
-    "The Federation of BiH will hire foreign workers more easily from tomorrow"
-   ],
-   "body": [
-    [
-     [
-      "Firme u Federaciji BiH od 1. januara moći će lakše zaposliti strance u 91 zanimanju.",
-      "From 1 January, companies in the Federation of BiH will be able to hire foreigners more easily in 91 occupations."
-     ],
-     [
-      "To su zanimanja za koja nema dovoljno domaćih radnika.",
-      "These are occupations for which there are not enough domestic workers."
-     ],
-     [
-      "Za njih se prije izdavanja radne dozvole neće provjeravati da li na birou ima domaćih radnika.",
-      "For them, there will be no check before a work permit is issued on whether domestic workers are registered at the employment bureau."
-     ],
-     [
-      "Ostale uslove iz zakona poslodavci i dalje moraju ispuniti.",
-      "Employers must still meet the other conditions set by law."
-     ]
-    ],
-    [
-     [
-      "Na listi za sve kantone nalazi se 50 zanimanja.",
-      "There are 50 occupations on the list for all cantons."
-     ],
-     [
-      "Među njima su zidari, tesari, vozači autobusa, dostavljači, barmeni i pomoćni kuhari.",
-      "Among them are bricklayers, carpenters, bus drivers, couriers, bartenders and assistant cooks."
-     ],
-     [
-      "U Kantonu Sarajevo nedostaju i radnici u još 11 zanimanja, na primjer vodoinstalateri i vozači teretnih vozila.",
-      "In Sarajevo Canton, workers are also lacking in 11 more occupations, for example plumbers and drivers of goods vehicles."
-     ],
-     [
-      "IT inženjeri su na listi u pet kantona, ali Sarajevo nije među njima.",
-      "IT engineers are on the list in five cantons, but Sarajevo is not among them."
-     ]
-    ],
-    [
-     [
-      "Odluku je 21. decembra donio Federalni zavod za zapošljavanje, a važit će do kraja 2027. godine.",
-      "The decision was made on 21 December by the Federal Employment Institute, and it will be valid until the end of 2027."
-     ],
-     [
-      "Lista je napravljena prema broju nezaposlenih i potrebama privrede.",
-      "The list was made according to the number of unemployed people and the needs of the economy."
-     ],
-     [
-      "Zavod će pratiti tržište rada, pa se lista može promijeniti ili proširiti.",
-      "The Institute will monitor the labour market, so the list may be changed or expanded."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zanimanje",
-     "occupation"
-    ],
-    [
-     "poslodavac",
-     "employer"
-    ],
-    [
-     "radna dozvola",
-     "work permit"
-    ],
-    [
-     "zaposliti",
-     "to hire"
-    ],
-    [
-     "nedostajati",
-     "to be lacking"
-    ],
-    [
-     "zidar",
-     "bricklayer"
-    ],
-    [
-     "tržište rada",
-     "labour market"
-    ],
-    [
-     "uslov",
-     "condition"
-    ]
-   ]
-  },
-  {
-   "id": "261231134",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/film-tv/film-dune-part-three-prikazan-u-kini-nakon-otkazivanja-ranijih-projekcija/261231134",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231134.jpg",
-   "published": "2026-12-31T13:01:00+01:00",
-   "title": [
-    "Film \"Dune: Part Three\" ipak stigao u kina u Kini",
-    "The film \"Dune: Part Three\" has reached cinemas in China after all"
-   ],
-   "body": [
-    [
-     [
-      "Film \"Dune: Part Three\" počeo se u četvrtak prikazivati u Kini, iako to do kraja nije bilo sigurno.",
-      "The film \"Dune: Part Three\" began showing in China on Thursday, although this was not certain until the end."
-     ],
-     [
-      "Ranije projekcije bile su otkazane zbog spora oko jednog kostima.",
-      "Earlier screenings had been cancelled because of a dispute over one costume."
-     ],
-     [
-      "Dizajnerica kostima rekla je u intervjuu da je jedan kostim Timothéeja Chalameta inspirisao Dalaj-lama.",
-      "The costume designer said in an interview that one of Timothée Chalamet's outfits was inspired by the Dalai Lama."
-     ]
-    ],
-    [
-     [
-      "Dalaj-lama je duhovni vođa tibetanskih budista i živi izvan Kine.",
-      "The Dalai Lama is the spiritual leader of Tibetan Buddhists and lives outside China."
-     ],
-     [
-      "Kineska vlada ga smatra separatistom, pa je svako spominjanje njegovog imena u Kini osjetljivo.",
-      "The Chinese government considers him a separatist, so any mention of his name in China is sensitive."
-     ],
-     [
-      "On kaže da ne traži nezavisnost, nego veću autonomiju za Tibet.",
-      "He says that he is not seeking independence, but greater autonomy for Tibet."
-     ],
-     [
-      "Svaki film u Kini mora dobiti dozvolu državne filmske uprave, koja može tražiti promjene ili ga odbiti.",
-      "Every film in China must get a permit from the state film administration, which can ask for changes or reject it."
-     ]
-    ],
-    [
-     [
-      "U jednom kinu u Pekingu publika je došla već prvog dana.",
-      "At one cinema in Beijing, the audience came on the very first day."
-     ],
-     [
-      "Gledalac Frank Sun rekao je da je bio zabrinut, ali da je na kraju sve bilo u redu.",
-      "Viewer Frank Sun said that he had been worried, but that in the end everything was fine."
-     ],
-     [
-      "Neki su požurili jer su se bojali da se film neće dugo prikazivati.",
-      "Some hurried because they were afraid that the film would not be shown for long."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "projekcija",
-     "screening"
-    ],
-    [
-     "otkazati",
-     "to cancel"
-    ],
-    [
-     "kostim",
-     "costume"
-    ],
-    [
-     "osjetljiv",
-     "sensitive"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "nezavisnost",
-     "independence"
-    ],
-    [
-     "zabrinut",
-     "worried"
-    ],
-    [
-     "uprava",
-     "administration"
     ]
    ]
   }
