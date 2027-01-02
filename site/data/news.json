@@ -1,18 +1,924 @@
 {
- "updated": "2027-01-02T07:43:51+01:00",
+ "updated": "2027-01-02T13:43:38+01:00",
  "front": [
-  "270102013",
-  "270102014",
-  "270102016",
-  "270102023",
-  "270102027",
-  "270102035",
-  "270101177",
-  "270101196",
+  "270102081",
+  "270102093",
+  "270102127",
+  "270102133",
+  "270102131",
+  "270102126",
+  "270102092",
+  "261229078",
   "270102031",
-  "270102021"
+  "270102097"
  ],
  "articles": [
+  {
+   "id": "270102093",
+   "source": "Klix.ba",
+   "section": "Biznis",
+   "url": "https://www.klix.ba/biznis/ekonomija/kroz-tendere-u-2026-proslo-sest-milijardi-km-za-vecinu-ugovora-jedna-ponuda/270102093",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102093.jpg",
+   "published": "2027-01-02T13:33:00+01:00",
+   "title": [
+    "Većina tendera u BiH prošle godine imala samo jednu ponudu",
+    "Most tenders in BiH last year had only one bid"
+   ],
+   "body": [
+    [
+     [
+      "Institucije i javna preduzeća u BiH potpisali su u 2026. godini ugovore vrijedne 6,51 milijardu KM bez PDV-a.",
+      "Institutions and public companies in BiH signed contracts worth 6.51 billion KM without VAT in 2026."
+     ],
+     [
+      "Više od šest milijardi prošlo je kroz tendere, odnosno javne pozive na koje se firme mogu prijaviti.",
+      "More than six billion went through tenders, that is, public calls that companies can apply to."
+     ],
+     [
+      "Podaci s portala e-Nabavke pokazuju da je skoro 58 posto tih ugovora imalo samo jednu ponudu.",
+      "Data from the e-Nabavke portal show that almost 58 percent of those contracts had only one bid."
+     ]
+    ],
+    [
+     [
+      "Takvih ugovora bilo je 25.890, a vrijede oko 3,9 milijardi KM.",
+      "There were 25,890 such contracts, and they are worth about 3.9 billion KM."
+     ],
+     [
+      "Jedna ponuda ne znači da je postupak bio nepravilan, ali tada institucija nema s čim uporediti cijenu.",
+      "One bid does not mean that the procedure was irregular, but then the institution has nothing to compare the price with."
+     ],
+     [
+      "Najveći ugovor godine je gradnja plinovoda od Šepka do Novog Grada za 879,9 miliona KM.",
+      "The biggest contract of the year is the construction of a gas pipeline from Šepak to Novi Grad for 879.9 million KM."
+     ],
+     [
+      "Posao je dobila grupa od pet firmi iz Srbije i Republike Srpske, koja je jedina poslala ponudu.",
+      "The job went to a group of five companies from Serbia and Republika Srpska, which was the only one to send a bid."
+     ],
+     [
+      "Sistem za biometrijsku provjeru birača na izborima vrijedi 74,5 miliona KM i za njega su stigle četiri ponude.",
+      "The system for biometric checking of voters at elections is worth 74.5 million KM, and four bids arrived for it."
+     ]
+    ],
+    [
+     [
+      "Institucije su najviše ugovora, njih više od 162.000, potpisale direktno i bez tendera.",
+      "The institutions signed most of the contracts, more than 162,000 of them, directly and without a tender."
+     ],
+     [
+      "Ipak, to su uglavnom mali poslovi i čine manje od tri posto ukupne vrijednosti.",
+      "Still, these are mostly small jobs and make up less than three percent of the total value."
+     ],
+     [
+      "Neki ugovori traju više godina, pa sav novac nije potrošen u 2026. godini.",
+      "Some contracts last several years, so not all of the money was spent in 2026."
+     ],
+     [
+      "Konačne brojke mogle bi biti i malo veće, jer neki ugovori iz decembra još nisu objavljeni.",
+      "The final figures could be a little higher, because some contracts from December have not been published yet."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "ugovor",
+     "contract"
+    ],
+    [
+     "ponuda",
+     "bid, offer"
+    ],
+    [
+     "tender",
+     "tender"
+    ],
+    [
+     "preduzeće",
+     "company"
+    ],
+    [
+     "plinovod",
+     "gas pipeline"
+    ],
+    [
+     "vrijednost",
+     "value"
+    ],
+    [
+     "uporediti",
+     "to compare"
+    ],
+    [
+     "birač",
+     "voter"
+    ]
+   ]
+  },
+  {
+   "id": "270102081",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/jedanaest-republikanaca-dijeli-trumpa-od-smjene-moze-li-ga-iran-kostati-fotelje/270102081",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102081.jpg",
+   "published": "2027-01-02T13:17:00+01:00",
+   "title": [
+    "Demokrate žele smijeniti Trumpa, ali im treba 11 republikanaca",
+    "Democrats want to remove Trump, but they need 11 Republicans"
+   ],
+   "body": [
+    [
+     [
+      "Demokrate u nedjelju preuzimaju oba doma američkog Kongresa i već prvog dana žele pokrenuti opoziv Donalda Trumpa.",
+      "The Democrats take over both chambers of the US Congress on Sunday and want to start the impeachment of Donald Trump on the very first day."
+     ],
+     [
+      "Razlog su napadi na Iran i Kubu.",
+      "The reason is the attacks on Iran and Cuba."
+     ],
+     [
+      "Prijedlog će podnijeti nova zastupnica iz Kalifornije Angela Gonzales-Torres, a to je na mreži X objavio njen kolega Ro Khanna.",
+      "The proposal will be submitted by the new representative from California, Angela Gonzales-Torres, as her colleague Ro Khanna announced on X."
+     ],
+     [
+      "Khanna je napisao da je Trump ponovo počeo nezakonit rat i da demokrate nemaju izbora.",
+      "Khanna wrote that Trump has again started an illegal war and that the Democrats have no choice."
+     ]
+    ],
+    [
+     [
+      "Za opoziv u Predstavničkom domu dovoljna je obična većina, a demokrate imaju 260 od 435 mjesta.",
+      "A simple majority is enough for impeachment in the House of Representatives, and the Democrats have 260 of the 435 seats."
+     ],
+     [
+      "Ipak, ishod nije siguran, jer neki demokrate ne misle da je to pravi potez.",
+      "Still, the outcome is not certain, because some Democrats do not think it is the right move."
+     ],
+     [
+      "O smjeni odlučuje Senat, gdje je potrebno 67 od 100 glasova.",
+      "The Senate decides on removal, where 67 of 100 votes are needed."
+     ],
+     [
+      "Demokrate računaju na 56 glasova, pa im treba još najmanje 11 republikanaca.",
+      "The Democrats are counting on 56 votes, so they need at least 11 Republicans as well."
+     ]
+    ],
+    [
+     [
+      "Predstavnički dom je već dva puta pokrenuo opoziv Trumpa, ali ga je Senat oba puta oslobodio.",
+      "The House of Representatives has already impeached Trump twice, but the Senate acquitted him both times."
+     ],
+     [
+      "U drugom slučaju protiv njega je glasalo sedam republikanskih senatora.",
+      "In the second case, seven Republican senators voted against him."
+     ],
+     [
+      "Nakon novih napada nekoliko poznatih republikanaca javno je podržalo predsjednika.",
+      "After the new attacks, several well-known Republicans publicly supported the president."
+     ],
+     [
+      "Vodstvo demokrata zato prvo želi glasanje o prekidu vojnih operacija u Iranu i na Kubi.",
+      "The Democratic leadership therefore first wants a vote on ending the military operations in Iran and Cuba."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "opoziv",
+     "impeachment"
+    ],
+    [
+     "smijeniti",
+     "to remove from office"
+    ],
+    [
+     "većina",
+     "majority"
+    ],
+    [
+     "glas",
+     "vote"
+    ],
+    [
+     "ishod",
+     "outcome"
+    ],
+    [
+     "podržati",
+     "to support"
+    ],
+    [
+     "nezakonit",
+     "illegal"
+    ]
+   ]
+  },
+  {
+   "id": "270102131",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/nakon-napada-na-mashhad-na-hamneijevom-kanalu-objavljena-sura-o-bozijoj-pomoci-i-pobjedi/270102131",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102131.jpg",
+   "published": "2027-01-02T12:38:00+01:00",
+   "title": [
+    "Na kanalu iranskog vođe objavljena sura o pobjedi",
+    "A surah about victory published on the Iranian leader's channel"
+   ],
+   "body": [
+    [
+     [
+      "Na službenom Telegram kanalu iranskog vrhovnog vođe Mojtabe Hamneija objavljena je kratka sura, odnosno poglavlje iz svete knjige islama.",
+      "A short surah, that is, a chapter of the holy book of Islam, has been published on the official Telegram channel of Iran's supreme leader Mojtaba Khamenei."
+     ],
+     [
+      "To je prva objava otkako je Izrael rekao da je Hamnei bio meta napada u gradu Mashhadu.",
+      "It is the first post since Israel said that Khamenei was the target of an attack in the city of Mashhad."
+     ],
+     [
+      "U njoj se ne spominju ni napadi, ni njegovo zdravlje, ni mjesto gdje se nalazi.",
+      "It does not mention the attacks, his health, or the place where he is."
+     ]
+    ],
+    [
+     [
+      "Objavljena je sura En-Nasr, koja je 110. po redu i ima samo tri ajeta, odnosno rečenice.",
+      "The surah published is En-Nasr, which is the 110th in order and has only three ayahs, that is, verses."
+     ],
+     [
+      "Ona govori o Božijoj pomoći i pobjedi, a vjernike poziva da slave Boga i traže oprost.",
+      "It speaks about God's help and victory, and calls on believers to praise God and seek forgiveness."
+     ],
+     [
+      "Tradicionalno se povezuje s osvajanjem Mekke.",
+      "It is traditionally connected with the conquest of Mecca."
+     ],
+     [
+      "Iranski portal Entekhab smatra da je objava odgovor na američke i izraelske napade.",
+      "The Iranian portal Entekhab believes that the post is a response to the American and Israeli attacks."
+     ]
+    ],
+    [
+     [
+      "Hamnei je prvi ajet ove sure koristio i ranije, kako piše libanski Al-Manar.",
+      "Khamenei has also used the first verse of this surah before, as the Lebanese Al-Manar writes."
+     ],
+     [
+      "Tada je bio dio poruke u čast Hassana Nasrallaha, vođe Hezbollaha.",
+      "At that time it was part of a message in honour of Hassan Nasrallah, the leader of Hezbollah."
+     ],
+     [
+      "Glasnogovornik izraelske vojske Effie Defrin potvrdio je u subotu ujutro da je Hamnei bio meta.",
+      "The spokesman of the Israeli army, Effie Defrin, confirmed on Saturday morning that Khamenei was the target."
+     ],
+     [
+      "Rekao je da vojska još provjerava rezultat napada i da će kasnije dati više informacija.",
+      "He said that the army is still checking the result of the attack and that it will give more information later."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "vođa",
+     "leader"
+    ],
+    [
+     "objava",
+     "post, announcement"
+    ],
+    [
+     "pobjeda",
+     "victory"
+    ],
+    [
+     "pomoć",
+     "help"
+    ],
+    [
+     "vjernik",
+     "believer"
+    ],
+    [
+     "oprost",
+     "forgiveness"
+    ],
+    [
+     "glasnogovornik",
+     "spokesman"
+    ]
+   ]
+  },
+  {
+   "id": "270102133",
+   "source": "Klix.ba",
+   "section": "Svijet",
+   "url": "https://www.klix.ba/vijesti/svijet/izraelska-vojska-gadamo-najvece-iransko-postrojenje-za-uranij-u-natanzu-tajno-su-ga-obnavljali/270102133",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102133.jpg",
+   "published": "2027-01-02T12:27:00+01:00",
+   "title": [
+    "Izrael napao najveće iransko postrojenje za uranij u Natanzu",
+    "Israel attacked Iran's largest uranium facility in Natanz"
+   ],
+   "body": [
+    [
+     [
+      "Izraelska vojska objavila je u subotu da napada najveće iransko postrojenje za obogaćivanje uranija.",
+      "The Israeli army announced on Saturday that it is attacking Iran's largest uranium enrichment facility."
+     ],
+     [
+      "Ono se nalazi u Natanzu, u centralnom dijelu zemlje, oko 220 kilometara od Teherana.",
+      "It is located in Natanz, in the central part of the country, about 220 kilometres from Tehran."
+     ],
+     [
+      "Vojska je vijest objavila na mreži X malo poslije 12 sati, dok je napad još trajao.",
+      "The army published the news on X shortly after 12 o'clock, while the attack was still going on."
+     ],
+     [
+      "Za sada nije rekla kolika je šteta.",
+      "For now it has not said how big the damage is."
+     ]
+    ],
+    [
+     [
+      "Izrael tvrdi da je Iran tajno obnavljao ovo mjesto nakon ranijih napada.",
+      "Israel claims that Iran was secretly rebuilding this site after earlier attacks."
+     ],
+     [
+      "Dokaze za to nije pokazao, ali je najavio da će kasnije objaviti više detalja.",
+      "It did not show evidence for this, but announced that it would publish more details later."
+     ],
+     [
+      "Postrojenje je, prema izraelskoj vojsci, bilo teško oštećeno u operaciji koja je počela 28. februara 2026.",
+      "According to the Israeli army, the facility was heavily damaged in an operation that began on 28 February 2026."
+     ],
+     [
+      "Tada su Izrael i SAD zajedno napali Iran.",
+      "At that time Israel and the USA attacked Iran together."
+     ]
+    ],
+    [
+     [
+      "Natanz je bio meta i u ratu koji je u junu 2025. trajao 12 dana.",
+      "Natanz was also a target in the war that lasted 12 days in June 2025."
+     ],
+     [
+      "Međunarodna agencija za atomsku energiju tada je potvrdila da je uništen dio postrojenja iznad zemlje.",
+      "The International Atomic Energy Agency confirmed at the time that the part of a facility above ground had been destroyed."
+     ],
+     [
+      "Ista agencija je u subotu potvrdila i napad na nuklearno postrojenje Fordow.",
+      "The same agency also confirmed on Saturday an attack on the Fordow nuclear facility."
+     ],
+     [
+      "Iranske vlasti su joj javile da nivo radijacije izvan tog kompleksa nije porastao.",
+      "The Iranian authorities informed it that the level of radiation outside that complex has not risen."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "postrojenje",
+     "facility, plant"
+    ],
+    [
+     "uranij",
+     "uranium"
+    ],
+    [
+     "šteta",
+     "damage"
+    ],
+    [
+     "tajno",
+     "secretly"
+    ],
+    [
+     "dokaz",
+     "evidence, proof"
+    ],
+    [
+     "meta",
+     "target"
+    ],
+    [
+     "uništiti",
+     "to destroy"
+    ]
+   ]
+  },
+  {
+   "id": "270102126",
+   "source": "Klix.ba",
+   "section": "Sport",
+   "url": "https://www.klix.ba/sport/nogomet/sef-adidasa-progovorio-o-prekidu-decenijskog-partnerstva-saznali-smo-to-30-minuta-prije-objave/270102126",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102126.jpg",
+   "published": "2027-01-02T12:25:00+01:00",
+   "title": [
+    "Šef Adidasa: Za odluku Nijemaca saznali smo 30 minuta ranije",
+    "Adidas boss: We learned of the Germans' decision 30 minutes earlier"
+   ],
+   "body": [
+    [
+     [
+      "Njemačka fudbalska reprezentacija od 1. januara nosi dresove kompanije Nike.",
+      "The German national football team has been wearing Nike shirts since 1 January."
+     ],
+     [
+      "Tako je nakon 77 godina završila njena saradnja s Adidasom.",
+      "That is how its cooperation with Adidas ended after 77 years."
+     ],
+     [
+      "Direktor Adidasa Bjorn Gulden govorio je o tome za njemački list Welt am Sonntag.",
+      "Adidas director Bjorn Gulden spoke about it to the German newspaper Welt am Sonntag."
+     ],
+     [
+      "Rekao je da savez ima pravo promijeniti partnera, ali da je način bio čudan.",
+      "He said that the association has the right to change partners, but that the way it was done was strange."
+     ]
+    ],
+    [
+     [
+      "Gulden je 2024. godine u Frankfurtu bio na predstavljanju ponude svoje kompanije.",
+      "In 2024 Gulden was in Frankfurt at the presentation of his company's offer."
+     ],
+     [
+      "Već sljedećeg dana nazvao ga je predsjednik saveza Bernd Neuendorf.",
+      "The very next day the president of the association, Bernd Neuendorf, called him."
+     ],
+     [
+      "Rekao mu je da su izabrali Nike i da će to objaviti za 30 minuta.",
+      "He told him that they had chosen Nike and that they would announce it in 30 minutes."
+     ],
+     [
+      "Gulden je očekivao još jedan razgovor, jer su dvije strane dugo radile zajedno.",
+      "Gulden expected one more conversation, because the two sides had worked together for a long time."
+     ]
+    ],
+    [
+     [
+      "Prema nezvaničnim procjenama, ponuda Nikea vrijedi oko 100 miliona eura.",
+      "According to unofficial estimates, Nike's offer is worth about 100 million euros."
+     ],
+     [
+      "Gulden sumnja da je Nike platio mnogo više od Adidasa, ali je savez 2024. tvrdio suprotno.",
+      "Gulden doubts that Nike paid much more than Adidas, but in 2024 the association claimed the opposite."
+     ],
+     [
+      "Savez je kratak rok objasnio time što su ponude poslale kompanije s berze.",
+      "The association explained the short notice by the fact that the offers came from companies listed on the stock exchange."
+     ],
+     [
+      "Zato su svi morali dobiti informaciju u isto vrijeme.",
+      "That is why everyone had to get the information at the same time."
+     ],
+     [
+      "Novi ugovor s Nikeom traje do kraja 2034. godine.",
+      "The new contract with Nike lasts until the end of 2034."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "dres",
+     "jersey, shirt"
+    ],
+    [
+     "saradnja",
+     "cooperation"
+    ],
+    [
+     "savez",
+     "association, federation"
+    ],
+    [
+     "ponuda",
+     "offer"
+    ],
+    [
+     "čudan",
+     "strange"
+    ],
+    [
+     "sumnjati",
+     "to doubt"
+    ],
+    [
+     "berza",
+     "stock exchange"
+    ],
+    [
+     "rok",
+     "deadline, time limit"
+    ]
+   ]
+  },
+  {
+   "id": "270102127",
+   "source": "Klix.ba",
+   "section": "BiH",
+   "url": "https://www.klix.ba/vijesti/bih/zatvoren-autoput-od-zenice-prema-zepcu-kolona-duza-od-10-kilometara/270102127",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102127.jpg",
+   "published": "2027-01-02T12:14:00+01:00",
+   "title": [
+    "Autoput od Zenice prema Žepču zatvoren zbog velike gužve",
+    "Motorway from Zenica towards Žepče closed because of heavy traffic"
+   ],
+   "body": [
+    [
+     [
+      "Novi dio autoputa od Zenice prema Žepču bio je u subotu zatvoren za saobraćaj.",
+      "The new part of the motorway from Zenica towards Žepče was closed to traffic on Saturday."
+     ],
+     [
+      "Čitaoci portala Klix.ba javili su da se na putu napravila velika kolona vozila.",
+      "Readers of the Klix.ba portal reported that a long queue of vehicles had formed on the road."
+     ],
+     [
+      "Prema njihovim riječima, kolona ide od Zenice prema tunelu Bosna i duža je od 10 kilometara.",
+      "According to them, the queue goes from Zenica towards the Bosna tunnel and is longer than 10 kilometres."
+     ],
+     [
+      "Na ulazu u tunel stoji znak da je zatvoren.",
+      "At the entrance to the tunnel there is a sign saying that it is closed."
+     ]
+    ],
+    [
+     [
+      "Problem je veliki broj automobila na naplatnim kućicama Golubinja, gdje vozači plaćaju cestarinu.",
+      "The problem is the large number of cars at the Golubinja toll booths, where drivers pay the toll."
+     ],
+     [
+      "Kada je tamo gužva, Autoceste FBiH povremeno zatvaraju tunel.",
+      "When it is crowded there, Autoceste FBiH closes the tunnel from time to time."
+     ],
+     [
+      "Nakon toga vozila puštaju postepeno prema Žepču, da bi gužva bila manja.",
+      "After that they let vehicles through gradually towards Žepče, so that there is less congestion."
+     ],
+     [
+      "Kompanija se još nije oglasila o zastoju u subotu.",
+      "The company has not yet commented on Saturday's hold-up."
+     ]
+    ],
+    [
+     [
+      "Ovaj dio autoputa dug je oko 20 kilometara, a otvoren je 4. novembra prošle godine.",
+      "This part of the motorway is about 20 kilometres long, and it was opened on 4 November last year."
+     ],
+     [
+      "On povezuje sjever Zenice i Golubinju, a završava na izlazu iz tunela Bosna.",
+      "It connects the north of Zenica and Golubinja, and ends at the exit of the Bosna tunnel."
+     ],
+     [
+      "Tunel je dug oko 3,6 kilometara i najduži je na ovoj dionici.",
+      "The tunnel is about 3.6 kilometres long and is the longest on this section."
+     ],
+     [
+      "Autoput je dio Koridora 5C.",
+      "The motorway is part of Corridor 5C."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "autoput",
+     "motorway"
+    ],
+    [
+     "kolona",
+     "queue, line of vehicles"
+    ],
+    [
+     "gužva",
+     "crowd, traffic jam"
+    ],
+    [
+     "saobraćaj",
+     "traffic"
+    ],
+    [
+     "cestarina",
+     "road toll"
+    ],
+    [
+     "postepeno",
+     "gradually"
+    ],
+    [
+     "izlaz",
+     "exit"
+    ]
+   ]
+  },
+  {
+   "id": "261229078",
+   "source": "Klix.ba",
+   "section": "Magazin",
+   "url": "https://www.klix.ba/magazin/kultura/sta-je-obiljezilo-bh-kulturu-u-2026-merlinovi-koncerti-harrelson-na-sff-u-the-prodigy-80-godina-opere-nps/261229078",
+   "image": "https://static.klix.ba/media/images/vijesti/b_261229078.jpg",
+   "published": "2027-01-02T11:54:00+01:00",
+   "title": [
+    "Veliki koncerti i rekordna kina obilježili kulturu u BiH 2026.",
+    "Big concerts and record cinemas marked culture in BiH in 2026"
+   ],
+   "body": [
+    [
+     [
+      "Kulturnu 2026. godinu u BiH obilježili su veliki koncerti, filmovi i nove predstave.",
+      "The cultural year 2026 in BiH was marked by big concerts, films and new plays."
+     ],
+     [
+      "Dino Merlin je tri večeri pjevao na stadionu Koševo u Sarajevu, pred više od 150.000 ljudi ukupno.",
+      "Dino Merlin sang for three nights at the Koševo stadium in Sarajevo, in front of more than 150,000 people in total."
+     ],
+     [
+      "Zdravko Čolić je u proljeće održao pet koncerata u Zetri, prvih u Sarajevu nakon osam godina.",
+      "In spring Zdravko Čolić held five concerts in Zetra, his first in Sarajevo in eight years."
+     ],
+     [
+      "U augustu je na stadionu Grbavica svirala i britanska grupa The Prodigy.",
+      "In August the British band The Prodigy also played at the Grbavica stadium."
+     ]
+    ],
+    [
+     [
+      "Na Sarajevo Film Festivalu nagradu je dobio američki glumac Woody Harrelson.",
+      "At the Sarajevo Film Festival, the American actor Woody Harrelson received an award."
+     ],
+     [
+      "On je rekao da nagradu dijeli s ljudima koji su branili grad.",
+      "He said that he shares the award with the people who defended the city."
+     ],
+     [
+      "Kina su imala najbolju godinu otkako se vode podaci, od 2014.",
+      "Cinemas had their best year since records began in 2014."
+     ],
+     [
+      "Do 9. decembra prodala su više od 1,3 miliona karata, a najgledaniji film bila je \"Svadba\".",
+      "By 9 December they had sold more than 1.3 million tickets, and the most watched film was \"Svadba\" (The Wedding)."
+     ]
+    ],
+    [
+     [
+      "U Sarajevu je u junu počela gradnja muzeja savremene umjetnosti Ars Aevi.",
+      "In June the construction of the Ars Aevi museum of contemporary art began in Sarajevo."
+     ],
+     [
+      "Nacrtao ga je poznati italijanski arhitekta Renzo Piano, a trebao bi biti gotov za dvije godine.",
+      "It was designed by the famous Italian architect Renzo Piano, and it should be finished in two years."
+     ],
+     [
+      "Opera Narodnog pozorišta Sarajevo počela je slaviti 80 godina rada.",
+      "The Opera of the Sarajevo National Theatre began celebrating 80 years of work."
+     ],
+     [
+      "Ni 2027. neće biti mirna, jer u martu i aprilu u Zetri nastupaju Bijelo dugme i Dubioza kolektiv.",
+      "Nor will 2027 be quiet, because Bijelo dugme and Dubioza kolektiv perform in Zetra in March and April."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "obilježiti",
+     "to mark"
+    ],
+    [
+     "predstava",
+     "play, show"
+    ],
+    [
+     "nagrada",
+     "award"
+    ],
+    [
+     "glumac",
+     "actor"
+    ],
+    [
+     "karta",
+     "ticket"
+    ],
+    [
+     "umjetnost",
+     "art"
+    ],
+    [
+     "pozorište",
+     "theatre"
+    ],
+    [
+     "gradnja",
+     "construction"
+    ]
+   ]
+  },
+  {
+   "id": "270102097",
+   "source": "Klix.ba",
+   "section": "Tehnologija",
+   "url": "https://www.klix.ba/scitech/nauka/svemir-u-2027-godini-proba-za-mjesec-i-lov-na-planete-poput-zemlje/270102097",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102097.jpg",
+   "published": "2027-01-02T11:25:00+01:00",
+   "title": [
+    "Šta nas čeka u svemiru tokom 2027. godine",
+    "What awaits us in space during 2027"
+   ],
+   "body": [
+    [
+     [
+      "Svemirske agencije za 2027. godinu planiraju nekoliko velikih misija.",
+      "Space agencies are planning several big missions for 2027."
+     ],
+     [
+      "NASA želi poslati četiri astronauta u misiju Artemis III, koja će trajati 14 dana.",
+      "NASA wants to send four astronauts on the Artemis III mission, which will last 14 days."
+     ],
+     [
+      "Oni ipak neće sletjeti na Mjesec, nego će ostati u orbiti oko Zemlje.",
+      "However, they will not land on the Moon, but will stay in orbit around the Earth."
+     ],
+     [
+      "Tamo će isprobati spajanje s vozilima koja će kasnije nositi ljude na Mjesec.",
+      "There they will test docking with the vehicles that will later carry people to the Moon."
+     ],
+     [
+      "NASA je plan promijenila u februaru 2026, a slijetanje je sada predviđeno za 2028. godinu.",
+      "NASA changed the plan in February 2026, and the landing is now planned for 2028."
+     ]
+    ],
+    [
+     [
+      "Evropska svemirska agencija u aprilu lansira teleskop Plato, koji ima 26 kamera.",
+      "In April the European Space Agency is launching the Plato telescope, which has 26 cameras."
+     ],
+     [
+      "On će tražiti planete slične Zemlji, na kojima bi moglo biti vode.",
+      "It will look for planets similar to Earth, where there could be water."
+     ],
+     [
+      "Naučnik Bart Vandenbussche očekuje da će pronaći između 5 i 10 sistema poput našeg.",
+      "Scientist Bart Vandenbussche expects that it will find between 5 and 10 systems like ours."
+     ],
+     [
+      "Za to će morati posmatrati iste zvijezde najmanje dvije do tri godine.",
+      "For that it will have to observe the same stars for at least two to three years."
+     ]
+    ],
+    [
+     [
+      "Kineska sonda Tianwen-2 trebala bi u novembru na Zemlju poslati materijal s jednog asteroida.",
+      "The Chinese probe Tianwen-2 should send material from an asteroid to Earth in November."
+     ],
+     [
+      "Japanska misija u augustu stiže do Marsa i pokušat će sletjeti na njegov mjesec Fobos.",
+      "A Japanese mission arrives at Mars in August and will try to land on its moon Phobos."
+     ],
+     [
+      "Indija planira svoj prvi let s ljudima u svemir.",
+      "India is planning its first flight with people into space."
+     ],
+     [
+      "Ove godine se slavi i 50 godina od lansiranja sondi Voyager, ali datumi novih misija još se mogu promijeniti.",
+      "This year also marks 50 years since the launch of the Voyager probes, but the dates of the new missions can still change."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "svemir",
+     "space, universe"
+    ],
+    [
+     "misija",
+     "mission"
+    ],
+    [
+     "sletjeti",
+     "to land"
+    ],
+    [
+     "Mjesec",
+     "Moon"
+    ],
+    [
+     "zvijezda",
+     "star"
+    ],
+    [
+     "lansirati",
+     "to launch"
+    ],
+    [
+     "sonda",
+     "probe"
+    ],
+    [
+     "posmatrati",
+     "to observe"
+    ]
+   ]
+  },
+  {
+   "id": "270102092",
+   "source": "Klix.ba",
+   "section": "Vrijeme",
+   "url": "https://www.klix.ba/vijesti/bih/snijeg-za-skijanje-na-stazama-oko-20-cm-na-vrhu-bjelasnice-blizu-metra/270102092",
+   "image": "https://static.klix.ba/media/images/vijesti/b_270102092.jpg",
+   "published": "2027-01-02T10:33:00+01:00",
+   "title": [
+    "Na Jahorinu i Bjelašnicu stiže oko 20 centimetara snijega",
+    "About 20 centimetres of snow coming to Jahorina and Bjelašnica"
+   ],
+   "body": [
+    [
+     [
+      "Skijališta na Jahorini i Bjelašnici čekaju novi snijeg, koji bi trebao početi padati u nedjelju.",
+      "The ski resorts on Jahorina and Bjelašnica are waiting for new snow, which should start falling on Sunday."
+     ],
+     [
+      "Topli južni vjetar, koji se zove jugo, ove zime je već dva puta otopio snijeg na planinama.",
+      "The warm southern wind, called jugo, has already melted the snow on the mountains twice this winter."
+     ],
+     [
+      "Na Jahorini je u subotu bilo otvoreno samo 5 od 25 staza, a snijeg je bio visok 35 centimetara.",
+      "On Jahorina only 5 of 25 slopes were open on Saturday, and the snow was 35 centimetres deep."
+     ],
+     [
+      "Skijalište na Bjelašnici nije radilo, a na vrhu je vjetar bio jači od 100 kilometara na sat.",
+      "The ski resort on Bjelašnica was not working, and at the top the wind was stronger than 100 kilometres per hour."
+     ]
+    ],
+    [
+     [
+      "U nedjelju će kiša u velikom dijelu Bosne postepeno preći u snijeg.",
+      "On Sunday the rain in a large part of Bosnia will gradually turn to snow."
+     ],
+     [
+      "Najviše snijega na stazama očekuje se u ponedjeljak, a snijeg će padati i u utorak.",
+      "Most of the snow on the slopes is expected on Monday, and it will also snow on Tuesday."
+     ],
+     [
+      "Do srijede bi na Bjelašnici moglo pasti između 20 i 23 centimetra, a na Jahorini između 17 i 22.",
+      "By Wednesday between 20 and 23 centimetres could fall on Bjelašnica, and between 17 and 22 on Jahorina."
+     ],
+     [
+      "Na samom vrhu Bjelašnice moglo bi biti mnogo više, oko 95 centimetara.",
+      "At the very top of Bjelašnica there could be much more, about 95 centimetres."
+     ]
+    ],
+    [
+     [
+      "Od ponedjeljka do srijede temperatura na planini neće biti viša od -3 stepena.",
+      "From Monday to Wednesday the temperature on the mountain will not be higher than -3 degrees."
+     ],
+     [
+      "Zbog hladnoće će skijališta moći praviti i vještački snijeg.",
+      "Because of the cold, the ski resorts will also be able to make artificial snow."
+     ],
+     [
+      "Četvrtak bi trebao biti sunčan, ali prognoza nakon toga još nije sigurna.",
+      "Thursday should be sunny, but the forecast after that is not yet certain."
+     ],
+     [
+      "Skijaši prije puta trebaju provjeriti koje staze rade i kakvo je stanje na cestama.",
+      "Before travelling, skiers should check which slopes are open and what the roads are like."
+     ]
+    ]
+   ],
+   "vocab": [
+    [
+     "snijeg",
+     "snow"
+    ],
+    [
+     "skijalište",
+     "ski resort"
+    ],
+    [
+     "staza",
+     "slope, trail"
+    ],
+    [
+     "vjetar",
+     "wind"
+    ],
+    [
+     "planina",
+     "mountain"
+    ],
+    [
+     "vještački",
+     "artificial"
+    ],
+    [
+     "prognoza",
+     "forecast"
+    ],
+    [
+     "skijaš",
+     "skier"
+    ]
+   ]
+  },
   {
    "id": "270102035",
    "source": "Klix.ba",
@@ -5092,908 +5998,6 @@
     [
      "uprava",
      "administration"
-    ]
-   ]
-  },
-  {
-   "id": "261231127",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/magazin/zanimljivosti/sarajevo-vrvi-uoci-nove-godine-gradani-uzivali-u-setnji-i-kafi-na-otvorenom/261231127",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231127.jpg",
-   "published": "2026-12-31T12:40:00+01:00",
-   "title": [
-    "Centar Sarajeva pun ljudi posljednjeg dana godine",
-    "The centre of Sarajevo is full of people on the last day of the year"
-   ],
-   "body": [
-    [
-     [
-      "Centar Sarajeva bio je posljednjeg dana 2026. godine pun ljudi.",
-      "The centre of Sarajevo was full of people on the last day of 2026."
-     ],
-     [
-      "Najživlje je bilo na Baščaršiji i u ulici Ferhadija.",
-      "It was liveliest in Baščaršija and on Ferhadija street."
-     ],
-     [
-      "Iako je zima, mnogi su kafu pili napolju, u baštama kafića i restorana.",
-      "Although it is winter, many people drank their coffee outside, in the gardens of cafés and restaurants."
-     ],
-     [
-      "U gradu nema snijega, a nebo je bilo uglavnom oblačno.",
-      "There is no snow in the city, and the sky was mostly cloudy."
-     ]
-    ],
-    [
-     [
-      "Veliki doček Nove godine bit će na platou iza Sarajevo City Centera.",
-      "The big New Year's Eve celebration will be on the plateau behind Sarajevo City Center."
-     ],
-     [
-      "Ulaz se otvara u 19 sati, a program počinje u 20:30.",
-      "The entrance opens at 7 p.m., and the programme starts at 8:30 p.m."
-     ],
-     [
-      "Nastupit će Bombaj Štampa, Zabranjeno pušenje, Helem Nejse, Samir Kadirić i HB bend.",
-      "Bombaj Štampa, Zabranjeno pušenje, Helem Nejse, Samir Kadirić and HB bend will perform."
-     ]
-    ],
-    [
-     [
-      "Zbog programa je nekoliko ulica zatvoreno od 14:30 do 6 sati ujutro 1. januara.",
-      "Because of the programme, several streets are closed from 2:30 p.m. until 6 a.m. on 1 January."
-     ],
-     [
-      "Javni prevoz ipak radi, pa gradska uprava savjetuje posjetiocima da ga koriste.",
-      "Public transport is still running, so the city administration advises visitors to use it."
-     ],
-     [
-      "Besplatni koncerti nastavljaju se i poslije praznične noći.",
-      "Free concerts continue after the holiday night too."
-     ],
-     [
-      "Grupa Divlje jagode svira 1. januara preko puta Vijećnice, a Tony Cetinski pjeva dan kasnije.",
-      "The band Divlje jagode plays on 1 January opposite the City Hall, and Tony Cetinski sings a day later."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "doček",
-     "New Year's Eve celebration"
-    ],
-    [
-     "bašta",
-     "garden, outdoor seating"
-    ],
-    [
-     "oblačno",
-     "cloudy"
-    ],
-    [
-     "nastupiti",
-     "to perform"
-    ],
-    [
-     "ulaz",
-     "entrance"
-    ],
-    [
-     "javni prevoz",
-     "public transport"
-    ],
-    [
-     "besplatan",
-     "free of charge"
-    ]
-   ]
-  },
-  {
-   "id": "261231108",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/nedeljku-eleku-odreden-jednomjesecni-pritvor/261231108",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231108.jpg",
-   "published": "2026-12-31T12:11:00+01:00",
-   "title": [
-    "Sud BiH odredio mjesec dana pritvora Nedeljku Eleku",
-    "The Court of BiH orders one month of detention for Nedeljko Elek"
-   ],
-   "body": [
-    [
-     [
-      "Sud BiH odredio je 31. decembra jednomjesečni pritvor Nedeljku Eleku.",
-      "On 31 December, the Court of BiH ordered one month of detention for Nedeljko Elek."
-     ],
-     [
-      "Elek je počasni konzul Bjelorusije i predsjednik Nadzornog odbora Olimpijskog centra Jahorina.",
-      "Elek is the honorary consul of Belarus and president of the Supervisory Board of the Olympic Centre Jahorina."
-     ],
-     [
-      "Tužilaštvo ga sumnjiči za organizovani kriminal, pranje novca i prevaru.",
-      "The Prosecutor's Office suspects him of organised crime, money laundering and fraud."
-     ],
-     [
-      "Pritvor može trajati najduže do 29. januara, ako sud ne odluči drugačije.",
-      "The detention can last until 29 January at the latest, unless the court decides otherwise."
-     ]
-    ],
-    [
-     [
-      "Tužilaštvo smatra da bi Elek mogao pobjeći jer ima dva državljanstva i mnogo kontakata u inostranstvu.",
-      "The Prosecutor's Office believes that Elek could flee because he has two citizenships and many contacts abroad."
-     ],
-     [
-      "Osim toga, na slobodi bi mogao sakriti dokaze i uticati na svjedoke.",
-      "Besides that, if free, he could hide evidence and influence witnesses."
-     ],
-     [
-      "Njegov advokat Damir Koldžo tražio je blaže mjere, na primjer da mu sud oduzme pasoš.",
-      "His lawyer Damir Koldžo asked for milder measures, for example that the court take away his passport."
-     ]
-    ],
-    [
-     [
-      "Istraga se vodi o 3,9 miliona KM koje je konzulat dobio od Vlade RS-a.",
-      "The investigation is about 3.9 million KM that the consulate received from the RS Government."
-     ],
-     [
-      "Tužilaštvo sumnja da je dio tog novca preko lažnih poslova otišao u Indoneziju i Kinu.",
-      "The Prosecutor's Office suspects that part of that money went to Indonesia and China through fake business deals."
-     ],
-     [
-      "Elek je odbio optužbe i rekao da je ovaj postupak politički pritisak.",
-      "Elek rejected the accusations and said that this case is political pressure."
-     ],
-     [
-      "Tvrdi da je konzulat pomagao građanima BiH da se liječe u Bjelorusiji.",
-      "He claims that the consulate helped citizens of BiH get medical treatment in Belarus."
-     ],
-     [
-      "Dodao je da se novac po potrebi može vratiti za deset dana.",
-      "He added that the money can be returned within ten days if necessary."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "pritvor",
-     "detention"
-    ],
-    [
-     "sud",
-     "court"
-    ],
-    [
-     "počasni konzul",
-     "honorary consul"
-    ],
-    [
-     "dokaz",
-     "evidence, proof"
-    ],
-    [
-     "svjedok",
-     "witness"
-    ],
-    [
-     "prevara",
-     "fraud"
-    ],
-    [
-     "optužba",
-     "accusation"
-    ],
-    [
-     "pritisak",
-     "pressure"
-    ]
-   ]
-  },
-  {
-   "id": "261231119",
-   "source": "Klix.ba",
-   "section": "BiH",
-   "url": "https://www.klix.ba/vijesti/bih/dodik-komentarisao-hapsenje-eleka-sud-bih-nije-nadlezan-sutra-bi-ljude-iz-rs-a-mogli-goniti-i-zbog-ukradene-kokoske/261231119",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231119.jpg",
-   "published": "2026-12-31T12:06:00+01:00",
-   "title": [
-    "Dodik tvrdi da Sud BiH ne može voditi slučaj Elek",
-    "Dodik claims that the Court of BiH cannot handle the Elek case"
-   ],
-   "body": [
-    [
-     [
-      "Lider SNSD-a Milorad Dodik tvrdi da Sud i Tužilaštvo BiH nemaju pravo voditi slučaj protiv Nedeljka Eleka.",
-      "SNSD leader Milorad Dodik claims that the Court and the Prosecutor's Office of BiH have no right to handle the case against Nedeljko Elek."
-     ],
-     [
-      "Elek je uhapšen u utorak na aerodromu u Banjoj Luci.",
-      "Elek was arrested on Tuesday at the airport in Banja Luka."
-     ],
-     [
-      "Sumnja se na organizovani kriminal i pranje novca, a on to odbija.",
-      "He is suspected of organised crime and money laundering, which he denies."
-     ]
-    ],
-    [
-     [
-      "Dodik je na mreži X napisao da Tužilaštvo nije navelo nijedno djelo izvan Republike Srpske.",
-      "Dodik wrote on X that the Prosecutor's Office had not named any act outside Republika Srpska."
-     ],
-     [
-      "Prema njegovim riječima, nije dokazano ni da je BiH imala štetu.",
-      "According to him, it has not been proven that BiH suffered damage either."
-     ],
-     [
-      "Pozvao je institucije RS-a da reaguju.",
-      "He called on the institutions of RS to react."
-     ],
-     [
-      "Rekao je da bi državni sud inače mogao goniti ljude iz RS-a i zbog ukradene kokoške.",
-      "He said that otherwise the state court could prosecute people from RS even over a stolen chicken."
-     ]
-    ],
-    [
-     [
-      "Tužilaštvo BiH odbija ove tvrdnje i kaže da se slučaj ne tiče samo RS-a.",
-      "The Prosecutor's Office of BiH rejects these claims and says that the case does not concern only RS."
-     ],
-     [
-      "Ono tvrdi da je novac slan u Indoneziju i Kinu.",
-      "It claims that money was sent to Indonesia and China."
-     ],
-     [
-      "Istraga se vodi o 3,9 miliona KM koje je Vlada RS-a dala Počasnom konzulatu Bjelorusije.",
-      "The investigation is about 3.9 million KM that the RS Government gave to the Honorary Consulate of Belarus."
-     ],
-     [
-      "Ustavni sud BiH još je 2001. godine potvrdio da je Zakon o Sudu BiH u skladu s Ustavom.",
-      "The Constitutional Court of BiH confirmed back in 2001 that the Law on the Court of BiH is in line with the Constitution."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "tužilaštvo",
-     "prosecutor's office"
-    ],
-    [
-     "tvrditi",
-     "to claim"
-    ],
-    [
-     "pranje novca",
-     "money laundering"
-    ],
-    [
-     "šteta",
-     "damage"
-    ],
-    [
-     "goniti",
-     "to prosecute"
-    ],
-    [
-     "ukraden",
-     "stolen"
-    ],
-    [
-     "ustav",
-     "constitution"
-    ],
-    [
-     "dokazati",
-     "to prove"
-    ]
-   ]
-  },
-  {
-   "id": "261231079",
-   "source": "Klix.ba",
-   "section": "Zdravlje",
-   "url": "https://www.klix.ba/lifestyle/zdravlje/kako-sprijeciti-mamurluk-kafa-ne-pomaze-a-paracetamol-uz-alkohol-moze-ostetiti-jetru/261231079",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231079.jpg",
-   "published": "2026-12-31T10:29:00+01:00",
-   "title": [
-    "Protiv mamurluka ne pomažu ni kafa ni tuširanje",
-    "Neither coffee nor a shower helps against a hangover"
-   ],
-   "body": [
-    [
-     [
-      "Pred novogodišnju noć mnogi traže lijek protiv mamurluka, lošeg osjećaja nakon previše alkohola.",
-      "Ahead of New Year's Eve, many people are looking for a cure for a hangover, the bad feeling after too much alcohol."
-     ],
-     [
-      "Američki institut NIAAA kaže da nijedan takav lijek nije naučno potvrđen.",
-      "The American institute NIAAA says that no such cure has been scientifically confirmed."
-     ],
-     [
-      "Siguran je samo onaj ko ne pije.",
-      "Only a person who does not drink is safe from it."
-     ]
-    ],
-    [
-     [
-      "Rizik je manji ako čovjek jede prije prvog pića i pije polako.",
-      "The risk is lower if a person eats before the first drink and drinks slowly."
-     ],
-     [
-      "Dobro je i popiti čašu vode nakon svakog alkoholnog pića.",
-      "It is also good to drink a glass of water after each alcoholic drink."
-     ],
-     [
-      "Preporuka je najviše jedno piće dnevno za žene i dva za muškarce.",
-      "The recommendation is at most one drink a day for women and two for men."
-     ],
-     [
-      "Kafa i tuširanje ne liječe mamurluk, a tijelu trebaju vrijeme, tečnost i san.",
-      "Coffee and showers do not cure a hangover, and the body needs time, fluids and sleep."
-     ],
-     [
-      "Lijekove s paracetamolom ne treba uzimati uz alkohol jer mogu oštetiti jetru.",
-      "Medicines with paracetamol should not be taken with alcohol because they can damage the liver."
-     ]
-    ],
-    [
-     [
-      "Mamurna osoba ne treba voziti ni ujutro, jer su joj pažnja i koordinacija slabije.",
-      "A hungover person should not drive even in the morning, because their attention and coordination are weaker."
-     ],
-     [
-      "Trovanje alkoholom je mnogo opasnije i može biti smrtonosno.",
-      "Alcohol poisoning is much more dangerous and can be deadly."
-     ],
-     [
-      "Znakovi su zbunjenost, povraćanje i sporo disanje, a osobu ponekad nije moguće probuditi.",
-      "The signs are confusion, vomiting and slow breathing, and sometimes it is not possible to wake the person."
-     ],
-     [
-      "Tada treba odmah pozvati 124 i ne ostavljati osobu samu.",
-      "In that case, 124 should be called immediately and the person should not be left alone."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "mamurluk",
-     "hangover"
-    ],
-    [
-     "lijek",
-     "medicine, cure"
-    ],
-    [
-     "jetra",
-     "liver"
-    ],
-    [
-     "tečnost",
-     "fluid, liquid"
-    ],
-    [
-     "oštetiti",
-     "to damage"
-    ],
-    [
-     "trovanje",
-     "poisoning"
-    ],
-    [
-     "disanje",
-     "breathing"
-    ],
-    [
-     "piće",
-     "drink"
-    ]
-   ]
-  },
-  {
-   "id": "261231026",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/nogomet/modric-od-danas-moze-pregovarati-s-drugim-klubovima-povratak-u-hrvatsku-ponovo-aktuelan/261231026",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231026.jpg",
-   "published": "2026-12-31T07:29:00+01:00",
-   "title": [
-    "Luka Modrić sada može pregovarati s drugim klubovima",
-    "Luka Modrić can now negotiate with other clubs"
-   ],
-   "body": [
-    [
-     [
-      "Hrvatski nogometaš Luka Modrić još nije odlučio gdje će igrati sljedeće sezone.",
-      "Croatian footballer Luka Modrić has not yet decided where he will play next season."
-     ],
-     [
-      "Njegov ugovor s Milanom ističe u junu.",
-      "His contract with Milan expires in June."
-     ],
-     [
-      "Zato sada može razgovarati s drugim klubovima, a Milan mu za to ne mora dati dozvolu.",
-      "That is why he can now talk to other clubs, and Milan does not have to give him permission for that."
-     ]
-    ],
-    [
-     [
-      "Italijanski portal Calciomercato piše da je moguć i povratak u zagrebački Dinamo.",
-      "The Italian website Calciomercato writes that a return to Dinamo Zagreb is also possible."
-     ],
-     [
-      "O tome se u Italiji pisalo i ranije, ali za sada nema vijesti o konkretnoj ponudi Dinama.",
-      "This was written about in Italy before too, but for now there is no news of a concrete offer from Dinamo."
-     ],
-     [
-      "Spominju se i klubovi iz SAD-a i Saudijske Arabije.",
-      "Clubs from the USA and Saudi Arabia are also mentioned."
-     ],
-     [
-      "Predsjednik Real Madrida Florentino Perez ponudio mu je povratak u klub, ali ne kao igraču.",
-      "Real Madrid president Florentino Pérez offered him a return to the club, but not as a player."
-     ],
-     [
-      "Isti portal piše da Modrić, koji ima 41 godinu, možda završi i karijeru.",
-      "The same website writes that Modrić, who is 41 years old, may even end his career."
-     ]
-    ],
-    [
-     [
-      "Modrić je za Sky Sport rekao da živi dan po dan i da još nije vrijeme za odluku.",
-      "Modrić told Sky Sport that he lives day by day and that it is not yet time for a decision."
-     ],
-     [
-      "Dodao je da će klub prvi saznati šta je odlučio.",
-      "He added that the club will be the first to find out what he has decided."
-     ],
-     [
-      "Kaže da se u Milanu osjeća dobro i hvali trenera Rubena Amorima.",
-      "He says that he feels good in Milan and praises coach Ruben Amorim."
-     ],
-     [
-      "Milan želi da on ostane, a važno bi moglo biti i da li će klub igrati Ligu prvaka.",
-      "Milan wants him to stay, and whether the club will play in the Champions League could also be important."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "ugovor",
-     "contract"
-    ],
-    [
-     "isticati",
-     "to expire"
-    ],
-    [
-     "pregovarati",
-     "to negotiate"
-    ],
-    [
-     "dozvola",
-     "permission"
-    ],
-    [
-     "ponuda",
-     "offer"
-    ],
-    [
-     "povratak",
-     "return"
-    ],
-    [
-     "odluka",
-     "decision"
-    ],
-    [
-     "hvaliti",
-     "to praise"
-    ]
-   ]
-  },
-  {
-   "id": "261231024",
-   "source": "Klix.ba",
-   "section": "Svijet",
-   "url": "https://www.klix.ba/vijesti/svijet/autobus-sletio-u-provaliju-u-turskoj-poginule-23-osobe/261231024",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231024.jpg",
-   "published": "2026-12-31T07:16:00+01:00",
-   "title": [
-    "Najmanje 23 osobe poginule u autobuskoj nesreći u Turskoj",
-    "At least 23 people killed in a bus accident in Turkey"
-   ],
-   "body": [
-    [
-     [
-      "Najmanje 23 osobe poginule su noćas kada je autobus sletio u provaliju na istoku Turske.",
-      "At least 23 people were killed last night when a bus went off the road into a ravine in the east of Turkey."
-     ],
-     [
-      "Povrijeđeno je još 25 ljudi, a jedna osoba je u teškom stanju.",
-      "Another 25 people were injured, and one person is in serious condition."
-     ],
-     [
-      "Nesreća se dogodila oko 02:24 u pokrajini Erzurum, na putu prema gradu Artvinu.",
-      "The accident happened around 02:24 in the province of Erzurum, on the road towards the town of Artvin."
-     ]
-    ],
-    [
-     [
-      "U autobusu je bilo 45 putnika i troje zaposlenih u kompaniji.",
-      "There were 45 passengers and three company employees on the bus."
-     ],
-     [
-      "Turisti su iz Diyarbakıra putovali u Tbilisi, glavni grad Gruzije.",
-      "The tourists were travelling from Diyarbakır to Tbilisi, the capital of Georgia."
-     ],
-     [
-      "Guverner Erzuruma Aydın Baruş rekao je da je autobus pao oko 50 metara.",
-      "The governor of Erzurum, Aydın Baruş, said that the bus fell about 50 metres."
-     ],
-     [
-      "Na mjestu nesreće umrlo je 20 ljudi, a još troje je umrlo u bolnici.",
-      "20 people died at the scene of the accident, and three more died in hospital."
-     ]
-    ],
-    [
-     [
-      "Guverner je rekao da na putu ima leda i da vožnja nije bila prilagođena vremenu.",
-      "The governor said that there is ice on the road and that the driving was not adapted to the weather."
-     ],
-     [
-      "Na mjesto nesreće stiglo je 250 radnika hitnih službi.",
-      "250 emergency service workers came to the scene of the accident."
-     ],
-     [
-      "Povrijeđeni se liječe u dvije bolnice u Erzurumu.",
-      "The injured are being treated in two hospitals in Erzurum."
-     ],
-     [
-      "Ista kompanija je na ovo putovanje u Gruziju poslala ukupno sedam vozila.",
-      "The same company sent a total of seven vehicles on this trip to Georgia."
-     ],
-     [
-      "Istraga o uzroku nesreće već je počela.",
-      "An investigation into the cause of the accident has already begun."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "nesreća",
-     "accident"
-    ],
-    [
-     "provalija",
-     "ravine, chasm"
-    ],
-    [
-     "putnik",
-     "passenger"
-    ],
-    [
-     "povrijeđen",
-     "injured"
-    ],
-    [
-     "hitna služba",
-     "emergency service"
-    ],
-    [
-     "led",
-     "ice"
-    ],
-    [
-     "istraga",
-     "investigation"
-    ],
-    [
-     "uzrok",
-     "cause"
-    ]
-   ]
-  },
-  {
-   "id": "261231021",
-   "source": "Klix.ba",
-   "section": "Magazin",
-   "url": "https://www.klix.ba/magazin/muzika/grad-split-se-zahvalio-dini-merlinu-na-koncertu-bila-je-ovo-noc-za-pamcenje-u-svakom-od-nas-ima-neko-svjetlo/261231021",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231021.jpg",
-   "published": "2026-12-31T07:12:00+01:00",
-   "title": [
-    "Grad Split zahvalio se Dini Merlinu nakon koncerta na Rivi",
-    "The City of Split thanked Dino Merlin after the concert on the Riva"
-   ],
-   "body": [
-    [
-     [
-      "Grad Split zahvalio se Dini Merlinu na koncertu koji je održao u srijedu navečer.",
-      "The City of Split thanked Dino Merlin for the concert he held on Wednesday evening."
-     ],
-     [
-      "Bosanskohercegovački pjevač nastupio je na Rivi, poznatoj šetnici pored mora, koja je bila puna ljudi.",
-      "The Bosnian-Herzegovinian singer performed on the Riva, the well-known promenade by the sea, which was full of people."
-     ],
-     [
-      "Grad je na Facebooku napisao da će se ova noć dugo pamtiti.",
-      "The city wrote on Facebook that this night will be remembered for a long time."
-     ]
-    ],
-    [
-     [
-      "Koncert je bio besplatan, a publika je došla iz cijele Hrvatske i susjednih zemalja.",
-      "The concert was free, and the audience came from all over Croatia and neighbouring countries."
-     ],
-     [
-      "Merlin je počeo pjesmom \"Da šutiš\", a ljudi su zajedno s njim pjevali njegove najveće hitove.",
-      "Merlin started with the song \"Da šutiš\", and people sang his greatest hits together with him."
-     ],
-     [
-      "Pjesmu \"Godinama\" otpjevao je s pjevačicom Ivanom Banfić.",
-      "He sang the song \"Godinama\" with the singer Ivana Banfić."
-     ],
-     [
-      "Publici je rekao da svako u sebi ima neko svjetlo i da ga treba čuvati za djecu.",
-      "He told the audience that everyone has some light inside them and that it should be kept for the children."
-     ],
-     [
-      "Cijelom svijetu poželio je ljubav, mir i dobro.",
-      "He wished the whole world love, peace and good."
-     ]
-    ],
-    [
-     [
-      "Prije koncerta bilo je i problema.",
-      "There were also problems before the concert."
-     ],
-     [
-      "Dio građana bio je protiv nastupa, a peticiju je potpisalo više od 20.000 ljudi.",
-      "Some citizens were against the performance, and more than 20,000 people signed a petition."
-     ],
-     [
-      "Grad je nakon toga odlučio da neće platiti koncert.",
-      "After that, the city decided that it would not pay for the concert."
-     ],
-     [
-      "Merlin je ipak nastupio, jer su njegov honorar platili ugostitelji, odnosno vlasnici lokala.",
-      "Merlin performed anyway, because his fee was paid by the caterers, that is, the owners of bars and restaurants."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "zahvaliti se",
-     "to thank"
-    ],
-    [
-     "nastup",
-     "performance"
-    ],
-    [
-     "šetnica",
-     "promenade"
-    ],
-    [
-     "publika",
-     "audience"
-    ],
-    [
-     "svjetlo",
-     "light"
-    ],
-    [
-     "peticija",
-     "petition"
-    ],
-    [
-     "honorar",
-     "fee"
-    ],
-    [
-     "ugostitelj",
-     "caterer, restaurateur"
-    ]
-   ]
-  },
-  {
-   "id": "261231022",
-   "source": "Klix.ba",
-   "section": "Sport",
-   "url": "https://www.klix.ba/sport/kosarka/nurkic-propustio-i-trecu-utakmicu-zaredom-boston-nanizao-13-pobjedu-uz-skroman-ucinak-garze/261231022",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231022.jpg",
-   "published": "2026-12-31T07:11:00+01:00",
-   "title": [
-    "Utah izgubio bez Nurkića, Boston slavio 13. put zaredom",
-    "Utah lost without Nurkić, Boston won for the 13th time in a row"
-   ],
-   "body": [
-    [
-     [
-      "Bosanskohercegovački košarkaš Jusuf Nurkić nije igrao ni treću utakmicu zaredom u NBA ligi.",
-      "Bosnian-Herzegovinian basketball player Jusuf Nurkić did not play for the third game in a row in the NBA league."
-     ],
-     [
-      "On ima povredu desnog stopala, a njegov Utah je kod kuće izgubio od New Yorka 111:115.",
-      "He has an injury to his right foot, and his team Utah lost at home to New York 111:115."
-     ]
-    ],
-    [
-     [
-      "New York je odlično počeo i pogodio prvih 11 šuteva.",
-      "New York started superbly and made its first 11 shots."
-     ],
-     [
-      "U drugoj četvrtini imao je 20 poena prednosti, ali se Utah vratio i poveo 89:82.",
-      "In the second quarter it had a 20-point lead, but Utah came back and took the lead 89:82."
-     ],
-     [
-      "Gosti su zatim postigli 13 poena zaredom i sačuvali prednost do kraja.",
-      "The visitors then scored 13 points in a row and kept the lead until the end."
-     ],
-     [
-      "Najbolji strijelac New Yorka bio je OG Anunoby sa 25 poena, a Lauri Markkanen je za Utah postigao 24.",
-      "New York's top scorer was OG Anunoby with 25 points, while Lauri Markkanen scored 24 for Utah."
-     ],
-     [
-      "Trener New Yorka Mike Brown nije vodio kraj utakmice, jer je isključen zbog prigovora sudiji.",
-      "New York coach Mike Brown did not lead the end of the game, because he was sent off for complaining to the referee."
-     ]
-    ],
-    [
-     [
-      "Boston je u Chicagu pobijedio Bullse 115:100 i tako završio decembar bez poraza.",
-      "Boston beat the Bulls 115:100 in Chicago and so finished December without a defeat."
-     ],
-     [
-      "To je njihova 13. pobjeda zaredom.",
-      "That is their 13th win in a row."
-     ],
-     [
-      "Bh. reprezentativac Luka Garza igrao je pet minuta i postigao tri poena.",
-      "BiH national team player Luka Garza played five minutes and scored three points."
-     ],
-     [
-      "Utah i Boston igraju jedan protiv drugog u petak u Salt Lake Cityju.",
-      "Utah and Boston play against each other on Friday in Salt Lake City."
-     ],
-     [
-      "Još se ne zna da li će Nurkić biti spreman za taj meč.",
-      "It is not yet known whether Nurkić will be ready for that match."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "košarkaš",
-     "basketball player"
-    ],
-    [
-     "povreda",
-     "injury"
-    ],
-    [
-     "stopalo",
-     "foot"
-    ],
-    [
-     "četvrtina",
-     "quarter"
-    ],
-    [
-     "prednost",
-     "lead, advantage"
-    ],
-    [
-     "poraz",
-     "defeat"
-    ],
-    [
-     "sudija",
-     "referee, judge"
-    ],
-    [
-     "zaredom",
-     "in a row"
-    ]
-   ]
-  },
-  {
-   "id": "261231008",
-   "source": "Klix.ba",
-   "section": "Tehnologija",
-   "url": "https://www.klix.ba/scitech/nauka/arheolozi-u-sudanu-otkrili-pod-srednjovjekovne-crkve-dvostruko-vece-od-bijele-kuce/261231008",
-   "image": "https://static.klix.ba/media/images/vijesti/b_261231008.jpg",
-   "published": "2026-12-31T06:27:00+01:00",
-   "title": [
-    "Arheolozi u Sudanu istražuju crkvu veću od Bijele kuće",
-    "Archaeologists in Sudan are exploring a church larger than the White House"
-   ],
-   "body": [
-    [
-     [
-      "Arheolozi iz Poljske i Sudana prvi put su došli do poda velike srednjovjekovne crkve.",
-      "Archaeologists from Poland and Sudan have reached the floor of a large medieval church for the first time."
-     ],
-     [
-      "Crkva se nalazi u Staroj Dongoli, na sjeveru Sudana, a naučnici za nju znaju tek od 2021. godine.",
-      "The church is located in Old Dongola, in the north of Sudan, and scientists have known about it only since 2021."
-     ],
-     [
-      "Do poda su stigli preko velikog stepeništa čiji su zidovi visoki 11 metara.",
-      "They got to the floor by a large staircase whose walls are 11 metres high."
-     ]
-    ],
-    [
-     [
-      "Naučnici procjenjuju da je crkva bila duga oko 57 metara i široka oko 47 metara.",
-      "Scientists estimate that the church was about 57 metres long and about 47 metres wide."
-     ],
-     [
-      "Zauzimala je oko dva puta veću površinu nego Bijela kuća u Washingtonu.",
-      "It covered about twice the area of the White House in Washington."
-     ],
-     [
-      "Veći dio zgrade još je pod zemljom.",
-      "The greater part of the building is still under the ground."
-     ],
-     [
-      "U zgradi pored nje nađeni su ostaci druge crkve i dijelovi molitvi na grčkom jeziku.",
-      "In the building next to it, the remains of another church and parts of prayers in the Greek language were found."
-     ]
-    ],
-    [
-     [
-      "Stara Dongola bila je glavni grad Makurije, kršćanskog kraljevstva na rijeci Nil.",
-      "Old Dongola was the capital of Makuria, a Christian kingdom on the river Nile."
-     ],
-     [
-      "Stari arapski tekstovi govore da je ova crkva bila najveća i najbogatija u tom kraju.",
-      "Old Arabic texts say that this church was the largest and richest in that region."
-     ],
-     [
-      "Vođa istraživanja Artur Obłuski misli da je možda bila uzor za druge crkve, kao Aja Sofija u Istanbulu.",
-      "Research leader Artur Obłuski thinks that it may have been a model for other churches, like Hagia Sophia in Istanbul."
-     ],
-     [
-      "Rekao je i da njegov tim planira iskopati ostatak crkve.",
-      "He also said that his team plans to excavate the rest of the church."
-     ]
-    ]
-   ],
-   "vocab": [
-    [
-     "arheolog",
-     "archaeologist"
-    ],
-    [
-     "crkva",
-     "church"
-    ],
-    [
-     "pod",
-     "floor"
-    ],
-    [
-     "stepenište",
-     "staircase"
-    ],
-    [
-     "površina",
-     "area, surface"
-    ],
-    [
-     "ostaci",
-     "remains"
-    ],
-    [
-     "kraljevstvo",
-     "kingdom"
-    ],
-    [
-     "iskopati",
-     "to dig up, to excavate"
     ]
    ]
   }
